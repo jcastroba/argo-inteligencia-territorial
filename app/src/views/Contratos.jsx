@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import * as d3 from 'd3'
 import { useJSON, go, fmt, pct } from '../lib/data.js'
+import DonantesContratistas from '../components/DonantesContratistas.jsx'
 import { buscarContratos, detectarAlertas, duracion } from '../lib/secop.js'
 
 const money = v => (v >= 1e9 ? `$ ${(v / 1e9).toLocaleString('es-CO', { maximumFractionDigits: 1 })} mil M` : `$ ${(v / 1e6).toLocaleString('es-CO', { maximumFractionDigits: 0 })} M`)
@@ -46,6 +47,8 @@ export default function Contratos({ params }) {
         <button className="btn">Buscar en SECOP II</button>
         {estado && <span className="small muted">{estado}</span>}
       </form>
+
+      <DonantesContratistas />
 
       {resumen && <>
         <div className="kpis">

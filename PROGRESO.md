@@ -40,8 +40,14 @@ node app/src/lib/modelos.test.mjs                  # pruebas de D'Hondt, escenar
 - 04 panorama 2027
 - 05 metodología ideológica (CHES-LA, PREPPS, V-Party; validada con PELA y LAPOP)
 
+## Cruce donantes 2019 → contratistas (hecho)
+- 845 donantes de campañas 2019 en Antioquia aparecen después como contratistas del Estado.
+- Patrón fuerte: 85 donantes con 302 contratos por $18.321 M, firmados con la entidad que gobernaba el candidato que apoyaron y durante su periodo.
+- Dónde verlo: vista Contratos y alertas en los perfiles. Método en `research/06_donantes_contratistas.md`; script en `scripts/donantes_contratistas.py`.
+- 2023 no fue posible: no hay dataset abierto. Hay que pedirlo al CNE con un derecho de petición.
+
 ## En curso
-- Cruce de donantes 2019 (Cuentas Claras) con contratos SECOP → `data/out/donante_contratista_2019.csv`, `research/06`, alertas en los perfiles. Al terminar: `python -I scripts/build_actores.py`.
+- Presidencia 2026 1V y 2V: reemplazo del preconteo por el escrutinio oficial del observatorio.
 
 ## Problemas conocidos
 - **Presidencia 2026:** es preconteo, no escrutinio. Las etiquetas de partido de la 1V son supuestas: Abelardo aparece como "Defensores de la Patria" y Fajardo como "Dignidad y Compromiso".
