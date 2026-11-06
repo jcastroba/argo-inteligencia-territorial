@@ -202,7 +202,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "21581422",
       "tipo_ingreso": "Donación",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -213,7 +213,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "71268595",
       "tipo_ingreso": "Donación",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -224,7 +224,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "71783782",
       "tipo_ingreso": "Donación",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -235,7 +235,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "71555983",
       "tipo_ingreso": "Donación",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -246,7 +246,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "1035388585",
       "tipo_ingreso": "Donación",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -257,13 +257,13 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "71555983",
       "tipo_ingreso": "Donación en especie",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     }
   ],
   "alertas": [
     {
       "patron": "donante_contratista",
-      "descripcion": "GRACIANO ZAPATA LYDA CECILIA (doc. 21581422) registró aportes por $5.000.000 a la campaña de LUIS CARLOS OCHOA TOBON (Asamblea NO APLICA, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 12 contrato(s) por $213.050.192 en total; el mayor: DEFENSORÍA DEL PUEBLO, CO1.PCCNTR.4869161, $35.200.000, firmado 2023-04-16. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "descripcion": "GRACIANO ZAPATA LYDA CECILIA (doc. 21581422) registró aportes por $5.000.000 a la campaña de LUIS CARLOS OCHOA TOBON (Asamblea Antioquia, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 12 contrato(s) por $213.050.192 en total; el mayor: DEFENSORÍA DEL PUEBLO, CO1.PCCNTR.4869161, $35.200.000, firmado 2023-04-16. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
       "severidad": "media",
       "fuentes": [
         {
@@ -302,7 +302,7 @@
     },
     {
       "patron": "donante_contratista",
-      "descripcion": "ALEXIS ALVAREZ MEJIA (doc. 71783782) registró aportes por $10.000.000 a la campaña de LUIS CARLOS OCHOA TOBON (Asamblea NO APLICA, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 9 contrato(s) por $282.809.938 en total; el mayor: ANTIOQUIA - TERMINALES DE TRANSPORTE DE MEDELLÍN S.A., 20-4-10318102, $82.180.104, firmado 2020-01-21. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "descripcion": "ALEXIS ALVAREZ MEJIA (doc. 71783782) registró aportes por $10.000.000 a la campaña de LUIS CARLOS OCHOA TOBON (Asamblea Antioquia, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 9 contrato(s) por $282.809.938 en total; el mayor: ANTIOQUIA - TERMINALES DE TRANSPORTE DE MEDELLÍN S.A., 20-4-10318102, $82.180.104, firmado 2020-01-21. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
       "severidad": "media",
       "fuentes": [
         {

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import * as d3 from 'd3'
-import { getJSON, useJSON, go, fmt, pct } from '../lib/data.js'
+import { getJSON, useJSON, useElecciones, go, fmt, pct } from '../lib/data.js'
 import { validos } from '../lib/electoral.js'
 
 const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase().replace(/[^A-Z ]/g, ' ').split(/\s+/).filter(Boolean)
@@ -9,7 +9,7 @@ const mismo = (a, b) => { const [x, y] = [norm(a), norm(b)].sort((p, q) => p.len
 
 // Where an actor's votes come from: finds them in every loaded election and maps their vote share by municipio.
 export default function BaseElectoral({ nombre }) {
-  const elecciones = useJSON('/data/elecciones.json')
+  const elecciones = useElecciones()
   const geo = useJSON('/geo/antioquia-municipios.json')
   const codigos = useJSON('/geo/municipios_codigos.json') || {}
   const [hits, setHits] = useState(null)

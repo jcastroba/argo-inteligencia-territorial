@@ -367,7 +367,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "21714206",
       "tipo_ingreso": "Aporte",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -378,7 +378,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "70079394",
       "tipo_ingreso": "Donación en especie",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -389,7 +389,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "3469531",
       "tipo_ingreso": "Donación en especie",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -400,7 +400,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "811023349",
       "tipo_ingreso": "Crédito",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -411,7 +411,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "900597173",
       "tipo_ingreso": "Crédito",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -422,7 +422,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "900309848",
       "tipo_ingreso": "Crédito",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -433,7 +433,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "71939860",
       "tipo_ingreso": "Crédito",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -444,7 +444,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "70197086",
       "tipo_ingreso": "Crédito",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -455,7 +455,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "1039460326",
       "tipo_ingreso": "Crédito",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -466,7 +466,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "1152698809",
       "tipo_ingreso": "Crédito",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     }
   ],
   "alertas": [
@@ -484,7 +484,7 @@
     },
     {
       "patron": "donante_contratista",
-      "descripcion": "ARMANDO HERNAN PRIETO SOTO (doc. 70079394) registró aportes por $4.000.000 a la campaña de MARIA EUGENIA LOPERA MONSALVE (Asamblea NO APLICA, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 14 contrato(s) por $718.907.736 en total; el mayor: CAMARA DE REPRESENTANTES, CO1.PCCNTR.5195477, $101.500.000, firmado 2023-07-07. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "descripcion": "ARMANDO HERNAN PRIETO SOTO (doc. 70079394) registró aportes por $4.000.000 a la campaña de MARIA EUGENIA LOPERA MONSALVE (Asamblea Antioquia, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 14 contrato(s) por $718.907.736 en total; el mayor: CAMARA DE REPRESENTANTES, CO1.PCCNTR.5195477, $101.500.000, firmado 2023-07-07. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
       "severidad": "media",
       "fuentes": [
         {

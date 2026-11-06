@@ -220,14 +220,14 @@ for f in sorted((PC / "data/actores").glob("*.json")):
     a["financiacion"] = [x for x in a.get("financiacion", []) if x.get("fuente") != FUENTE_CC] + [
         {"campana": "2019", "donante": r.aportante, "tipo": "empresa" if r.tipo_persona == "Persona Jurídica" else "persona",
          "valor": round(r.valor_cop), "fuente": FUENTE_CC, "url": CC_URL,
-         "documento": r.documento, "tipo_ingreso": r.tipo_ingreso, "cargo": f"{r.cargo} {r.municipio}".strip()}
+         "documento": r.documento, "tipo_ingreso": r.tipo_ingreso, "cargo": f"{r.cargo} {r.municipio.replace('NO APLICA', 'Antioquia')}"}
         for r in mine.itertuples()]
     a["alertas"] = [x for x in a.get("alertas", []) if x.get("origen") != "donantes_contratistas"]
     for (doc, pat), g in al.groupby(["documento", "patron"]):
         r0 = g.iloc[0]
         top = g.sort_values("valor", ascending=False)
         desc = (f"{r0.donante} (doc. {doc}) registró aportes por ${cop(r0.aporte_cop)} a la campaña de {r0.candidato_apoyado} "
-                f"({r0.cargo} {r0.municipio_campana}, 2019; elegido: {r0.elegido}). Desde 2020 figura como contratista en {len(g)} "
+                f"({r0.cargo} {r0.municipio_campana.replace('NO APLICA', 'Antioquia')}, 2019; elegido: {r0.elegido}). Desde 2020 figura como contratista en {len(g)} "
                 f"contrato(s) por ${cop(g.valor.sum())} en total; el mayor: {top.iloc[0].entidad_contratante}, "
                 f"{top.iloc[0].contrato_id}, ${cop(top.iloc[0].valor)}, firmado {top.iloc[0].fecha_firma}. "
                 f"Coincidencia por número de documento; alerta para revisar, no implica irregularidad.")

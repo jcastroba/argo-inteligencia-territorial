@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import * as d3 from 'd3'
 import { sankey, sankeyLinkHorizontal, sankeyJustify } from 'd3-sankey'
-import { useJSON, getJSON, go, fmt, pct } from '../lib/data.js'
+import { useJSON, useElecciones, getJSON, go, fmt, pct } from '../lib/data.js'
 import { FAMILIAS, familiaDe } from '../lib/familias.js'
 import { indices, ranking, sumar } from '../lib/electoral.js'
 import { estimarFlujos } from '../lib/modelos.js'
@@ -9,21 +9,29 @@ import { estimarFlujos } from '../lib/modelos.js'
 const titulo = s => String(s).toLowerCase().replace(/(^|\s)\S/g, m => m.toUpperCase())
 const N = 6 // candidates per side; the rest go to "Otros"
 
+// Units = puestos (stable pid). Whole Antioquia loads every municipio's puestos file; falls back to municipios if none exist.
 function useUnits(sel, mun) {
   const base = sel.e && sel.c ? `/data/elecciones/${sel.e}/${sel.c}` : null
   const mData = useJSON(base && `${base}/municipios.json`)
-  const pData = useJSON(base && mun ? `${base}/puestos/${mun}.json` : null)
-  return useMemo(() => {
-    if (!mData) return null
-    if (!mun) return { data: mData, units: mData.mun }
-    if (!pData?.pue) return { data: mData, units: null }
-    return { data: mData, units: Object.fromEntries(pData.pue.map(p => [p.pid, p])) }
-  }, [mData, pData, mun])
+  const [units, setUnits] = useState(undefined)
+  useEffect(() => {
+    if (!mData) return
+    let alive = true
+    setUnits(undefined)
+    const muns = mun ? [mun] : Object.keys(mData.mun)
+    Promise.all(muns.map(d => getJSON(`${base}/puestos/${d}.json`))).then(files => {
+      if (!alive) return
+      const pue = files.flatMap(f => f?.pue || [])
+      setUnits(pue.length ? Object.fromEntries(pue.map(p => [p.pid, p])) : mun ? null : mData.mun)
+    })
+    return () => { alive = false }
+  }, [mData, base, mun])
+  return useMemo(() => (mData && units !== undefined ? { data: mData, units } : null), [mData, units])
 }
 
 export default function Transferencia({ params }) {
-  const elecciones = useJSON('/data/elecciones.json') || []
-  const def = elecciones.length >= 2 ? [elecciones.at(-2), elecciones.at(-1)] : []
+  const elecciones = useElecciones() || []
+  const def = elecciones.length >= 2 ? [elecciones[1], elecciones[0]] : [] // previous → latest
   const A = { e: params.ea || def[0]?.id, c: params.ca || def[0]?.corps?.[0]?.id }
   const B = { e: params.eb || def[1]?.id, c: params.cb || def[1]?.corps?.[0]?.id }
   const mun = params.mun || ''
@@ -79,8 +87,8 @@ export default function Transferencia({ params }) {
       <div className="row">
         <b className="small">De</b><Sel s={A} ek="ea" ck="ca" /><b className="small">a</b><Sel s={B} ek="eb" ck="cb" />
         <select value={mun} onChange={e => set({ mun: e.target.value })} aria-label="Territorio">
-          <option value="">Antioquia (por municipio)</option>
-          {Object.entries(codigos).sort((a, b) => a[1].n.localeCompare(b[1].n)).map(([d, c]) => <option key={d} value={d}>{c.c} · {titulo(c.n)} (por puesto)</option>)}
+          <option value="">Toda Antioquia</option>
+          {Object.entries(codigos).sort((a, b) => a[1].n.localeCompare(b[1].n)).map(([d, c]) => <option key={d} value={d}>{c.c} · {titulo(c.n)}</option>)}
         </select>
       </div>
       <div className="panel">
@@ -104,7 +112,7 @@ export default function Transferencia({ params }) {
           </svg>
         )}
         <p className="src">
-          Estimación ecológica por proporcionalidad dentro de cada {mun ? 'puesto (ID estable entre elecciones)' : 'municipio'} ({res?.comunes ?? 0} unidades en común).
+          Estimación ecológica por proporcionalidad dentro de cada puesto de votación (ID estable entre elecciones) ({res?.comunes ?? 0} unidades en común).
           No es un seguimiento de votantes individuales (el voto es secreto). Úsela como tendencia, no como cifra exacta.
         </p>
       </div>

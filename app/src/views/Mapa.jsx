@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import * as d3 from 'd3'
-import { useJSON, go, fmt, pct } from '../lib/data.js'
+import { useJSON, useElecciones, go, fmt, pct } from '../lib/data.js'
 import { FAMILIAS, familiaDe } from '../lib/familias.js'
 import Medios from '../components/Medios.jsx'
 import { etiquetaEje, sumar, ranking, indices, validos, eje, colorDe, valorMetrica, DIV, SEQ } from '../lib/electoral.js'
@@ -27,9 +27,9 @@ export default function Mapa({ params }) {
   const geo = useJSON('/geo/antioquia-municipios.json')
   const comGeo = useJSON('/geo/medellin-comunas.json')
   const codigos = useJSON('/geo/municipios_codigos.json') || {}
-  const elecciones = useJSON('/data/elecciones.json')
+  const elecciones = useElecciones()
 
-  const eleccion = params.e || elecciones?.at?.(-1)?.id
+  const eleccion = params.e || elecciones?.[0]?.id
   const elec = elecciones?.find?.(x => x.id === eleccion)
   const corp = params.c || elec?.corps?.[0]?.id
   const metrica = params.m || 'ganador'

@@ -159,7 +159,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "98647727",
       "tipo_ingreso": "Aporte",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -170,7 +170,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "8032791",
       "tipo_ingreso": "Aporte",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -181,7 +181,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "8032791",
       "tipo_ingreso": "Crédito",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -192,7 +192,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "8032791",
       "tipo_ingreso": "Aporte",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -203,7 +203,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "860040485",
       "tipo_ingreso": "Donación",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -214,7 +214,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "8106468",
       "tipo_ingreso": "Donación en especie",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     },
     {
       "campana": "2019",
@@ -225,7 +225,7 @@
       "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
       "documento": "900047981",
       "tipo_ingreso": "NO APLICA",
-      "cargo": "Asamblea NO APLICA"
+      "cargo": "Asamblea Antioquia"
     }
   ],
   "alertas": [
@@ -243,7 +243,7 @@
     },
     {
       "patron": "donante_contratista",
-      "descripcion": "JUAN FERNANDO CANO HOYOS (doc. 8032791) registró aportes por $3.570.000 a la campaña de JAIME ALONSO CANO MARTINEZ (Asamblea NO APLICA, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 10 contrato(s) por $172.566.665 en total; el mayor: CONGRESO DE LA REPÚBLICA - HONORABLE SENADO DE LA REPÚBLICA, CO1.PCCNTR.5435129, $40.000.000, firmado 2023-10-17. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "descripcion": "JUAN FERNANDO CANO HOYOS (doc. 8032791) registró aportes por $3.570.000 a la campaña de JAIME ALONSO CANO MARTINEZ (Asamblea Antioquia, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 10 contrato(s) por $172.566.665 en total; el mayor: CONGRESO DE LA REPÚBLICA - HONORABLE SENADO DE LA REPÚBLICA, CO1.PCCNTR.5435129, $40.000.000, firmado 2023-10-17. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
       "severidad": "media",
       "fuentes": [
         {
@@ -282,7 +282,7 @@
     },
     {
       "patron": "donante_contratista",
-      "descripcion": "ALEJANDRO URIBE TANGARIFE (doc. 8106468) registró aportes por $600.000 a la campaña de JAIME ALONSO CANO MARTINEZ (Asamblea NO APLICA, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 2 contrato(s) por $334.894.160 en total; el mayor: Patrimonio Autónomo-Fondo De Seguridad Vial, CO1.PCCNTR.7551285, $216.000.000, firmado 2025-02-26. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "descripcion": "ALEJANDRO URIBE TANGARIFE (doc. 8106468) registró aportes por $600.000 a la campaña de JAIME ALONSO CANO MARTINEZ (Asamblea Antioquia, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 2 contrato(s) por $334.894.160 en total; el mayor: Patrimonio Autónomo-Fondo De Seguridad Vial, CO1.PCCNTR.7551285, $216.000.000, firmado 2025-02-26. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
       "severidad": "media",
       "fuentes": [
         {

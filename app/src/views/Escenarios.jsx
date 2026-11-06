@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { useJSON, go, fmt, pct } from '../lib/data.js'
+import { useJSON, useElecciones, go, fmt, pct } from '../lib/data.js'
 import { FAMILIAS, familiaDe } from '../lib/familias.js'
 import { indices } from '../lib/electoral.js'
 import { aplicar, dhondt } from '../lib/modelos.js'
@@ -15,8 +15,8 @@ function porFamilia(r, idx) {
 }
 
 export default function Escenarios({ params }) {
-  const elecciones = useJSON('/data/elecciones.json') || []
-  const e = params.e || elecciones.find(x => x.id.startsWith('territoriales'))?.id || elecciones.at(-1)?.id
+  const elecciones = useElecciones() || []
+  const e = params.e || elecciones[0]?.id
   const el = elecciones.find(x => x.id === e)
   const c = params.c || el?.corps?.[0]?.id
   const data = useJSON(e && c ? `/data/elecciones/${e}/${c}/municipios.json` : null)
