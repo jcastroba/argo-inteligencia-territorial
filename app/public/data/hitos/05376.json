@@ -1,0 +1,198 @@
+{
+"dane": "05376",
+"n": "La Ceja",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jose Luis Noreña Restrepo (Centro Democrático, 1.649 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): Centro Democrático 3, Alianza Social Independiente 3, Liberal 2, Conservador 2, De La U 2, Alianza Verde 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "giro",
+"titulo": "2019 · Alcaldía: gana la izquierda (Alianza Social Independiente) tras voto de derecha en Presidencia 2018 2ª vuelta",
+"detalle": "En Presidencia 2018 2ª vuelta ganó Ivan Duque Marquez (derecha, 77%); en Alcaldía 2019 ganó Nelson Fernando Carmona Lopera (Alianza Social Independiente, izquierda, 35%).",
+"valor": 0.3512,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Nelson Fernando Carmona Lopera (Alianza Social Independiente, verde / centroizquierda)",
+"detalle": "35% de los votos válidos (12.470 votos).",
+"valor": 0.3512,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "36% de los votos válidos (11.779 votos).",
+"valor": 0.3617,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+16 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 4.328 votos (16%).",
+"valor": 0.1646,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece verde / centroizquierda (+35 pp)",
+"detalle": "Cámara 2018: 1.832 votos (9%) → Cámara 2022: 11.454 votos (44%).",
+"valor": 0.3503,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Elkin Rodolfo Ospina Ospina (Alianza Verde) elegido con base aquí",
+"detalle": "Elkin Rodolfo Ospina Ospina (Alianza Verde, 10.148 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "giro",
+"titulo": "2022 · Senado: gana la derecha (Centro Democrático) tras voto de izquierda en Alcaldía 2019",
+"detalle": "En Alcaldía 2019 ganó Nelson Fernando Carmona Lopera (izquierda, 35%); en Senado 2022 ganó Centro Democrático (Centro Democrático, derecha, 36%).",
+"valor": 0.3616,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-23 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 12.840 votos (39%) → Presidencia 2022 1ª vuelta: 6.295 votos (16%).",
+"valor": -0.2304,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+8 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 5.323 votos (17%) → Presidencia 2022 2ª vuelta: 9.204 votos (24%).",
+"valor": 0.0759,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jose Luis Noreña Restrepo (Centro Democrático, 2.308 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): Alianza Verde 3, Centro Democrático 2, Creemos 1, De La U 1, Mais 1, Dignidad Y Compromiso 1, Alianza Social Independiente 1, Gente En 1, Liberal 1, Coalicion Juntos La Ceja 1",
+"detalle": "Frente a 2019: Alianza Verde +2, Coalicion Juntos La Ceja +1, Mais +1, Dignidad Y Compromiso +1, Gente En +1, Creemos +1, Centro Democrático -1, De La U -1, Liberal -1, Conservador -2, Alianza Social Independiente -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+25 pp)",
+"detalle": "Alcaldía 2019: 1.016 votos (3%) → Alcaldía 2023: 10.699 votos (28%).",
+"valor": 0.2549,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+22 pp)",
+"detalle": "Gobernación 2019: 1.723 votos (5%) → Gobernación 2023: 9.718 votos (28%).",
+"valor": 0.2237,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece centro / coaliciones (+11 pp)",
+"detalle": "Asamblea 2019: 0 votos (0%) → Asamblea 2023: 3.364 votos (11%).",
+"valor": 0.106,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece centro / coaliciones (+10 pp)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 3.668 votos (10%).",
+"valor": 0.1022,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Maria Ilbed Santa Santa (Alcaldesa Ilbed Santa #Eselmomento, centro / coaliciones)",
+"detalle": "27% de los votos válidos (10.213 votos).",
+"valor": 0.2706,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "36% de los votos válidos (12.611 votos).",
+"valor": 0.359,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae centro / coaliciones (-16 pp)",
+"detalle": "Senado 2022: 4.328 votos (16%) → Senado 2026: 0 votos (0%).",
+"valor": -0.1646,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae verde / centroizquierda (-43 pp)",
+"detalle": "Cámara 2022: 11.454 votos (44%) → Cámara 2026: 535 votos (2%).",
+"valor": -0.4263,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-23",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: educación (2), vías/infraestructura (2), elecciones 2027 (1)",
+"detalle": "5 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

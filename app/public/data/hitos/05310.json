@@ -1,0 +1,152 @@
+{
+"dane": "05310",
+"n": "Gomez Plata",
+"hitos": [
+{
+"fecha": "2018-03-11",
+"eleccion": "congreso2018",
+"tipo": "electo_territorio",
+"titulo": "2018 · Senado: Juan Diego Gómez Jiménez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Juan Diego Gómez Jiménez (Conservador Colombiano, 521 votos aquí).",
+"fuente": "Registraduría vía datos.gov.co (vkjr-c6fe, 75f2-fe2s)"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Luis Carlos Ochoa Tobon (Liberal, 423 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Liberal 4, Conservador 2, Centro Democrático 2, De La U 1, Alianza Verde 1, Alianza Social Independiente 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Jorge Adrian Perez Atehortua (Coalicion Unidos Por Gomez Plata, centroderecha)",
+"detalle": "52% de los votos válidos (2.707 votos).",
+"valor": 0.5233,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "42% de los votos válidos (1.833 votos).",
+"valor": 0.4186,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae centroderecha (-11 pp)",
+"detalle": "Cámara 2018: 485 votos (18%) → Cámara 2022: 215 votos (8%).",
+"valor": -0.105,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: 2 elegidos con base aquí",
+"detalle": "Daniel Restrepo Carmona (Conservador, 633 votos aquí); Luis Carlos Ochoa Tobon (Liberal, 479 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Jaime Alonso Cano Martinez (Conservador) con base aquí",
+"detalle": "Con base aquí: Jaime Alonso Cano Martinez (Conservador, 650 votos aquí). Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 650 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-53 pp)",
+"detalle": "Alcaldía 2019: 4.655 votos (90%) → Alcaldía 2023: 2.018 votos (37%).",
+"valor": -0.5252,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae liberal (-14 pp)",
+"detalle": "Concejo 2019: 1.424 votos (31%) → Concejo 2023: 813 votos (17%).",
+"valor": -0.1407,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Conservador 4, Liberal 2, Alianza Verde 2, Alianza Social Independiente 1, Centro Democrático 1, Creemos 1",
+"detalle": "Frente a 2019: Conservador +2, Alianza Verde +1, Creemos +1, Centro Democrático -1, De La U -1, Liberal -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+39 pp)",
+"detalle": "Gobernación 2019: 132 votos (3%) → Gobernación 2023: 1.941 votos (42%).",
+"valor": 0.3943,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Luis Guillermo Perez Echeverri (Conservador, conservador)",
+"detalle": "37% de los votos válidos (2.018 votos).",
+"valor": 0.3747,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "38% de los votos válidos (1.724 votos).",
+"valor": 0.377,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+21 pp)",
+"detalle": "Senado 2022: 446 votos (16%) → Senado 2026: 1.247 votos (38%).",
+"valor": 0.2147,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+28 pp)",
+"detalle": "Cámara 2022: 397 votos (14%) → Cámara 2026: 1.394 votos (42%).",
+"valor": 0.278,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-30",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (3), orden público (3)",
+"detalle": "6 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

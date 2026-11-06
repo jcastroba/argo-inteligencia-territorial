@@ -1,0 +1,234 @@
+{
+"dane": "05854",
+"n": "Valdivia",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Maria Eugenia Lopera Monsalve (Liberal) con base aquí",
+"detalle": "Con base aquí: Maria Eugenia Lopera Monsalve (Liberal, 719 votos aquí). Diputado electo más votado aquí: Maria Eugenia Lopera Monsalve (Liberal, 719 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Liberal 4, Cambio Radical 2, Conservador 2, Alianza Verde 1, Centro Democrático 1, De La U 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Olga Cecilia Arroyave Molina (Liberal, liberal)",
+"detalle": "63% de los votos válidos (4.006 votos).",
+"valor": 0.6342,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "67% de los votos válidos (2.794 votos).",
+"valor": 0.6663,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae centroderecha (-19 pp)",
+"detalle": "Senado 2018: 588 votos (22%) → Senado 2022: 86 votos (3%).",
+"valor": -0.1919,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece centro / coaliciones (+21 pp)",
+"detalle": "Cámara 2018: 0 votos (0%) → Cámara 2022: 676 votos (21%).",
+"valor": 0.209,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Maria Eugenia Lopera Monsalve (Liberal) elegido con base aquí",
+"detalle": "Maria Eugenia Lopera Monsalve (Liberal, 613 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+17 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 757 votos (26%) → Presidencia 2022 2ª vuelta: 1.758 votos (43%).",
+"valor": 0.1735,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: participación sube +37%",
+"detalle": "Votantes: 3.043 en Presidencia 2018 2ª vuelta → 4.163 en Presidencia 2022 2ª vuelta.",
+"valor": 0.3681,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 311 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la centro (-63 pp)",
+"detalle": "Alcaldía 2019: 4.006 votos (63%) → Alcaldía 2023: 0 votos (0%).",
+"valor": -0.6342,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Liberal 4, Alianza Verde 3, Conservador 3, Cambio Radical 1",
+"detalle": "Frente a 2019: Alianza Verde +2, Conservador +1, Centro Democrático -1, Cambio Radical -1, De La U -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+51 pp)",
+"detalle": "Gobernación 2019: 97 votos (2%) → Gobernación 2023: 2.357 votos (54%).",
+"valor": 0.5136,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece verde / centroizquierda (+46 pp)",
+"detalle": "Asamblea 2019: 254 votos (6%) → Asamblea 2023: 2.323 votos (53%).",
+"valor": 0.4612,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece verde / centroizquierda (+12 pp)",
+"detalle": "Concejo 2019: 844 votos (15%) → Concejo 2023: 1.538 votos (27%).",
+"valor": 0.1191,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Alcaldía: gana la izquierda (Alianza Verde) tras voto de derecha en Presidencia 2022 2ª vuelta",
+"detalle": "En Presidencia 2022 2ª vuelta ganó Rodolfo Hernández (derecha, 55%); en Alcaldía 2023 ganó Carlos Danober Molina Betancur (Alianza Verde, izquierda, 60%).",
+"valor": 0.5982,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 67%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 48%).",
+"valor": 0.476,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Carlos Danober Molina Betancur (Alianza Verde, verde / centroizquierda)",
+"detalle": "60% de los votos válidos (3.936 votos).",
+"valor": 0.5982,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "48% de los votos válidos (2.090 votos).",
+"valor": 0.476,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae centro / coaliciones (-21 pp)",
+"detalle": "Cámara 2022: 676 votos (21%) → Cámara 2026: 0 votos (0%).",
+"valor": -0.209,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece centroderecha (+14 pp)",
+"detalle": "Senado 2022: 86 votos (3%) → Senado 2026: 452 votos (16%).",
+"valor": 0.1362,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: aparece Creemos (15%)",
+"detalle": "Cámara 2022: 0 votos (0%) → Cámara 2026: 410 votos (15%).",
+"valor": 0.1477,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "caida",
+"titulo": "2026 · Presidencia: cae la derecha (-13 pp)",
+"detalle": "Presidencia 2022 1ª vuelta: 2.071 votos (63%) → Presidencia 2026 1ª vuelta: 1.679 votos (50%).",
+"valor": -0.1334,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "giro",
+"titulo": "2026 · Presidencia: gana la derecha (Defensores De La Patria) tras voto de izquierda en Alcaldía 2023",
+"detalle": "En Alcaldía 2023 ganó Carlos Danober Molina Betancur (izquierda, 60%); en Presidencia 2026 1ª vuelta ganó Abelardo De La Espriella (Defensores De La Patria, derecha, 44%).",
+"valor": 0.442,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-06-21",
+"eleccion": "presidencia2026_2v",
+"tipo": "giro",
+"titulo": "2026 · Presidencia: gana la izquierda (Pacto Histórico) tras voto de derecha en Presidencia 2026 1ª vuelta",
+"detalle": "En Presidencia 2026 1ª vuelta ganó Abelardo De La Espriella (derecha, 44%); en Presidencia 2026 2ª vuelta ganó Iván Cepeda Castro (Pacto Histórico, izquierda, 51%).",
+"valor": 0.5141,
+"fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"
+},
+{
+"fecha": "2026-11-04",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: orden público (2), seguridad (1)",
+"detalle": "3 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

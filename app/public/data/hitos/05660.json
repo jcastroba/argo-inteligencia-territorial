@@ -1,0 +1,172 @@
+{
+"dane": "05660",
+"n": "San Luis",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 431 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Centro Democrático 3, Conservador 3, Cambio Radical 2, Alianza Verde 1, Alianza Social Independiente 1, Liberal 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Henry Edilson Suarez Jimenez (Conservador, conservador)",
+"detalle": "52% de los votos válidos (3.446 votos).",
+"valor": 0.5156,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Andres Guerra (Centro Democrático, derecha)",
+"detalle": "44% de los votos válidos (2.549 votos).",
+"valor": 0.4442,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae conservador (-17 pp)",
+"detalle": "Senado 2018: 1.949 votos (52%) → Senado 2022: 1.223 votos (35%).",
+"valor": -0.1706,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: Somos no se presenta (tenía 13%)",
+"detalle": "Senado 2018: 496 votos (13%) → Senado 2022: 0 votos (0%).",
+"valor": -0.1323,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae conservador (-22 pp)",
+"detalle": "Cámara 2018: 1.847 votos (49%) → Cámara 2022: 918 votos (26%).",
+"valor": -0.2249,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: Somos no se presenta (tenía 14%)",
+"detalle": "Cámara 2018: 513 votos (14%) → Cámara 2022: 0 votos (0%).",
+"valor": -0.1357,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Walter Adier Arias Tobon (Conservador, 489 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-28 pp)",
+"detalle": "Alcaldía 2019: 6.576 votos (98%) → Alcaldía 2023: 5.006 votos (70%).",
+"valor": -0.2825,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-29 pp)",
+"detalle": "Gobernación 2019: 5.086 votos (89%) → Gobernación 2023: 3.387 votos (60%).",
+"valor": -0.2851,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae centroderecha (-19 pp)",
+"detalle": "Concejo 2019: 1.566 votos (26%) → Concejo 2023: 457 votos (7%).",
+"valor": -0.1878,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Es El Momento 3, Centro Democrático 2, Alianza Social Independiente 1, Salvación Nacional 1, Alianza Verde 1, Nuevo Liberalismo 1, Aico 1, Conservador 1",
+"detalle": "Frente a 2019: Es El Momento +3, Nuevo Liberalismo +1, Salvación Nacional +1, Aico +1, Centro Democrático -1, Liberal -1, Cambio Radical -2, Conservador -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece Es El Momento (20%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 1.279 votos (20%).",
+"valor": 0.1991,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Cesar Abad Buitrago Arias (Es El Momento, derecha)",
+"detalle": "48% de los votos válidos (3.419 votos).",
+"valor": 0.4791,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "53% de los votos válidos (3.010 votos).",
+"valor": 0.5344,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+14 pp)",
+"detalle": "Senado 2022: 938 votos (27%) → Senado 2026: 1.816 votos (40%).",
+"valor": 0.1362,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+16 pp)",
+"detalle": "Cámara 2022: 833 votos (24%) → Cámara 2026: 1.813 votos (40%).",
+"valor": 0.1634,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jose Gregorio Orjuela Perez (Centro Democrático) elegido con base aquí",
+"detalle": "Jose Gregorio Orjuela Perez (Centro Democrático, 743 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+}
+]
+}

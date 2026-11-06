@@ -1,0 +1,215 @@
+{
+"dane": "05088",
+"n": "Bello",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: 2 diputados con base aquí",
+"detalle": "Con base aquí: Juan Camilo Callejas Tamayo (Conservador, 7.627 votos aquí); Jonathan Andres Roldan Jimenez (Liberal, 5.646 votos aquí). Diputado electo más votado aquí: Juan Camilo Callejas Tamayo (Conservador, 7.627 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (19 curules): Centro Democrático 4, Conservador 3, Liberal 3, Alianza Verde 2, Coalicion Cambio Radical - Mira 2, Ada 2, Aico 1, De La U 1, Unidad Por Bello 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Oscar Andres Perez Muñoz (Centro Democrático, derecha)",
+"detalle": "29% de los votos válidos (41.360 votos).",
+"valor": 0.2903,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "30% de los votos válidos (40.600 votos).",
+"valor": 0.2952,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+17 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 23.228 votos (17%).",
+"valor": 0.1689,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: aparece Pacto Histórico (12%)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 16.975 votos (12%).",
+"valor": 0.1234,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece progresista (+12 pp)",
+"detalle": "Cámara 2018: 5.309 votos (4%) → Cámara 2022: 21.915 votos (16%).",
+"valor": 0.1186,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: aparece Pacto Histórico (16%)",
+"detalle": "Cámara 2018: 0 votos (0%) → Cámara 2022: 21.442 votos (16%).",
+"valor": 0.16,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Yulieth Andrea Sanchez Carreño (Centro Democrático) elegido con base aquí",
+"detalle": "Yulieth Andrea Sanchez Carreño (Centro Democrático, 17.612 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-16 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 78.818 votos (43%) → Presidencia 2022 1ª vuelta: 52.399 votos (27%).",
+"valor": -0.1593,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+13 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 41.733 votos (24%) → Presidencia 2022 2ª vuelta: 69.666 votos (37%).",
+"valor": 0.1336,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: 2 diputados con base aquí",
+"detalle": "Con base aquí: Gabriel Jaime Giraldo Bustamante (Centro Democrático, 9.412 votos aquí); Jonathan Andres Roldan Jimenez (Liberal, 8.467 votos aquí). Diputado electo más votado aquí: Gabriel Jaime Giraldo Bustamante (Centro Democrático, 9.412 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae conservador (-10 pp)",
+"detalle": "Asamblea 2019: 20.279 votos (16%) → Asamblea 2023: 8.248 votos (6%).",
+"valor": -0.0987,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae conservador (-13 pp)",
+"detalle": "Concejo 2019: 20.477 votos (15%) → Concejo 2023: 2.370 votos (1%).",
+"valor": -0.1319,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (19 curules): Centro Democrático 5, Liberal 3, Alianza Social Independiente 2, Juntos Bello 2, Unidos Por Bello 2, Alianza Verde 1, Coalicion Concejo Unidos 1, Independientes 1, La Fuerza De La Paz 1, Pacto Histórico 1",
+"detalle": "Frente a 2019: Alianza Social Independiente +2, Unidos Por Bello +2, Juntos Bello +2, Centro Democrático +1, Pacto Histórico +1, Independientes +1, Coalicion Concejo Unidos +1, La Fuerza De La Paz +1, De La U -1, Aico -1, Alianza Verde -1, Unidad Por Bello -1, Coalicion Cambio Radical - Mira -2, Ada -2, Conservador -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+24 pp)",
+"detalle": "Alcaldía 2019: 69.613 votos (49%) → Alcaldía 2023: 121.341 votos (73%).",
+"valor": 0.2381,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+25 pp)",
+"detalle": "Gobernación 2019: 9.756 votos (7%) → Gobernación 2023: 50.181 votos (32%).",
+"valor": 0.2454,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Yulieth Lorena Gonzalez Ospina (Bello Nos Une, centroderecha)",
+"detalle": "38% de los votos válidos (64.022 votos).",
+"valor": 0.3834,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "37% de los votos válidos (58.024 votos).",
+"valor": 0.3658,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae centro / coaliciones (-17 pp)",
+"detalle": "Senado 2022: 23.228 votos (17%) → Senado 2026: 0 votos (0%).",
+"valor": -0.1689,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece Centro Democrático (+14 pp)",
+"detalle": "Senado 2022: 25.450 votos (19%) → Senado 2026: 49.873 votos (32%).",
+"valor": 0.1383,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+14 pp)",
+"detalle": "Cámara 2022: 33.770 votos (25%) → Cámara 2026: 59.903 votos (39%).",
+"valor": 0.1403,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Melissa Orrego Eusse (Centro Democrático) elegido con base aquí",
+"detalle": "Melissa Orrego Eusse (Centro Democrático, 27.273 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-05",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: economía/empleo (2), seguridad (1), vías/infraestructura (1), elecciones 2027 (1)",
+"detalle": "6 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

@@ -1,0 +1,197 @@
+{
+"dane": "05789",
+"n": "Tamesis",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Jorge Alonso Correa Betancur (Conservador) con base aquí",
+"detalle": "Con base aquí: Jorge Alonso Correa Betancur (Conservador, 1.215 votos aquí). Diputado electo más votado aquí: Jorge Alonso Correa Betancur (Conservador, 1.215 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Conservador 7, De La U 2, Cambio Radical 1, Alianza Verde 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Juan Martin Vasquez Hincapie (Conservador, conservador)",
+"detalle": "64% de los votos válidos (4.646 votos).",
+"valor": 0.6444,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "35% de los votos válidos (2.267 votos).",
+"valor": 0.3546,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece conservador (+25 pp)",
+"detalle": "Senado 2018: 2.336 votos (46%) → Senado 2022: 4.300 votos (71%).",
+"valor": 0.2498,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Andres Felipe Jimenez Vargas (Conservador) elegido con base aquí",
+"detalle": "Andres Felipe Jimenez Vargas (Conservador, 1.371 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: 2 elegidos con base aquí",
+"detalle": "Germán Alcides Blanco Álvarez (Conservador Colombiano, 2.437 votos aquí); Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano, 1.258 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-13 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 2.351 votos (32%) → Presidencia 2022 1ª vuelta: 1.522 votos (19%).",
+"valor": -0.1302,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+9 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 1.190 votos (16%) → Presidencia 2022 2ª vuelta: 2.035 votos (25%).",
+"valor": 0.0911,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Jorge Alonso Correa Betancur (Conservador) con base aquí",
+"detalle": "Con base aquí: Jorge Alonso Correa Betancur (Conservador, 1.198 votos aquí). Diputado electo más votado aquí: Jorge Alonso Correa Betancur (Conservador, 1.198 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la izquierda (-31 pp)",
+"detalle": "Alcaldía 2019: 2.222 votos (31%) → Alcaldía 2023: 0 votos (0%).",
+"valor": -0.3082,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae Conservador (-17 pp)",
+"detalle": "Asamblea 2019: 2.666 votos (45%) → Asamblea 2023: 1.965 votos (28%).",
+"valor": -0.1717,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae conservador (-18 pp)",
+"detalle": "Concejo 2019: 3.267 votos (47%) → Concejo 2023: 2.445 votos (30%).",
+"valor": -0.1779,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Conservador 4, Tamesis Avanza 3, Alianza Social Independiente 2, Consenso Politico 1, De La U 1",
+"detalle": "Frente a 2019: Tamesis Avanza +3, Alianza Social Independiente +2, Consenso Politico +1, Alianza Verde -1, De La U -1, Cambio Radical -1, Conservador -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+26 pp)",
+"detalle": "Gobernación 2019: 167 votos (3%) → Gobernación 2023: 2.173 votos (29%).",
+"valor": 0.2605,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece verde / centroizquierda (+19 pp)",
+"detalle": "Asamblea 2019: 334 votos (6%) → Asamblea 2023: 1.717 votos (25%).",
+"valor": 0.1898,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece Tamesis Avanza (21%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 1.777 votos (21%).",
+"valor": 0.2149,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Juan Pablo Perez Ramirez (Tamesis Avanza, independientes / firmas)",
+"detalle": "54% de los votos válidos (4.856 votos).",
+"valor": 0.5385,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Fernando Suarez Velez (Unidos Por Antioquia, centroderecha)",
+"detalle": "25% de los votos válidos (1.911 votos).",
+"valor": 0.2521,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae conservador (-39 pp)",
+"detalle": "Senado 2022: 4.300 votos (71%) → Senado 2026: 2.045 votos (32%).",
+"valor": -0.3907,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae conservador (-37 pp)",
+"detalle": "Cámara 2022: 3.796 votos (64%) → Cámara 2026: 1.762 votos (27%).",
+"valor": -0.3684,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jose Gregorio Orjuela Perez (Centro Democrático) elegido con base aquí",
+"detalle": "Jose Gregorio Orjuela Perez (Centro Democrático, 1.233 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+}
+]
+}

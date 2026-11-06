@@ -1,0 +1,195 @@
+{
+"dane": "05652",
+"n": "San Francisco",
+"hitos": [
+{
+"fecha": "2018-03-11",
+"eleccion": "congreso2018",
+"tipo": "electo_territorio",
+"titulo": "2018 · Senado: Juan Diego Gómez Jiménez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Juan Diego Gómez Jiménez (Conservador Colombiano, 552 votos aquí).",
+"fuente": "Registraduría vía datos.gov.co (vkjr-c6fe, 75f2-fe2s)"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: 2 diputados con base aquí",
+"detalle": "Con base aquí: Juan Carlos Palacio Fernandez (Liberal, 1.040 votos aquí); Juan Esteban Villegas Aristizabal (Conservador, 528 votos aquí). Diputado electo más votado aquí: Juan Carlos Palacio Fernandez (Liberal, 1.040 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (9 curules): Liberal 3, Cambio Radical 3, Conservador 2, Alianza Verde 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Diego Alejandro Duque Valencia (Es Tiempo De Crecer, centroderecha)",
+"detalle": "60% de los votos válidos (2.506 votos).",
+"valor": 0.6004,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "90% de los votos válidos (3.282 votos).",
+"valor": 0.9024,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece conservador (+35 pp)",
+"detalle": "Senado 2018: 925 votos (49%) → Senado 2022: 1.923 votos (84%).",
+"valor": 0.3533,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece conservador (+25 pp)",
+"detalle": "Cámara 2018: 805 votos (40%) → Cámara 2022: 1.454 votos (65%).",
+"valor": 0.2451,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: 3 elegidos con base aquí",
+"detalle": "Andres Felipe Jimenez Vargas (Conservador, 852 votos aquí); Julian Peinado Ramirez (Liberal, 413 votos aquí); Daniel Restrepo Carmona (Conservador, 343 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano) elegido con base aquí",
+"detalle": "Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano, 1.182 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Juan Esteban Villegas Aristizabal (Conservador) con base aquí",
+"detalle": "Con base aquí: Juan Esteban Villegas Aristizabal (Conservador, 560 votos aquí). Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 560 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-38 pp)",
+"detalle": "Alcaldía 2019: 4.165 votos (100%) → Alcaldía 2023: 2.593 votos (61%).",
+"valor": -0.3848,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-57 pp)",
+"detalle": "Gobernación 2019: 3.502 votos (96%) → Gobernación 2023: 1.293 votos (39%).",
+"valor": -0.5712,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae liberal (-33 pp)",
+"detalle": "Asamblea 2019: 1.370 votos (47%) → Asamblea 2023: 385 votos (14%).",
+"valor": -0.3284,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae liberal (-15 pp)",
+"detalle": "Concejo 2019: 1.185 votos (32%) → Concejo 2023: 639 votos (17%).",
+"valor": -0.1459,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): Conservador 3, Cambio Radical 2, Alianza Verde 2, Liberal 2",
+"detalle": "Frente a 2019: Alianza Verde +1, Conservador +1, Cambio Radical -1, Liberal -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 90%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 52%).",
+"valor": 0.5168,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Arturo Alexander Arias Duque (Con La Gente Y Para La Gente, centro / coaliciones)",
+"detalle": "61% de los votos válidos (2.593 votos).",
+"valor": 0.613,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "52% de los votos válidos (1.706 votos).",
+"valor": 0.5168,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae conservador (-30 pp)",
+"detalle": "Senado 2022: 1.923 votos (84%) → Senado 2026: 1.086 votos (54%).",
+"valor": -0.3039,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+34 pp)",
+"detalle": "Cámara 2022: 64 votos (3%) → Cámara 2026: 742 votos (36%).",
+"valor": 0.3351,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jose Gregorio Orjuela Perez (Centro Democrático) elegido con base aquí",
+"detalle": "Jose Gregorio Orjuela Perez (Centro Democrático, 501 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-05",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: economía/empleo (1), medio ambiente/minería (1), orden público (1), salud (1)",
+"detalle": "4 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

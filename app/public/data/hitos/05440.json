@@ -1,0 +1,190 @@
+{
+"dane": "05440",
+"n": "Marinilla",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jairo Enrique Ruiz Tamayo (De La U, 1.939 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): De La U 2, Conservador 2, Centro Democrático 2, Cambio Radical 1, Avancemos 1, Alianza Social Independiente 1, Aico 1, Alianza Por Marinilla 1, Marinilla Con Futuro 1, Liberal 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Jose Gildardo Hurtado Alzate (De La U, centroderecha)",
+"detalle": "44% de los votos válidos (11.883 votos).",
+"valor": 0.4368,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "45% de los votos válidos (11.200 votos).",
+"valor": 0.4492,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae Centro Democrático (-21 pp)",
+"detalle": "Senado 2018: 6.631 votos (39%) → Senado 2022: 3.894 votos (18%).",
+"valor": -0.2052,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae derecha (-24 pp)",
+"detalle": "Cámara 2018: 6.855 votos (40%) → Cámara 2022: 3.413 votos (16%).",
+"valor": -0.2384,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+22 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 4.754 votos (22%).",
+"valor": 0.2239,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-16 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 9.361 votos (35%) → Presidencia 2022 1ª vuelta: 5.981 votos (19%).",
+"valor": -0.156,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+8 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 5.013 votos (19%) → Presidencia 2022 2ª vuelta: 8.337 votos (27%).",
+"valor": 0.0801,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Walter Adier Arias Tobon (Conservador, 1.660 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae verde / centroizquierda (-13 pp)",
+"detalle": "Asamblea 2019: 5.352 votos (23%) → Asamblea 2023: 2.580 votos (10%).",
+"valor": -0.1294,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): Liberal 2, Conservador 2, De La U 1, Creemos 1, Centro Democrático 1, Avancemos Marinilla 1, Nueva Fuerza Democratica 1, Alianza Verde 1, Alianza Social Independiente 1, En Marcha 1, Cambio Radical 1",
+"detalle": "Frente a 2019: Avancemos Marinilla +1, Liberal +1, Alianza Verde +1, Nueva Fuerza Democratica +1, Creemos +1, En Marcha +1, Centro Democrático -1, De La U -1, Aico -1, Avancemos -1, Alianza Por Marinilla -1, Marinilla Con Futuro -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la centro (+18 pp)",
+"detalle": "Alcaldía 2019: 0 votos (0%) → Alcaldía 2023: 5.413 votos (18%).",
+"valor": 0.1769,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+21 pp)",
+"detalle": "Gobernación 2019: 1.373 votos (6%) → Gobernación 2023: 7.493 votos (27%).",
+"valor": 0.2112,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece verde / centroizquierda (+11 pp)",
+"detalle": "Concejo 2019: 1.842 votos (7%) → Concejo 2023: 5.384 votos (18%).",
+"valor": 0.1129,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Julio Cesar Serna Gomez (Conservador, conservador)",
+"detalle": "39% de los votos válidos (12.001 votos).",
+"valor": 0.3921,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "39% de los votos válidos (10.994 votos).",
+"valor": 0.3906,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae centro / coaliciones (-22 pp)",
+"detalle": "Senado 2022: 4.754 votos (22%) → Senado 2026: 0 votos (0%).",
+"valor": -0.2239,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece Centro Democrático (+19 pp)",
+"detalle": "Senado 2022: 3.894 votos (18%) → Senado 2026: 9.945 votos (38%).",
+"valor": 0.1944,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+19 pp)",
+"detalle": "Cámara 2022: 3.413 votos (16%) → Cámara 2026: 9.337 votos (36%).",
+"valor": 0.1935,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-05",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (4), vías/infraestructura (2)",
+"detalle": "6 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

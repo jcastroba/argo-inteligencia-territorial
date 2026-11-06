@@ -1,0 +1,171 @@
+{
+"dane": "05656",
+"n": "San Jeronimo",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Jonathan Andres Roldan Jimenez (Liberal) con base aquí",
+"detalle": "Con base aquí: Jonathan Andres Roldan Jimenez (Liberal, 1.004 votos aquí). Diputado electo más votado aquí: Jonathan Andres Roldan Jimenez (Liberal, 1.004 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Liberal 4, Centro Democrático 3, Cambio Radical 2, Aico 1, De La U 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Mauricio Andres Velasquez Serna (Sigamos Creciendo, independientes / firmas)",
+"detalle": "51% de los votos válidos (3.981 votos).",
+"valor": 0.5093,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "53% de los votos válidos (3.691 votos).",
+"valor": 0.5271,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece liberal (+19 pp)",
+"detalle": "Senado 2018: 1.543 votos (33%) → Senado 2022: 2.383 votos (52%).",
+"valor": 0.1919,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece liberal (+17 pp)",
+"detalle": "Cámara 2018: 1.625 votos (34%) → Cámara 2022: 2.331 votos (51%).",
+"valor": 0.1664,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Julian Peinado Ramirez (Liberal) elegido con base aquí",
+"detalle": "Julian Peinado Ramirez (Liberal, 1.582 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Jonathan Andres Roldan Jimenez (Liberal) con base aquí",
+"detalle": "Con base aquí: Jonathan Andres Roldan Jimenez (Liberal, 1.513 votos aquí). Diputado electo más votado aquí: Jonathan Andres Roldan Jimenez (Liberal, 1.513 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-44 pp)",
+"detalle": "Gobernación 2019: 6.259 votos (89%) → Gobernación 2023: 3.169 votos (46%).",
+"valor": -0.4364,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Liberal 6, Centro Democrático 3, De La U 1, Aico 1",
+"detalle": "Frente a 2019: Liberal +2, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+58 pp)",
+"detalle": "Alcaldía 2019: 2.793 votos (36%) → Alcaldía 2023: 7.407 votos (94%).",
+"valor": 0.5799,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece liberal (+13 pp)",
+"detalle": "Asamblea 2019: 2.012 votos (33%) → Asamblea 2023: 2.803 votos (46%).",
+"valor": 0.1258,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece liberal (+18 pp)",
+"detalle": "Concejo 2019: 2.202 votos (31%) → Concejo 2023: 3.528 votos (48%).",
+"valor": 0.1751,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 53%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 38%).",
+"valor": 0.3841,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Donaldo Fernan Vivares Gallego (Juntos Hacemos Mas, centroderecha)",
+"detalle": "61% de los votos válidos (4.815 votos).",
+"valor": 0.6093,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "38% de los votos válidos (2.661 votos).",
+"valor": 0.3841,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae liberal (-39 pp)",
+"detalle": "Senado 2022: 2.383 votos (52%) → Senado 2026: 730 votos (14%).",
+"valor": -0.3868,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+11 pp)",
+"detalle": "Cámara 2022: 844 votos (18%) → Cámara 2026: 1.594 votos (29%).",
+"valor": 0.1061,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-17",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: vías/infraestructura (1)",
+"detalle": "1 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

@@ -1,0 +1,143 @@
+{
+"dane": "05240",
+"n": "Ebejico",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Veronica Arango Garcia (Centro Democrático) con base aquí",
+"detalle": "Con base aquí: Veronica Arango Garcia (Centro Democrático, 548 votos aquí). Diputado electo más votado aquí: Veronica Arango Garcia (Centro Democrático, 548 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Centro Democrático 5, Liberal 3, Conservador 1, De La U 1, Colombia Renaciente 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Edisson Ariel Tamayo Maya (Centro Democrático, derecha)",
+"detalle": "62% de los votos válidos (3.875 votos).",
+"valor": 0.6178,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Andres Guerra (Centro Democrático, derecha)",
+"detalle": "50% de los votos válidos (2.488 votos).",
+"valor": 0.5037,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae centroderecha (-13 pp)",
+"detalle": "Senado 2018: 508 votos (16%) → Senado 2022: 122 votos (4%).",
+"valor": -0.1273,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae centroderecha (-12 pp)",
+"detalle": "Cámara 2018: 551 votos (17%) → Cámara 2022: 166 votos (5%).",
+"valor": -0.1246,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Juan Fernando Espinal Ramirez (Centro Democrático) elegido con base aquí",
+"detalle": "Juan Fernando Espinal Ramirez (Centro Democrático, 912 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Veronica Arango Garcia (Centro Democrático) con base aquí",
+"detalle": "Con base aquí: Veronica Arango Garcia (Centro Democrático, 896 votos aquí). Diputado electo más votado aquí: Veronica Arango Garcia (Centro Democrático, 896 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-60 pp)",
+"detalle": "Alcaldía 2019: 4.282 votos (68%) → Alcaldía 2023: 581 votos (9%).",
+"valor": -0.5976,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-37 pp)",
+"detalle": "Gobernación 2019: 4.603 votos (93%) → Gobernación 2023: 2.895 votos (56%).",
+"valor": -0.3693,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Liberal 4, Centro Democrático 3, Alianza Social Independiente 2, Colombia Renaciente 1, Conservador 1",
+"detalle": "Frente a 2019: Alianza Social Independiente +2, Liberal +1, De La U -1, Centro Democrático -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece verde / centroizquierda (+20 pp)",
+"detalle": "Concejo 2019: 510 votos (9%) → Concejo 2023: 1.820 votos (29%).",
+"valor": 0.1981,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana David Alonso Restrepo Castrillon (Unidos Por Un Ebejico Mejor, centro / coaliciones)",
+"detalle": "42% de los votos válidos (2.853 votos).",
+"valor": 0.4182,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "39% de los votos válidos (2.012 votos).",
+"valor": 0.3911,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: 2 elegidos con base aquí",
+"detalle": "Jose Gregorio Orjuela Perez (Centro Democrático, 704 votos aquí); Diver Ney Franco Tejada (Liberal, 618 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: María Eugenia Lopera Monsalve (Liberal Colombiano) elegido con base aquí",
+"detalle": "María Eugenia Lopera Monsalve (Liberal Colombiano, 615 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+}
+]
+}

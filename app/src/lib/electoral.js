@@ -29,14 +29,27 @@ export function indices(data) {
 // Votes counted for shares: candidates + blank (Colombian "votos válidos").
 export const validos = r => (r ? Object.values(r.v || {}).reduce((a, b) => a + b, 0) + (r.b || 0) : 0)
 
+// A cand/part entry may carry its own per-municipio classification (coaliciones and grupos por firmas,
+// injected by scripts/aplicar_clasificacion.py from research/07); it wins over the party-label rules.
+export const famEntrada = e => (FAMILIAS[e?.fam] && e.fam) || familiaDe(e?.p ?? e?.n ?? '')
+export const scEntrada = e => typeof e?.sc === 'number' ? e.sc : scoreDe(e?.p ?? e?.n ?? '')
+
+// Votes per family for one territory row: party totals when present (plurinominal), else candidates.
+export function porFamilia(r, idx) {
+  const out = Object.fromEntries(Object.keys(FAMILIAS).map(f => [f, 0]))
+  const src = Object.keys(r?.p || {}).length ? Object.entries(r.p).map(([k, v]) => [idx.P[k], v]) : Object.entries(r?.v || {}).map(([k, v]) => [idx.C[k], v])
+  for (const [e, v] of src) { const f = famEntrada(e); out[f] = (out[f] || 0) + v }
+  return out
+}
+
 // Progressive (-1) ↔ conservative (+1) balance from party votes (or candidate parties).
 export function eje(r, { C, P }) {
   let s = 0, n = 0
-  const src = Object.keys(r?.p || {}).length ? Object.entries(r.p).map(([k, v]) => [P[k]?.n, v]) : Object.entries(r?.v || {}).map(([k, v]) => [C[k]?.p, v])
+  const src = Object.keys(r?.p || {}).length ? Object.entries(r.p).map(([k, v]) => [P[k], v]) : Object.entries(r?.v || {}).map(([k, v]) => [C[k], v])
   let tot = 0
-  for (const [partido, v] of src) {
+  for (const [entrada, v] of src) {
     tot += v
-    const sc = scoreDe(partido || '')
+    const sc = entrada ? scEntrada(entrada) : null
     if (sc == null) continue
     s += sc * v; n += v
   }
@@ -55,11 +68,11 @@ export function colorDe(r, metrica, idx, maxSeq) {
   if (!r || !r.vot) return 'var(--surface-2)'
   if (metrica === 'ganador') {
     const [k] = ranking(r.v)[0] || []
-    return k ? FAMILIAS[familiaDe(idx.C[k]?.p || '')].hex : 'var(--surface-2)'
+    return k ? FAMILIAS[famEntrada(idx.C[k])].hex : 'var(--surface-2)'
   }
   if (metrica === 'partido') {
     const [k] = ranking(r.p)[0] || []
-    return k ? FAMILIAS[familiaDe(idx.P[k]?.n || '')].hex : colorDe(r, 'ganador', idx)
+    return k ? FAMILIAS[famEntrada(idx.P[k])].hex : colorDe(r, 'ganador', idx)
   }
   if (metrica === 'eje') { const e = eje(r, idx); return e == null ? 'var(--surface-2)' : escalaEje(e) }
   if (metrica === 'participacion') return r.pot ? escalaSeq(maxSeq)(r.vot / r.pot) : 'var(--surface-2)'

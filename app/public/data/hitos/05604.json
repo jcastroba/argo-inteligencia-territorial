@@ -1,0 +1,298 @@
+{
+"dane": "05604",
+"n": "Remedios",
+"hitos": [
+{
+"fecha": "2018-05-27",
+"eleccion": "presidencia2018_1v",
+"tipo": "giro",
+"titulo": "2018 · Presidencia: gana la izquierda (Coalicion Colombia) tras voto de derecha en Senado 2018",
+"detalle": "En Senado 2018 ganó Cambio Radical (derecha, 19%); en Presidencia 2018 1ª vuelta ganó Sergio Fajardo Valderrama (Coalicion Colombia, izquierda, 47%).",
+"valor": 0.4692,
+"fuente": "CEDE (Registraduría) por municipio"
+},
+{
+"fecha": "2018-06-17",
+"eleccion": "presidencia2018_2v",
+"tipo": "giro",
+"titulo": "2018 · Presidencia: gana la derecha (Centro Democrático) tras voto de izquierda en Presidencia 2018 1ª vuelta",
+"detalle": "En Presidencia 2018 1ª vuelta ganó Sergio Fajardo Valderrama (izquierda, 47%); en Presidencia 2018 2ª vuelta ganó Ivan Duque Marquez (Centro Democrático, derecha, 55%).",
+"valor": 0.5464,
+"fuente": "CEDE (Registraduría) por municipio"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 133 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): Cambio Radical 4, Aico 2, De La U 2, Alianza Verde 1, Conservador 1, Liberal 1, Remedios Posible 1, Polo Democrático 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana John Jairo Uribe Castrillon (Cambio Radical, centroderecha)",
+"detalle": "35% de los votos válidos (3.596 votos).",
+"valor": 0.3458,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "61% de los votos válidos (4.604 votos).",
+"valor": 0.6149,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae centroderecha (-13 pp)",
+"detalle": "Cámara 2018: 1.151 votos (34%) → Cámara 2022: 757 votos (22%).",
+"valor": -0.1256,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: Cambio Radical no se presenta (tenía 26%)",
+"detalle": "Cámara 2018: 881 votos (26%) → Cámara 2022: 0 votos (0%).",
+"valor": -0.2619,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+15 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 562 votos (15%).",
+"valor": 0.1538,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-23 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 3.565 votos (61%) → Presidencia 2022 1ª vuelta: 2.754 votos (38%).",
+"valor": -0.233,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "giro",
+"titulo": "2022 · Presidencia: gana la izquierda (Pacto Histórico) tras voto de derecha en Alcaldía 2019",
+"detalle": "En Alcaldía 2019 ganó John Jairo Uribe Castrillon (derecha, 35%); en Presidencia 2022 1ª vuelta ganó Gustavo Petro (Pacto Histórico, izquierda, 38%).",
+"valor": 0.3768,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+12 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 1.972 votos (37%) → Presidencia 2022 2ª vuelta: 3.649 votos (48%).",
+"valor": 0.1152,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: participación sube +39%",
+"detalle": "Votantes: 5.532 en Presidencia 2018 2ª vuelta → 7.686 en Presidencia 2022 2ª vuelta.",
+"valor": 0.3894,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "giro",
+"titulo": "2022 · Presidencia: gana la derecha (Liga De Gobernantes Anticorrupción) tras voto de izquierda en Presidencia 2022 1ª vuelta",
+"detalle": "En Presidencia 2022 1ª vuelta ganó Gustavo Petro (izquierda, 38%); en Presidencia 2022 2ª vuelta ganó Rodolfo Hernández (Liga De Gobernantes Anticorrupción, derecha, 49%).",
+"valor": 0.485,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 219 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-49 pp)",
+"detalle": "Alcaldía 2019: 5.230 votos (50%) → Alcaldía 2023: 134 votos (1%).",
+"valor": -0.4897,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae centroderecha (-11 pp)",
+"detalle": "Concejo 2019: 2.931 votos (33%) → Concejo 2023: 1.916 votos (21%).",
+"valor": -0.1133,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Liberal 2, Aico 2, Conservador 2, Cambio Radical 2, De La U 1, Alianza Verde 1, Nuevo Liberalismo 1",
+"detalle": "Frente a 2019: Liberal +1, Conservador +1, Nuevo Liberalismo +1, Polo Democrático -1, De La U -1, Remedios Posible -1, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+49 pp)",
+"detalle": "Gobernación 2019: 371 votos (5%) → Gobernación 2023: 3.531 votos (54%).",
+"valor": 0.4931,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece progresista (+10 pp)",
+"detalle": "Asamblea 2019: 194 votos (3%) → Asamblea 2023: 741 votos (13%).",
+"valor": 0.1041,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Independientes) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 61%); en Gobernación 2023 ganó Esteban Restrepo Taborda (Independientes, izquierda, 34%).",
+"valor": 0.335,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Albeiro Arenas Molina (Liberal, liberal)",
+"detalle": "52% de los votos válidos (5.227 votos).",
+"valor": 0.5194,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Esteban Restrepo Taborda (Independientes, progresista)",
+"detalle": "34% de los votos válidos (2.180 votos).",
+"valor": 0.335,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae centro / coaliciones (-15 pp)",
+"detalle": "Senado 2022: 562 votos (15%) → Senado 2026: 0 votos (0%).",
+"valor": -0.1538,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece Pacto Histórico (+15 pp)",
+"detalle": "Senado 2022: 500 votos (14%) → Senado 2026: 1.411 votos (29%).",
+"valor": 0.1485,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: participación sube +30%",
+"detalle": "Votantes: 4.131 en Senado 2022 → 5.380 en Senado 2026.",
+"valor": 0.3023,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece progresista (+15 pp)",
+"detalle": "Cámara 2022: 554 votos (16%) → Cámara 2026: 1.455 votos (31%).",
+"valor": 0.147,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: participación sube +30%",
+"detalle": "Votantes: 3.964 en Cámara 2022 → 5.165 en Cámara 2026.",
+"valor": 0.303,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "giro",
+"titulo": "2026 · Senado: gana la izquierda (Pacto Histórico) tras voto de derecha en Presidencia 2022 2ª vuelta",
+"detalle": "En Presidencia 2022 2ª vuelta ganó Rodolfo Hernández (derecha, 49%); en Senado 2026 ganó Pacto Histórico (Pacto Histórico, izquierda, 29%).",
+"valor": 0.2853,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "caida",
+"titulo": "2026 · Presidencia: cae la derecha (-13 pp)",
+"detalle": "Presidencia 2022 1ª vuelta: 4.025 votos (55%) → Presidencia 2026 1ª vuelta: 3.360 votos (43%).",
+"valor": -0.1266,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-06-21",
+"eleccion": "presidencia2026_2v",
+"tipo": "crecimiento",
+"titulo": "2026 · Presidencia: crece la izquierda (+8 pp)",
+"detalle": "Presidencia 2022 2ª vuelta: 3.649 votos (48%) → Presidencia 2026 2ª vuelta: 6.283 votos (57%).",
+"valor": 0.0839,
+"fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"
+},
+{
+"fecha": "2026-06-21",
+"eleccion": "presidencia2026_2v",
+"tipo": "crecimiento",
+"titulo": "2026 · Presidencia: participación sube +48%",
+"detalle": "Votantes: 7.686 en Presidencia 2022 2ª vuelta → 11.354 en Presidencia 2026 2ª vuelta.",
+"valor": 0.4772,
+"fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"
+},
+{
+"fecha": "2026-11-03",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: orden público (1), seguridad (1), vías/infraestructura (1)",
+"detalle": "3 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

@@ -1,0 +1,179 @@
+{
+"dane": "05819",
+"n": "Toledo",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jorge Alonso Correa Betancur (Conservador, 212 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (9 curules): Centro Democrático 2, Liberal 2, Conservador 2, De La U 1, Cambio Radical 1, Colombia Renaciente 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Astrid Elena Chavarria Correa (Toledo Construye Su Futuro Desde El Campo, independientes / firmas)",
+"detalle": "55% de los votos válidos (1.520 votos).",
+"valor": 0.5468,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Andres Guerra (Centro Democrático, derecha)",
+"detalle": "49% de los votos válidos (1.168 votos).",
+"valor": 0.4906,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece conservador (+40 pp)",
+"detalle": "Senado 2018: 366 votos (36%) → Senado 2022: 1.079 votos (76%).",
+"valor": 0.4008,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Germán Alcides Blanco Álvarez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Germán Alcides Blanco Álvarez (Conservador Colombiano, 686 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Jorge Alonso Correa Betancur (Conservador) con base aquí",
+"detalle": "Con base aquí: Jorge Alonso Correa Betancur (Conservador, 441 votos aquí). Diputado electo más votado aquí: Jorge Alonso Correa Betancur (Conservador, 441 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-72 pp)",
+"detalle": "Gobernación 2019: 2.209 votos (93%) → Gobernación 2023: 463 votos (21%).",
+"valor": -0.7175,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae derecha (-15 pp)",
+"detalle": "Asamblea 2019: 357 votos (21%) → Asamblea 2023: 117 votos (7%).",
+"valor": -0.1473,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae derecha (-12 pp)",
+"detalle": "Concejo 2019: 464 votos (20%) → Concejo 2023: 199 votos (8%).",
+"valor": -0.1157,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): Conservador 3, Colombia Renaciente 1, Liberal 1, Aico 1, Cambio Radical 1, Pacto Histórico 1, Centro Democrático 1",
+"detalle": "Frente a 2019: Aico +1, Conservador +1, Pacto Histórico +1, Centro Democrático -1, De La U -1, Liberal -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la izquierda (+28 pp)",
+"detalle": "Alcaldía 2019: 75 votos (3%) → Alcaldía 2023: 853 votos (30%).",
+"valor": 0.2759,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Andres Guerra (derecha, 49%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 64%).",
+"valor": 0.6362,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Jhonny Alberto Marin Muñeton (Conservador- Liberal- Cambio Radical- Colombia Renaciente, conservador)",
+"detalle": "63% de los votos válidos (1.788 votos).",
+"valor": 0.6349,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "64% de los votos válidos (1.401 votos).",
+"valor": 0.6362,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae conservador (-37 pp)",
+"detalle": "Senado 2022: 1.079 votos (76%) → Senado 2026: 559 votos (39%).",
+"valor": -0.3657,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae conservador (-40 pp)",
+"detalle": "Cámara 2022: 720 votos (54%) → Cámara 2026: 195 votos (14%).",
+"valor": -0.4015,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jhon Jairo Berrio Lopez (Centro Democrático) elegido con base aquí",
+"detalle": "Jhon Jairo Berrio Lopez (Centro Democrático, 212 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "caida",
+"titulo": "2026 · Presidencia: cae la derecha (-10 pp)",
+"detalle": "Presidencia 2022 1ª vuelta: 1.146 votos (70%) → Presidencia 2026 1ª vuelta: 1.040 votos (60%).",
+"valor": -0.1015,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-11-05",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (2)",
+"detalle": "2 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

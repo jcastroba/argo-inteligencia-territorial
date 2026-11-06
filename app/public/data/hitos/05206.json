@@ -1,0 +1,172 @@
+{
+"dane": "05206",
+"n": "Concepcion",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: 2 diputados con base aquí",
+"detalle": "Con base aquí: Luis Carlos Ochoa Tobon (Liberal, 387 votos aquí); Roque Eugenio Arismendy Jaramillo (Centro Democrático, 380 votos aquí). Diputado electo más votado aquí: Luis Carlos Ochoa Tobon (Liberal, 387 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (7 curules): Centro Democrático 3, Liberal 2, Cambio Radical 1, Conservador 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Gustavo Alonso Lopez Orrego (Cambio Radical, centroderecha)",
+"detalle": "60% de los votos válidos (1.680 votos).",
+"valor": 0.6002,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "51% de los votos válidos (1.306 votos).",
+"valor": 0.5064,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae centroderecha (-21 pp)",
+"detalle": "Senado 2018: 411 votos (28%) → Senado 2022: 115 votos (6%).",
+"valor": -0.211,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae derecha (-17 pp)",
+"detalle": "Cámara 2018: 640 votos (42%) → Cámara 2022: 437 votos (25%).",
+"valor": -0.1705,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 239 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae derecha (-19 pp)",
+"detalle": "Concejo 2019: 1.017 votos (39%) → Concejo 2023: 622 votos (20%).",
+"valor": -0.1855,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (7 curules): Liberal 2, Centro Democrático 1, Creemos 1, Conservador 1, Alianza Verde 1, Cambio Radical 1",
+"detalle": "Frente a 2019: Alianza Verde +1, Creemos +1, Centro Democrático -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+14 pp)",
+"detalle": "Alcaldía 2019: 1.680 votos (60%) → Alcaldía 2023: 2.363 votos (74%).",
+"valor": 0.1429,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+67 pp)",
+"detalle": "Gobernación 2019: 29 votos (1%) → Gobernación 2023: 2.002 votos (68%).",
+"valor": 0.6667,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece centroderecha (+30 pp)",
+"detalle": "Asamblea 2019: 196 votos (9%) → Asamblea 2023: 997 votos (38%).",
+"valor": 0.296,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: aparece Juntos (20%)",
+"detalle": "Asamblea 2019: 0 votos (0%) → Asamblea 2023: 512 votos (20%).",
+"valor": 0.1968,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 51%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 66%).",
+"valor": 0.66,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Adrian Henao Carvajal (En Concepcion El Progreso Continua, conservador)",
+"detalle": "32% de los votos válidos (1.031 votos).",
+"valor": 0.3242,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "66% de los votos válidos (1.949 votos).",
+"valor": 0.66,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+16 pp)",
+"detalle": "Senado 2022: 671 votos (38%) → Senado 2026: 1.145 votos (54%).",
+"valor": 0.1638,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+36 pp)",
+"detalle": "Cámara 2022: 437 votos (25%) → Cámara 2026: 1.299 votos (60%).",
+"valor": 0.3555,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Melissa Orrego Eusse (Centro Democrático) elegido con base aquí",
+"detalle": "Melissa Orrego Eusse (Centro Democrático, 865 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+}
+]
+}

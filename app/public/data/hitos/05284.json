@@ -1,0 +1,153 @@
+{
+"dane": "05284",
+"n": "Frontino",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Luis Carlos Ochoa Tobon (Liberal) con base aquí",
+"detalle": "Con base aquí: Luis Carlos Ochoa Tobon (Liberal, 1.553 votos aquí). Diputado electo más votado aquí: Luis Carlos Ochoa Tobon (Liberal, 1.553 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): Liberal 7, Conservador 3, De La U 2, De Renovacion Liberal Frontino 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Jorge Hugo Elejalde Lopez (Liberal, liberal)",
+"detalle": "50% de los votos válidos (4.570 votos).",
+"valor": 0.4993,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "57% de los votos válidos (4.600 votos).",
+"valor": 0.5686,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Luis Carlos Ochoa Tobon (Liberal) elegido con base aquí",
+"detalle": "Luis Carlos Ochoa Tobon (Liberal, 912 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+11 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 1.410 votos (24%) → Presidencia 2022 2ª vuelta: 2.294 votos (35%).",
+"valor": 0.1103,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Juan Carlos Palacio Fernandez (Liberal, 696 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la centro (-22 pp)",
+"detalle": "Alcaldía 2019: 4.570 votos (50%) → Alcaldía 2023: 2.568 votos (28%).",
+"valor": -0.2167,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-46 pp)",
+"detalle": "Gobernación 2019: 7.474 votos (92%) → Gobernación 2023: 3.271 votos (46%).",
+"valor": -0.4611,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae liberal (-14 pp)",
+"detalle": "Asamblea 2019: 3.073 votos (44%) → Asamblea 2023: 1.993 votos (31%).",
+"valor": -0.1351,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): Liberal 4, Conservador 4, Creemos 2, De La U 1, Alianza Social Independiente 1, Gente En 1",
+"detalle": "Frente a 2019: Creemos +2, Gente En +1, Conservador +1, Alianza Social Independiente +1, De La U -1, De Renovacion Liberal Frontino -1, Liberal -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece Creemos (12%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 967 votos (12%).",
+"valor": 0.1151,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 57%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 39%).",
+"valor": 0.3853,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Luz Gabriela Rivera Cano (Frontino Nos Une, centroderecha)",
+"detalle": "36% de los votos válidos (3.261 votos).",
+"valor": 0.3589,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "39% de los votos válidos (2.724 votos).",
+"valor": 0.3853,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "crecimiento",
+"titulo": "2026 · Presidencia: crece la izquierda (+8 pp)",
+"detalle": "Presidencia 2022 1ª vuelta: 1.292 votos (24%) → Presidencia 2026 1ª vuelta: 2.073 votos (32%).",
+"valor": 0.079,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-10-28",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (12)",
+"detalle": "12 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

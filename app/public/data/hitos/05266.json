@@ -1,0 +1,196 @@
+{
+"dane": "05266",
+"n": "Envigado",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: 2 diputados con base aquí",
+"detalle": "Con base aquí: Juan Carlos Palacio Fernandez (Liberal, 12.949 votos aquí); Jorge Alonso Correa Betancur (Conservador, 5.226 votos aquí). Diputado electo más votado aquí: Juan Carlos Palacio Fernandez (Liberal, 12.949 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (17 curules): Liberal 6, Centro Democrático 4, Conservador 3, Somos Envigado 2, Coalicion Cambio Radical - Mira 1, Alianza Verde 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Braulio Alonso Espinosa Marquez (Aqui Sumamos Todos, centroderecha)",
+"detalle": "41% de los votos válidos (45.374 votos).",
+"valor": 0.4144,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Andres Guerra (Centro Democrático, derecha)",
+"detalle": "32% de los votos válidos (34.609 votos).",
+"valor": 0.3235,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae derecha (-15 pp)",
+"detalle": "Senado 2018: 49.005 votos (46%) → Senado 2022: 35.888 votos (31%).",
+"valor": -0.1508,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae derecha (-12 pp)",
+"detalle": "Cámara 2018: 43.440 votos (41%) → Cámara 2022: 33.852 votos (29%).",
+"valor": -0.1191,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Julian Peinado Ramirez (Liberal) elegido con base aquí",
+"detalle": "Julian Peinado Ramirez (Liberal, 16.185 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-18 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 52.515 votos (35%) → Presidencia 2022 1ª vuelta: 25.542 votos (17%).",
+"valor": -0.1819,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Juan Carlos Palacio Fernandez (Liberal) con base aquí",
+"detalle": "Con base aquí: Juan Carlos Palacio Fernandez (Liberal, 14.417 votos aquí). Diputado electo más votado aquí: Juan Carlos Palacio Fernandez (Liberal, 14.417 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (17 curules): Liberal 6, Centro Democrático 5, Conservador 2, Creemos 1, Todos Somos Envigado 1, Siempre Adelante 1, Cambio Radical 1",
+"detalle": "Frente a 2019: Siempre Adelante +1, Centro Democrático +1, Todos Somos Envigado +1, Cambio Radical +1, Creemos +1, Alianza Verde -1, Coalicion Cambio Radical - Mira -1, Conservador -1, Somos Envigado -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+11 pp)",
+"detalle": "Alcaldía 2019: 71.541 votos (65%) → Alcaldía 2023: 89.855 votos (77%).",
+"valor": 0.112,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+10 pp)",
+"detalle": "Gobernación 2019: 5.695 votos (5%) → Gobernación 2023: 17.761 votos (15%).",
+"valor": 0.0982,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece centroderecha (+10 pp)",
+"detalle": "Asamblea 2019: 7.125 votos (7%) → Asamblea 2023: 18.806 votos (17%).",
+"valor": 0.097,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: aparece Creemos (13%)",
+"detalle": "Asamblea 2019: 0 votos (0%) → Asamblea 2023: 14.686 votos (13%).",
+"valor": 0.1294,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Raul Eduardo Cardona Gonzalez (Envigado, Vamos Adelante, centro / coaliciones)",
+"detalle": "40% de los votos válidos (46.865 votos).",
+"valor": 0.3992,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "54% de los votos válidos (63.777 votos).",
+"valor": 0.5436,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+19 pp)",
+"detalle": "Senado 2022: 35.888 votos (31%) → Senado 2026: 62.392 votos (50%).",
+"valor": 0.1894,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece Centro Democrático (+15 pp)",
+"detalle": "Senado 2022: 35.485 votos (30%) → Senado 2026: 57.327 votos (46%).",
+"valor": 0.1525,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece centroderecha (+14 pp)",
+"detalle": "Cámara 2022: 7.148 votos (6%) → Cámara 2026: 25.232 votos (20%).",
+"valor": 0.1414,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Camilo Andres Gomez Mosquera (Liberal) elegido con base aquí",
+"detalle": "Camilo Andres Gomez Mosquera (Liberal, 14.524 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: Santiago Montoya Montoya (Liberal Colombiano) elegido con base aquí",
+"detalle": "Santiago Montoya Montoya (Liberal Colombiano, 9.840 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-15",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: vías/infraestructura (1)",
+"detalle": "1 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

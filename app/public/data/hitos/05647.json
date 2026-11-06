@@ -1,0 +1,188 @@
+{
+"dane": "05647",
+"n": "San Andres de Cuerquia",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Roque Eugenio Arismendy Jaramillo (Centro Democrático) con base aquí",
+"detalle": "Con base aquí: Roque Eugenio Arismendy Jaramillo (Centro Democrático, 429 votos aquí). Diputado electo más votado aquí: Roque Eugenio Arismendy Jaramillo (Centro Democrático, 429 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (9 curules): Conservador 3, Centro Democrático 2, Aico 1, Liberal 1, De La U 1, Alianza Verde 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Ana Carolina Carvajal Arroyave (Centro Democrático, derecha)",
+"detalle": "52% de los votos válidos (1.705 votos).",
+"valor": 0.5181,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Andres Guerra (Centro Democrático, derecha)",
+"detalle": "49% de los votos válidos (1.345 votos).",
+"valor": 0.4871,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae conservador (-15 pp)",
+"detalle": "Cámara 2018: 642 votos (41%) → Cámara 2022: 436 votos (27%).",
+"valor": -0.1473,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Germán Alcides Blanco Álvarez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Germán Alcides Blanco Álvarez (Conservador Colombiano, 388 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-15 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 545 votos (29%) → Presidencia 2022 1ª vuelta: 313 votos (14%).",
+"valor": -0.1459,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jorge Alonso Correa Betancur (Conservador, 306 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-36 pp)",
+"detalle": "Alcaldía 2019: 2.546 votos (77%) → Alcaldía 2023: 1.520 votos (42%).",
+"valor": -0.3572,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-37 pp)",
+"detalle": "Gobernación 2019: 2.483 votos (90%) → Gobernación 2023: 1.578 votos (53%).",
+"valor": -0.3701,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae derecha (-15 pp)",
+"detalle": "Asamblea 2019: 717 votos (32%) → Asamblea 2023: 427 votos (18%).",
+"valor": -0.1463,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae Centro Democrático (-15 pp)",
+"detalle": "Concejo 2019: 712 votos (24%) → Concejo 2023: 317 votos (10%).",
+"valor": -0.1473,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): Conservador 3, De La U 2, Alianza Verde 1, Creemos 1, Centro Democrático 1, Aico 1",
+"detalle": "Frente a 2019: De La U +1, Creemos +1, Centro Democrático -1, Liberal -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece centroderecha (+22 pp)",
+"detalle": "Concejo 2019: 332 votos (11%) → Concejo 2023: 1.075 votos (33%).",
+"valor": 0.2155,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Jose Fernando Chavarria Chavarria (Juntos Creemos, centroderecha)",
+"detalle": "42% de los votos válidos (1.520 votos).",
+"valor": 0.4164,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "43% de los votos válidos (1.269 votos).",
+"valor": 0.4256,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae conservador (-19 pp)",
+"detalle": "Senado 2022: 556 votos (33%) → Senado 2026: 205 votos (15%).",
+"valor": -0.1869,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+25 pp)",
+"detalle": "Cámara 2022: 455 votos (28%) → Cámara 2026: 766 votos (53%).",
+"valor": 0.2523,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jhon Jairo Berrio Lopez (Centro Democrático) elegido con base aquí",
+"detalle": "Jhon Jairo Berrio Lopez (Centro Democrático, 426 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "caida",
+"titulo": "2026 · Presidencia: cae la derecha (-12 pp)",
+"detalle": "Presidencia 2022 1ª vuelta: 1.699 votos (78%) → Presidencia 2026 1ª vuelta: 1.467 votos (66%).",
+"valor": -0.1197,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-11-03",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (3), orden público (1)",
+"detalle": "4 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

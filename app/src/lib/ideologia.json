@@ -1,9 +1,425 @@
 [
  {
+  "re": "^AICO-MAIS$",
+  "partido": "Coalición explícita: AICO-MAIS",
+  "score": -0.524,
+  "familia": "progresista",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^ASI - MIRA$",
+  "partido": "Coalición explícita: ASI - MIRA",
+  "score": 0.18,
+  "familia": "verde",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^CENTRO DEMOCRATICO - MIRA$",
+  "partido": "Coalición explícita: CENTRO DEMOCRATICO - MIRA",
+  "score": 0.768,
+  "familia": "derecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^CENTRO DEMOCRATICO - PARTIDO POLITICO MIRA$",
+  "partido": "Coalición explícita: CENTRO DEMOCRATICO - PARTIDO POLITICO MIRA",
+  "score": 0.768,
+  "familia": "derecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COALICION ALIANZA SOCIAL INDEPENDIENTE - PARTIDO MIRA$",
+  "partido": "Coalición explícita: COALICION ALIANZA SOCIAL INDEPENDIENTE - PARTIDO MIRA",
+  "score": 0.18,
+  "familia": "verde",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COALICION CAMBIO RADICAL - MIRA$",
+  "partido": "Coalición explícita: COALICION CAMBIO RADICAL - MIRA",
+  "score": 0.622,
+  "familia": "centroderecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COALICION CAMBIO RADICAL-PARTIDO DE LA U$",
+  "partido": "Coalición explícita: COALICION CAMBIO RADICAL-PARTIDO DE LA U",
+  "score": 0.4,
+  "familia": "centroderecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COALICION CONSERVADOR, LIBERAL, ASI, CENTRO DEMOCRATICO$",
+  "partido": "Coalición explícita: COALICION CONSERVADOR, LIBERAL, ASI, CENTRO DEMOCRATICO",
+  "score": 0.299,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COALICION MIRA - COLOMBIA JUSTA LIBRES$",
+  "partido": "Coalición explícita: COALICION MIRA - COLOMBIA JUSTA LIBRES",
+  "score": 0.787,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COALICION PARTIDO CAMBIO RADICAL - CONSERVADOR - A\\.D\\.A$",
+  "partido": "Coalición explícita: COALICION PARTIDO CAMBIO RADICAL - CONSERVADOR - A.D.A",
+  "score": 0.602,
+  "familia": "centroderecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COALICION PARTIDO CONSERVADOR - PARTIDO DE LA U - AICO$",
+  "partido": "Coalición explícita: COALICION PARTIDO CONSERVADOR - PARTIDO DE LA U - AICO",
+  "score": 0.493,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COALICION PARTIDO CONSERVADOR-PARTIDO DE LA U$",
+  "partido": "Coalición explícita: COALICION PARTIDO CONSERVADOR-PARTIDO DE LA U",
+  "score": 0.493,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COALICION PARTIDO DE LA U Y CONSERVADOR$",
+  "partido": "Coalición explícita: COALICION PARTIDO DE LA U Y CONSERVADOR",
+  "score": 0.493,
+  "familia": "centroderecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COALICION PARTIDO LIBERAL Y PARTIDO DE LA U$",
+  "partido": "Coalición explícita: COALICION PARTIDO LIBERAL Y PARTIDO DE LA U",
+  "score": 0.182,
+  "familia": "liberal",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COALICION PARTIDO POLITICO MIRA PARTIDO DE LA U$",
+  "partido": "Coalición explícita: COALICION PARTIDO POLITICO MIRA PARTIDO DE LA U",
+  "score": 0.513,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COALICION PARTIDOS CAMBIO RADICAL - COLOMBIA JUSTA LIBRES - MIRA$",
+  "partido": "Coalición explícita: COALICION PARTIDOS CAMBIO RADICAL - COLOMBIA JUSTA LIBRES - MIRA",
+  "score": 0.695,
+  "familia": "centroderecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COLOMBIA HUMANA POLO UP COMUNES COMUNISTA COLOMBIANO$",
+  "partido": "Coalición explícita: COLOMBIA HUMANA POLO UP COMUNES COMUNISTA COLOMBIANO",
+  "score": -0.646,
+  "familia": "progresista",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^MAIS - AICO$",
+  "partido": "Coalición explícita: MAIS - AICO",
+  "score": -0.524,
+  "familia": "progresista",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CAMBIO RADICAL - NUEVO LIBERALISMO$",
+  "partido": "Coalición explícita: PARTIDO CAMBIO RADICAL - NUEVO LIBERALISMO",
+  "score": 0.322,
+  "familia": "centroderecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CENTRO DEMOCRATICO- PARTIDO POLITICO MIRA$",
+  "partido": "Coalición explícita: PARTIDO CENTRO DEMOCRATICO- PARTIDO POLITICO MIRA",
+  "score": 0.768,
+  "familia": "derecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - ALIANZA VERDE$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - ALIANZA VERDE",
+  "score": 0.235,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - ALIANZA VERDE - PARTIDO DE LA U$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - ALIANZA VERDE - PARTIDO DE LA U",
+  "score": 0.254,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - ASI - CAMBIO RADICAL - MAIS$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - ASI - CAMBIO RADICAL - MAIS",
+  "score": 0.076,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - CAMBIO RADICAL$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - CAMBIO RADICAL",
+  "score": 0.602,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - CAMBIO RADICAL- ALIANZA VERDE- MAIS$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - CAMBIO RADICAL- ALIANZA VERDE- MAIS",
+  "score": 0.114,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - CENTRO DEMOCRATICO$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - CENTRO DEMOCRATICO",
+  "score": 0.748,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - CENTRO DEMOCRATICO - CAMBIO RADICAL$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - CENTRO DEMOCRATICO - CAMBIO RADICAL",
+  "score": 0.669,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - CENTRO DEMOCRATICO - PARTIDO DE LA U$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - CENTRO DEMOCRATICO - PARTIDO DE LA U",
+  "score": 0.596,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - CENTRO DEMOCRATICO - POLO DEMOCRATICO$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - CENTRO DEMOCRATICO - POLO DEMOCRATICO",
+  "score": 0.296,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - PARTIDO DE LA U$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - PARTIDO DE LA U",
+  "score": 0.493,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - PARTIDO DE LA U - AICO$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - PARTIDO DE LA U - AICO",
+  "score": 0.493,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - PARTIDO DEMOCRATA COLOMBIANO$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - PARTIDO DEMOCRATA COLOMBIANO",
+  "score": 0.695,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - POLO DEMOCRATICO$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - POLO DEMOCRATICO",
+  "score": 0.042,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR COLOMBIANO - POLO DEMOCRATICO - PARTIDO DE LA U$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR COLOMBIANO - POLO DEMOCRATICO - PARTIDO DE LA U",
+  "score": 0.125,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR-AICO$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR-AICO",
+  "score": 0.695,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR-ALIANZA SOCIAL INDEPENDIENTE$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR-ALIANZA SOCIAL INDEPENDIENTE",
+  "score": 0.16,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO CONSERVADOR-PARTIDO LIBERAL-PARTIDO CAMBIO RADICAL-PARTIDO COLOMBIA RENACIENTE$",
+  "partido": "Coalición explícita: PARTIDO CONSERVADOR-PARTIDO LIBERAL-PARTIDO CAMBIO RADICAL-PARTIDO COLOMBIA RENACIENTE",
+  "score": 0.264,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO DE LA U - MIRA$",
+  "partido": "Coalición explícita: PARTIDO DE LA U - MIRA",
+  "score": 0.513,
+  "familia": "centroderecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO DE LA U - PARTIDO DEMOCRATA COLOMBIANO - PARTIDO LIBERAL$",
+  "partido": "Coalición explícita: PARTIDO DE LA U - PARTIDO DEMOCRATA COLOMBIANO - PARTIDO LIBERAL",
+  "score": 0.182,
+  "familia": "centroderecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO DE LA U, CONSERVADOR Y GENTE EN MOVIMIENTO$",
+  "partido": "Coalición explícita: PARTIDO DE LA U, CONSERVADOR Y GENTE EN MOVIMIENTO",
+  "score": 0.493,
+  "familia": "centroderecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO DE LA U- PARTIDO POLITICO MIRA$",
+  "partido": "Coalición explícita: PARTIDO DE LA U- PARTIDO POLITICO MIRA",
+  "score": 0.513,
+  "familia": "centroderecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO DE LA U-PARTIDO CAMBIO RADICAL$",
+  "partido": "Coalición explícita: PARTIDO DE LA U-PARTIDO CAMBIO RADICAL",
+  "score": 0.4,
+  "familia": "centroderecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO SOCIAL DE LA UNIDAD NACIONAL - PARTIDO CAMBIO RADICAL - PARTIDO ALIANZA VERDE -$",
+  "partido": "Coalición explícita: PARTIDO SOCIAL DE LA UNIDAD NACIONAL - PARTIDO CAMBIO RADICAL - PARTIDO ALIANZA VERDE -",
+  "score": 0.192,
+  "familia": "centroderecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^PARTIDO SOCIAL DE UNIDAD NACIONAL - PARTIDO COLOMBIA RENACIENTE$",
+  "partido": "Coalición explícita: PARTIDO SOCIAL DE UNIDAD NACIONAL - PARTIDO COLOMBIA RENACIENTE",
+  "score": 0.033,
+  "familia": "centroderecha",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^POARTIDO CONSERVADOR COLOMBIANO - AICO - MAIS$",
+  "partido": "Coalición explícita: POARTIDO CONSERVADOR COLOMBIANO - AICO - MAIS",
+  "score": 0.085,
+  "familia": "conservador",
+  "fuente": "socios nombrados en la etiqueta",
+  "metodo": "imputado"
+ },
+ {
   "re": "CONSEJO COMUNITARIO|YO SOY URAB|CITREP",
   "partido": "Circunscripciones especiales (afro/CITREP)",
   "score": null,
   "familia": "otros",
+  "fuente": "n/a",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^COALICI[OÓ]N COLOMBIA$",
+  "partido": "Coalición Colombia (S. Fajardo, 2018)",
+  "score": -0.233,
+  "familia": "centro",
+  "fuente": "LAPOP 2018 (calibrado) + CHES/PREPPS/V-Party (AV, Polo)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^(PARTIDO )?SOMOS$",
+  "partido": "Somos (V. Morales, 2018)",
+  "score": 0.655,
+  "familia": "conservador",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2 (CD, CR)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "ESTAMOS LISTAS",
+  "partido": "Estamos Listas",
+  "score": -0.567,
+  "familia": "progresista",
+  "fuente": "Pacto Histórico (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "LISTA DE OVIEDO|CON TODA POR COLOMBIA",
+  "partido": "Con Toda por Colombia (J. D. Oviedo, Senado 2026)",
+  "score": 0.688,
+  "familia": "centroderecha",
+  "fuente": "Gran Consulta (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "OX[IÍ]GENO",
+  "partido": "Verde Oxígeno (I. Betancourt)",
+  "score": 0.4,
+  "familia": "centroderecha",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2 (CR, U)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "ROMPER EL SISTEMA",
+  "partido": "Romper el Sistema (S. Botero, 2026)",
+  "score": null,
+  "familia": "independiente",
+  "fuente": "n/a",
+  "metodo": "imputado"
+ },
+ {
+  "re": "F\\.?A\\.?M\\.?I\\.?L\\.?I\\.?A",
+  "partido": "Coalición F.A.M.I.L.I.A (M. Lizcano, 2026)",
+  "score": null,
+  "familia": "independiente",
   "fuente": "n/a",
   "metodo": "imputado"
  },
@@ -120,7 +536,7 @@
   "metodo": "imputado"
  },
  {
-  "re": "CONSULTA DE LAS SOLUCIONES|CLAUDIA L[OÓ]PEZ",
+  "re": "CONSULTA DE LAS SOLUCIONES|CLAUDIA L[OÓ]PEZ|CON CLAUDIA",
   "partido": "Claudia López (2026)",
   "score": -0.224,
   "familia": "verde",
@@ -162,9 +578,9 @@
  {
   "re": "ECOLOGISTA",
   "partido": "Partido Ecologista Colombiano",
-  "score": -0.224,
-  "familia": "verde",
-  "fuente": "Alianza Verde (imputado)",
+  "score": null,
+  "familia": "otros",
+  "fuente": "n/a",
   "metodo": "imputado"
  },
  {
@@ -178,17 +594,17 @@
  {
   "re": "DEM[OÓ]CRATA COLOMBIANO",
   "partido": "Partido Demócrata Colombiano",
-  "score": -0.395,
-  "familia": "verde",
-  "fuente": "coaliciones 2026",
+  "score": null,
+  "familia": "otros",
+  "fuente": "n/a",
   "metodo": "imputado"
  },
  {
   "re": "PIENSA EN GRANDE",
   "partido": "Piensa en Grande (L. Pérez, 2023)",
-  "score": -0.395,
+  "score": -0.388,
   "familia": "verde",
-  "fuente": "Partido Demócrata (imputado)",
+  "fuente": "avales (ASI, Fuerza de la Paz, C. Renaciente)",
   "metodo": "imputado"
  },
  {
@@ -240,11 +656,11 @@
   "metodo": "imputado"
  },
  {
-  "re": "CAMBIO RADICAL.{0,5}ALMA|\bALMA\b",
+  "re": "CAMBIO RADICAL.{0,5}ALMA|\\bALMA\\b",
   "partido": "Cambio Radical-ALMA (2026)",
-  "score": 0.509,
+  "score": 0.674,
   "familia": "centroderecha",
-  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2 (CR) + CHES-LA (CJL)",
   "metodo": "imputado"
  },
  {
@@ -272,7 +688,7 @@
   "metodo": "observado"
  },
  {
-  "re": "LIGA DE GOBERNANTES",
+  "re": "LIGA (DE )?GOBERNANTES",
   "partido": "Liga de Gobernantes Anticorrupción (R. Hernández)",
   "score": 0.574,
   "familia": "centroderecha",
@@ -370,9 +786,9 @@
  {
   "re": "ALIANZA SOCIAL INDEPENDIENTE|\\(ASI\\)|\\bASI\\b",
   "partido": "Alianza Social Independiente (ASI)",
-  "score": -0.224,
-  "familia": "centro",
-  "fuente": "Alianza Verde (imputado)",
+  "score": -0.374,
+  "familia": "verde",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 (Decencia, AV)",
   "metodo": "imputado"
  },
  {
@@ -400,8 +816,8 @@
   "metodo": "imputado"
  },
  {
-  "re": "ESTAMOS LISTAS",
-  "partido": "Estamos Listas",
+  "re": "TODOS SOMOS COLOMBIA",
+  "partido": "Todos Somos Colombia (J. A. Trujillo, 2018)",
   "score": null,
   "familia": "independiente",
   "fuente": "n/a",

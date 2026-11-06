@@ -1,0 +1,217 @@
+{
+"dane": "05212",
+"n": "Copacabana",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jairo Enrique Ruiz Tamayo (De La U, 1.412 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (15 curules): De La U 3, Liberal 3, Cambio Radical 3, Aico 1, Conservador 1, Alianza Social Independiente 1, Copacabana 2020, Para La Gente 1, Mais 1, Copacabana+Social 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Hector Augusto Monsalve Restrepo (Social De La Unidad Nacional -  Cambio Radical -  Alianza Verde, centroderecha)",
+"detalle": "30% de los votos válidos (10.639 votos).",
+"valor": 0.2957,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "39% de los votos válidos (13.039 votos).",
+"valor": 0.3878,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae Centro Democrático (-14 pp)",
+"detalle": "Senado 2018: 6.486 votos (27%) → Senado 2022: 3.868 votos (13%).",
+"valor": -0.1373,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae centroderecha (-14 pp)",
+"detalle": "Cámara 2018: 6.360 votos (27%) → Cámara 2022: 3.787 votos (13%).",
+"valor": -0.1377,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+19 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 5.869 votos (19%).",
+"valor": 0.1942,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: aparece Pacto Histórico (16%)",
+"detalle": "Cámara 2018: 0 votos (0%) → Cámara 2022: 4.844 votos (16%).",
+"valor": 0.1641,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-17 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 17.116 votos (46%) → Presidencia 2022 1ª vuelta: 12.014 votos (29%).",
+"valor": -0.1726,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+12 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 9.435 votos (26%) → Presidencia 2022 2ª vuelta: 15.903 votos (39%).",
+"valor": 0.1241,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jonathan Andres Roldan Jimenez (Liberal, 1.460 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la izquierda (-17 pp)",
+"detalle": "Alcaldía 2019: 7.390 votos (21%) → Alcaldía 2023: 1.522 votos (4%).",
+"valor": -0.1665,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (15 curules): Creemos 3, Alianza Verde 3, Cambio Radical 2, Liberal 2, Centro Democrático 1, De La U 1, Conservador 1, Nuevo Liberalismo 1, Asi - Mira 1",
+"detalle": "Frente a 2019: Alianza Verde +3, Creemos +3, Centro Democrático +1, Asi - Mira +1, Nuevo Liberalismo +1, Copacabana+Social -1, Mais -1, Copacabana 2020, Para La Gente -1, Cambio Radical -1, Liberal -1, Aico -1, Alianza Social Independiente -1, De La U -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+28 pp)",
+"detalle": "Gobernación 2019: 2.477 votos (7%) → Gobernación 2023: 12.837 votos (35%).",
+"valor": 0.2756,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: aparece Creemos (12%)",
+"detalle": "Asamblea 2019: 0 votos (0%) → Asamblea 2023: 4.279 votos (12%).",
+"valor": 0.1246,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece verde / centroizquierda (+8 pp)",
+"detalle": "Concejo 2019: 3.156 votos (9%) → Concejo 2023: 6.695 votos (18%).",
+"valor": 0.0839,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece Creemos (14%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 5.219 votos (14%).",
+"valor": 0.1372,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Johnnatan Andres Pineda Agudelo (Creemos, centroderecha)",
+"detalle": "34% de los votos válidos (13.421 votos).",
+"valor": 0.3426,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "32% de los votos válidos (11.870 votos).",
+"valor": 0.3229,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae centro / coaliciones (-19 pp)",
+"detalle": "Senado 2022: 5.869 votos (19%) → Senado 2026: 0 votos (0%).",
+"valor": -0.1942,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: Alianza Verde no se presenta (tenía 13%)",
+"detalle": "Cámara 2022: 3.964 votos (13%) → Cámara 2026: 0 votos (0%).",
+"valor": -0.1343,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece Centro Democrático (+13 pp)",
+"detalle": "Senado 2022: 3.868 votos (13%) → Senado 2026: 8.454 votos (25%).",
+"valor": 0.1261,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece centroderecha (+12 pp)",
+"detalle": "Cámara 2022: 3.787 votos (13%) → Cámara 2026: 8.167 votos (25%).",
+"valor": 0.1213,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-09",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (1)",
+"detalle": "1 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

@@ -2,8 +2,8 @@ import { useEffect, useMemo, useState } from 'react'
 import * as d3 from 'd3'
 import { sankey, sankeyLinkHorizontal, sankeyJustify } from 'd3-sankey'
 import { useJSON, useElecciones, getJSON, go, fmt, pct } from '../lib/data.js'
-import { FAMILIAS, familiaDe } from '../lib/familias.js'
-import { indices, ranking, sumar } from '../lib/electoral.js'
+import { FAMILIAS } from '../lib/familias.js'
+import { indices, ranking, sumar, famEntrada } from '../lib/electoral.js'
 import { estimarFlujos } from '../lib/modelos.js'
 
 const titulo = s => String(s).toLowerCase().replace(/(^|\s)\S/g, m => m.toUpperCase())
@@ -47,7 +47,7 @@ export default function Transferencia({ params }) {
     const topA = top(ua.units), topB = top(ub.units)
     const F = estimarFlujos(ua.units, ub.units, topA, topB)
     const name = (k, idx) => k === '_otros' ? 'Otros' : k === '_bn' ? 'Blanco / nulo' : titulo(idx.C[k]?.n || k)
-    const fam = (k, idx) => k.startsWith('_') ? 'otros' : familiaDe(idx.C[k]?.p || '')
+    const fam = (k, idx) => k.startsWith('_') ? 'otros' : famEntrada(idx.C[k])
     const nodes = [], links = [], id = {}
     const node = (key, label, f) => (id[key] ??= (nodes.push({ key, label, f }), nodes.length - 1))
     for (const [kk, v] of Object.entries(F)) {

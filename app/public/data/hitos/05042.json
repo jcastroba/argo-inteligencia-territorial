@@ -1,0 +1,196 @@
+{
+"dane": "05042",
+"n": "Santa Fe de Antioquia",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jairo Enrique Ruiz Tamayo (De La U, 644 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): Liberal 4, Centro Democrático 3, De La U 2, Conservador 1, Alianza Verde 1, Cambio Radical 1, Mais 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Andres Felipe Pardo Serna (Centro Democrático, derecha)",
+"detalle": "37% de los votos válidos (4.594 votos).",
+"valor": 0.3742,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "46% de los votos válidos (4.989 votos).",
+"valor": 0.4641,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae centroderecha (-11 pp)",
+"detalle": "Cámara 2018: 1.074 votos (18%) → Cámara 2022: 446 votos (6%).",
+"valor": -0.1139,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+13 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 893 votos (13%).",
+"valor": 0.1269,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Maria Eugenia Lopera Monsalve (Liberal) elegido con base aquí",
+"detalle": "Maria Eugenia Lopera Monsalve (Liberal, 1.582 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+11 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 1.770 votos (18%) → Presidencia 2022 2ª vuelta: 3.100 votos (29%).",
+"valor": 0.1116,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Hernan Dario Torres Alzate (Liberal, 944 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-32 pp)",
+"detalle": "Alcaldía 2019: 6.515 votos (53%) → Alcaldía 2023: 2.830 votos (21%).",
+"valor": -0.3185,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-48 pp)",
+"detalle": "Gobernación 2019: 9.204 votos (86%) → Gobernación 2023: 4.344 votos (37%).",
+"valor": -0.4824,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: De La U no se presenta (tenía 12%)",
+"detalle": "Asamblea 2019: 1.129 votos (12%) → Asamblea 2023: 0 votos (0%).",
+"valor": -0.1173,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): Liberal 5, Conservador 2, Renovacion Mais Verde 2, Centro Democrático 2, De La U 1, Cambio Radical 1",
+"detalle": "Frente a 2019: Renovacion Mais Verde +2, Liberal +1, Conservador +1, Centro Democrático -1, Mais -1, Alianza Verde -1, De La U -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece Renovacion Mais Verde (12%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 1.441 votos (12%).",
+"valor": 0.1174,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 46%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 39%).",
+"valor": 0.3901,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Yamid Carvajal Carvajal (Coalicion  Liberal Renovacion, liberal)",
+"detalle": "42% de los votos válidos (5.603 votos).",
+"valor": 0.4201,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "39% de los votos válidos (4.532 votos).",
+"valor": 0.3901,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae centro / coaliciones (-13 pp)",
+"detalle": "Senado 2022: 893 votos (13%) → Senado 2026: 0 votos (0%).",
+"valor": -0.1269,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+7 pp)",
+"detalle": "Cámara 2022: 1.324 votos (19%) → Cámara 2026: 2.346 votos (26%).",
+"valor": 0.0673,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Diver Ney Franco Tejada (Liberal) elegido con base aquí",
+"detalle": "Diver Ney Franco Tejada (Liberal, 2.244 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: María Eugenia Lopera Monsalve (Liberal Colombiano) elegido con base aquí",
+"detalle": "María Eugenia Lopera Monsalve (Liberal Colombiano, 2.447 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-28",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: vías/infraestructura (3), corrupción/contratos (2), seguridad (1), orden público (1)",
+"detalle": "7 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

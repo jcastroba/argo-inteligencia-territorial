@@ -1,0 +1,188 @@
+{
+"dane": "05347",
+"n": "Heliconia",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jonathan Andres Roldan Jimenez (Liberal, 310 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (9 curules): Conservador 2, Alianza Verde 2, Liberal 2, Mais 2, De La U 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana John Fredy Ortiz Tabares (Liberal, liberal)",
+"detalle": "49% de los votos válidos (1.866 votos).",
+"valor": 0.4943,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "57% de los votos válidos (1.743 votos).",
+"valor": 0.5715,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae liberal (-16 pp)",
+"detalle": "Cámara 2018: 861 votos (39%) → Cámara 2022: 508 votos (23%).",
+"valor": -0.1567,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: 2 elegidos con base aquí",
+"detalle": "Daniel Restrepo Carmona (Conservador, 644 votos aquí); Julian Peinado Ramirez (Liberal, 380 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Jaime Alonso Cano Martinez (Conservador) con base aquí",
+"detalle": "Con base aquí: Jaime Alonso Cano Martinez (Conservador, 646 votos aquí). Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 646 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la centro (-49 pp)",
+"detalle": "Alcaldía 2019: 1.866 votos (49%) → Alcaldía 2023: 0 votos (0%).",
+"valor": -0.4943,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae liberal (-17 pp)",
+"detalle": "Asamblea 2019: 617 votos (25%) → Asamblea 2023: 216 votos (8%).",
+"valor": -0.168,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): Alianza Verde 2, Liberal 2, Conservador 1, Creemos 1, Mais 1, Centro Democrático 1, De La U 1",
+"detalle": "Frente a 2019: Centro Democrático +1, Creemos +1, Mais -1, Conservador -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+53 pp)",
+"detalle": "Gobernación 2019: 36 votos (1%) → Gobernación 2023: 1.792 votos (54%).",
+"valor": 0.5265,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece Creemos (14%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 537 votos (14%).",
+"valor": 0.1374,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Alcaldía: gana la izquierda (Alianza Verde) tras voto de derecha en Presidencia 2022 2ª vuelta",
+"detalle": "En Presidencia 2022 2ª vuelta ganó Rodolfo Hernández (derecha, 79%); en Alcaldía 2023 ganó Jorge Alexander Alvarez Arango (Alianza Verde, izquierda, 52%).",
+"valor": 0.5216,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 57%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 51%).",
+"valor": 0.5056,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Jorge Alexander Alvarez Arango (Alianza Verde, verde / centroizquierda)",
+"detalle": "52% de los votos válidos (2.230 votos).",
+"valor": 0.5216,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "51% de los votos válidos (1.683 votos).",
+"valor": 0.5056,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+18 pp)",
+"detalle": "Senado 2022: 345 votos (15%) → Senado 2026: 727 votos (33%).",
+"valor": 0.1762,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+22 pp)",
+"detalle": "Cámara 2022: 320 votos (15%) → Cámara 2026: 835 votos (36%).",
+"valor": 0.2179,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: 2 elegidos con base aquí",
+"detalle": "Jaime Alonso Cano Martinez (Conservador, 727 votos aquí); Jose Gregorio Orjuela Perez (Centro Democrático, 531 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: Daniel Restrepo Carmona (Conservador Colombiano) elegido con base aquí",
+"detalle": "Daniel Restrepo Carmona (Conservador Colombiano, 728 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "giro",
+"titulo": "2026 · Senado: gana la derecha (Conservador) tras voto de izquierda en Alcaldía 2023",
+"detalle": "En Alcaldía 2023 ganó Jorge Alexander Alvarez Arango (izquierda, 52%); en Senado 2026 ganó Conservador (Conservador, derecha, 41%).",
+"valor": 0.4116,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+}
+]
+}

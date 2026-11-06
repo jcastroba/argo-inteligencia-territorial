@@ -1,0 +1,188 @@
+{
+"dane": "05142",
+"n": "Caracoli",
+"hitos": [
+{
+"fecha": "2018-03-11",
+"eleccion": "congreso2018",
+"tipo": "electo_territorio",
+"titulo": "2018 · Senado: Juan Diego Gómez Jiménez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Juan Diego Gómez Jiménez (Conservador Colombiano, 597 votos aquí).",
+"fuente": "Registraduría vía datos.gov.co (vkjr-c6fe, 75f2-fe2s)"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Luis Carlos Ochoa Tobon (Liberal, 289 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (7 curules): Conservador 3, De La U 2, Liberal 1, Centro Democrático 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Fabian Dario Marin Monsalve (Conservador, conservador)",
+"detalle": "34% de los votos válidos (967 votos).",
+"valor": 0.3394,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "47% de los votos válidos (992 votos).",
+"valor": 0.4688,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece conservador (+20 pp)",
+"detalle": "Senado 2018: 976 votos (61%) → Senado 2022: 1.479 votos (80%).",
+"valor": 0.1973,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece conservador (+17 pp)",
+"detalle": "Cámara 2018: 980 votos (59%) → Cámara 2022: 1.358 votos (76%).",
+"valor": 0.1669,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: 2 elegidos con base aquí",
+"detalle": "Andres Felipe Jimenez Vargas (Conservador, 682 votos aquí); Daniel Restrepo Carmona (Conservador, 504 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano) elegido con base aquí",
+"detalle": "Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano, 646 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la derecha (+12 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 1.081 votos (66%) → Presidencia 2022 1ª vuelta: 1.540 votos (78%).",
+"valor": 0.1242,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Andres Felipe Bedoya Rendon (Creemos, 164 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-12 pp)",
+"detalle": "Alcaldía 2019: 2.159 votos (76%) → Alcaldía 2023: 1.997 votos (64%).",
+"valor": -0.1175,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae conservador (-30 pp)",
+"detalle": "Asamblea 2019: 1.044 votos (52%) → Asamblea 2023: 410 votos (22%).",
+"valor": -0.3015,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (7 curules): Conservador 2, Nueva Fuerza Democratica 2, Creemos 1, De La U 1, Centro Democrático 1",
+"detalle": "Frente a 2019: Nueva Fuerza Democratica +2, Creemos +1, De La U -1, Liberal -1, Conservador -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+24 pp)",
+"detalle": "Gobernación 2019: 62 votos (3%) → Gobernación 2023: 592 votos (27%).",
+"valor": 0.2429,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece conservador (+17 pp)",
+"detalle": "Concejo 2019: 767 votos (30%) → Concejo 2023: 1.349 votos (47%).",
+"valor": 0.1703,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece Nueva Fuerza Democratica (22%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 627 votos (22%).",
+"valor": 0.2195,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Rodrigo Alveiro Cadavid Herrera (Aico, derecha)",
+"detalle": "64% de los votos válidos (1.997 votos).",
+"valor": 0.6403,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Fernando Suarez Velez (Unidos Por Antioquia, centroderecha)",
+"detalle": "30% de los votos válidos (657 votos).",
+"valor": 0.3021,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae conservador (-43 pp)",
+"detalle": "Senado 2022: 1.479 votos (80%) → Senado 2026: 624 votos (37%).",
+"valor": -0.4315,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae conservador (-47 pp)",
+"detalle": "Cámara 2022: 1.358 votos (76%) → Cámara 2026: 489 votos (29%).",
+"valor": -0.4655,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+}
+]
+}

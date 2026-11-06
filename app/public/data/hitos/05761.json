@@ -1,0 +1,180 @@
+{
+"dane": "05761",
+"n": "Sopetran",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Ruben Dario Callejas Gomez (Liberal, 648 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Centro Democrático 2, Liberal 2, De La U 2, Alianza Verde 1, Cambio Radical 1, Ada 1, Conservador 1, De Reivindicacion Etnica\"Pre 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Diego Alejandro Villa Valderrama (Todos Por Sopetran, independientes / firmas)",
+"detalle": "40% de los votos válidos (3.230 votos).",
+"valor": 0.4034,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "47% de los votos válidos (3.446 votos).",
+"valor": 0.4741,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae De La U (-23 pp)",
+"detalle": "Senado 2018: 1.492 votos (30%) → Senado 2022: 357 votos (7%).",
+"valor": -0.2269,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae liberal (-23 pp)",
+"detalle": "Cámara 2018: 1.700 votos (33%) → Cámara 2022: 482 votos (10%).",
+"valor": -0.2302,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+25 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 1.283 votos (25%).",
+"valor": 0.2528,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la derecha (+15 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 3.500 votos (61%) → Presidencia 2022 1ª vuelta: 4.886 votos (76%).",
+"valor": 0.1495,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Hernan Dario Torres Alzate (Liberal, 728 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: De La U no se presenta (tenía 13%)",
+"detalle": "Asamblea 2019: 849 votos (13%) → Asamblea 2023: 0 votos (0%).",
+"valor": -0.1336,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Liberal 4, Centro Democrático 1, De La U 1, Alianza Social Independiente 1, Coalicion Juntos Sopetran 1, Alianza Verde 1, Equipo Sopetran 1, Conservador 1",
+"detalle": "Frente a 2019: Liberal +2, Equipo Sopetran +1, Coalicion Juntos Sopetran +1, Alianza Social Independiente +1, Centro Democrático -1, Ada -1, De Reivindicacion Etnica\"Pre -1, De La U -1, Cambio Radical -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+45 pp)",
+"detalle": "Alcaldía 2019: 0 votos (0%) → Alcaldía 2023: 4.212 votos (45%).",
+"valor": 0.4537,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+38 pp)",
+"detalle": "Gobernación 2019: 138 votos (2%) → Gobernación 2023: 3.097 votos (40%).",
+"valor": 0.3782,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece liberal (+12 pp)",
+"detalle": "Concejo 2019: 1.199 votos (16%) → Concejo 2023: 2.465 votos (29%).",
+"valor": 0.1238,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Tatiana Alexandra Carballo Hoyos (Sopetran Es El Momento, centroderecha)",
+"detalle": "45% de los votos válidos (4.212 votos).",
+"valor": 0.4537,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "42% de los votos válidos (3.277 votos).",
+"valor": 0.4203,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae verde / centroizquierda (-21 pp)",
+"detalle": "Cámara 2022: 1.092 votos (22%) → Cámara 2026: 58 votos (1%).",
+"valor": -0.2126,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+31 pp)",
+"detalle": "Senado 2022: 1.054 votos (21%) → Senado 2026: 3.127 votos (52%).",
+"valor": 0.3111,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jose Gregorio Orjuela Perez (Centro Democrático) elegido con base aquí",
+"detalle": "Jose Gregorio Orjuela Perez (Centro Democrático, 2.223 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-29",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: salud (1)",
+"detalle": "1 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

@@ -1,0 +1,152 @@
+{
+"dane": "05004",
+"n": "Abriaqui",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Jorge Alonso Correa Betancur (Conservador) con base aquí",
+"detalle": "Con base aquí: Jorge Alonso Correa Betancur (Conservador, 497 votos aquí). Diputado electo más votado aquí: Jorge Alonso Correa Betancur (Conservador, 497 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (7 curules): Conservador 4, Cambio Radical 2, Centro Democrático 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Hector William Urrego Quiros (Conservador, conservador)",
+"detalle": "53% de los votos válidos (772 votos).",
+"valor": 0.5317,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "63% de los votos válidos (856 votos).",
+"valor": 0.6253,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece conservador (+17 pp)",
+"detalle": "Senado 2018: 540 votos (60%) → Senado 2022: 646 votos (76%).",
+"valor": 0.1685,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Germán Alcides Blanco Álvarez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Germán Alcides Blanco Álvarez (Conservador Colombiano, 515 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: 2 diputados con base aquí",
+"detalle": "Con base aquí: Jorge Alonso Correa Betancur (Conservador, 548 votos aquí); Juan David Muñoz Quintero (Alianza Verde, 200 votos aquí). Diputado electo más votado aquí: Jorge Alonso Correa Betancur (Conservador, 548 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-45 pp)",
+"detalle": "Alcaldía 2019: 1.446 votos (100%) → Alcaldía 2023: 814 votos (55%).",
+"valor": -0.4477,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (7 curules): Conservador 4, Alianza Verde 3",
+"detalle": "Frente a 2019: Alianza Verde +3, Centro Democrático -1, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+35 pp)",
+"detalle": "Gobernación 2019: 13 votos (1%) → Gobernación 2023: 515 votos (36%).",
+"valor": 0.3494,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece verde / centroizquierda (+19 pp)",
+"detalle": "Asamblea 2019: 74 votos (6%) → Asamblea 2023: 322 votos (24%).",
+"valor": 0.1853,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece verde / centroizquierda (+47 pp)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 662 votos (47%).",
+"valor": 0.4729,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece Alianza Verde (37%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 520 votos (37%).",
+"valor": 0.3714,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Daniel Alberto Salas Gallego (Conservador, conservador)",
+"detalle": "55% de los votos válidos (814 votos).",
+"valor": 0.5481,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Fernando Suarez Velez (Unidos Por Antioquia, centroderecha)",
+"detalle": "35% de los votos válidos (500 votos).",
+"valor": 0.3484,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jaime Alonso Cano Martinez (Conservador) elegido con base aquí",
+"detalle": "Jaime Alonso Cano Martinez (Conservador, 227 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: Daniel Restrepo Carmona (Conservador Colombiano) elegido con base aquí",
+"detalle": "Daniel Restrepo Carmona (Conservador Colombiano, 268 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+}
+]
+}

@@ -1,0 +1,260 @@
+{
+"dane": "05585",
+"n": "Puerto Nare",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Luis Carlos Ochoa Tobon (Liberal) con base aquí",
+"detalle": "Con base aquí: Luis Carlos Ochoa Tobon (Liberal, 1.294 votos aquí). Diputado electo más votado aquí: Luis Carlos Ochoa Tobon (Liberal, 1.294 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Liberal 3, Cambio Radical 3, Polo Democrático 1, Alianza Verde 1, Aico 1, De La U 1, Conservador 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Jamel De Jesus Mejia Vasquez (Liberal, liberal)",
+"detalle": "50% de los votos válidos (3.986 votos).",
+"valor": 0.5047,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "63% de los votos válidos (4.144 votos).",
+"valor": 0.6338,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae Cambio Radical (-17 pp)",
+"detalle": "Senado 2018: 2.089 votos (42%) → Senado 2022: 1.247 votos (25%).",
+"valor": -0.1701,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae centroderecha (-34 pp)",
+"detalle": "Cámara 2018: 2.361 votos (47%) → Cámara 2022: 521 votos (13%).",
+"valor": -0.3422,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: Cambio Radical no se presenta (tenía 45%)",
+"detalle": "Cámara 2018: 2.277 votos (45%) → Cámara 2022: 0 votos (0%).",
+"valor": -0.452,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+21 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 1.037 votos (21%).",
+"valor": 0.209,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Luis Carlos Ochoa Tobon (Liberal) elegido con base aquí",
+"detalle": "Luis Carlos Ochoa Tobon (Liberal, 1.601 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "giro",
+"titulo": "2022 · Presidencia: gana la izquierda (Pacto Histórico) tras voto de derecha en Senado 2022",
+"detalle": "En Senado 2022 ganó Cambio Radical (derecha, 25%); en Presidencia 2022 1ª vuelta ganó Gustavo Petro (Pacto Histórico, izquierda, 39%).",
+"valor": 0.3863,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+12 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 1.933 votos (36%) → Presidencia 2022 2ª vuelta: 3.023 votos (48%).",
+"valor": 0.1198,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "giro",
+"titulo": "2022 · Presidencia: gana la derecha (Liga De Gobernantes Anticorrupción) tras voto de izquierda en Presidencia 2022 1ª vuelta",
+"detalle": "En Presidencia 2022 1ª vuelta ganó Gustavo Petro (izquierda, 39%); en Presidencia 2022 2ª vuelta ganó Rodolfo Hernández (Liga De Gobernantes Anticorrupción, derecha, 51%).",
+"valor": 0.5099,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Hernan Dario Torres Alzate (Liberal, 724 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-46 pp)",
+"detalle": "Alcaldía 2019: 3.625 votos (46%) → Alcaldía 2023: 0 votos (0%).",
+"valor": -0.459,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae centroderecha (-27 pp)",
+"detalle": "Concejo 2019: 1.999 votos (27%) → Concejo 2023: 0 votos (0%).",
+"valor": -0.2665,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: Cambio Radical no se presenta (tenía 19%)",
+"detalle": "Concejo 2019: 1.393 votos (19%) → Concejo 2023: 0 votos (0%).",
+"valor": -0.1857,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Volvamos A Creer 2, Liberal 2, Alianza Verde 2, Conservador 2, Aico 1, Nuevo Liberalismo 1, Independientes Polo 1",
+"detalle": "Frente a 2019: Volvamos A Creer +2, Alianza Verde +1, Independientes Polo +1, Nuevo Liberalismo +1, Conservador +1, Polo Democrático -1, De La U -1, Liberal -1, Cambio Radical -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+59 pp)",
+"detalle": "Gobernación 2019: 373 votos (6%) → Gobernación 2023: 4.494 votos (65%).",
+"valor": 0.5905,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece centro / coaliciones (+26 pp)",
+"detalle": "Asamblea 2019: 0 votos (0%) → Asamblea 2023: 1.640 votos (26%).",
+"valor": 0.2559,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 63%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 46%).",
+"valor": 0.4571,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Juan Carlos Acevedo Alzate (Liberal, liberal)",
+"detalle": "45% de los votos válidos (3.699 votos).",
+"valor": 0.4498,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "46% de los votos válidos (3.172 votos).",
+"valor": 0.4571,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae centro / coaliciones (-21 pp)",
+"detalle": "Senado 2022: 1.037 votos (21%) → Senado 2026: 0 votos (0%).",
+"valor": -0.209,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: Cambio Radical no se presenta (tenía 25%)",
+"detalle": "Senado 2022: 1.247 votos (25%) → Senado 2026: 0 votos (0%).",
+"valor": -0.2514,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae verde / centroizquierda (-18 pp)",
+"detalle": "Cámara 2022: 771 votos (19%) → Cámara 2026: 54 votos (1%).",
+"valor": -0.1766,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Camilo Andres Gomez Mosquera (Liberal) elegido con base aquí",
+"detalle": "Camilo Andres Gomez Mosquera (Liberal, 986 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "giro",
+"titulo": "2026 · Presidencia: gana la izquierda (Pacto Histórico) tras voto de derecha en Presidencia 2022 2ª vuelta",
+"detalle": "En Presidencia 2022 2ª vuelta ganó Rodolfo Hernández (derecha, 51%); en Presidencia 2026 1ª vuelta ganó Iván Cepeda Castro (Pacto Histórico, izquierda, 45%).",
+"valor": 0.4467,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-06-21",
+"eleccion": "presidencia2026_2v",
+"tipo": "giro",
+"titulo": "2026 · Presidencia: gana la derecha (Defensores De La Patria) tras voto de izquierda en Presidencia 2026 1ª vuelta",
+"detalle": "En Presidencia 2026 1ª vuelta ganó Iván Cepeda Castro (izquierda, 45%); en Presidencia 2026 2ª vuelta ganó Abelardo De La Espriella (Defensores De La Patria, derecha, 49%).",
+"valor": 0.4945,
+"fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"
+},
+{
+"fecha": "2026-11-03",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: medio ambiente/minería (1), orden público (1)",
+"detalle": "2 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

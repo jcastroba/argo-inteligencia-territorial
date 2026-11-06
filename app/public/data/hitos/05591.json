@@ -1,0 +1,215 @@
+{
+"dane": "05591",
+"n": "Puerto Triunfo",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Juan Esteban Villegas Aristizabal (Conservador) con base aquí",
+"detalle": "Con base aquí: Juan Esteban Villegas Aristizabal (Conservador, 1.297 votos aquí). Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 1.297 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Independiente Triunfo Unido Tu 4, Liberal 3, Centro Democrático 2, Conservador 2",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Javier Aristides Guerra Castillo (Independiente Triunfo Unido Tu, independientes / firmas)",
+"detalle": "55% de los votos válidos (5.124 votos).",
+"valor": 0.5455,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "50% de los votos válidos (4.212 votos).",
+"valor": 0.5019,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: Cambio Radical no se presenta (tenía 13%)",
+"detalle": "Cámara 2018: 672 votos (13%) → Cámara 2022: 0 votos (0%).",
+"valor": -0.1304,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+10 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 1.040 votos (14%) → Presidencia 2022 2ª vuelta: 2.092 votos (24%).",
+"valor": 0.0995,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Hernan Dario Torres Alzate (Liberal, 1.024 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae independientes / firmas (-31 pp)",
+"detalle": "Concejo 2019: 2.618 votos (31%) → Concejo 2023: 0 votos (0%).",
+"valor": -0.3096,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: Independiente Triunfo Unido Tu no se presenta (tenía 27%)",
+"detalle": "Concejo 2019: 2.316 votos (27%) → Concejo 2023: 0 votos (0%).",
+"valor": -0.2739,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Diciendo Y Haciendo 3, Liberal 3, Conservador 3, De La U 2",
+"detalle": "Frente a 2019: Diciendo Y Haciendo +3, De La U +2, Conservador +1, Centro Democrático -2, Independiente Triunfo Unido Tu -4. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la centro (+46 pp)",
+"detalle": "Alcaldía 2019: 0 votos (0%) → Alcaldía 2023: 4.166 votos (46%).",
+"valor": 0.4591,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+47 pp)",
+"detalle": "Gobernación 2019: 114 votos (1%) → Gobernación 2023: 3.873 votos (48%).",
+"valor": 0.4681,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece liberal (+14 pp)",
+"detalle": "Asamblea 2019: 1.216 votos (17%) → Asamblea 2023: 2.202 votos (32%).",
+"valor": 0.1443,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 50%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 45%).",
+"valor": 0.4496,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Franklin Portillo Gomez (Diciendo Y Haciendo Por Puerto Triunfo, verde / centroizquierda)",
+"detalle": "46% de los votos válidos (4.166 votos).",
+"valor": 0.4591,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "45% de los votos válidos (3.615 votos).",
+"valor": 0.4496,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: Cambio Radical no se presenta (tenía 21%)",
+"detalle": "Senado 2022: 1.137 votos (21%) → Senado 2026: 0 votos (0%).",
+"valor": -0.2082,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae conservador (-19 pp)",
+"detalle": "Cámara 2022: 1.305 votos (29%) → Cámara 2026: 553 votos (10%).",
+"valor": -0.191,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece liberal (+20 pp)",
+"detalle": "Senado 2022: 559 votos (10%) → Senado 2026: 1.715 votos (30%).",
+"valor": 0.1999,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: aparece Creemos (19%)",
+"detalle": "Cámara 2022: 0 votos (0%) → Cámara 2026: 1.079 votos (19%).",
+"valor": 0.1936,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Camilo Andres Gomez Mosquera (Liberal) elegido con base aquí",
+"detalle": "Camilo Andres Gomez Mosquera (Liberal, 995 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: Santiago Montoya Montoya (Liberal Colombiano) elegido con base aquí",
+"detalle": "Santiago Montoya Montoya (Liberal Colombiano, 909 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "caida",
+"titulo": "2026 · Presidencia: cae la derecha (-17 pp)",
+"detalle": "Presidencia 2022 1ª vuelta: 6.632 votos (82%) → Presidencia 2026 1ª vuelta: 5.157 votos (66%).",
+"valor": -0.1656,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-10-26",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: corrupción/contratos (1)",
+"detalle": "1 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

@@ -1,0 +1,314 @@
+{
+"dane": "05736",
+"n": "Segovia",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 734 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): Conservador 3, Liberal 3, Cambio Radical 2, Alianza Verde 2, De La U 1, Alianza Social Independiente 1, Polo Democrático 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Didier Alexander Osorio Giraldo (Somos Segovia, independientes / firmas)",
+"detalle": "44% de los votos válidos (5.560 votos).",
+"valor": 0.4438,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "51% de los votos válidos (5.098 votos).",
+"valor": 0.5062,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: Polo Democrático no se presenta (tenía 28%)",
+"detalle": "Senado 2018: 1.598 votos (28%) → Senado 2022: 0 votos (0%).",
+"valor": -0.284,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae centroderecha (-11 pp)",
+"detalle": "Cámara 2018: 1.217 votos (21%) → Cámara 2022: 494 votos (10%).",
+"valor": -0.1126,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: Polo Democrático no se presenta (tenía 22%)",
+"detalle": "Cámara 2018: 1.302 votos (22%) → Cámara 2022: 0 votos (0%).",
+"valor": -0.2249,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+15 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 867 votos (15%).",
+"valor": 0.1486,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "giro",
+"titulo": "2022 · Senado: gana la derecha (Conservador) tras voto de izquierda en Presidencia 2018 2ª vuelta",
+"detalle": "En Presidencia 2018 2ª vuelta ganó Gustavo Francisco Petro Urrego (izquierda, 54%); en Senado 2022 ganó Conservador (Conservador, derecha, 18%).",
+"valor": 0.1759,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la derecha (+19 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 2.017 votos (27%) → Presidencia 2022 1ª vuelta: 4.474 votos (46%).",
+"valor": 0.1899,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "giro",
+"titulo": "2022 · Presidencia: gana la izquierda (Pacto Histórico) tras voto de derecha en Senado 2022",
+"detalle": "En Senado 2022 ganó Conservador (derecha, 18%); en Presidencia 2022 1ª vuelta ganó Gustavo Petro (Pacto Histórico, izquierda, 47%).",
+"valor": 0.4661,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+8 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 3.969 votos (54%) → Presidencia 2022 2ª vuelta: 6.386 votos (62%).",
+"valor": 0.0752,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: participación sube +39%",
+"detalle": "Votantes: 7.602 en Presidencia 2018 2ª vuelta → 10.570 en Presidencia 2022 2ª vuelta.",
+"valor": 0.3904,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 960 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae centroderecha (-11 pp)",
+"detalle": "Concejo 2019: 2.890 votos (26%) → Concejo 2023: 2.005 votos (14%).",
+"valor": -0.1113,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): Conservador 3, Liberal 3, Segovia Somos Uno 2, Cambio Radical 1, Segovia Crece Contigo 1, De La U 1, En Marcha 1, Nuevo Liberalismo 1",
+"detalle": "Frente a 2019: Segovia Somos Uno +2, Segovia Crece Contigo +1, En Marcha +1, Nuevo Liberalismo +1, Polo Democrático -1, Cambio Radical -1, Alianza Social Independiente -1, Alianza Verde -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la izquierda (+17 pp)",
+"detalle": "Alcaldía 2019: 408 votos (3%) → Alcaldía 2023: 3.177 votos (20%).",
+"valor": 0.1717,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+52 pp)",
+"detalle": "Gobernación 2019: 854 votos (8%) → Gobernación 2023: 7.445 votos (60%).",
+"valor": 0.5195,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece progresista (+27 pp)",
+"detalle": "Asamblea 2019: 34 votos (0%) → Asamblea 2023: 3.012 votos (27%).",
+"valor": 0.2705,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: aparece Independientes (18%)",
+"detalle": "Asamblea 2019: 0 votos (0%) → Asamblea 2023: 2.009 votos (18%).",
+"valor": 0.1829,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece Segovia Somos Uno (13%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 1.821 votos (13%).",
+"valor": 0.1312,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Independientes) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 51%); en Gobernación 2023 ganó Esteban Restrepo Taborda (Independientes, izquierda, 46%).",
+"valor": 0.465,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Edwin Alexander Castañeda Vahos (Segovia Somos Uno, independientes / firmas)",
+"detalle": "31% de los votos válidos (4.744 votos).",
+"valor": 0.305,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Esteban Restrepo Taborda (Independientes, progresista)",
+"detalle": "46% de los votos válidos (5.729 votos).",
+"valor": 0.465,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: Alianza Verde no se presenta (tenía 11%)",
+"detalle": "Cámara 2022: 542 votos (11%) → Cámara 2026: 0 votos (0%).",
+"valor": -0.107,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece liberal (+17 pp)",
+"detalle": "Senado 2022: 859 votos (15%) → Senado 2026: 2.637 votos (31%).",
+"valor": 0.1652,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: participación sube +43%",
+"detalle": "Votantes: 6.401 en Senado 2022 → 9.127 en Senado 2026.",
+"valor": 0.4259,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece progresista (+10 pp)",
+"detalle": "Cámara 2022: 1.047 votos (21%) → Cámara 2026: 2.572 votos (31%).",
+"valor": 0.1029,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: participación sube +60%",
+"detalle": "Votantes: 5.585 en Cámara 2022 → 8.915 en Cámara 2026.",
+"valor": 0.5962,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Camilo Andres Gomez Mosquera (Liberal) elegido con base aquí",
+"detalle": "Camilo Andres Gomez Mosquera (Liberal, 1.511 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: Santiago Montoya Montoya (Liberal Colombiano) elegido con base aquí",
+"detalle": "Santiago Montoya Montoya (Liberal Colombiano, 1.602 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "caida",
+"titulo": "2026 · Presidencia: cae la derecha (-12 pp)",
+"detalle": "Presidencia 2022 1ª vuelta: 4.474 votos (46%) → Presidencia 2026 1ª vuelta: 4.033 votos (34%).",
+"valor": -0.1236,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-06-21",
+"eleccion": "presidencia2026_2v",
+"tipo": "crecimiento",
+"titulo": "2026 · Presidencia: crece la izquierda (+4 pp)",
+"detalle": "Presidencia 2022 2ª vuelta: 6.386 votos (62%) → Presidencia 2026 2ª vuelta: 10.025 votos (65%).",
+"valor": 0.0359,
+"fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"
+},
+{
+"fecha": "2026-06-21",
+"eleccion": "presidencia2026_2v",
+"tipo": "crecimiento",
+"titulo": "2026 · Presidencia: participación sube +48%",
+"detalle": "Votantes: 10.570 en Presidencia 2022 2ª vuelta → 15.615 en Presidencia 2026 2ª vuelta.",
+"valor": 0.4773,
+"fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"
+},
+{
+"fecha": "2026-10-20",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (4), orden público (2), vías/infraestructura (1)",
+"detalle": "7 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

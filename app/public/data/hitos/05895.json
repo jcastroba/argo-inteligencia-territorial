@@ -1,0 +1,261 @@
+{
+"dane": "05895",
+"n": "Zaragoza",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Juan Carlos Palacio Fernandez (Liberal, 443 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): Liberal 3, Conservador 3, Cambio Radical 2, Colombia Renaciente 1, De La U 1, Alianza Social Independiente 1, Alianza Verde 1, Centro Democrático 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Victor Dario Perlaza Hinestroza (Conservador Colombiano - Centro Democratico - Cambio Radical, conservador)",
+"detalle": "55% de los votos válidos (5.939 votos).",
+"valor": 0.5457,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "64% de los votos válidos (5.201 votos).",
+"valor": 0.6353,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae centroderecha (-16 pp)",
+"detalle": "Senado 2018: 1.687 votos (38%) → Senado 2022: 1.078 votos (22%).",
+"valor": -0.1615,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae centroderecha (-13 pp)",
+"detalle": "Cámara 2018: 1.392 votos (31%) → Cámara 2022: 936 votos (19%).",
+"valor": -0.1283,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: Cambio Radical no se presenta (tenía 17%)",
+"detalle": "Cámara 2018: 752 votos (17%) → Cámara 2022: 0 votos (0%).",
+"valor": -0.1701,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-10 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 2.376 votos (45%) → Presidencia 2022 1ª vuelta: 1.997 votos (35%).",
+"valor": -0.1012,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "giro",
+"titulo": "2022 · Presidencia: gana la izquierda (Pacto Histórico) tras voto de derecha en Alcaldía 2019",
+"detalle": "En Alcaldía 2019 ganó Victor Dario Perlaza Hinestroza (derecha, 55%); en Presidencia 2022 1ª vuelta ganó Gustavo Petro (Pacto Histórico, izquierda, 35%).",
+"valor": 0.35,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "giro",
+"titulo": "2022 · Presidencia: gana la derecha (Liga De Gobernantes Anticorrupción) tras voto de izquierda en Presidencia 2022 1ª vuelta",
+"detalle": "En Presidencia 2022 1ª vuelta ganó Gustavo Petro (izquierda, 35%); en Presidencia 2022 2ª vuelta ganó Rodolfo Hernández (Liga De Gobernantes Anticorrupción, derecha, 54%).",
+"valor": 0.5363,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Juan Carlos Palacio Fernandez (Liberal, 503 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-52 pp)",
+"detalle": "Alcaldía 2019: 10.761 votos (99%) → Alcaldía 2023: 5.349 votos (47%).",
+"valor": -0.5185,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-56 pp)",
+"detalle": "Gobernación 2019: 7.016 votos (86%) → Gobernación 2023: 2.249 votos (30%).",
+"valor": -0.5554,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae centroderecha (-14 pp)",
+"detalle": "Asamblea 2019: 1.430 votos (19%) → Asamblea 2023: 372 votos (5%).",
+"valor": -0.1392,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae centroderecha (-15 pp)",
+"detalle": "Concejo 2019: 2.230 votos (23%) → Concejo 2023: 799 votos (8%).",
+"valor": -0.149,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae Cambio Radical (-12 pp)",
+"detalle": "Concejo 2019: 1.396 votos (14%) → Concejo 2023: 263 votos (3%).",
+"valor": -0.1165,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): Liberal 5, Conservador 3, Alianza Verde 1, Alianza Social Independiente 1, Colombia Renaciente 1, Fuerza Ciudadana 1, De La U 1",
+"detalle": "Frente a 2019: Liberal +2, Fuerza Ciudadana +1, Centro Democrático -1, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 64%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 35%).",
+"valor": 0.35,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Andres Emilio Lujan Monroy (Coalicion  Liberal Y  De La U, liberal)",
+"detalle": "46% de los votos válidos (5.241 votos).",
+"valor": 0.4607,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "35% de los votos válidos (2.610 votos).",
+"valor": 0.35,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: De La U no se presenta (tenía 11%)",
+"detalle": "Cámara 2022: 531 votos (11%) → Cámara 2026: 0 votos (0%).",
+"valor": -0.1059,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece verde / centroizquierda (+16 pp)",
+"detalle": "Senado 2022: 0 votos (0%) → Senado 2026: 914 votos (16%).",
+"valor": 0.1595,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece progresista (+11 pp)",
+"detalle": "Cámara 2022: 397 votos (8%) → Cámara 2026: 1.066 votos (19%).",
+"valor": 0.114,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Camilo Andres Gomez Mosquera (Liberal) elegido con base aquí",
+"detalle": "Camilo Andres Gomez Mosquera (Liberal, 932 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "caida",
+"titulo": "2026 · Presidencia: cae la derecha (-14 pp)",
+"detalle": "Presidencia 2022 1ª vuelta: 3.258 votos (57%) → Presidencia 2026 1ª vuelta: 2.682 votos (43%).",
+"valor": -0.1411,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "giro",
+"titulo": "2026 · Presidencia: gana la izquierda (Pacto Histórico) tras voto de derecha en Alcaldía 2023",
+"detalle": "En Alcaldía 2023 ganó Andres Emilio Lujan Monroy (derecha, 46%); en Presidencia 2026 1ª vuelta ganó Iván Cepeda Castro (Pacto Histórico, izquierda, 49%).",
+"valor": 0.485,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-06-21",
+"eleccion": "presidencia2026_2v",
+"tipo": "crecimiento",
+"titulo": "2026 · Presidencia: crece la izquierda (+14 pp)",
+"detalle": "Presidencia 2022 2ª vuelta: 2.799 votos (44%) → Presidencia 2026 2ª vuelta: 5.276 votos (58%).",
+"valor": 0.143,
+"fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"
+},
+{
+"fecha": "2026-06-21",
+"eleccion": "presidencia2026_2v",
+"tipo": "crecimiento",
+"titulo": "2026 · Presidencia: participación sube +42%",
+"detalle": "Votantes: 6.540 en Presidencia 2022 2ª vuelta → 9.258 en Presidencia 2026 2ª vuelta.",
+"valor": 0.4156,
+"fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"
+},
+{
+"fecha": "2026-10-09",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: vías/infraestructura (1)",
+"detalle": "1 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

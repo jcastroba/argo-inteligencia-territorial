@@ -1,18 +1,11 @@
 import { useMemo, useState } from 'react'
 import { useJSON, useElecciones, go, fmt, pct } from '../lib/data.js'
-import { FAMILIAS, familiaDe } from '../lib/familias.js'
-import { indices } from '../lib/electoral.js'
+import { FAMILIAS } from '../lib/familias.js'
+import { indices, porFamilia } from '../lib/electoral.js'
 import { aplicar, dhondt } from '../lib/modelos.js'
 
 const FAMS = Object.keys(FAMILIAS)
 
-// Votes per family for one territory row, using party totals when present (plurinominal) else candidates.
-function porFamilia(r, idx) {
-  const out = Object.fromEntries(FAMS.map(f => [f, 0]))
-  const src = Object.keys(r?.p || {}).length ? Object.entries(r.p).map(([k, v]) => [idx.P[k]?.n, v]) : Object.entries(r?.v || {}).map(([k, v]) => [idx.C[k]?.p, v])
-  for (const [p, v] of src) out[familiaDe(p || '')] += v
-  return out
-}
 
 export default function Escenarios({ params }) {
   const elecciones = useElecciones() || []

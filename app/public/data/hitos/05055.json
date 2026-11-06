@@ -1,0 +1,153 @@
+{
+"dane": "05055",
+"n": "Argelia",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Roque Eugenio Arismendy Jaramillo (Centro Democrático) con base aquí",
+"detalle": "Con base aquí: Roque Eugenio Arismendy Jaramillo (Centro Democrático, 841 votos aquí). Diputado electo más votado aquí: Roque Eugenio Arismendy Jaramillo (Centro Democrático, 841 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Centro Democrático 4, Alianza Social Independiente 2, Conservador 2, Aico 1, Cambio Radical 1, De La U 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Edwin Quintero Lopez (Centro Democrático, derecha)",
+"detalle": "51% de los votos válidos (2.030 votos).",
+"valor": 0.5054,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Andres Guerra (Centro Democrático, derecha)",
+"detalle": "48% de los votos válidos (1.726 votos).",
+"valor": 0.4801,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: 2 diputados con base aquí",
+"detalle": "Con base aquí: Luis Gabriel Gomez Grisales (Centro Democrático, 829 votos aquí); Jaime Alonso Cano Martinez (Conservador, 561 votos aquí). Diputado electo más votado aquí: Luis Gabriel Gomez Grisales (Centro Democrático, 829 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-38 pp)",
+"detalle": "Gobernación 2019: 3.355 votos (93%) → Gobernación 2023: 2.052 votos (55%).",
+"valor": -0.3849,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae independientes / firmas (-11 pp)",
+"detalle": "Concejo 2019: 404 votos (11%) → Concejo 2023: 0 votos (0%).",
+"valor": -0.1089,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Centro Democrático 5, Conservador 2, Alianza Social Independiente 1, Liberal 1, De La U 1, Alianza Verde 1",
+"detalle": "Frente a 2019: Centro Democrático +1, Alianza Verde +1, Liberal +1, Cambio Radical -1, Aico -1, Alianza Social Independiente -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la izquierda (+51 pp)",
+"detalle": "Alcaldía 2019: 123 votos (3%) → Alcaldía 2023: 2.306 votos (54%).",
+"valor": 0.5083,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Alcaldía: gana la izquierda (Unidos El Desarrollo Es Posible) tras voto de derecha en Presidencia 2022 2ª vuelta",
+"detalle": "En Presidencia 2022 2ª vuelta ganó Rodolfo Hernández (derecha, 87%); en Alcaldía 2023 ganó Diego Alexander Lopez Giraldo (Unidos El Desarrollo Es Posible, izquierda, 54%).",
+"valor": 0.5361,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Diego Alexander Lopez Giraldo (Unidos El Desarrollo Es Posible, centro / coaliciones)",
+"detalle": "54% de los votos válidos (2.294 votos).",
+"valor": 0.5361,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "48% de los votos válidos (1.783 votos).",
+"valor": 0.4765,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece centroderecha (+14 pp)",
+"detalle": "Senado 2022: 113 votos (6%) → Senado 2026: 457 votos (20%).",
+"valor": 0.1409,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: aparece Creemos (13%)",
+"detalle": "Cámara 2022: 0 votos (0%) → Cámara 2026: 307 votos (13%).",
+"valor": 0.1302,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jhon Jairo Berrio Lopez (Centro Democrático) elegido con base aquí",
+"detalle": "Jhon Jairo Berrio Lopez (Centro Democrático, 847 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "giro",
+"titulo": "2026 · Senado: gana la derecha (Centro Democrático) tras voto de izquierda en Alcaldía 2023",
+"detalle": "En Alcaldía 2023 ganó Diego Alexander Lopez Giraldo (izquierda, 54%); en Senado 2026 ganó Centro Democrático (Centro Democrático, derecha, 51%).",
+"valor": 0.5125,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-03",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: economía/empleo (1), salud (1), seguridad (1)",
+"detalle": "3 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

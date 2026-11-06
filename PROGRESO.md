@@ -10,6 +10,8 @@ python etl/run_all.py                              # ETL electoral completo (~6 
 python -I scripts/medios.py                        # monitoreo de medios (~25 min) → app/public/data/medios.json
 python scripts/ideologia_partidos.py --cobertura   # puntajes ideológicos → app/src/lib/ideologia.json
 python -I scripts/fotos.py                         # fotos y logos (Commons; si falta, Senado/Cámara/Asamblea/partidos) → app/public/fotos
+python -I scripts/aplicar_clasificacion.py         # coaliciones/firmas por municipio (research/07) → archivos de elección (run_all.py ya lo llama)
+python -I scripts/hitos.py                         # hitos territoriales 2018-2026 → app/public/data/hitos/<dane>.json (--test: autoprueba)
 node app/src/lib/modelos.test.mjs                  # pruebas de D'Hondt, escenarios y flujos
 ```
 
@@ -56,7 +58,8 @@ node app/src/lib/modelos.test.mjs                  # pruebas de D'Hondt, escenar
 - **Presidencia 2026 1V:** Murillo y Caicedo tienen 0 votos en el escrutinio aunque sumaron votos en el preconteo. Así viene de la fuente.
 - **Puestos:** las equivalencias entre años con puntaje 70–80 en `puesto_crosswalk.csv` merecen revisión manual.
 - **Medios:** el conteo de nombres comunes (Diego Torres, Juan Espinal) está inflado por homónimos, y las figuras nacionales salen dominadas por noticias de fuera de Antioquia.
-- **Ideología:** las coaliciones locales sin aval verificable quedan sin puntaje y fuera del índice. Si menos del 60% de los votos está clasificado, el territorio queda sin etiqueta.
+- **Ideología:** revisión del 2026-11-06 en research/05 §8 (reglas corregidas; Coalición Colombia, Somos, ASI, ALMA y otras con puntaje). Coaliciones y grupos por firmas clasificados por municipio con avales, militancia o respaldo público (research/07, `data/out/clasificacion_firmas.csv`): votos de alcaldía con puntaje del 57,6% al 83,3% en 2023 y del 64,2% al 77,7% en 2019. Quedan 116 filas sin investigar (casi todas segundos lugares de municipios pequeños y listas a concejo). Sin puntaje por evidencia contradictoria: Romper el Sistema, Gente en Movimiento, AICO, ADA, PRE y Tú Puedes/El Parche. Si menos del 60% de los votos está clasificado, el territorio queda sin etiqueta.
+- **Hitos:** las curules del Concejo, la Cámara y la Asamblea salen de la cifra repartidora propia, no de la declaratoria oficial. El Senado solo cuenta actores perfilados. La prensa solo tiene 2026.
 - **Fotos:** 107 de 471 nodos y aspirantes (87 personas). Primero Wikimedia Commons (licencia libre); si falta, retrato oficial del Senado, la Cámara o la Asamblea de Antioquia, o logo de la web del partido, para uso académico con la fuente en `fotos.json` y en el pie de foto. El emparejamiento descarta homónimos, choques de apellido y nodos compuestos. Sin foto: Manzur (no figura en el listado del Senado) y la mayoría de familiares, contratistas y concejales (el Concejo de Medellín no asocia nombres a sus fotos).
 - **Bitácora:** vive en el navegador (localStorage). Hay que exportar el JSON como respaldo.
 

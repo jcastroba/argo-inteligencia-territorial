@@ -1,0 +1,189 @@
+{
+"dane": "05044",
+"n": "Anza",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Ruben Dario Callejas Gomez (Liberal, 246 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (9 curules): Liberal 3, Centro Democrático 2, De La U 2, Mais 1, Conservador 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Andres Felipe Holguin Munera (Por Anza, independientes / firmas)",
+"detalle": "57% de los votos válidos (2.199 votos).",
+"valor": 0.5672,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "50% de los votos válidos (1.605 votos).",
+"valor": 0.5033,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae conservador (-17 pp)",
+"detalle": "Senado 2018: 361 votos (25%) → Senado 2022: 117 votos (7%).",
+"valor": -0.1739,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae liberal (-25 pp)",
+"detalle": "Cámara 2018: 692 votos (44%) → Cámara 2022: 315 votos (19%).",
+"valor": -0.2452,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece Centro Democrático (+16 pp)",
+"detalle": "Senado 2018: 361 votos (25%) → Senado 2022: 650 votos (41%).",
+"valor": 0.1594,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Gabriel Jaime Giraldo Bustamante (Centro Democrático, 339 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-37 pp)",
+"detalle": "Gobernación 2019: 2.961 votos (93%) → Gobernación 2023: 2.080 votos (56%).",
+"valor": -0.3666,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): En Marcha 2, Centro Democrático 2, Liberal 2, Mais 1, Cambio Radical 1, Conservador 1",
+"detalle": "Frente a 2019: En Marcha +2, Cambio Radical +1, Liberal -1, De La U -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la izquierda (+53 pp)",
+"detalle": "Alcaldía 2019: 0 votos (0%) → Alcaldía 2023: 2.369 votos (53%).",
+"valor": 0.5253,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: aparece Juntos (13%)",
+"detalle": "Asamblea 2019: 0 votos (0%) → Asamblea 2023: 379 votos (13%).",
+"valor": 0.1314,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece verde / centroizquierda (+22 pp)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 903 votos (22%).",
+"valor": 0.2222,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Alcaldía: gana la izquierda (En Marcha) tras voto de derecha en Presidencia 2022 2ª vuelta",
+"detalle": "En Presidencia 2022 2ª vuelta ganó Rodolfo Hernández (derecha, 85%); en Alcaldía 2023 ganó Juan Guillermo Hincapie Figueroa (En Marcha, izquierda, 53%).",
+"valor": 0.5253,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Juan Guillermo Hincapie Figueroa (En Marcha, verde / centroizquierda)",
+"detalle": "53% de los votos válidos (2.369 votos).",
+"valor": 0.5253,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "45% de los votos válidos (1.675 votos).",
+"valor": 0.4525,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae Centro Democrático (-14 pp)",
+"detalle": "Senado 2022: 650 votos (41%) → Senado 2026: 498 votos (27%).",
+"valor": -0.1388,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece centroderecha (+19 pp)",
+"detalle": "Senado 2022: 52 votos (3%) → Senado 2026: 407 votos (22%).",
+"valor": 0.1863,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Diver Ney Franco Tejada (Liberal) elegido con base aquí",
+"detalle": "Diver Ney Franco Tejada (Liberal, 349 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: María Eugenia Lopera Monsalve (Liberal Colombiano) elegido con base aquí",
+"detalle": "María Eugenia Lopera Monsalve (Liberal Colombiano, 341 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "giro",
+"titulo": "2026 · Presidencia: gana la derecha (Defensores De La Patria) tras voto de izquierda en Alcaldía 2023",
+"detalle": "En Alcaldía 2023 ganó Juan Guillermo Hincapie Figueroa (izquierda, 53%); en Presidencia 2026 1ª vuelta ganó Abelardo De La Espriella (Defensores De La Patria, derecha, 63%).",
+"valor": 0.6253,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+}
+]
+}

@@ -1,0 +1,235 @@
+{
+"dane": "05154",
+"n": "Caucasia",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jairo Enrique Ruiz Tamayo (De La U, 2.539 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (15 curules): Liberal 3, De La U 3, Cambio Radical 2, Alianza Social Independiente 2, Mais 1, Aico 1, Conservador 1, De Reivindicacion Etnica\"Pre 1, Alianza Verde 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Leiderman Ortiz Berrio (De La U, centroderecha)",
+"detalle": "41% de los votos válidos (16.105 votos).",
+"valor": 0.4125,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "48% de los votos válidos (16.321 votos).",
+"valor": 0.4842,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae centroderecha (-24 pp)",
+"detalle": "Senado 2018: 8.312 votos (37%) → Senado 2022: 3.087 votos (13%).",
+"valor": -0.2379,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae centroderecha (-21 pp)",
+"detalle": "Cámara 2018: 7.822 votos (36%) → Cámara 2022: 3.307 votos (15%).",
+"valor": -0.2083,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: aparece Pacto Histórico (15%)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 3.431 votos (15%).",
+"valor": 0.1481,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "giro",
+"titulo": "2022 · Presidencia: gana la izquierda (Pacto Histórico) tras voto de derecha en Alcaldía 2019",
+"detalle": "En Alcaldía 2019 ganó Leiderman Ortiz Berrio (derecha, 41%); en Presidencia 2022 1ª vuelta ganó Gustavo Petro (Pacto Histórico, izquierda, 40%).",
+"valor": 0.399,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+10 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 12.072 votos (41%) → Presidencia 2022 2ª vuelta: 17.320 votos (52%).",
+"valor": 0.1042,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jonathan Andres Roldan Jimenez (Liberal, 956 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-54 pp)",
+"detalle": "Gobernación 2019: 25.114 votos (75%) → Gobernación 2023: 7.055 votos (20%).",
+"valor": -0.5418,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae centroderecha (-11 pp)",
+"detalle": "Asamblea 2019: 6.985 votos (22%) → Asamblea 2023: 3.230 votos (10%).",
+"valor": -0.1108,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: De La U no se presenta (tenía 16%)",
+"detalle": "Asamblea 2019: 5.072 votos (16%) → Asamblea 2023: 0 votos (0%).",
+"valor": -0.1562,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae centroderecha (-20 pp)",
+"detalle": "Concejo 2019: 9.940 votos (27%) → Concejo 2023: 2.605 votos (7%).",
+"valor": -0.2024,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: Cambio Radical no se presenta (tenía 13%)",
+"detalle": "Concejo 2019: 4.794 votos (13%) → Concejo 2023: 0 votos (0%).",
+"valor": -0.1311,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (15 curules): Conservador 3, Liberal 2, Nuevo Liberalismo 2, Coalicion Juntos Caucasia 2, De La U 1, Polo Democrático 1, En Marcha 1, Mais 1, Colombia Renaciente 1, Aico 1",
+"detalle": "Frente a 2019: Coalicion Juntos Caucasia +2, Nuevo Liberalismo +2, Conservador +2, Polo Democrático +1, Colombia Renaciente +1, En Marcha +1, De Reivindicacion Etnica\"Pre -1, Liberal -1, Alianza Verde -1, De La U -2, Cambio Radical -2, Alianza Social Independiente -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la izquierda (+45 pp)",
+"detalle": "Alcaldía 2019: 431 votos (1%) → Alcaldía 2023: 18.675 votos (46%).",
+"valor": 0.4474,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Alcaldía: gana la derecha (Coalicion Hagamoslo Todos Juntos Por Caucasia) tras voto de izquierda en Presidencia 2022 2ª vuelta",
+"detalle": "En Presidencia 2022 2ª vuelta ganó Gustavo Petro (izquierda, 52%); en Alcaldía 2023 ganó Jhoan Oderis Montes Cortes (Coalicion Hagamoslo Todos Juntos Por Caucasia, derecha, 31%).",
+"valor": 0.3083,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 48%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 43%).",
+"valor": 0.4323,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Jhoan Oderis Montes Cortes (Coalicion Hagamoslo Todos Juntos Por Caucasia, centroderecha)",
+"detalle": "31% de los votos válidos (12.557 votos).",
+"valor": 0.3083,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "43% de los votos válidos (15.003 votos).",
+"valor": 0.4323,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece progresista (+17 pp)",
+"detalle": "Senado 2022: 4.003 votos (17%) → Senado 2026: 9.361 votos (34%).",
+"valor": 0.1659,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece progresista (+19 pp)",
+"detalle": "Cámara 2022: 3.577 votos (16%) → Cámara 2026: 9.202 votos (35%).",
+"valor": 0.1879,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "giro",
+"titulo": "2026 · Senado: gana la izquierda (Pacto Histórico) tras voto de derecha en Alcaldía 2023",
+"detalle": "En Alcaldía 2023 ganó Jhoan Oderis Montes Cortes (derecha, 31%); en Senado 2026 ganó Pacto Histórico (Pacto Histórico, izquierda, 29%).",
+"valor": 0.2939,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "caida",
+"titulo": "2026 · Presidencia: cae la derecha (-14 pp)",
+"detalle": "Presidencia 2022 1ª vuelta: 18.004 votos (56%) → Presidencia 2026 1ª vuelta: 15.481 votos (42%).",
+"valor": -0.1375,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-10-30",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (1), servicios públicos (1)",
+"detalle": "2 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

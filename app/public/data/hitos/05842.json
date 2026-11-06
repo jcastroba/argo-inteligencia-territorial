@@ -1,0 +1,178 @@
+{
+"dane": "05842",
+"n": "Uramita",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: 2 diputados con base aquí",
+"detalle": "Con base aquí: Jaime Alonso Cano Martinez (Conservador, 933 votos aquí); Luis Carlos Ochoa Tobon (Liberal, 470 votos aquí). Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 933 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (9 curules): Conservador 3, Liberal 3, Cambio Radical 1, De La U 1, Colombia Renaciente 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Jesus Maria Rua Arias (Conservador, conservador)",
+"detalle": "56% de los votos válidos (2.404 votos).",
+"valor": 0.565,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "65% de los votos válidos (2.133 votos).",
+"valor": 0.647,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece liberal (+14 pp)",
+"detalle": "Cámara 2018: 441 votos (21%) → Cámara 2022: 635 votos (34%).",
+"valor": 0.1362,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: 2 elegidos con base aquí",
+"detalle": "Daniel Restrepo Carmona (Conservador, 809 votos aquí); Maria Eugenia Lopera Monsalve (Liberal, 280 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: 2 diputados con base aquí",
+"detalle": "Con base aquí: Jaime Alonso Cano Martinez (Conservador, 568 votos aquí); Hernan Dario Torres Alzate (Liberal, 409 votos aquí). Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 568 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la centro (-43 pp)",
+"detalle": "Alcaldía 2019: 1.829 votos (43%) → Alcaldía 2023: 0 votos (0%).",
+"valor": -0.4298,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-57 pp)",
+"detalle": "Gobernación 2019: 3.104 votos (94%) → Gobernación 2023: 1.312 votos (37%).",
+"valor": -0.5683,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae liberal (-10 pp)",
+"detalle": "Concejo 2019: 1.056 votos (29%) → Concejo 2023: 670 votos (18%).",
+"valor": -0.1034,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): Conservador 4, Cambio Radical 2, Liberal 2, Democrata Colombiano 1",
+"detalle": "Frente a 2019: Cambio Radical +1, Democrata Colombiano +1, Conservador +1, De La U -1, Colombia Renaciente -1, Liberal -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 65%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 50%).",
+"valor": 0.5017,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Leonardo Usuga Correa (Democrata Colombiano, otros)",
+"detalle": "35% de los votos válidos (1.503 votos).",
+"valor": 0.3527,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "50% de los votos válidos (1.764 votos).",
+"valor": 0.5017,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae conservador (-21 pp)",
+"detalle": "Senado 2022: 995 votos (56%) → Senado 2026: 814 votos (35%).",
+"valor": -0.2087,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae conservador (-16 pp)",
+"detalle": "Cámara 2022: 928 votos (50%) → Cámara 2026: 808 votos (35%).",
+"valor": -0.1576,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: participación sube +32%",
+"detalle": "Votantes: 1.942 en Senado 2022 → 2.554 en Senado 2026.",
+"valor": 0.3151,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: 2 elegidos con base aquí",
+"detalle": "Diver Ney Franco Tejada (Liberal, 596 votos aquí); Jaime Alonso Cano Martinez (Conservador, 573 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: 2 elegidos con base aquí",
+"detalle": "Daniel Restrepo Carmona (Conservador Colombiano, 592 votos aquí); María Eugenia Lopera Monsalve (Liberal Colombiano, 583 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-30",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: orden público (2), seguridad (1)",
+"detalle": "3 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

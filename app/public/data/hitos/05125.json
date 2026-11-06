@@ -1,0 +1,179 @@
+{
+"dane": "05125",
+"n": "Caicedo",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Diego Fernando Diaz Patiño (Centro Democrático, 336 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (9 curules): Centro Democrático 2, Liberal 2, Mais 1, De La U 1, Colombia Renaciente 1, Conservador 1, Alianza Verde 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Miguel Alfonso Martinez Gaviria (Caicedo Un Campo De Oportunidades, centro / coaliciones)",
+"detalle": "54% de los votos válidos (2.269 votos).",
+"valor": 0.5387,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "56% de los votos válidos (2.106 votos).",
+"valor": 0.5592,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae centroderecha (-27 pp)",
+"detalle": "Senado 2018: 693 votos (35%) → Senado 2022: 162 votos (8%).",
+"valor": -0.2728,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae centroderecha (-13 pp)",
+"detalle": "Cámara 2018: 579 votos (28%) → Cámara 2022: 308 votos (15%).",
+"valor": -0.1304,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae De La U (-20 pp)",
+"detalle": "Cámara 2018: 512 votos (25%) → Cámara 2022: 105 votos (5%).",
+"valor": -0.1957,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: 2 elegidos con base aquí",
+"detalle": "Julian Peinado Ramirez (Liberal, 529 votos aquí); Yulieth Andrea Sanchez Carreño (Centro Democrático, 489 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Edison Antonio Restrepo Ruiz (Centro Democrático) con base aquí",
+"detalle": "Con base aquí: Edison Antonio Restrepo Ruiz (Centro Democrático, 558 votos aquí). Diputado electo más votado aquí: Edison Antonio Restrepo Ruiz (Centro Democrático, 558 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: De La U no se presenta (tenía 12%)",
+"detalle": "Asamblea 2019: 371 votos (12%) → Asamblea 2023: 0 votos (0%).",
+"valor": -0.1236,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae progresista (-14 pp)",
+"detalle": "Concejo 2019: 526 votos (14%) → Concejo 2023: 0 votos (0%).",
+"valor": -0.1423,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): Centro Democrático 3, Conservador 2, Alianza Verde 1, Cambio Radical 1, Colombia Renaciente 1, Liberal 1",
+"detalle": "Frente a 2019: Centro Democrático +1, Cambio Radical +1, Conservador +1, Mais -1, De La U -1, Liberal -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+99 pp)",
+"detalle": "Alcaldía 2019: 0 votos (0%) → Alcaldía 2023: 4.356 votos (99%).",
+"valor": 0.9914,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+75 pp)",
+"detalle": "Gobernación 2019: 48 votos (1%) → Gobernación 2023: 2.980 votos (76%).",
+"valor": 0.75,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 56%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 75%).",
+"valor": 0.7487,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Yuber Felipe Molina Murillo (Por El Caicedo Que Queremos, centroderecha)",
+"detalle": "56% de los votos válidos (2.474 votos).",
+"valor": 0.563,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "75% de los votos válidos (2.925 votos).",
+"valor": 0.7487,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+12 pp)",
+"detalle": "Cámara 2022: 646 votos (31%) → Cámara 2026: 1.152 votos (43%).",
+"valor": 0.1244,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Melissa Orrego Eusse (Centro Democrático) elegido con base aquí",
+"detalle": "Melissa Orrego Eusse (Centro Democrático, 663 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-01",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (3), elecciones 2027 (1), vías/infraestructura (1)",
+"detalle": "5 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

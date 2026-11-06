@@ -1,0 +1,215 @@
+{
+"dane": "05079",
+"n": "Barbosa",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Luis Carlos Ochoa Tobon (Liberal, 825 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): Colombia Renaciente 3, Alianza Verde 2, Liberal 2, De La U 2, Conservador 2, Cambio Radical 1, Transformando El Territorio 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Edgar Augusto Gallego Arias (Barbosa Social Para Volver A Creer., verde / centroizquierda)",
+"detalle": "41% de los votos válidos (8.716 votos).",
+"valor": 0.4081,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "40% de los votos válidos (7.700 votos).",
+"valor": 0.4019,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae Centro Democrático (-11 pp)",
+"detalle": "Senado 2018: 2.864 votos (20%) → Senado 2022: 1.457 votos (9%).",
+"valor": -0.1119,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: Cambio Radical no se presenta (tenía 12%)",
+"detalle": "Cámara 2018: 1.708 votos (12%) → Cámara 2022: 0 votos (0%).",
+"valor": -0.1211,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+15 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 2.448 votos (15%).",
+"valor": 0.1542,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-16 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 8.455 votos (41%) → Presidencia 2022 1ª vuelta: 5.510 votos (25%).",
+"valor": -0.1593,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+13 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 4.371 votos (22%) → Presidencia 2022 2ª vuelta: 7.640 votos (35%).",
+"valor": 0.1303,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 1.156 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la centro (-39 pp)",
+"detalle": "Alcaldía 2019: 8.716 votos (41%) → Alcaldía 2023: 501 votos (2%).",
+"valor": -0.3862,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae verde / centroizquierda (-18 pp)",
+"detalle": "Concejo 2019: 6.853 votos (34%) → Concejo 2023: 3.452 votos (16%).",
+"valor": -0.1774,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae Colombia Renaciente (-14 pp)",
+"detalle": "Concejo 2019: 3.512 votos (17%) → Concejo 2023: 756 votos (4%).",
+"valor": -0.1383,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): Conservador 3, Liberal 3, Gente En 2, De La U 1, Centro Democrático 1, Alianza Verde 1, Aico 1, Alianza Social Independiente 1",
+"detalle": "Frente a 2019: Gente En +2, Centro Democrático +1, Liberal +1, Aico +1, Conservador +1, Alianza Social Independiente +1, Transformando El Territorio -1, Alianza Verde -1, De La U -1, Cambio Radical -1, Colombia Renaciente -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+39 pp)",
+"detalle": "Gobernación 2019: 832 votos (4%) → Gobernación 2023: 8.744 votos (44%).",
+"valor": 0.3927,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 40%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 31%).",
+"valor": 0.3069,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Juan David Rojas Agudelo (!Barbosa Nos Une!, conservador)",
+"detalle": "35% de los votos válidos (8.029 votos).",
+"valor": 0.3506,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "31% de los votos válidos (6.153 votos).",
+"valor": 0.3069,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae centro / coaliciones (-15 pp)",
+"detalle": "Senado 2022: 2.448 votos (15%) → Senado 2026: 0 votos (0%).",
+"valor": -0.1542,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece Centro Democrático (+11 pp)",
+"detalle": "Senado 2022: 1.457 votos (9%) → Senado 2026: 3.772 votos (21%).",
+"valor": 0.1133,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+10 pp)",
+"detalle": "Cámara 2022: 2.019 votos (13%) → Cámara 2026: 4.170 votos (22%).",
+"valor": 0.0957,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jaime Alonso Cano Martinez (Conservador) elegido con base aquí",
+"detalle": "Jaime Alonso Cano Martinez (Conservador, 3.344 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: Daniel Restrepo Carmona (Conservador Colombiano) elegido con base aquí",
+"detalle": "Daniel Restrepo Carmona (Conservador Colombiano, 3.695 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-02",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (4), corrupción/contratos (1)",
+"detalle": "5 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

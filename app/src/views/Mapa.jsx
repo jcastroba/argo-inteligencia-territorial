@@ -1,9 +1,11 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import * as d3 from 'd3'
 import { useJSON, useElecciones, go, fmt, pct } from '../lib/data.js'
-import { FAMILIAS, familiaDe } from '../lib/familias.js'
+import { FAMILIAS } from '../lib/familias.js'
 import Medios from '../components/Medios.jsx'
-import { etiquetaEje, sumar, ranking, indices, validos, eje, colorDe, valorMetrica, DIV, SEQ } from '../lib/electoral.js'
+import { BotonLineaTiempo } from '../components/LineaTiempo.jsx'
+import Comparacion from '../components/Comparacion.jsx'
+import { etiquetaEje, sumar, ranking, indices, validos, eje, colorDe, valorMetrica, famEntrada, DIV, SEQ } from '../lib/electoral.js'
 
 const METRICAS = [
   ['ganador', 'Candidato ganador (familia)'], ['partido', 'Partido más votado (familia)'],
@@ -151,7 +153,7 @@ export default function Mapa({ params }) {
         <p className="src">{data?.meta?.fuente || 'Registraduría Nacional'} · {data?.meta?.tipo || ''} · Clic en un municipio para entrar; rueda para hacer zoom.</p>
       </div>
 
-      <Panel nombre={nombreTerr} r={territorio} data={data} idx={idx} elec={elec} mun={mun} />
+      <Panel nombre={nombreTerr} r={territorio} data={data} idx={idx} elec={elec} mun={mun} corp={corp} com={comunaActual ? params.com : ''} />
 
       {tip && (
         <div className="tooltip" style={{ left: tip.x, top: tip.y }}>
@@ -188,7 +190,7 @@ function Leyenda({ metrica, maxSeq }) {
   )
 }
 
-function Panel({ nombre, r, data, idx, elec, mun }) {
+function Panel({ nombre, r, data, idx, elec, mun, corp, com }) {
   if (!data) return <div className="side-panel"><div className="panel"><h3>{nombre}</h3><p className="small muted">Seleccione una elección con datos.</p></div></div>
   const val = validos(r)
   const cands = ranking(r?.v).slice(0, 10)
@@ -202,8 +204,9 @@ function Panel({ nombre, r, data, idx, elec, mun }) {
       <div className="panel">
         <p className="eyebrow">{elec?.nombre} · {data.meta?.corp}</p>
         <h2 className="title">{nombre}</h2>
+        <BotonLineaTiempo dane={mun} nombre={nombre} />
         <div className="kpis" style={{ gridTemplateColumns: '1fr 1fr' }}>
-          <div className="kpi"><span>{pluri ? 'Lista más votada' : 'Ganador'}</span><b style={{ fontSize: 15 }}>{g1 ? nomG(g1[0]) : '—'}</b><span>{g1 && pct(g1[1], val)}</span></div>
+          <div className="kpi"><span>{pluri ? 'Lista más votada' : 'Ganador'}</span><b style={{ fontSize: 15 }}>{g1 ? nomG(g1[0]) : '—'}</b><span>{g1 && `${pct(g1[1], val)} · ${fmt(g1[1])} votos`}</span></div>
           <div className="kpi"><span>Margen sobre el 2.º</span><b>{g1 && g2 ? pct(g1[1] - g2[1], val) : '—'}</b></div>
           <div className="kpi"><span>{r?.pot ? 'Participación' : 'Votos totales'}</span><b>{r?.pot ? pct(r.vot, r.pot) : fmt(r?.vot)}</b></div>
           <div className="kpi"><span>Blanco + nulo</span><b>{pct((r?.b || 0) + (r?.nu || 0), r?.vot)}</b></div>
@@ -218,9 +221,9 @@ function Panel({ nombre, r, data, idx, elec, mun }) {
           return (
             <div key={k} style={{ marginBottom: 8 }}>
               <div className="row small" style={{ justifyContent: 'space-between' }}>
-                <span>{titulo(c.n || k)} <span className="muted">· {c.p}</span></span><b>{pct(v, val)}</b>
+                <span>{titulo(c.n || k)} <span className="muted">· {c.p}</span></span><span style={{ whiteSpace: 'nowrap' }}><span className="muted">{fmt(v)}</span> <b>{pct(v, val)}</b></span>
               </div>
-              <div className="bar"><i style={{ width: (v / (val || 1)) * 100 + '%', background: FAMILIAS[familiaDe(c.p || '')].hex }} /></div>
+              <div className="bar"><i style={{ width: (v / (val || 1)) * 100 + '%', background: FAMILIAS[famEntrada(c)].hex }} /></div>
             </div>
           )
         })}
@@ -229,11 +232,12 @@ function Panel({ nombre, r, data, idx, elec, mun }) {
         <div className="panel">
           <p className="eyebrow">Partidos</p>
           <table><tbody>{parts.map(([k, v]) => (
-            <tr key={k}><td><i className="dot" style={{ background: FAMILIAS[familiaDe(idx.P[k]?.n || '')].hex }} /> {titulo(idx.P[k]?.n || k)}</td><td className="n">{fmt(v)}</td><td className="n">{pct(v, val)}</td></tr>
+            <tr key={k}><td><i className="dot" style={{ background: FAMILIAS[famEntrada(idx.P[k])].hex }} /> {titulo(idx.P[k]?.n || k)}</td><td className="n">{fmt(v)}</td><td className="n">{pct(v, val)}</td></tr>
           ))}</tbody></table>
         </div>
       )}
       <p className="src">Porcentajes sobre votos válidos (candidatos + blanco).</p>
+      {elec && r && <Comparacion elec={elec} corp={corp} mun={mun} com={com} actual={{ r, idx }} />}
       {mun && <Medios mun={mun} max={6} />}
     </div>
   )

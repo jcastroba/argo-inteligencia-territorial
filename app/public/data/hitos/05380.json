@@ -1,0 +1,189 @@
+{
+"dane": "05380",
+"n": "La Estrella",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Maria Eugenia Lopera Monsalve (Liberal, 2.457 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (15 curules): De La U 3, Liberal 3, Alianza Verde 3, Creo 2, Centro Democrático 1, Cambio Radical 1, Alianza Social Independiente 1, Aico 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Juan Sebastian Abad Betancur (Un Pacto Por La Gente, independientes / firmas)",
+"detalle": "61% de los votos válidos (18.096 votos).",
+"valor": 0.6123,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "30% de los votos válidos (8.038 votos).",
+"valor": 0.304,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae liberal (-17 pp)",
+"detalle": "Cámara 2018: 14.225 votos (58%) → Cámara 2022: 10.858 votos (41%).",
+"valor": -0.1678,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+11 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 2.913 votos (11%).",
+"valor": 0.1075,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Maria Eugenia Lopera Monsalve (Liberal) elegido con base aquí",
+"detalle": "Maria Eugenia Lopera Monsalve (Liberal, 8.812 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-20 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 14.638 votos (45%) → Presidencia 2022 1ª vuelta: 8.992 votos (25%).",
+"valor": -0.1956,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+12 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 7.086 votos (23%) → Presidencia 2022 2ª vuelta: 12.324 votos (35%).",
+"valor": 0.1223,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Veronica Arango Garcia (Centro Democrático, 1.093 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-11 pp)",
+"detalle": "Alcaldía 2019: 4.492 votos (15%) → Alcaldía 2023: 1.485 votos (4%).",
+"valor": -0.1091,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae liberal (-12 pp)",
+"detalle": "Asamblea 2019: 6.075 votos (25%) → Asamblea 2023: 3.432 votos (12%).",
+"valor": -0.1227,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae verde / centroizquierda (-14 pp)",
+"detalle": "Concejo 2019: 5.898 votos (20%) → Concejo 2023: 2.011 votos (6%).",
+"valor": -0.1449,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae Alianza Verde (-10 pp)",
+"detalle": "Concejo 2019: 3.765 votos (13%) → Concejo 2023: 990 votos (3%).",
+"valor": -0.1011,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (15 curules): Liberal 3, Imparables 2, Centro Democrático 2, Alianza Creo 1, Fuerza Ciudadana 1, De La U 1, Conservador 1, Creemos 1, Una Estrella Para Todos 1, Hacemos Conciencia 1, Democrata Colombiano 1",
+"detalle": "Frente a 2019: Imparables +2, Centro Democrático +1, Alianza Creo +1, Democrata Colombiano +1, Una Estrella Para Todos +1, Fuerza Ciudadana +1, Hacemos Conciencia +1, Creemos +1, Conservador +1, Aico -1, Cambio Radical -1, Alianza Social Independiente -1, De La U -2, Creo -2, Alianza Verde -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+23 pp)",
+"detalle": "Gobernación 2019: 1.499 votos (6%) → Gobernación 2023: 8.842 votos (29%).",
+"valor": 0.2327,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Carlos Mario Gutierrez Arrubla (Coalicion Por El Camino Correcto, independientes / firmas)",
+"detalle": "33% de los votos válidos (11.538 votos).",
+"valor": 0.3336,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "38% de los votos válidos (11.593 votos).",
+"valor": 0.3795,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae liberal (-34 pp)",
+"detalle": "Senado 2022: 11.582 votos (43%) → Senado 2026: 2.932 votos (9%).",
+"valor": -0.3362,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae liberal (-34 pp)",
+"detalle": "Cámara 2022: 10.858 votos (41%) → Cámara 2026: 2.384 votos (8%).",
+"valor": -0.3393,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-05",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: servicios públicos (2), vías/infraestructura (1), economía/empleo (1), salud (1)",
+"detalle": "5 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

@@ -1,0 +1,224 @@
+{
+"dane": "05134",
+"n": "Campamento",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Jonathan Andres Roldan Jimenez (Liberal) con base aquí",
+"detalle": "Con base aquí: Jonathan Andres Roldan Jimenez (Liberal, 848 votos aquí). Diputado electo más votado aquí: Jonathan Andres Roldan Jimenez (Liberal, 848 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (9 curules): Liberal 3, Cambio Radical 2, Conservador 2, Mais 1, Colombia Renaciente 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Juan Pablo Torres Piedrahita (Campamento Prospero, Sostenible E Incluyente, independientes / firmas)",
+"detalle": "59% de los votos válidos (2.315 votos).",
+"valor": 0.5885,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "71% de los votos válidos (2.045 votos).",
+"valor": 0.7057,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece liberal (+37 pp)",
+"detalle": "Senado 2018: 485 votos (31%) → Senado 2022: 1.390 votos (67%).",
+"valor": 0.3659,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece liberal (+33 pp)",
+"detalle": "Cámara 2018: 523 votos (31%) → Cámara 2022: 1.286 votos (64%).",
+"valor": 0.3287,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: 2 elegidos con base aquí",
+"detalle": "Luis Carlos Ochoa Tobon (Liberal, 581 votos aquí); Julian Peinado Ramirez (Liberal, 497 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la derecha (-17 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 1.581 votos (83%) → Presidencia 2022 2ª vuelta: 1.540 votos (66%).",
+"valor": -0.1694,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Jonathan Andres Roldan Jimenez (Liberal) con base aquí",
+"detalle": "Con base aquí: Jonathan Andres Roldan Jimenez (Liberal, 450 votos aquí). Diputado electo más votado aquí: Jonathan Andres Roldan Jimenez (Liberal, 450 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-53 pp)",
+"detalle": "Gobernación 2019: 2.595 votos (90%) → Gobernación 2023: 1.091 votos (36%).",
+"valor": -0.5306,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae Liberal (-18 pp)",
+"detalle": "Asamblea 2019: 1.265 votos (50%) → Asamblea 2023: 756 votos (32%).",
+"valor": -0.1762,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae liberal (-16 pp)",
+"detalle": "Concejo 2019: 966 votos (28%) → Concejo 2023: 433 votos (12%).",
+"valor": -0.1602,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): Conservador 3, Alianza Social Independiente 2, Mais 1, Alianza Democrática Amplia 1, Liberal 1, Cambio Radical 1",
+"detalle": "Frente a 2019: Alianza Social Independiente +2, Alianza Democrática Amplia +1, Conservador +1, Cambio Radical -1, Colombia Renaciente -1, Liberal -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la izquierda (+13 pp)",
+"detalle": "Alcaldía 2019: 0 votos (0%) → Alcaldía 2023: 538 votos (13%).",
+"valor": 0.1337,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece verde / centroizquierda (+18 pp)",
+"detalle": "Asamblea 2019: 104 votos (4%) → Asamblea 2023: 520 votos (22%).",
+"valor": 0.1788,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece Alianza Social Independiente (+17 pp)",
+"detalle": "Concejo 2019: 82 votos (2%) → Concejo 2023: 725 votos (20%).",
+"valor": 0.1738,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 71%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 44%).",
+"valor": 0.4381,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Cristian Andres Agudelo Posada (Coalicion  Cambio Radical - Conservador - A.D.A, centroderecha)",
+"detalle": "45% de los votos válidos (1.826 votos).",
+"valor": 0.4538,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "44% de los votos válidos (1.310 votos).",
+"valor": 0.4381,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae liberal (-41 pp)",
+"detalle": "Senado 2022: 1.390 votos (67%) → Senado 2026: 497 votos (26%).",
+"valor": -0.4147,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae liberal (-41 pp)",
+"detalle": "Cámara 2022: 1.286 votos (64%) → Cámara 2026: 451 votos (23%).",
+"valor": -0.4061,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: María Eugenia Lopera Monsalve (Liberal Colombiano) elegido con base aquí",
+"detalle": "María Eugenia Lopera Monsalve (Liberal Colombiano, 320 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-06-21",
+"eleccion": "presidencia2026_2v",
+"tipo": "crecimiento",
+"titulo": "2026 · Presidencia: crece la izquierda (+17 pp)",
+"detalle": "Presidencia 2022 2ª vuelta: 683 votos (29%) → Presidencia 2026 2ª vuelta: 2.136 votos (47%).",
+"valor": 0.1747,
+"fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"
+},
+{
+"fecha": "2026-06-21",
+"eleccion": "presidencia2026_2v",
+"tipo": "crecimiento",
+"titulo": "2026 · Presidencia: participación sube +99%",
+"detalle": "Votantes: 2.372 en Presidencia 2022 2ª vuelta → 4.717 en Presidencia 2026 2ª vuelta.",
+"valor": 0.9886,
+"fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"
+},
+{
+"fecha": "2026-11-05",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (2)",
+"detalle": "2 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

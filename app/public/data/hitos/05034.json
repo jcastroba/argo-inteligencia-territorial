@@ -1,0 +1,215 @@
+{
+"dane": "05034",
+"n": "Andes",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Rodrigo Alberto Mendoza Vega (De La U, 1.769 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): De La U 4, Conservador 2, Centro Democrático 2, Alianza Verde 2, Aico 1, Liberal 1, Cambio Radical 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Carlos Alberto Osorio Calderon (Andes-Antioquia, centroderecha)",
+"detalle": "40% de los votos válidos (7.105 votos).",
+"valor": 0.397,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Andres Guerra (Centro Democrático, derecha)",
+"detalle": "43% de los votos válidos (6.330 votos).",
+"valor": 0.4282,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae Conservador (-15 pp)",
+"detalle": "Senado 2018: 2.762 votos (21%) → Senado 2022: 780 votos (6%).",
+"valor": -0.1459,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae conservador (-30 pp)",
+"detalle": "Cámara 2018: 4.645 votos (35%) → Cámara 2022: 654 votos (6%).",
+"valor": -0.296,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+15 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 1.765 votos (15%).",
+"valor": 0.1471,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Juan Felipe Lemos Uribe (de la U) elegido con base aquí",
+"detalle": "Juan Felipe Lemos Uribe (de la U, 5.618 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+9 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 2.020 votos (12%) → Presidencia 2022 2ª vuelta: 3.589 votos (21%).",
+"valor": 0.0854,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Gabriel Jaime Giraldo Bustamante (Centro Democrático) con base aquí",
+"detalle": "Con base aquí: Gabriel Jaime Giraldo Bustamante (Centro Democrático, 2.659 votos aquí). Diputado electo más votado aquí: Gabriel Jaime Giraldo Bustamante (Centro Democrático, 2.659 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: De La U no se presenta (tenía 25%)",
+"detalle": "Asamblea 2019: 3.386 votos (25%) → Asamblea 2023: 0 votos (0%).",
+"valor": -0.2529,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae Conservador (-14 pp)",
+"detalle": "Concejo 2019: 2.398 votos (15%) → Concejo 2023: 96 votos (1%).",
+"valor": -0.1408,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): De La U 4, Centro Democrático 3, Gente En 1, Nueva Fuerza Democratica 1, Salvación Nacional 1, Liberal 1, Cambio Radical 1, Dignidad Y Compromiso 1",
+"detalle": "Frente a 2019: Centro Democrático +1, Nueva Fuerza Democratica +1, Gente En +1, Dignidad Y Compromiso +1, Salvación Nacional +1, Aico -1, Alianza Verde -2, Conservador -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+27 pp)",
+"detalle": "Alcaldía 2019: 12.411 votos (69%) → Alcaldía 2023: 17.484 votos (96%).",
+"valor": 0.268,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+22 pp)",
+"detalle": "Gobernación 2019: 480 votos (3%) → Gobernación 2023: 3.888 votos (26%).",
+"valor": 0.2246,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece derecha (+22 pp)",
+"detalle": "Asamblea 2019: 2.325 votos (17%) → Asamblea 2023: 5.041 votos (39%).",
+"valor": 0.219,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece derecha (+13 pp)",
+"detalle": "Concejo 2019: 2.077 votos (13%) → Concejo 2023: 4.283 votos (25%).",
+"valor": 0.1279,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana German Alexander Velez Orozco (Centro Democrático, derecha)",
+"detalle": "54% de los votos válidos (9.746 votos).",
+"valor": 0.536,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "44% de los votos válidos (6.625 votos).",
+"valor": 0.4381,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae centro / coaliciones (-15 pp)",
+"detalle": "Senado 2022: 1.765 votos (15%) → Senado 2026: 0 votos (0%).",
+"valor": -0.1471,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae centroderecha (-18 pp)",
+"detalle": "Cámara 2022: 5.036 votos (43%) → Cámara 2026: 3.057 votos (24%).",
+"valor": -0.1821,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: De La U no se presenta (tenía 36%)",
+"detalle": "Cámara 2022: 4.298 votos (36%) → Cámara 2026: 0 votos (0%).",
+"valor": -0.3629,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jose Gregorio Orjuela Perez (Centro Democrático) elegido con base aquí",
+"detalle": "Jose Gregorio Orjuela Perez (Centro Democrático, 2.221 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-04",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (2), economía/empleo (2), vías/infraestructura (1)",
+"detalle": "5 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

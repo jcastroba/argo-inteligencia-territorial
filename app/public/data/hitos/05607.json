@@ -1,0 +1,206 @@
+{
+"dane": "05607",
+"n": "Retiro",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Luis Gabriel Gomez Grisales (Centro Democrático) con base aquí",
+"detalle": "Con base aquí: Luis Gabriel Gomez Grisales (Centro Democrático, 1.503 votos aquí). Diputado electo más votado aquí: Luis Gabriel Gomez Grisales (Centro Democrático, 1.503 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Centro Democrático 3, Liberal 2, De La U 2, Cambio Radical 2, Conservador 1, Alianza Verde 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Nolber De Jesus Bedoya Puerta (El Cambio Que El Retiro Quiere, independientes / firmas)",
+"detalle": "56% de los votos válidos (6.890 votos).",
+"valor": 0.5618,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Andres Guerra (Centro Democrático, derecha)",
+"detalle": "35% de los votos válidos (3.854 votos).",
+"valor": 0.351,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae centroderecha (-16 pp)",
+"detalle": "Senado 2018: 1.689 votos (21%) → Senado 2022: 541 votos (6%).",
+"valor": -0.1593,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae Cambio Radical (-13 pp)",
+"detalle": "Senado 2018: 1.250 votos (16%) → Senado 2022: 305 votos (3%).",
+"valor": -0.1276,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: Cambio Radical no se presenta (tenía 14%)",
+"detalle": "Cámara 2018: 1.144 votos (14%) → Cámara 2022: 0 votos (0%).",
+"valor": -0.1432,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Juan Fernando Espinal Ramirez (Centro Democrático) elegido con base aquí",
+"detalle": "Juan Fernando Espinal Ramirez (Centro Democrático, 1.510 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-15 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 3.150 votos (27%) → Presidencia 2022 1ª vuelta: 1.659 votos (12%).",
+"valor": -0.1477,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+5 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 1.468 votos (12%) → Presidencia 2022 2ª vuelta: 2.391 votos (17%).",
+"valor": 0.0494,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Luis Gabriel Gomez Grisales (Centro Democrático) con base aquí",
+"detalle": "Con base aquí: Luis Gabriel Gomez Grisales (Centro Democrático, 1.997 votos aquí). Diputado electo más votado aquí: Luis Gabriel Gomez Grisales (Centro Democrático, 1.997 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): Centro Democrático 3, De La U 2, Nuevo Liberalismo 1, Liberal 1, Creemos 1, Alianza Verde 1",
+"detalle": "Frente a 2019: Creemos +1, Nuevo Liberalismo +1, Liberal -1, Conservador -1, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+15 pp)",
+"detalle": "Gobernación 2019: 275 votos (3%) → Gobernación 2023: 2.398 votos (18%).",
+"valor": 0.1537,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece centroderecha (+7 pp)",
+"detalle": "Asamblea 2019: 1.385 votos (14%) → Asamblea 2023: 2.467 votos (21%).",
+"valor": 0.0666,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: aparece Creemos (12%)",
+"detalle": "Asamblea 2019: 0 votos (0%) → Asamblea 2023: 1.428 votos (12%).",
+"valor": 0.1193,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece centro / coaliciones (+14 pp)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 1.877 votos (14%).",
+"valor": 0.1355,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Santiago Montoya Giraldo (El Retiro Entre Todos, conservador)",
+"detalle": "43% de los votos válidos (6.277 votos).",
+"valor": 0.4302,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "42% de los votos válidos (5.627 votos).",
+"valor": 0.4193,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+16 pp)",
+"detalle": "Senado 2022: 4.717 votos (48%) → Senado 2026: 8.346 votos (64%).",
+"valor": 0.1565,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece Centro Democrático (+13 pp)",
+"detalle": "Senado 2022: 4.685 votos (48%) → Senado 2026: 7.903 votos (60%).",
+"valor": 0.126,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+16 pp)",
+"detalle": "Cámara 2022: 4.058 votos (42%) → Cámara 2026: 7.600 votos (58%).",
+"valor": 0.1638,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jose Gregorio Orjuela Perez (Centro Democrático) elegido con base aquí",
+"detalle": "Jose Gregorio Orjuela Perez (Centro Democrático, 2.684 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-27",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (5), vías/infraestructura (2), salud (1), elecciones 2027 (1)",
+"detalle": "9 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

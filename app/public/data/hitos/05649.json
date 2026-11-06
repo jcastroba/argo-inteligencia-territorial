@@ -1,0 +1,231 @@
+{
+"dane": "05649",
+"n": "San Carlos",
+"hitos": [
+{
+"fecha": "2018-03-11",
+"eleccion": "congreso2018",
+"tipo": "electo_territorio",
+"titulo": "2018 · Senado: Juan Diego Gómez Jiménez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Juan Diego Gómez Jiménez (Conservador Colombiano, 932 votos aquí).",
+"fuente": "Registraduría vía datos.gov.co (vkjr-c6fe, 75f2-fe2s)"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 911 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Conservador 3, Alianza Verde 2, Centro Democrático 2, De La U 1, Cambio Radical 1, Aico 1, Liberal 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "giro",
+"titulo": "2019 · Alcaldía: gana la izquierda (San Carlos Somos Todos) tras voto de derecha en Presidencia 2018 2ª vuelta",
+"detalle": "En Presidencia 2018 2ª vuelta ganó Ivan Duque Marquez (derecha, 84%); en Alcaldía 2019 ganó Mary Luz Quintero Duque (San Carlos Somos Todos, izquierda, 39%).",
+"valor": 0.3896,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Mary Luz Quintero Duque (San Carlos Somos Todos, verde / centroizquierda)",
+"detalle": "39% de los votos válidos (3.545 votos).",
+"valor": 0.3896,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "52% de los votos válidos (3.943 votos).",
+"valor": 0.5154,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae derecha (-11 pp)",
+"detalle": "Cámara 2018: 1.058 votos (20%) → Cámara 2022: 493 votos (9%).",
+"valor": -0.1119,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece conservador (+13 pp)",
+"detalle": "Senado 2018: 2.405 votos (49%) → Senado 2022: 3.336 votos (62%).",
+"valor": 0.1322,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Daniel Restrepo Carmona (Conservador) elegido con base aquí",
+"detalle": "Daniel Restrepo Carmona (Conservador, 1.102 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Germán Alcides Blanco Álvarez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Germán Alcides Blanco Álvarez (Conservador Colombiano, 1.800 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "giro",
+"titulo": "2022 · Senado: gana la derecha (Conservador) tras voto de izquierda en Alcaldía 2019",
+"detalle": "En Alcaldía 2019 ganó Mary Luz Quintero Duque (izquierda, 39%); en Senado 2022 ganó Conservador (Conservador, derecha, 61%).",
+"valor": 0.612,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-14 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 2.119 votos (30%) → Presidencia 2022 1ª vuelta: 1.188 votos (16%).",
+"valor": -0.136,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 567 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la izquierda (-18 pp)",
+"detalle": "Alcaldía 2019: 3.545 votos (39%) → Alcaldía 2023: 1.934 votos (21%).",
+"valor": -0.176,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae verde / centroizquierda (-14 pp)",
+"detalle": "Concejo 2019: 2.125 votos (26%) → Concejo 2023: 979 votos (12%).",
+"valor": -0.1379,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Conservador 3, Aico 2, De La U 2, Alianza Verde 1, Innovar Para Avanzar 1, Centro Democrático 1, Nuevo Liberalismo 1",
+"detalle": "Frente a 2019: Innovar Para Avanzar +1, De La U +1, Nuevo Liberalismo +1, Aico +1, Centro Democrático -1, Alianza Verde -1, Cambio Radical -1, Liberal -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+31 pp)",
+"detalle": "Gobernación 2019: 219 votos (3%) → Gobernación 2023: 2.493 votos (34%).",
+"valor": 0.312,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece centroderecha (+15 pp)",
+"detalle": "Asamblea 2019: 804 votos (12%) → Asamblea 2023: 1.774 votos (27%).",
+"valor": 0.1525,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: aparece Creemos (21%)",
+"detalle": "Asamblea 2019: 0 votos (0%) → Asamblea 2023: 1.399 votos (21%).",
+"valor": 0.2124,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece Innovar Para Avanzar (10%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 839 votos (10%).",
+"valor": 0.1021,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Santiago Daza Espinosa (Unidos Por La Transformacion, derecha)",
+"detalle": "30% de los votos válidos (2.729 votos).",
+"valor": 0.3013,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "40% de los votos válidos (2.963 votos).",
+"valor": 0.4049,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae conservador (-36 pp)",
+"detalle": "Senado 2022: 3.336 votos (62%) → Senado 2026: 1.638 votos (26%).",
+"valor": -0.3647,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+39 pp)",
+"detalle": "Cámara 2022: 493 votos (9%) → Cámara 2026: 3.080 votos (48%).",
+"valor": 0.3873,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jose Gregorio Orjuela Perez (Centro Democrático) elegido con base aquí",
+"detalle": "Jose Gregorio Orjuela Perez (Centro Democrático, 2.113 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-29",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: economía/empleo (1), vías/infraestructura (1)",
+"detalle": "2 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

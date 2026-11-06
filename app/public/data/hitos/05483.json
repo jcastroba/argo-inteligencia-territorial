@@ -1,0 +1,179 @@
+{
+"dane": "05483",
+"n": "Narino",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 236 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (9 curules): Conservador 3, Centro Democrático 3, De La U 1, Liberal 1, Alianza Social Independiente 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana John Fredy Cifuentes Marin (Centro Democrático, derecha)",
+"detalle": "46% de los votos válidos (2.321 votos).",
+"valor": 0.4607,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Andres Guerra (Centro Democrático, derecha)",
+"detalle": "48% de los votos válidos (1.988 votos).",
+"valor": 0.4819,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae derecha (-29 pp)",
+"detalle": "Cámara 2018: 1.513 votos (53%) → Cámara 2022: 522 votos (24%).",
+"valor": -0.2863,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece liberal (+22 pp)",
+"detalle": "Senado 2018: 84 votos (3%) → Senado 2022: 559 votos (25%).",
+"valor": 0.2245,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Julian Peinado Ramirez (Liberal) elegido con base aquí",
+"detalle": "Julian Peinado Ramirez (Liberal, 391 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jonathan Andres Roldan Jimenez (Liberal, 398 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-30 pp)",
+"detalle": "Alcaldía 2019: 2.321 votos (46%) → Alcaldía 2023: 773 votos (16%).",
+"valor": -0.3046,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-27 pp)",
+"detalle": "Gobernación 2019: 3.683 votos (89%) → Gobernación 2023: 2.257 votos (62%).",
+"valor": -0.2707,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae centroderecha (-17 pp)",
+"detalle": "Asamblea 2019: 837 votos (26%) → Asamblea 2023: 288 votos (10%).",
+"valor": -0.166,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: De La U no se presenta (tenía 22%)",
+"detalle": "Asamblea 2019: 697 votos (22%) → Asamblea 2023: 0 votos (0%).",
+"valor": -0.2184,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae conservador (-10 pp)",
+"detalle": "Concejo 2019: 1.047 votos (25%) → Concejo 2023: 628 votos (15%).",
+"valor": -0.1001,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Liberal 2, Conservador 2, Centro Democrático 2, De La U 1, Colombia Renaciente 1, Nuevo Liberalismo 1, Cambio Radical 1, Creemos 1",
+"detalle": "Frente a 2019: Colombia Renaciente +1, Cambio Radical +1, Creemos +1, Liberal +1, Nuevo Liberalismo +1, Centro Democrático -1, Conservador -1, Alianza Social Independiente -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Erika Cardona Perez (Narino En Buenas Manos, independientes / firmas)",
+"detalle": "38% de los votos válidos (1.866 votos).",
+"valor": 0.3768,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "49% de los votos válidos (1.771 votos).",
+"valor": 0.4881,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+31 pp)",
+"detalle": "Senado 2022: 591 votos (27%) → Senado 2026: 1.487 votos (58%).",
+"valor": 0.308,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+36 pp)",
+"detalle": "Cámara 2022: 522 votos (24%) → Cámara 2026: 1.568 votos (60%).",
+"valor": 0.3568,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jose Gregorio Orjuela Perez (Centro Democrático) elegido con base aquí",
+"detalle": "Jose Gregorio Orjuela Perez (Centro Democrático, 961 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-05",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: orden público (3), medio ambiente/minería (2), seguridad (1), vías/infraestructura (1)",
+"detalle": "10 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

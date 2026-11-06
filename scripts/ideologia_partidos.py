@@ -58,7 +58,10 @@ I['PACTO'] = m(O['DEC'], O['PDA'])                # R1 coalición: Colombia Huma
 I['CESP'] = m(FAJARDO, O['AV'])                   # R1+R3 Centro Esperanza 2022: Fajardo (LAPOP calibrado) + AV
 I['EQUIPO'] = m(O['PCC'], O['CR'], O['U'], O['CD'])  # R1 Equipo por Colombia 2022 (PCC, CR, U) + adhesión CD
 I['APC'] = O['AV']                                # R1 Alianza por Colombia 2026: único miembro observado = AV
-I['DEMOCRATA'] = m(I['PACTO'], I['APC'])          # R1 aparece en Frente Amplio y en Alianza por Colombia (fuentes discrepan)
+I['ASI'] = m(O['DEC'], I['APC'])                  # R1 Lista de la Decencia 2018 (ASI-UP-MAIS) + Alianza por Colombia 2026
+I['CCOL'] = m(FAJARDO, O['AV'], O['PDA'])         # R1+R3 Coalición Colombia 2018: Compromiso Ciudadano (Fajardo) + AV + Polo
+I['SOMOS'] = m(O['CD'], O['CR'])                  # R1 Somos 2018: adhesión dividida a Duque (CD) y Vargas Lleras (CR)
+I['ALMA'] = m(O['CR'], O['CJL'])                  # R1 ALMA 2026: lista conjunta con CR; CJL es miembro de ALMA
 I['NL'] = m(resc['VPARTY'](VPARTY['NL86']), I['CESP'], m(O['CD'], I['EQUIPO']))  # V-Party 1986 + CE 2022 + Gran Consulta 2026
 I['GRAN'] = m(O['CD'], I['EQUIPO'])               # Gran Consulta 2026: CD (Paloma Valencia, 67% en Antioquia) + resto centroderecha
 I['SN'] = m(resc['VPARTY'](VPARTY['MSN91']), O['CD'])  # V-Party MSN 1991 + alianzas con CD/Defensores
@@ -68,6 +71,7 @@ I['JUNTOS'] = m(O['CR'], O['MIRA'], O['U'])       # Juntos (Medellín 2023): CR 
 I['FIRME'] = m(O['CD'], O['PL'])                  # Por Antioquia Firme 2023: aval CD + coaval Liberal
 I['MOMENTO'] = m(O['PL'], O['CR'], O['AV'], O['U'])  # Es el Momento de Antioquia 2019: avales PL, CR, AV, U
 I['UNIDOS_ANT'] = m(O['PL'], O['CR'])             # Unidos por Antioquia 2023 (L. F. Suárez): PL + CR
+I['PIENSA'] = m(I['ASI'], I['PACTO'], I['APC'])   # Piensa en Grande 2023: aval ASI + coavales Fuerza de la Paz y Colombia Renaciente
 
 ND = None  # sin evidencia suficiente: no se puntúa y se excluye del índice territorial
 
@@ -88,6 +92,28 @@ def addo(rx, partido, familia, code, nota=''):
 # --- reglas específicas antes que genéricas ---
 add(r'CONSEJO COMUNITARIO|YO SOY URAB|CITREP', 'Circunscripciones especiales (afro/CITREP)', 'otros', ND,
     'n/a', 0, 'imputado', 'Sin medición ideológica; excluir del índice. Va antes de MIRA para no capturar "ALTO MIRA".')
+# --- candidaturas y listas nacionales añadidas en la revisión 2026-11-06 ---
+add(r'^COALICI[OÓ]N COLOMBIA$', 'Coalición Colombia (S. Fajardo, 2018)', 'centro', I['CCOL'],
+    'LAPOP 2018 (calibrado) + CHES/PREPPS/V-Party (AV, Polo)', 3, 'imputado',
+    'R1+R3: Compromiso Ciudadano (Fajardo, LAPOP calibrado) + Alianza Verde (C. López) + Polo (J. E. Robledo). '
+    'La FM 2017: https://www.lafm.com.co/politica/coalicion-colombia-la-alianza-sergio-fajardo-claudia-lopez-jorge-robledo')
+add(r'^(PARTIDO )?SOMOS$', 'Somos (V. Morales, 2018)', 'conservador', I['SOMOS'], 'CHES-LA 2020 + PREPPS 2018-19 + V-Party v2 (CD, CR)', 3,
+    'imputado', 'R1: V. Morales declinó y adhirió a Duque; parte del partido apoyó a Vargas Lleras (El Espectador; El Colombiano 2018: '
+    'https://www.elcolombiano.com/elecciones-2018-colombia/partido-de-viviane-morales-adhirio-a-german-vargas-lleras-LD8665683). Media CD-CR.')
+add(r'ESTAMOS LISTAS', 'Estamos Listas', 'progresista', I['PACTO'], 'Pacto Histórico (imputado)', 0, 'imputado',
+    'R1 (adhesión): respaldó a Francia Márquez en la consulta del Pacto 2022, aunque declaró no integrar la coalición '
+    '(El Colombiano 2022: https://www.elcolombiano.com/colombia/politica/estamos-listas-apoya-a-francia-marquez-en-consulta-del-pacto-historico-DD16408946). Confianza baja.')
+add(r'LISTA DE OVIEDO|CON TODA POR COLOMBIA', 'Con Toda por Colombia (J. D. Oviedo, Senado 2026)', 'centroderecha', I['GRAN'],
+    'Gran Consulta (imputado)', 0, 'imputado', 'R1: Oviedo compitió en La Gran Consulta 2026 y fue fórmula vicepresidencial de P. Valencia '
+    '(Publimetro 2026-03-12; Cambio 2026). Confianza baja: Oviedo es más moderado que la media de la consulta.')
+add(r'OX[IÍ]GENO', 'Verde Oxígeno (I. Betancourt)', 'centroderecha', I['CRLAU'], 'CHES-LA 2020 + PREPPS 2018-19 + V-Party v2 (CR, U)', 3,
+    'imputado', 'R1: lista conjunta CR-La U-MSN-Oxígeno 2026; en 2022 Betancourt apoyó a R. Hernández en 2.ª vuelta. '
+    'Antes caía por error en el patrón PARTIDO VERDE (Alianza Verde).')
+add(r'ROMPER EL SISTEMA', 'Romper el Sistema (S. Botero, 2026)', 'independiente', ND, 'n/a', 0, 'imputado',
+    'Sin puntuar: candidatura por firmas sin aval ni coalición; la prensa no coincide (Primicias: extrema derecha; Guarumo: centroderecha; '
+    'él se declara de ultraderecha en seguridad y de izquierda en lo social, El País 2026). Sin método reproducible.')
+add(r'F\.?A\.?M\.?I\.?L\.?I\.?A', 'Coalición F.A.M.I.L.I.A (M. Lizcano, 2026)', 'independiente', ND, 'n/a', 0, 'imputado',
+    'Sin puntuar: ASI + movimiento propio + ALMA; Lizcano fue ministro de Petro y se presenta "contra los extremos" (El País; Cambio 2026).')
 add(r'NUEVO LIBERALISMO', 'Nuevo Liberalismo', 'centro', I['NL'], 'V-Party v2 (1986) + coaliciones', 1, 'imputado',
     'R1/R2: media de V-Party 1986 (-0.24), Coalición Centro Esperanza 2022 y Gran Consulta 2026 (J. M. Galán).')
 addo(r'CENTRO DEMOCR', 'Centro Democrático', 'derecha', 'CD')
@@ -115,7 +141,7 @@ add(r'^(PARTIDO |MOVIMIENTO )?INDEPENDIENTES$', 'Independientes (D. Quintero)', 
     'Pacto Histórico (imputado)', 0, 'imputado',
     'R1: el Pacto y la UP adhirieron a Upegui (Independientes) en 2023 (Noticias Caracol; comunicado UP ago-2023). '
     'En 2019 fue GSC de Quintero sin aval de partido: aplicar con cautela a 2019.')
-add(r'CONSULTA DE LAS SOLUCIONES|CLAUDIA L[OÓ]PEZ', 'Claudia López (2026)', 'verde', O['AV'], 'CHES-LA 2020 + PREPPS 2018-19 + V-Party v2', 3,
+add(r'CONSULTA DE LAS SOLUCIONES|CLAUDIA L[OÓ]PEZ|CON CLAUDIA', 'Claudia López (2026)', 'verde', O['AV'], 'CHES-LA 2020 + PREPPS 2018-19 + V-Party v2', 3,
     'imputado', 'R2: trayectoria en Alianza Verde.')
 add(r'ALIANZA VERDE, EN MARCHA', 'Coalición AV-En Marcha-ASI (2026)', 'verde', I['APC'], 'CHES-LA 2020 + PREPPS 2018-19 + V-Party v2', 3,
     'imputado', 'R1: único miembro observado = Alianza Verde.')
@@ -124,14 +150,16 @@ add(r'ALIANZA POR COLOMBIA', 'Alianza por Colombia (2026)', 'verde', I['APC'], '
 addo(r'ALIANZA VERDE|PARTIDO VERDE', 'Alianza Verde', 'verde', 'AV')
 add(r'EN MARCHA', 'En Marcha', 'verde', I['APC'], 'Alianza Verde (imputado)', 0, 'imputado',
     'R1: Centro Esperanza 2022 y Alianza por Colombia 2026.')
-add(r'ECOLOGISTA', 'Partido Ecologista Colombiano', 'verde', O['AV'], 'Alianza Verde (imputado)', 0, 'imputado',
-    'R3: plataforma ambientalista; confianza baja.')
+add(r'ECOLOGISTA', 'Partido Ecologista Colombiano', 'otros', ND, 'n/a', 0, 'imputado',
+    'Sin puntuar: avaló a M. Polo Polo (oposición) en 2022 y se declaró de gobierno en 2023 (Semana; El País 2023). Evidencia contradictoria.')
 add(r'COLOMBIA RENACIENTE', 'Colombia Renaciente', 'verde', I['APC'], 'Alianza Verde (imputado)', 0, 'imputado',
     'R1: Alianza por Colombia 2026; confianza baja.')
-add(r'DEM[OÓ]CRATA COLOMBIANO', 'Partido Demócrata Colombiano', 'verde', I['DEMOCRATA'], 'coaliciones 2026', 0, 'imputado',
-    'R1: las fuentes lo sitúan en el Frente Amplio (Cambio) o en Alianza por Colombia (Valora, Bloomberg Línea); se promedian.')
-add(r'PIENSA EN GRANDE', 'Piensa en Grande (L. Pérez, 2023)', 'verde', I['DEMOCRATA'], 'Partido Demócrata (imputado)', 0,
-    'imputado', 'R4: GSC de Luis Pérez aliado con J. Bedoya (Partido Demócrata). Cadena de imputación: confianza baja.')
+add(r'DEM[OÓ]CRATA COLOMBIANO', 'Partido Demócrata Colombiano', 'otros', ND, 'n/a', 0, 'imputado',
+    'Sin puntuar: aparece en el Frente Amplio (Cambio) y en Alianza por Colombia (Valora) y en 2026 avaló a Miguel Uribe Londoño, ex-CD '
+    '(El Espectador; Asuntos Legales 2026). Alineaciones contradictorias.')
+add(r'PIENSA EN GRANDE', 'Piensa en Grande (L. Pérez, 2023)', 'verde', I['PIENSA'], 'avales (ASI, Fuerza de la Paz, C. Renaciente)', 0,
+    'imputado', 'R4: aval ASI y coavales Fuerza de la Paz, Colombia Renaciente, ADA y Gente en Movimiento (La Silla Vacía 2023); '
+    'se promedian los puntuados. Cadena de imputación: confianza baja.')
 add(r'DIGNIDAD|COMPROMISO CIUDADANO|\bRENACE\b', 'Dignidad & Compromiso / Compromiso Ciudadano / Renace', 'centro',
     I['CESP'], 'LAPOP 2018 (calibrado) + Alianza Verde', 0, 'imputado',
     'R1+R3: partido de S. Fajardo y J. Robledo (Centro Esperanza 2022). Renace = lista Fajardo-Robledo al Concejo de Medellín 2023.')
@@ -144,13 +172,15 @@ add(r'UNIDOS POR ANTIOQUIA', 'Unidos por Antioquia (L. F. Suárez, 2023)', 'cent
 add(r'^LIBERAL|PARTIDO LIBERAL', 'Partido Liberal', 'liberal', O['PL'], 'CHES-LA 2020 + PREPPS 2018-19 + V-Party v2', 3, 'observado')
 add(r'CR-LAU', 'Coalición CR-La U-MSN-Oxígeno (Cámara Antioquia 2026)', 'centroderecha', I['CRLAU'],
     'CHES-LA 2020 + PREPPS 2018-19 + V-Party v2', 3, 'imputado', 'R1: miembros observados CR y La U (Salvación y Verde Oxígeno sin medición).')
-add(r'CAMBIO RADICAL.{0,5}ALMA|ALMA', 'Cambio Radical-ALMA (2026)', 'centroderecha', O['CR'],
-    'CHES-LA 2020 + PREPPS 2018-19 + V-Party v2', 3, 'imputado', 'R1: único miembro observado = Cambio Radical; ALMA sin medición.')
+add(r'CAMBIO RADICAL.{0,5}ALMA|\bALMA\b', 'Cambio Radical-ALMA (2026)', 'centroderecha', I['ALMA'],
+    'CHES-LA 2020 + PREPPS 2018-19 + V-Party v2 (CR) + CHES-LA (CJL)', 3, 'imputado',
+    'R1: lista conjunta con CR; ALMA agrupa a Colombia Justa Libres (L. Ríos, n.º 2 de la lista), Liga, ADA y Gente en Movimiento '
+    '(El Espectador; Blu Radio 2025). Media de los miembros observados CR y CJL.')
 add(r'^JUNTOS$', 'Juntos (Medellín 2023)', 'centroderecha', I['JUNTOS'], 'coalición', 0, 'imputado',
     'R1: coalición Cambio Radical + MIRA + La U (Telemedellín 2023).')
 addo(r'CAMBIO RADICAL', 'Cambio Radical', 'centroderecha', 'CR')
 addo(r'PARTIDO DE LA U\b|UNI[OÓ]N POR LA GENTE|UNIDAD NACIONAL', 'Partido de la U', 'centroderecha', 'U')
-add(r'LIGA DE GOBERNANTES', 'Liga de Gobernantes Anticorrupción (R. Hernández)', 'centroderecha', I['EQUIPO'],
+add(r'LIGA (DE )?GOBERNANTES', 'Liga de Gobernantes Anticorrupción (R. Hernández)', 'centroderecha', I['EQUIPO'],
     'coalición 2.ª vuelta 2022', 0, 'imputado', 'R1: en la 2.ª vuelta de 2022 lo respaldaron CD, PCC, CR y La U.')
 add(r'EQUIPO POR COLOMBIA', 'Equipo por Colombia (F. Gutiérrez, 2022)', 'centroderecha', I['EQUIPO'], 'coalición', 0, 'imputado',
     'R1: PCC, CR y La U + adhesión del CD.')
@@ -171,14 +201,16 @@ add(r'NUEVA FUERZA DEMOCR', 'Nueva Fuerza Democrática', 'conservador', O['PCC']
 addo(r'COLOMBIA JUSTA LIBRES', 'Colombia Justa Libres', 'conservador', 'CJL', 'Solo CHES-LA.')
 addo(r'\bMIRA\b|RENOVACI[OÓ]N ABSOLUTA', 'MIRA', 'conservador', 'MIRA')
 addo(r'OPCI[OÓ]N CIUDADANA', 'Opción Ciudadana', 'centroderecha', 'OC')
-add(r'ALIANZA SOCIAL INDEPENDIENTE|\(ASI\)|\bASI\b', 'Alianza Social Independiente (ASI)', 'centro', I['APC'],
-    'Alianza Verde (imputado)', 0, 'imputado', 'R1: Alianza por Colombia 2026 y coalición AV-En Marcha-ASI. Avales locales muy heterogéneos.')
+add(r'ALIANZA SOCIAL INDEPENDIENTE|\(ASI\)|\bASI\b', 'Alianza Social Independiente (ASI)', 'verde', I['ASI'],
+    'CHES-LA 2020 + PREPPS 2018-19 (Decencia, AV)', 2, 'imputado',
+    'R1: miembro de la Lista de la Decencia 2018 (ASI-UP-MAIS) y de Alianza por Colombia 2026. Avales locales muy heterogéneos.')
 # --- etiquetas locales sin aval verificable: no se puntúan ---
 for rx, nom, nota in [
-    (r'\bAICO\b|AUTORIDADES IND', 'AICO', 'Movimiento étnico con avales pragmáticos.'),
-    (r'PARTIDO ADA|ALIANZA DEMOCR[AÁ]TICA AMPLIA|AFROCOLOMBIANA|REIVINDICACI[OÓ]N [EÉ]TNICA', 'ADA / PRE', 'Partidos pequeños (PRE étnico; ADA sin plataforma verificada) sin medición.'),
-    (r'GENTE EN MOVIMIENTO', 'Gente en Movimiento', 'Partido regional sin medición.'),
-    (r'ESTAMOS LISTAS', 'Estamos Listas', 'Movimiento feminista con listas propias, sin medición ni coalición.'),
+    (r'\bAICO\b|AUTORIDADES IND', 'AICO', 'Movimiento étnico con avales pragmáticos; sin medición experta ni coalición nacional estable.'),
+    (r'PARTIDO ADA|ALIANZA DEMOCR[AÁ]TICA AMPLIA|AFROCOLOMBIANA|REIVINDICACI[OÓ]N [EÉ]TNICA', 'ADA / PRE',
+     'Sin medición. ADA coavaló a L. Pérez 2023 y luego integró ALMA 2026; PRE es étnico. Alineaciones contradictorias.'),
+    (r'GENTE EN MOVIMIENTO', 'Gente en Movimiento', 'Partido de M. Lizcano (ministro de Petro 2022-25) que en 2026 integró ALMA con CR. Alineación contradictoria.'),
+    (r'TODOS SOMOS COLOMBIA', 'Todos Somos Colombia (J. A. Trujillo, 2018)', 'Movimiento cristiano pequeño sin coalición verificada.'),
     (r'TU PUEDES|EL PARCHE', 'Mauricio Tobón (2019, 2023)', 'GSC sin aval de partido.'),
     (r'SEGUIMOS CONTANDO CON VOS|^QUEREMOS$|^TODOS JUNTOS$', 'GSC Medellín 2019', 'GSC sin aval verificado.'),
     (r'GRUPO SIGNIFICATIVO|COALICI[OÓ]N|NOS UNE|BELLO EN SERIO|ENVIGADO|RIONEGRO|ITAGUI|TOLA PRIMERO|AQUI SUMAMOS|^UNIDOS POR|ALCALDE$', 'GSC y coaliciones locales',
@@ -201,6 +233,47 @@ def match(name):
         if re.search(sin_tildes(r['patron_regex']), n):  # acentos opcionales: se comparan sin tildes
             return r
     return None
+
+
+# R1 para coaliciones que nombran a sus partidos ("PARTIDO CONSERVADOR COLOMBIANO - POLO DEMOCRATICO"): antes ganaba el
+# primer patrón y la coalición heredaba el score de un solo socio. Ahora: media de los socios puntuados (como CR-LAU).
+SOCIOS = [  # patrón del socio dentro de la etiqueta, score (None = socio sin medición: no entra a la media)
+    (r'CENTRO DEMOCR', O['CD']), (r'CONSERVADOR', O['PCC']), (r'NUEVO LIBERALISMO', I['NL']),
+    (r'(?<!NUEVO )\bLIBERAL\b', O['PL']), (r'CAMBIO RADICAL', O['CR']),
+    (r'PARTIDO DE LA U\b|\bLA U\b|UNIDAD NACIONAL|SOCIAL DE (LA )?UNIDAD', O['U']),
+    (r'ALIANZA VERDE|PARTIDO (ALIANZA )?VERDE(?! OXIGENO)', O['AV']), (r'POLO DEMOCR', O['PDA']),
+    (r'\bMIRA\b', O['MIRA']), (r'COLOMBIA JUSTA', O['CJL']), (r'\bASI\b|ALIANZA SOCIAL INDEP', I['ASI']),
+    (r'\bMAIS\b', O['DEC']), (r'UNION PATRI|\bUP\b', O['DEC']), (r'COLOMBIA HUMANA', O['DEC']), (r'\bCOMUNES\b', O['FARC']),
+    (r'PACTO HIST', I['PACTO']), (r'FUERZA DE LA PAZ', I['PACTO']), (r'COLOMBIA RENACIENTE', I['APC']),
+    (r'EN MARCHA', I['APC']), (r'DIGNIDAD', I['CESP']), (r'\bCREEMOS\b', I['EQUIPO']), (r'SALVACION NACIONAL', I['SN']),
+    (r'OPCION CIUDADANA', O['OC']), (r'\bAICO\b', None), (r'\bA\.?D\.?A\b', None), (r'GENTE EN MOVIMIENTO', None),
+    (r'DEMOCRATA COLOMBIANO', None),
+]
+COAL_MANUAL = r'DECENCIA|CENTRO ESPERANZA|ALIANZA VERDE, EN MARCHA|CR-LAU|ALMA'  # ya tienen fila propia
+
+
+def coaliciones_explicitas():
+    """Antepone a R una fila exacta (^etiqueta$) por cada etiqueta de los datos que nombra 2+ partidos."""
+    labels = set()
+    for f in (ROOT / 'app/public/data/elecciones').glob('*/*/municipios.json'):
+        d = json.loads(f.read_text(encoding='utf-8'))
+        labels |= {x.get('p') or x.get('n') for x in d.get('parts', []) + d.get('cands', [])}
+    fam = {r['score']: r['familia'] for r in reversed(R) if r['score'] is not None}
+    nuevas = []
+    for lab in sorted(filter(None, labels)):
+        n = norm(lab)
+        if re.search(COAL_MANUAL, n):
+            continue
+        socios = sorted((mt.start(), s) for rx, s in SOCIOS if (mt := re.search(rx, n)))
+        if len(socios) < 2:
+            continue
+        sc = [s for _, s in socios if s is not None]
+        nuevas.append(dict(patron_regex='^' + re.sub(r'([.^$*+?()\[\]{}|\\])', r'\\\1', n) + '$', partido=f'Coalición explícita: {lab}',
+                           score=m(*sc) if sc else ND, familia=fam.get(sc[0], 'centro') if sc else 'independiente',
+                           fuente_principal='socios nombrados en la etiqueta', n_fuentes=0, metodo='imputado',
+                           nota=f'R1: media de {len(sc)} de {len(socios)} socios puntuados.'))
+    R[:0] = nuevas
+    return len(nuevas)
 
 
 def write():
@@ -231,6 +304,21 @@ def check():
     assert match('COALICIÓN CAMBIO RADICAL - ALMA')['partido'] == 'Cambio Radical-ALMA (2026)'
     assert match('CR-LAU-MSN-OXI')['partido'].startswith('Coalición CR-La U')
     assert match('ITAGUI SOMOS TODOS - PARTIDO CONSERVADOR')['partido'] == 'Partido Conservador'
+    # revisión 2026-11-06
+    assert match('PARTIDO LIGA GOBERNANTES ANTICORRUPCION - LIGA')['partido'].startswith('Liga')
+    assert match('PARTIDO VERDE OXIGENO')['partido'].startswith('Verde Oxígeno')
+    assert match('ALMA')['partido'] == 'Cambio Radical-ALMA (2026)' and match('PALMAS UNIDAS') is None
+    assert match('COALICION COLOMBIA')['partido'].startswith('Coalición Colombia')
+    assert match('COALICION COLOMBIA HUMANA')['partido'] == 'Colombia Humana'
+    assert match('SOMOS')['partido'].startswith('Somos') and match('SOMOS SABANETA') is None
+    assert match('CON CLAUDIA IMPARABLES')['partido'].startswith('Claudia')
+    assert match('ASI VERDE')['partido'].startswith('Alianza Social')
+    assert match('PARTIDO DEMOCRATA COLOMBIANO')['score'] is None
+    c = match('PARTIDO CONSERVADOR COLOMBIANO - POLO DEMOCRATICO')
+    assert c['metodo'] == 'imputado' and abs(c['score'] - mean([O['PCC'], O['PDA']])) < 1e-3, c
+    assert abs(match('COALICION PARTIDOS CAMBIO RADICAL - COLOMBIA JUSTA LIBRES - MIRA')['score']
+               - mean([O['CR'], O['CJL'], O['MIRA']])) < 1e-3
+    assert match('COALICION LISTA DE LA DECENCIA (ASI,UP,MAIS)')['score'] == O['DEC']
     # orden de la escala: izquierda < centro < derecha
     assert O['FARC'] < O['PDA'] < O['DEC'] < O['AV'] < O['PL'] < O['U'] < O['CR'] < O['PCC'] < O['CD']
     assert all(r['score'] is None or -1 <= r['score'] <= 1 for r in R)
@@ -263,6 +351,7 @@ def coverage(top=60):
 
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
+    print('coaliciones explícitas:', coaliciones_explicitas())
     check()
     write()
     for k, v in sorted(O.items(), key=lambda kv: kv[1]):

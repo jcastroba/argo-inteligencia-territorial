@@ -12,16 +12,17 @@ export const FAMILIAS = {
   otros:         { label: 'Otros / sin clasificar', color: 'var(--f-otros)', hex: '#8C8C8C', eje: 0 },
 }
 
-// Orden importa: la primera regla que coincide gana.
+// Orden importa: la primera regla que coincide gana. Solo nombres de partido completos: un fallback da score (eje de la
+// familia), así que "PACTO", "MIRA", "VERDE" o "COALICI" sueltos clasificaban GSC municipales (revisión 2026-11-06).
 const REGLAS = [
-  [/PACTO|COLOMBIA HUMANA|POLO|UNI[OÓ]N PATRI|COMUNES|PROGRESISTA|FUERZA DE LA PAZ|MAIS|AICO|ASI\b/i, 'progresista'],
-  [/VERDE|EN MARCHA|DIGNIDAD/i, 'verde'],
-  [/CENTRO DEMOCR|CREEMOS|SALVACI[OÓ]N NACIONAL|MIRA|COLOMBIA JUSTA/i, 'derecha'],
-  [/CONSERVADOR/i, 'conservador'],
-  [/CAMBIO RADICAL|PARTIDO DE LA U|LA U\b|UNI[OÓ]N POR LA GENTE|ALIANZA POR COLOMBIA|AHORA COLOMBIA/i, 'centroderecha'],
-  [/LIBERAL/i, 'liberal'],
-  [/NUEVO LIBERALISMO|COALICI|CENTRO ESPERANZA|LIGA/i, 'centro'],
-  [/GRUPO SIGNIFICATIVO|FIRMAS|MOVIMIENTO/i, 'independiente'],
+  [/PACTO ?HIST|COLOMBIA HUMANA|POLO DEMOCR|UNI[OÓ]N PATRI|\bCOMUNES\b|FUERZA DE LA PAZ|\bMAIS\b/i, 'progresista'],
+  [/ALIANZA VERDE|EN MARCHA|DIGNIDAD Y COMPROMISO|\bASI\b|ALIANZA SOCIAL INDEP|ALIANZA POR COLOMBIA/i, 'verde'],
+  [/CENTRO DEMOCR|SALVACI[OÓ]N NACIONAL|DEFENSORES DE LA PATRIA/i, 'derecha'],
+  [/CONSERVADOR|\bMIRA\b|COLOMBIA JUSTA/i, 'conservador'],
+  [/CAMBIO RADICAL|PARTIDO DE LA U\b|UNI[OÓ]N POR LA GENTE|AHORA COLOMBIA|^(PARTIDO POL[IÍ]TICO )?CREEMOS$|LIGA (DE )?GOBERNANTES/i, 'centroderecha'],
+  [/NUEVO LIBERALISMO|CENTRO ESPERANZA/i, 'centro'],
+  [/PARTIDO LIBERAL/i, 'liberal'],
+  [/GRUPO SIGNIFICATIVO|FIRMAS|MOVIMIENTO|COALICI/i, 'independiente'],
 ]
 
 // Academic scores (research/05_metodologia_ideologica.md) win when present; the rules above are the fallback.

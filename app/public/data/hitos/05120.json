@@ -1,0 +1,215 @@
+{
+"dane": "05120",
+"n": "Caceres",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jonathan Andres Roldan Jimenez (Liberal, 876 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): Liberal 4, Alianza Verde 2, Conservador 2, Centro Democrático 1, Aico 1, Cambio Radical 1, Alianza Social Independiente 1, De La U 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Juan Carlos Rodriguez Blanco (Liberal, liberal)",
+"detalle": "38% de los votos válidos (3.838 votos).",
+"valor": 0.3822,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "47% de los votos válidos (3.474 votos).",
+"valor": 0.4699,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: Cambio Radical no se presenta (tenía 11%)",
+"detalle": "Cámara 2018: 491 votos (11%) → Cámara 2022: 0 votos (0%).",
+"valor": -0.1085,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Julian Peinado Ramirez (Liberal) elegido con base aquí",
+"detalle": "Julian Peinado Ramirez (Liberal, 989 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "giro",
+"titulo": "2022 · Presidencia: gana la izquierda (Pacto Histórico) tras voto de derecha en Presidencia 2018 2ª vuelta",
+"detalle": "En Presidencia 2018 2ª vuelta ganó Ivan Duque Marquez (derecha, 52%); en Presidencia 2022 1ª vuelta ganó Gustavo Petro (Pacto Histórico, izquierda, 46%).",
+"valor": 0.4577,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+12 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 2.462 votos (45%) → Presidencia 2022 2ª vuelta: 3.931 votos (57%).",
+"valor": 0.1224,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jonathan Andres Roldan Jimenez (Liberal, 892 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-21 pp)",
+"detalle": "Alcaldía 2019: 2.147 votos (21%) → Alcaldía 2023: 0 votos (0%).",
+"valor": -0.2138,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-71 pp)",
+"detalle": "Gobernación 2019: 6.303 votos (85%) → Gobernación 2023: 1.156 votos (14%).",
+"valor": -0.7109,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): Alianza Social Independiente 4, Liberal 3, De La U 2, Alianza Verde 2, Conservador 1, Aico 1",
+"detalle": "Frente a 2019: Alianza Social Independiente +3, De La U +1, Centro Democrático -1, Cambio Radical -1, Liberal -1, Conservador -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece verde / centroizquierda (+15 pp)",
+"detalle": "Asamblea 2019: 1.267 votos (18%) → Asamblea 2023: 2.442 votos (33%).",
+"valor": 0.1454,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece Alianza Social Independiente (+11 pp)",
+"detalle": "Asamblea 2019: 512 votos (7%) → Asamblea 2023: 1.345 votos (18%).",
+"valor": 0.1067,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece verde / centroizquierda (+16 pp)",
+"detalle": "Concejo 2019: 2.134 votos (23%) → Concejo 2023: 4.322 votos (39%).",
+"valor": 0.1642,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 47%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 51%).",
+"valor": 0.5128,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Damiana Maria Monterrosa Perez (Por La Gente, centro / coaliciones)",
+"detalle": "60% de los votos válidos (7.087 votos).",
+"valor": 0.6034,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "51% de los votos válidos (4.185 votos).",
+"valor": 0.5128,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae conservador (-15 pp)",
+"detalle": "Senado 2022: 1.238 votos (25%) → Senado 2026: 656 votos (10%).",
+"valor": -0.1515,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae conservador (-11 pp)",
+"detalle": "Cámara 2022: 1.084 votos (23%) → Cámara 2026: 817 votos (12%).",
+"valor": -0.1149,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: participación sube +41%",
+"detalle": "Votantes: 5.277 en Cámara 2022 → 7.449 en Cámara 2026.",
+"valor": 0.4116,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Diver Ney Franco Tejada (Liberal) elegido con base aquí",
+"detalle": "Diver Ney Franco Tejada (Liberal, 1.478 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: María Eugenia Lopera Monsalve (Liberal Colombiano) elegido con base aquí",
+"detalle": "María Eugenia Lopera Monsalve (Liberal Colombiano, 1.594 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "caida",
+"titulo": "2026 · Presidencia: cae la derecha (-12 pp)",
+"detalle": "Presidencia 2022 1ª vuelta: 2.756 votos (49%) → Presidencia 2026 1ª vuelta: 2.297 votos (36%).",
+"valor": -0.1236,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+}
+]
+}

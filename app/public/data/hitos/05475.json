@@ -1,0 +1,251 @@
+{
+"dane": "05475",
+"n": "Murindo",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Rodrigo Alberto Mendoza Vega (De La U, 113 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (7 curules): De La U 2, Liberal 2, Mais 2, Polo Democrático 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Nafel Palacios Lozano (Murindo El Cambio Es Ahora, independientes / firmas)",
+"detalle": "49% de los votos válidos (1.057 votos).",
+"valor": 0.4944,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "74% de los votos válidos (887 votos).",
+"valor": 0.7448,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece conservador (+21 pp)",
+"detalle": "Senado 2018: 83 votos (12%) → Senado 2022: 304 votos (32%).",
+"valor": 0.2085,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Mauricio Parodi Diaz (Coalicion S Cambio Radical - Colombia Justa Libres - Mira) elegido con base aquí",
+"detalle": "Mauricio Parodi Diaz (Coalicion S Cambio Radical - Colombia Justa Libres - Mira, 132 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+12 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 678 votos (75%) → Presidencia 2022 1ª vuelta: 992 votos (87%).",
+"valor": 0.1233,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 70 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-66 pp)",
+"detalle": "Gobernación 2019: 1.083 votos (91%) → Gobernación 2023: 346 votos (25%).",
+"valor": -0.6557,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae centroderecha (-25 pp)",
+"detalle": "Asamblea 2019: 413 votos (34%) → Asamblea 2023: 103 votos (9%).",
+"valor": -0.2518,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae centroderecha (-19 pp)",
+"detalle": "Concejo 2019: 661 votos (34%) → Concejo 2023: 346 votos (15%).",
+"valor": -0.187,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (7 curules): Liberal 2, Polo Democrático 2, Independientes 1, Conservador 1, De La U 1",
+"detalle": "Frente a 2019: Polo Democrático +1, Conservador +1, Independientes +1, De La U -1, Mais -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la izquierda (+46 pp)",
+"detalle": "Alcaldía 2019: 126 votos (6%) → Alcaldía 2023: 1.374 votos (52%).",
+"valor": 0.4625,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece Liberal (+13 pp)",
+"detalle": "Asamblea 2019: 386 votos (32%) → Asamblea 2023: 519 votos (44%).",
+"valor": 0.125,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: participación sube +31%",
+"detalle": "Votantes: 2.045 en Asamblea 2019 → 2.685 en Asamblea 2023.",
+"valor": 0.313,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece Independientes (17%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 379 votos (17%).",
+"valor": 0.1676,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 74%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 60%).",
+"valor": 0.596,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Emperatriz Mena Palacio (Polo Democrático, progresista)",
+"detalle": "52% de los votos válidos (1.374 votos).",
+"valor": 0.5214,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "60% de los votos válidos (813 votos).",
+"valor": 0.596,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae conservador (-21 pp)",
+"detalle": "Senado 2022: 304 votos (32%) → Senado 2026: 155 votos (11%).",
+"valor": -0.2117,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece Liberal (+14 pp)",
+"detalle": "Senado 2022: 308 votos (33%) → Senado 2026: 647 votos (47%).",
+"valor": 0.1418,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: participación sube +47%",
+"detalle": "Votantes: 1.088 en Senado 2022 → 1.603 en Senado 2026.",
+"valor": 0.4733,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece liberal (+49 pp)",
+"detalle": "Cámara 2022: 169 votos (20%) → Cámara 2026: 995 votos (69%).",
+"valor": 0.4918,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: participación sube +61%",
+"detalle": "Votantes: 999 en Cámara 2022 → 1.611 en Cámara 2026.",
+"valor": 0.6126,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Diver Ney Franco Tejada (Liberal) elegido con base aquí",
+"detalle": "Diver Ney Franco Tejada (Liberal, 520 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: María Eugenia Lopera Monsalve (Liberal Colombiano) elegido con base aquí",
+"detalle": "María Eugenia Lopera Monsalve (Liberal Colombiano, 449 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "crecimiento",
+"titulo": "2026 · Presidencia: participación sube +43%",
+"detalle": "Votantes: 1.145 en Presidencia 2022 1ª vuelta → 1.633 en Presidencia 2026 1ª vuelta.",
+"valor": 0.4262,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-06-21",
+"eleccion": "presidencia2026_2v",
+"tipo": "crecimiento",
+"titulo": "2026 · Presidencia: participación sube +43%",
+"detalle": "Votantes: 1.503 en Presidencia 2022 2ª vuelta → 2.142 en Presidencia 2026 2ª vuelta.",
+"valor": 0.4251,
+"fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"
+}
+]
+}

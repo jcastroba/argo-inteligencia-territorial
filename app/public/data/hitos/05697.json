@@ -1,0 +1,195 @@
+{
+"dane": "05697",
+"n": "El Santuario",
+"hitos": [
+{
+"fecha": "2018-03-11",
+"eleccion": "congreso2018",
+"tipo": "electo_territorio",
+"titulo": "2018 · Senado: Juan Diego Gómez Jiménez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Juan Diego Gómez Jiménez (Conservador Colombiano, 2.069 votos aquí).",
+"fuente": "Registraduría vía datos.gov.co (vkjr-c6fe, 75f2-fe2s)"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 951 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): Conservador 5, De La U 3, Centro Democrático 2, Liberal 1, Alianza Verde 1, Cambio Radical 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Juan David Zuluaga Zuluaga (Con La Gente Por El Santuario, derecha)",
+"detalle": "56% de los votos válidos (9.319 votos).",
+"valor": 0.5589,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Andres Guerra (Centro Democrático, derecha)",
+"detalle": "39% de los votos válidos (5.824 votos).",
+"valor": 0.3891,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece conservador (+21 pp)",
+"detalle": "Senado 2018: 4.159 votos (34%) → Senado 2022: 7.425 votos (55%).",
+"valor": 0.2125,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece Conservador (+29 pp)",
+"detalle": "Senado 2018: 2.910 votos (24%) → Senado 2022: 7.163 votos (53%).",
+"valor": 0.2942,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece conservador (+24 pp)",
+"detalle": "Cámara 2018: 3.818 votos (31%) → Cámara 2022: 7.233 votos (55%).",
+"valor": 0.2361,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece Conservador (+34 pp)",
+"detalle": "Cámara 2018: 2.557 votos (21%) → Cámara 2022: 7.233 votos (55%).",
+"valor": 0.3383,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: 2 elegidos con base aquí",
+"detalle": "Luis Miguel Lopez Aristizabal (Conservador, 3.225 votos aquí); Andres Felipe Jimenez Vargas (Conservador, 3.018 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano) elegido con base aquí",
+"detalle": "Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano, 2.656 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Walter Adier Arias Tobon (Conservador) con base aquí",
+"detalle": "Con base aquí: Walter Adier Arias Tobon (Conservador, 2.491 votos aquí). Diputado electo más votado aquí: Walter Adier Arias Tobon (Conservador, 2.491 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: De La U no se presenta (tenía 13%)",
+"detalle": "Asamblea 2019: 1.716 votos (13%) → Asamblea 2023: 0 votos (0%).",
+"valor": -0.1261,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): Conservador 3, Centro Democrático 3, De La U 2, Creemos 2, Cambio Radical 1, Liberal 1, Nueva Fuerza Democratica 1",
+"detalle": "Frente a 2019: Creemos +2, Centro Democrático +1, Nueva Fuerza Democratica +1, Alianza Verde -1, De La U -1, Conservador -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+41 pp)",
+"detalle": "Alcaldía 2019: 9.319 votos (56%) → Alcaldía 2023: 17.795 votos (97%).",
+"valor": 0.4069,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece centroderecha (+9 pp)",
+"detalle": "Concejo 2019: 3.729 votos (25%) → Concejo 2023: 5.705 votos (34%).",
+"valor": 0.0913,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Martin Alberto Duque Gallo (Unidos Con La Gente Para Seguir Avanzando, conservador)",
+"detalle": "31% de los votos válidos (5.677 votos).",
+"valor": 0.3081,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "53% de los votos válidos (9.034 votos).",
+"valor": 0.5338,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+36 pp)",
+"detalle": "Senado 2022: 1.597 votos (12%) → Senado 2026: 7.728 votos (48%).",
+"valor": 0.3634,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+50 pp)",
+"detalle": "Cámara 2022: 1.356 votos (10%) → Cámara 2026: 9.750 votos (60%).",
+"valor": 0.4986,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Juan David Zuluaga Zuluaga (Centro Democrático) elegido con base aquí",
+"detalle": "Juan David Zuluaga Zuluaga (Centro Democrático, 6.967 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-20",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: corrupción/contratos (1), medio ambiente/minería (1), servicios públicos (1), vías/infraestructura (1)",
+"detalle": "4 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

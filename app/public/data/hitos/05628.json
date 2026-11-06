@@ -1,0 +1,161 @@
+{
+"dane": "05628",
+"n": "Sabanalarga",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: 2 diputados con base aquí",
+"detalle": "Con base aquí: Jorge Ivan Restrepo Restrepo (Centro Democrático, 990 votos aquí); Jorge Alonso Correa Betancur (Conservador, 745 votos aquí). Diputado electo más votado aquí: Jorge Ivan Restrepo Restrepo (Centro Democrático, 990 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (9 curules): Centro Democrático 3, Conservador 3, Liberal 3",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Morel Alonso Mazo Gutierrez (Centro Democrático, derecha)",
+"detalle": "37% de los votos válidos (1.926 votos).",
+"valor": 0.3664,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "50% de los votos válidos (2.291 votos).",
+"valor": 0.5013,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae derecha (-11 pp)",
+"detalle": "Senado 2018: 340 votos (13%) → Senado 2022: 69 votos (2%).",
+"valor": -0.1108,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Daniel Restrepo Carmona (Conservador) elegido con base aquí",
+"detalle": "Daniel Restrepo Carmona (Conservador, 1.024 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Germán Alcides Blanco Álvarez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Germán Alcides Blanco Álvarez (Conservador Colombiano, 1.215 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: 2 diputados con base aquí",
+"detalle": "Con base aquí: Jorge Alonso Correa Betancur (Conservador, 1.388 votos aquí); Veronica Arango Garcia (Centro Democrático, 812 votos aquí). Diputado electo más votado aquí: Jorge Alonso Correa Betancur (Conservador, 1.388 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-43 pp)",
+"detalle": "Gobernación 2019: 4.334 votos (95%) → Gobernación 2023: 2.438 votos (52%).",
+"valor": -0.4297,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae liberal (-17 pp)",
+"detalle": "Concejo 2019: 1.456 votos (29%) → Concejo 2023: 674 votos (13%).",
+"valor": -0.169,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): Centro Democrático 4, Conservador 4, Liberal 1",
+"detalle": "Frente a 2019: Centro Democrático +1, Conservador +1, Liberal -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+21 pp)",
+"detalle": "Alcaldía 2019: 3.550 votos (68%) → Alcaldía 2023: 5.101 votos (89%).",
+"valor": 0.2139,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece conservador (+20 pp)",
+"detalle": "Asamblea 2019: 1.283 votos (30%) → Asamblea 2023: 2.181 votos (50%).",
+"valor": 0.2046,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Cesar Alonso Cuadros George (Conservador, conservador)",
+"detalle": "45% de los votos válidos (2.595 votos).",
+"valor": 0.4524,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "42% de los votos válidos (1.990 votos).",
+"valor": 0.4233,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+17 pp)",
+"detalle": "Senado 2022: 69 votos (2%) → Senado 2026: 664 votos (19%).",
+"valor": 0.1695,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+15 pp)",
+"detalle": "Cámara 2022: 122 votos (4%) → Cámara 2026: 662 votos (19%).",
+"valor": 0.1524,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-15",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: corrupción/contratos (2), seguridad (1)",
+"detalle": "3 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

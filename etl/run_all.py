@@ -14,3 +14,5 @@ here = pathlib.Path(__file__).parent
 for s in ORDER:
     print(f"==> {s}", flush=True)
     subprocess.run([sys.executable, str(here / f"{s}.py")], check=True, cwd=here)
+# Per-municipio classification of coaliciones / grupos por firmas (research/07) goes into the fresh files.
+subprocess.run([sys.executable, '-I', str(here.parent / 'scripts' / 'aplicar_clasificacion.py')], check=True)

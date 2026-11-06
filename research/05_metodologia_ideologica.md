@@ -71,7 +71,7 @@ Etiquetas locales puntuadas:
 |---|---|---|---|---|
 | POR ANTIOQUIA FIRME (Gob. 2023) | A. J. Rendón | CD + coaval Liberal | +0,438 | Cambio; El Tiempo 2023 |
 | UNIDOS POR ANTIOQUIA (Gob. 2023) | L. F. Suárez | Liberal + Cambio Radical | +0,291 | El Colombiano, El Tiempo 2023 |
-| PIENSA EN GRANDE (Gob. 2023) | Luis Pérez | Alianza con J. Bedoya (Partido Demócrata) | −0,395 | La Silla Vacía 2023. Cadena de imputación: confianza baja |
+| PIENSA EN GRANDE (Gob. 2023) | Luis Pérez | Aval ASI + coavales Fuerza de la Paz, Colombia Renaciente, ADA y Gente en Movimiento | −0,388 | La Silla Vacía 2023. Media de los avalistas puntuados; confianza baja (revisado 2026-11-06) |
 | ES EL MOMENTO DE ANTIOQUIA (Gob. 2019) | A. Gaviria | Liberal, CR, AV, U (+MAIS) | +0,163 | El Colombiano 2019 |
 | INDEPENDIENTES (Medellín 2019/2023; Gob. 2023) | D. Quintero, J. C. Upegui, E. Restrepo | Adhesión del Pacto y la UP a Upegui en 2023 | −0,567 | Noticias Caracol; comunicado UP ago-2023 |
 | JUNTOS (Concejo/Asamblea 2023) | lista de M. Á. Iguarán | CR + MIRA + U | +0,512 | Telemedellín 2023 |
@@ -80,7 +80,7 @@ Etiquetas locales puntuadas:
 
 > **Corrección al encargo:** en Medellín 2019, "INDEPENDIENTES" fue el GSC de **Daniel Quintero**, que ganó con 304.034 votos según la Registraduría. No era de Federico Gutiérrez: Gutiérrez no fue candidato en 2019, y en 2023 se presentó por el **Partido Político Creemos**. En 2019 Quintero no tuvo aval del Pacto (el Pacto no existía). Por eso, para 2019 el score −0,567 es una extrapolación hacia atrás de su alineación posterior y está marcada como de baja confianza.
 
-Etiquetas que siguen sin score por falta de aval verificable: Tú Puedes y El Parche (M. Tobón), Seguimos Contando con Vos, Queremos, Todos Juntos, Estamos Listas, Gente en Movimiento, AICO, ADA, PRE, las circunscripciones afro y CITREP, y los GSC municipales (Bello Nos Une, Bello en Serio, Envigado Vamos Adelante, Rionegro Nos Une, Tola Primero la Gente, Medellín Nos Une, entre otros). Para puntuarlas hay que añadir una fila con el aval y su fuente.
+Etiquetas que siguen sin score por falta de aval verificable o por alineaciones contradictorias: Tú Puedes y El Parche (M. Tobón), Seguimos Contando con Vos, Queremos, Todos Juntos, Coalición por Antioquia (J. F. Palau 2019), Coalición Antioquia te Pertenece, Gente en Movimiento, Partido Demócrata Colombiano, Partido Ecologista, Romper el Sistema, Coalición F.A.M.I.L.I.A, AICO, ADA, PRE, las circunscripciones afro y CITREP, y los GSC municipales (Bello Nos Une, Bello en Serio, Envigado Vamos Adelante, Rionegro Nos Une, Tola Primero la Gente, Medellín Nos Une, entre otros). Para puntuarlas hay que añadir una fila con el aval y su fuente.
 
 ## 4. Validación externa
 
@@ -137,12 +137,63 @@ Variante relativa, útil dentro de Antioquia porque casi todo el departamento qu
 3. **GSC por firmas.** No tienen ubicación propia. Se excluyen salvo que haya un aval documentado (R4), lo que baja la cobertura en municipios dominados por GSC. Hay que reportar siempre la cobertura.
 4. **Temporalidad.** Las fuentes expertas son de 2018-2020. V-Party usa 2010 para el PDA, y 1986 y 1991 para NL y MSN. Los partidos se movieron después: el Liberal y La U se acercaron al gobierno Petro en 2022-23 y luego volvieron a alejarse. CHES-LA 2024 y V-Party v3 deberían reemplazar estos valores en cuanto se publiquen.
 5. **Unidimensionalidad.** Un solo eje mezcla economía con valores. MIRA y Colombia Justa Libres son conservadores en lo moral y menos en lo económico (CHES `lrecon` 8,2 y 7,8 frente a `galtan` 9,4 y 9,2).
-6. **Imputaciones en cadena** (Piensa en Grande ← Partido Demócrata ← dos coaliciones): son de baja confianza y están marcadas en `nota`.
+6. **Imputaciones en cadena** (Piensa en Grande ← ASI ← Decencia y Alianza por Colombia; Estamos Listas y Oviedo ← adhesiones): son de baja confianza y están marcadas en `nota`.
 7. **Familia vs. score.** `familia` conserva la tradición partidista para los colores de la app. El `score` es la medida y es lo que debe usarse en cualquier cálculo.
 
 ## 7. Cómo actualizar
 
-Para añadir una fila se edita la lista `R` en `scripts/ideologia_partidos.py`: el patrón va **antes** de cualquier patrón más genérico que pueda capturarlo, y la fila lleva fuente y regla. Después se corre `python scripts/ideologia_partidos.py --cobertura`. El script verifica el orden de los patrones y el orden de la escala, y lista las etiquetas sin regla entre las 60 más votadas. Cobertura actual: 54 reglas, 0 etiquetas sin regla entre las 60 más votadas de Antioquia 2019-2026, y 94 % de los votos a etiquetas con score.
+Para añadir una fila se edita la lista `R` en `scripts/ideologia_partidos.py`: el patrón va **antes** de cualquier patrón más genérico que pueda capturarlo, y la fila lleva fuente y regla. Después se corre `python scripts/ideologia_partidos.py --cobertura`. El script verifica el orden de los patrones y el orden de la escala, y lista las etiquetas sin regla entre las 60 más votadas. Cobertura actual (2026-11-06): 106 reglas (61 manuales + 45 coaliciones explícitas generadas, ver §8), 0 etiquetas sin regla entre las 60 más votadas de Antioquia 2019-2026, y 94 % de los votos a etiquetas con score.
+
+## 8. Revisión 2026-11-06
+
+Auditoría de las reglas de `ideologia.json` y de los fallbacks de `familias.js`, más etiquetas nacionales y departamentales que no tenían score. **No** se tocan los GSC ni las coaliciones municipales con nombre propio (Bello Nos Une, Todos Juntos, etc.): se clasifican aparte, municipio por municipio. Todo se regenera con `python scripts/ideologia_partidos.py --cobertura`. El script tiene aserciones nuevas para cada caso.
+
+### 8.1 Errores de patrón corregidos
+
+| Etiqueta | Antes | Después | Motivo |
+|---|---|---|---|
+| ALMA (Cámara 2026) y COALICIÓN CAMBIO RADICAL - ALMA | El patrón tenía caracteres de retroceso (`\x08`) en vez de `\b`, así que ALMA nunca coincidía. La coalición recibía +0,509 (CR) | `\bALMA\b`, +0,674 | Error de escritura. El score se recalculó (ver 8.2) |
+| PARTIDO VERDE OXIGENO (I. Betancourt 2022; Oxígeno 2026) | −0,224: lo capturaba por error el patrón `PARTIDO VERDE` de Alianza Verde | Fila propia, +0,400 | Falso positivo. R1: lista conjunta CR-La U-MSN-Oxígeno 2026. En 2022 Betancourt apoyó a R. Hernández en la 2.ª vuelta |
+| PARTIDO LIGA GOBERNANTES ANTICORRUPCION - LIGA (2023) | Sin regla: el patrón exigía "LIGA DE" | `LIGA (DE )?GOBERNANTES`, +0,574 | Variante del nombre |
+| Coaliciones que nombran a sus partidos (45 etiquetas; p. ej. "PARTIDO CONSERVADOR COLOMBIANO - POLO DEMOCRATICO", "COALICION CAMBIO RADICAL - MIRA", "COALICION MIRA - COLOMBIA JUSTA LIBRES") | Heredaban el score del primer patrón que coincidía. Ejemplos: Conservador-Polo = −0,610 (Polo); CR-MIRA = +0,509; CR-CJL-MIRA = +0,509; MIRA-CJL = +0,840 | R1: media de los socios con score. Conservador-Polo = +0,042; CR-MIRA = +0,622; CR-CJL-MIRA = +0,695; MIRA-CJL = +0,787 | El orden de los patrones decidía la ideología de la coalición. Las filas se generan desde los datos con `coaliciones_explicitas()`: patrón exacto `^etiqueta$` y familia del primer socio. Los socios sin medición (AICO, ADA, Gente en Movimiento, Partido Demócrata) no entran a la media, igual que en CR-La U-MSN-Oxígeno |
+| Fallbacks de `familias.js` | `PACTO`, `MIRA`, `VERDE`, `ASI\b`, `LIGA` y `COALICI` sin anclar. "UN PACTO POR LA GENTE" quedaba progresista (−1), "+ POR BELMIRA" de derecha (+1) y cualquier "COALICI…" de centro (0). AICO y ASI eran progresistas; MIRA, CJL y Creemos, "derecha" | Solo nombres de partido completos. `COALICI` pasa a independiente (sin score). Las familias se alinean con `ideologia.json`: ASI y Alianza por Colombia → verde, MIRA y CJL → conservador, Creemos y Liga → centroderecha, AICO → sin fallback | En la app, un fallback **sí** da score (el `eje` de la familia), así que estos falsos positivos entraban al índice |
+
+### 8.2 Scores revisados
+
+| Etiqueta | Antes | Después | Regla y fuente |
+|---|---|---|---|
+| Alianza Social Independiente (ASI) | −0,224 (centro) | **−0,374** (verde) | R1: también fue miembro de la Lista de la Decencia 2018 (ASI-UP-MAIS, la etiqueta misma del tarjetón); media(Decencia, Alianza por Colombia) |
+| Cambio Radical-ALMA / ALMA | +0,509 / sin score | **+0,674** | R1: ALMA agrupa a Colombia Justa Libres (L. Ríos, n.º 2 de la lista al Senado), Liga, ADA, Gente en Movimiento y Dignidad Liberal. Media de los miembros observados, CR y CJL. El Espectador, "Cambio Radical y ALMA arman coalición" (2025); Blu Radio, "Nace coalición ALMA con partidos cristianos y minoritarios" (2025) |
+| Partido Demócrata Colombiano | −0,395 (verde) | **sin score** (otros) | Alineaciones contradictorias: Frente Amplio (Cambio) y Alianza por Colombia (Valora) en 2026, y aval presidencial 2026 a Miguel Uribe Londoño, ex-CD (El Espectador; Asuntos Legales, "Partido Demócrata avaló a Miguel Uribe Londoño") |
+| Piensa en Grande (L. Pérez 2023) | −0,395 (cadena vía Partido Demócrata) | **−0,388** | R4 con los avales reales: ASI + coavales Fuerza de la Paz, Colombia Renaciente, ADA y Gente en Movimiento (La Silla Vacía 2023). Se promedian los tres que tienen score. El valor casi no cambia, pero ya no depende del Partido Demócrata |
+| Partido Ecologista Colombiano | −0,224 ("plataforma ambientalista") | **sin score** (otros) | El nombre no es evidencia. Avaló a M. Polo Polo (oposición) en 2022 y se declaró de gobierno en 2023 (Semana; El País 2023) |
+
+### 8.3 Etiquetas nuevas con score (todas `imputado`)
+
+| Etiqueta | Elección | Score | Regla y fuente |
+|---|---|---|---|
+| COALICION COLOMBIA (S. Fajardo) | Presidencia 2018, 1.ª vuelta (733 mil votos en Antioquia) | **−0,233** (centro) | R1+R3: media(Fajardo con LAPOP calibrado +0,135, Alianza Verde, Polo). La coalición fue Compromiso Ciudadano + AV (C. López) + Polo (J. E. Robledo): La FM 2017, https://www.lafm.com.co/politica/coalicion-colombia-la-alianza-sergio-fajardo-claudia-lopez-jorge-robledo . Es coherente con Centro Esperanza (−0,044), que no tiene al Polo |
+| SOMOS (V. Morales) | Cámara/Senado/Presidencia 2018 | **+0,655** (conservador) | R1: Morales declinó y adhirió a Duque; parte del partido apoyó a Vargas Lleras. Media(CD, CR). El Colombiano 2018: https://www.elcolombiano.com/elecciones-2018-colombia/partido-de-viviane-morales-adhirio-a-german-vargas-lleras-LD8665683 ; El Espectador 2018 |
+| ESTAMOS LISTAS | Concejo 2019, Senado 2022 | **−0,567** (progresista) | R1 (adhesión): respaldó a Francia Márquez en la consulta del Pacto 2022 (El Colombiano: https://www.elcolombiano.com/colombia/politica/estamos-listas-apoya-a-francia-marquez-en-consulta-del-pacto-historico-DD16408946). Confianza baja, porque declaró no integrar la coalición |
+| CON CLAUDIA IMPARABLES | Presidencia 2026 | **−0,224** (verde) | R2: la misma fila de Claudia López (trayectoria en AV) que ya puntuaba su consulta |
+| LA LISTA DE OVIEDO - CON TODA POR COLOMBIA | Senado 2026 | **+0,688** (centroderecha) | R1: Oviedo compitió en La Gran Consulta y fue fórmula vicepresidencial de P. Valencia (Publimetro, 2026-03-12). Confianza baja: Oviedo es más moderado que la media de la consulta |
+| PARTIDO VERDE OXIGENO / OXÍGENO | Presidencia 2022, Senado 2026 | **+0,400** | Ver 8.1 |
+
+### 8.4 Revisadas y dejadas sin score (evidencia insuficiente o contradictoria)
+
+| Etiqueta | Motivo |
+|---|---|
+| ROMPER EL SISTEMA (S. Botero, Presidencia 2026, 30 mil votos) | Candidatura por firmas, sin aval ni coalición. La prensa no coincide: Primicias habla de "extrema derecha", Guarumo de "centroderecha" y él se declara "ultraderecha en seguridad, izquierda en lo social" (El País 2026). No hay un método reproducible |
+| COALICION F.A.M.I.L.I.A (M. Lizcano, Presidencia 2026) | ASI + movimiento propio + ALMA. Lizcano fue ministro de Petro y se presenta "contra los extremos" (El País; Cambio 2026) |
+| GENTE EN MOVIMIENTO | Partido de M. Lizcano: de gobierno en 2022-25, coavaló a L. Pérez en 2023 y en 2026 entró a ALMA con CR. Su personería fue anulada en 2025 (Consejo de Estado) |
+| AICO, ADA, PRE | Étnicos, con avales pragmáticos y sin medición experta. ADA coavaló a L. Pérez en 2023 y luego integró ALMA en 2026 |
+| TODOS SOMOS COLOMBIA (J. A. Trujillo 2018) | Movimiento cristiano pequeño, sin coalición verificada |
+| COALICION POR ANTIOQUIA (J. F. Palau, Gob. 2019), COALICION ANTIOQUIA TE PERTENECE (Asamblea 2023), QUEREMOS (Asamblea 2019), TU PUEDES / EL PARCHE (M. Tobón) | No se encontraron en prensa los partidos que integraban estas coaliciones o que dieron aval. Hay fuentes que contradicen la filiación de Palau (Telemedellín lo pone en el Polo; La Silla Vacía lo describe como exliberal) |
+| CITREP y circunscripciones afro | Organizaciones de víctimas y consejos comunitarios: sin dimensión izquierda-derecha |
+
+### 8.5 Efecto en la cobertura (votos válidos a etiquetas sin score)
+
+Se mide con el mismo clasificador antes y después (los fallbacks cuentan como sin score). Los cambios relevantes son estos: Presidencia 2018 1.ª v. 29,7 % → 0,5 %; Senado 2018 1,9 % → 0,9 %; Cámara 2018 1,6 % → 0,0 %; Senado 2022 2,6 % → 0,6 %; Cámara 2026 0,8 % → 0,0 %; Senado 2026 0,5 % → 0,1 %; Presidencia 2026 1.ª v. 1,6 % → 1,3 %; Concejos 2019 12,9 % → 11,6 %. En 2023 la cobertura **baja** un poco porque el Partido Demócrata y el Ecologista dejan de puntuar: Gobernación 2,9 % → 4,4 %, Asamblea 1,8 % → 2,2 %, Concejos 10,5 % → 11,3 %, Alcaldías 41,8 % → 42,4 %. El índice compuesto (Senado, Cámara y Presidencia) queda con cobertura ≥ 98,7 % en todas las elecciones nacionales (CITREP aparte).
 
 ## Referencias
 

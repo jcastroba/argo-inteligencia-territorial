@@ -1,0 +1,266 @@
+{
+"dane": "05001",
+"n": "Medellin",
+"hitos": [
+{
+"fecha": "2018-03-11",
+"eleccion": "congreso2018",
+"tipo": "electo_territorio",
+"titulo": "2018 · Senado: Juan Diego Gómez Jiménez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Juan Diego Gómez Jiménez (Conservador Colombiano, 15.754 votos aquí).",
+"fuente": "Registraduría vía datos.gov.co (vkjr-c6fe, 75f2-fe2s)"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: 18 diputados con base aquí",
+"detalle": "Con base aquí: Alvaro Munera Builes (Conservador, 17.405 votos aquí); Roque Eugenio Arismendy Jaramillo (Centro Democrático, 16.852 votos aquí); Luis Carlos Ochoa Tobon (Liberal, 15.555 votos aquí); Veronica Arango Garcia (Centro Democrático, 11.249 votos aquí); Juan Esteban Villegas Aristizabal (Conservador, 11.040 votos aquí) y 13 más. Diputado electo más votado aquí: Alvaro Munera Builes (Conservador, 17.405 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (21 curules): Centro Democrático 7, Conservador 3, Liberal 2, Independientes 2, Alianza Verde 2, Coalicion Cambio Radical - Mira 2, De La U 1, Estamos Listas Colombia 1, Todos Juntos 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "giro",
+"titulo": "2019 · Alcaldía: gana la izquierda (Independientes) tras voto de derecha en Presidencia 2018 2ª vuelta",
+"detalle": "En Presidencia 2018 2ª vuelta ganó Ivan Duque Marquez (derecha, 72%); en Alcaldía 2019 ganó Daniel Quintero Calle (Independientes, izquierda, 39%).",
+"valor": 0.3879,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Daniel Quintero Calle (Independientes, progresista)",
+"detalle": "39% de los votos válidos (304.034 votos).",
+"valor": 0.3879,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Andres Guerra (Centro Democrático, derecha)",
+"detalle": "30% de los votos válidos (233.137 votos).",
+"valor": 0.3017,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae derecha (-16 pp)",
+"detalle": "Senado 2018: 283.483 votos (43%) → Senado 2022: 220.862 votos (27%).",
+"valor": -0.1559,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae derecha (-14 pp)",
+"detalle": "Cámara 2018: 263.527 votos (41%) → Cámara 2022: 214.478 votos (27%).",
+"valor": -0.1389,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: aparece Pacto Histórico (16%)",
+"detalle": "Cámara 2018: 0 votos (0%) → Cámara 2022: 126.155 votos (16%).",
+"valor": 0.1592,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: 10 elegidos con base aquí",
+"detalle": "Hernan Dario Cadavid Marquez (Centro Democrático, 32.223 votos aquí); Oscar Dario Perez Pineda (Centro Democrático, 27.153 votos aquí); Daniel Carvalho Mejia (Coalición Centro Esperanza, 24.365 votos aquí); Juan Fernando Espinal Ramirez (Centro Democrático, 24.029 votos aquí); Luis Miguel Lopez Aristizabal (Conservador, 20.970 votos aquí) y 5 más.",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: 3 elegidos con base aquí",
+"detalle": "Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano, 19.389 votos aquí); Germán Alcides Blanco Álvarez (Conservador Colombiano, 13.251 votos aquí); Juan Felipe Lemos Uribe (de la U, 7.686 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "giro",
+"titulo": "2022 · Senado: gana la derecha (Centro Democrático) tras voto de izquierda en Alcaldía 2019",
+"detalle": "En Alcaldía 2019 ganó Daniel Quintero Calle (izquierda, 39%); en Senado 2022 ganó Centro Democrático (Centro Democrático, derecha, 27%).",
+"valor": 0.2671,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-14 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 387.497 votos (39%) → Presidencia 2022 1ª vuelta: 276.879 votos (25%).",
+"valor": -0.142,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+12 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 207.642 votos (22%) → Presidencia 2022 2ª vuelta: 371.257 votos (34%).",
+"valor": 0.1238,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: 19 diputados con base aquí",
+"detalle": "Con base aquí: Andres Felipe Bedoya Rendon (Creemos, 27.103 votos aquí); Veronica Arango Garcia (Centro Democrático, 26.042 votos aquí); Mateo Escobar Valencia (Creemos, 25.592 votos aquí); Luis Gabriel Gomez Grisales (Centro Democrático, 25.024 votos aquí); Walter Adier Arias Tobon (Conservador, 11.762 votos aquí) y 14 más. Diputado electo más votado aquí: Andres Felipe Bedoya Rendon (Creemos, 27.103 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (21 curules): Creemos 8, Centro Democrático 5, Conservador 2, Liberal 1, Pacto Histórico 1, Alianza Verde 1, Juntos 1, Alianza Social Independiente 1, Independientes 1",
+"detalle": "Frente a 2019: Creemos +8, Alianza Social Independiente +1, Juntos +1, Pacto Histórico +1, Alianza Verde -1, Estamos Listas Colombia -1, De La U -1, Liberal -1, Conservador -1, Todos Juntos -1, Independientes -1, Centro Democrático -2, Coalicion Cambio Radical - Mira -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+43 pp)",
+"detalle": "Alcaldía 2019: 244.358 votos (31%) → Alcaldía 2023: 701.854 votos (74%).",
+"valor": 0.4287,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+17 pp)",
+"detalle": "Gobernación 2019: 54.832 votos (7%) → Gobernación 2023: 220.245 votos (24%).",
+"valor": 0.1691,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece centroderecha (+23 pp)",
+"detalle": "Asamblea 2019: 68.274 votos (9%) → Asamblea 2023: 276.911 votos (32%).",
+"valor": 0.2287,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: aparece Creemos (28%)",
+"detalle": "Asamblea 2019: 0 votos (0%) → Asamblea 2023: 236.462 votos (28%).",
+"valor": 0.2754,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece centroderecha (+22 pp)",
+"detalle": "Concejo 2019: 73.031 votos (10%) → Concejo 2023: 280.604 votos (32%).",
+"valor": 0.2205,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece Creemos (26%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 226.470 votos (26%).",
+"valor": 0.2575,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Federico Andres Gutierrez Zuluaga (Creemos, centroderecha)",
+"detalle": "74% de los votos válidos (697.910 votos).",
+"valor": 0.7363,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "47% de los votos válidos (429.286 votos).",
+"valor": 0.4679,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae centro / coaliciones (-15 pp)",
+"detalle": "Senado 2022: 124.531 votos (15%) → Senado 2026: 0 votos (0%).",
+"valor": -0.1529,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: aparece Creemos (12%)",
+"detalle": "Senado 2022: 0 votos (0%) → Senado 2026: 106.211 votos (12%).",
+"valor": 0.1206,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece centroderecha (+19 pp)",
+"detalle": "Cámara 2022: 70.964 votos (9%) → Cámara 2026: 239.978 votos (28%).",
+"valor": 0.1895,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: 10 elegidos con base aquí",
+"detalle": "Andres Felipe Guerra Hoyos (Centro Democrático, 59.889 votos aquí); Luis Guillermo Patiño Aristizabal (Creemos, 41.070 votos aquí); Simon Molina Gomez (Creemos, 35.956 votos aquí); Oscar Dario Perez Pineda (Centro Democrático, 28.350 votos aquí); Luis Miguel Lopez Aristizabal (Conservador, 15.904 votos aquí) y 5 más.",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: 4 elegidos con base aquí",
+"detalle": "María Eugenia Lopera Monsalve (Liberal Colombiano, 6.277 votos aquí); Jonathan Ferney Pulido Hernández ('Jota Pe Hernández') (Alianza por Colombia, 6.183 votos aquí); Leonardo de Jesús Gallego Arroyave (Liberal Colombiano, 4.893 votos aquí); Wadith Alberto Manzur Imbett (Conservador Colombiano, 927 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-06",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (22), elecciones 2027 (5), corrupción/contratos (4), orden público (3)",
+"detalle": "39 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

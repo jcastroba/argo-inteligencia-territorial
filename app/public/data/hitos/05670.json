@@ -1,0 +1,186 @@
+{
+"dane": "05670",
+"n": "San Roque",
+"hitos": [
+{
+"fecha": "2018-03-11",
+"eleccion": "congreso2018",
+"tipo": "electo_territorio",
+"titulo": "2018 · Senado: Juan Diego Gómez Jiménez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Juan Diego Gómez Jiménez (Conservador Colombiano, 1.597 votos aquí).",
+"fuente": "Registraduría vía datos.gov.co (vkjr-c6fe, 75f2-fe2s)"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 487 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Conservador 3, Centro Democrático 2, Cambio Radical 2, Alianza Verde 1, Alianza Social Independiente 1, Liberal 1, De La U 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Javier Alberto Lopez Garcia (Conservador Colombiano - Polo Democratico -  De La U, conservador)",
+"detalle": "35% de los votos válidos (3.171 votos).",
+"valor": 0.3525,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "47% de los votos válidos (3.316 votos).",
+"valor": 0.4695,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae conservador (-14 pp)",
+"detalle": "Cámara 2018: 3.109 votos (63%) → Cámara 2022: 2.468 votos (49%).",
+"valor": -0.1362,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: 2 elegidos con base aquí",
+"detalle": "Andres Felipe Jimenez Vargas (Conservador, 1.146 votos aquí); Daniel Restrepo Carmona (Conservador, 863 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano) elegido con base aquí",
+"detalle": "Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano, 1.101 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 887 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la centro (-33 pp)",
+"detalle": "Alcaldía 2019: 3.171 votos (35%) → Alcaldía 2023: 210 votos (2%).",
+"valor": -0.3306,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Centro Democrático 3, Conservador 3, Salvación Nacional 2, Alianza Social Independiente 1, Alianza Verde 1, Cambio Radical 1",
+"detalle": "Frente a 2019: Salvación Nacional +2, Centro Democrático +1, Cambio Radical -1, De La U -1, Liberal -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+39 pp)",
+"detalle": "Gobernación 2019: 170 votos (2%) → Gobernación 2023: 3.176 votos (41%).",
+"valor": 0.3876,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece derecha (+20 pp)",
+"detalle": "Concejo 2019: 1.521 votos (19%) → Concejo 2023: 3.365 votos (39%).",
+"valor": 0.2028,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece Salvación Nacional (16%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 1.379 votos (16%).",
+"valor": 0.1598,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 47%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 36%).",
+"valor": 0.3571,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Luis Alejandro Villegas Cano (Volver A Creer San Roque, centroderecha)",
+"detalle": "62% de los votos válidos (6.004 votos).",
+"valor": 0.6234,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "36% de los votos válidos (2.755 votos).",
+"valor": 0.3571,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae conservador (-34 pp)",
+"detalle": "Senado 2022: 2.779 votos (54%) → Senado 2026: 1.281 votos (20%).",
+"valor": -0.338,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+38 pp)",
+"detalle": "Cámara 2022: 1.024 votos (20%) → Cámara 2026: 3.912 votos (59%).",
+"valor": 0.3828,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Melissa Orrego Eusse (Centro Democrático) elegido con base aquí",
+"detalle": "Melissa Orrego Eusse (Centro Democrático, 3.088 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-04",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: salud (1), seguridad (1), corrupción/contratos (1)",
+"detalle": "3 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

@@ -1,0 +1,216 @@
+{
+"dane": "05579",
+"n": "Puerto Berrio",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Luis Eduardo Pelaez Jaramillo (Queremos, 1.849 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): Conservador 3, Aico 2, De Reivindicacion Etnica\"Pre 2, Mais 1, Liberal 1, Ada 1, Polo Democrático 1, De La U 1, Cambio Radical 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Gustavo Ernesto Medina Zapata (Poartido Conservador Colombiano - Aico - Mais, conservador)",
+"detalle": "43% de los votos válidos (7.190 votos).",
+"valor": 0.4306,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "44% de los votos válidos (6.052 votos).",
+"valor": 0.444,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece conservador (+26 pp)",
+"detalle": "Senado 2018: 1.720 votos (19%) → Senado 2022: 4.718 votos (45%).",
+"valor": 0.2564,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece conservador (+25 pp)",
+"detalle": "Cámara 2018: 1.358 votos (15%) → Cámara 2022: 4.097 votos (40%).",
+"valor": 0.2463,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Germán Alcides Blanco Álvarez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Germán Alcides Blanco Álvarez (Conservador Colombiano, 2.963 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-13 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 5.476 votos (39%) → Presidencia 2022 1ª vuelta: 3.823 votos (26%).",
+"valor": -0.1283,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Luis Eduardo Pelaez Jaramillo (Renace, 851 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la centro (-45 pp)",
+"detalle": "Alcaldía 2019: 7.602 votos (46%) → Alcaldía 2023: 37 votos (0%).",
+"valor": -0.4531,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae independientes / firmas (-18 pp)",
+"detalle": "Asamblea 2019: 2.349 votos (18%) → Asamblea 2023: 0 votos (0%).",
+"valor": -0.1791,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae independientes / firmas (-19 pp)",
+"detalle": "Concejo 2019: 4.736 votos (31%) → Concejo 2023: 1.839 votos (12%).",
+"valor": -0.1903,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: De Reivindicacion Etnica\"Pre no se presenta (tenía 11%)",
+"detalle": "Concejo 2019: 1.699 votos (11%) → Concejo 2023: 0 votos (0%).",
+"valor": -0.1101,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): Liberal 3, Alianza Social Independiente 2, La Fuerza De La Paz 2, Conservador 2, Cambio Radical 1, Mais 1, Aico 1, Creemos 1",
+"detalle": "Frente a 2019: Alianza Social Independiente +2, Liberal +2, La Fuerza De La Paz +2, Creemos +1, Polo Democrático -1, Ada -1, De La U -1, Aico -1, Conservador -1, De Reivindicacion Etnica\"Pre -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+36 pp)",
+"detalle": "Gobernación 2019: 907 votos (7%) → Gobernación 2023: 5.840 votos (43%).",
+"valor": 0.3641,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 44%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 29%).",
+"valor": 0.2851,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Robinson Alberto Baena Zuluaga (Cercano A La Gente, conservador)",
+"detalle": "25% de los votos válidos (4.246 votos).",
+"valor": 0.2492,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "29% de los votos válidos (3.866 votos).",
+"valor": 0.2851,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae conservador (-30 pp)",
+"detalle": "Senado 2022: 4.718 votos (45%) → Senado 2026: 1.713 votos (15%).",
+"valor": -0.295,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae conservador (-28 pp)",
+"detalle": "Cámara 2022: 4.097 votos (40%) → Cámara 2026: 1.322 votos (12%).",
+"valor": -0.2759,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "giro",
+"titulo": "2026 · Senado: gana la izquierda (Pacto Histórico) tras voto de derecha en Alcaldía 2023",
+"detalle": "En Alcaldía 2023 ganó Robinson Alberto Baena Zuluaga (derecha, 25%); en Senado 2026 ganó Pacto Histórico (Pacto Histórico, izquierda, 19%).",
+"valor": 0.188,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "caida",
+"titulo": "2026 · Presidencia: cae la derecha (-14 pp)",
+"detalle": "Presidencia 2022 1ª vuelta: 9.959 votos (69%) → Presidencia 2026 1ª vuelta: 8.101 votos (55%).",
+"valor": -0.14,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "giro",
+"titulo": "2026 · Presidencia: gana la derecha (Defensores De La Patria) tras voto de izquierda en Senado 2026",
+"detalle": "En Senado 2026 ganó Pacto Histórico (izquierda, 19%); en Presidencia 2026 1ª vuelta ganó Abelardo De La Espriella (Defensores De La Patria, derecha, 50%).",
+"valor": 0.5042,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-11-05",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: salud (21), vías/infraestructura (1)",
+"detalle": "22 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

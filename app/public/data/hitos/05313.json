@@ -1,0 +1,196 @@
+{
+"dane": "05313",
+"n": "Granada",
+"hitos": [
+{
+"fecha": "2018-03-11",
+"eleccion": "congreso2018",
+"tipo": "electo_territorio",
+"titulo": "2018 · Senado: Juan Diego Gómez Jiménez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Juan Diego Gómez Jiménez (Conservador Colombiano, 673 votos aquí).",
+"fuente": "Registraduría vía datos.gov.co (vkjr-c6fe, 75f2-fe2s)"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Juan Esteban Villegas Aristizabal (Conservador) con base aquí",
+"detalle": "Con base aquí: Juan Esteban Villegas Aristizabal (Conservador, 609 votos aquí). Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 609 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (9 curules): Conservador 3, Liberal 3, Alianza Verde 2, Centro Democrático 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Freddy Castaño Aristizabal (Cambio Radical, centroderecha)",
+"detalle": "57% de los votos válidos (2.854 votos).",
+"valor": 0.5739,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "47% de los votos válidos (2.013 votos).",
+"valor": 0.4738,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae derecha (-20 pp)",
+"detalle": "Senado 2018: 906 votos (28%) → Senado 2022: 301 votos (8%).",
+"valor": -0.1954,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae derecha (-17 pp)",
+"detalle": "Cámara 2018: 897 votos (27%) → Cámara 2022: 357 votos (10%).",
+"valor": -0.1702,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece Conservador (+34 pp)",
+"detalle": "Senado 2018: 1.122 votos (34%) → Senado 2022: 2.552 votos (68%).",
+"valor": 0.3386,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece Conservador (+29 pp)",
+"detalle": "Cámara 2018: 1.253 votos (37%) → Cámara 2022: 2.410 votos (66%).",
+"valor": 0.287,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Luis Miguel Lopez Aristizabal (Conservador) elegido con base aquí",
+"detalle": "Luis Miguel Lopez Aristizabal (Conservador, 1.087 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Walter Adier Arias Tobon (Conservador) con base aquí",
+"detalle": "Con base aquí: Walter Adier Arias Tobon (Conservador, 1.053 votos aquí). Diputado electo más votado aquí: Walter Adier Arias Tobon (Conservador, 1.053 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): Conservador 5, Alianza Verde 1, Liberal 1, Nueva Fuerza Democratica 1, Centro Democrático 1",
+"detalle": "Frente a 2019: Conservador +2, Nueva Fuerza Democratica +1, Alianza Verde -1, Liberal -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+23 pp)",
+"detalle": "Gobernación 2019: 171 votos (4%) → Gobernación 2023: 1.224 votos (27%).",
+"valor": 0.2316,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece conservador (+21 pp)",
+"detalle": "Asamblea 2019: 1.497 votos (39%) → Asamblea 2023: 2.538 votos (60%).",
+"valor": 0.2051,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece conservador (+27 pp)",
+"detalle": "Concejo 2019: 1.184 votos (27%) → Concejo 2023: 2.436 votos (54%).",
+"valor": 0.2709,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece Conservador (+16 pp)",
+"detalle": "Concejo 2019: 1.184 votos (27%) → Concejo 2023: 1.939 votos (43%).",
+"valor": 0.1609,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Daniel Andres Hoyos Yepes (Conservador, conservador)",
+"detalle": "48% de los votos válidos (2.496 votos).",
+"valor": 0.4848,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "48% de los votos válidos (2.165 votos).",
+"valor": 0.4808,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae conservador (-25 pp)",
+"detalle": "Cámara 2022: 2.410 votos (66%) → Cámara 2026: 1.653 votos (41%).",
+"valor": -0.2476,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+22 pp)",
+"detalle": "Senado 2022: 301 votos (8%) → Senado 2026: 1.171 votos (30%).",
+"valor": 0.2151,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Luis Miguel Lopez Aristizabal (Conservador) elegido con base aquí",
+"detalle": "Luis Miguel Lopez Aristizabal (Conservador, 755 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-31",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (2), elecciones 2027 (1), orden público (1)",
+"detalle": "4 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

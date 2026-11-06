@@ -1,0 +1,252 @@
+{
+"dane": "05837",
+"n": "Turbo",
+"hitos": [
+{
+"fecha": "2018-06-17",
+"eleccion": "presidencia2018_2v",
+"tipo": "giro",
+"titulo": "2018 · Presidencia: gana la derecha (Centro Democrático) tras voto de izquierda en Presidencia 2018 1ª vuelta",
+"detalle": "En Presidencia 2018 1ª vuelta ganó Gustavo Francisco Petro Urrego (izquierda, 39%); en Presidencia 2018 2ª vuelta ganó Ivan Duque Marquez (Centro Democrático, derecha, 50%).",
+"valor": 0.4962,
+"fuente": "CEDE (Registraduría) por municipio"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Daflis Enrique Romaña Mena (Alianza Social Independiente) con base aquí",
+"detalle": "Con base aquí: Daflis Enrique Romaña Mena (Alianza Social Independiente, 8.358 votos aquí). Diputado electo más votado aquí: Daflis Enrique Romaña Mena (Alianza Social Independiente, 8.358 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (17 curules): Politico Llenos De Fe 3, Conservador 2, Willista 2, Cambio Radical 2, Turbo Tierra De Todos 2, Centro Democratico-  Mira 2, De La U 1, Liberal 1, Civico Tu Eres Turbo 1, Colombia Renaciente 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Andres Felipe Maturana Gonzalez (Alianza Por Un Turbo Lleno De Fe, independientes / firmas)",
+"detalle": "33% de los votos válidos (17.204 votos).",
+"valor": 0.3336,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "40% de los votos válidos (16.782 votos).",
+"valor": 0.4014,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae conservador (-25 pp)",
+"detalle": "Cámara 2018: 7.997 votos (34%) → Cámara 2022: 1.672 votos (9%).",
+"valor": -0.2467,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae Conservador (-20 pp)",
+"detalle": "Cámara 2018: 6.926 votos (29%) → Cámara 2022: 1.672 votos (9%).",
+"valor": -0.2015,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: aparece Pacto Histórico (11%)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 3.475 votos (11%).",
+"valor": 0.114,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "giro",
+"titulo": "2022 · Presidencia: gana la izquierda (Pacto Histórico) tras voto de derecha en Presidencia 2018 2ª vuelta",
+"detalle": "En Presidencia 2018 2ª vuelta ganó Ivan Duque Marquez (derecha, 50%); en Presidencia 2022 1ª vuelta ganó Gustavo Petro (Pacto Histórico, izquierda, 55%).",
+"valor": 0.5459,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+17 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 17.102 votos (48%) → Presidencia 2022 2ª vuelta: 27.091 votos (65%).",
+"valor": 0.1709,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jonathan Andres Roldan Jimenez (Liberal, 877 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-63 pp)",
+"detalle": "Gobernación 2019: 32.782 votos (78%) → Gobernación 2023: 6.382 votos (16%).",
+"valor": -0.6251,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae verde / centroizquierda (-11 pp)",
+"detalle": "Asamblea 2019: 17.595 votos (45%) → Asamblea 2023: 12.591 votos (34%).",
+"valor": -0.1106,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae independientes / firmas (-25 pp)",
+"detalle": "Concejo 2019: 17.838 votos (38%) → Concejo 2023: 5.892 votos (13%).",
+"valor": -0.2472,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (17 curules): Liberal 5, Conservador 2, Coalicion Valiente 2, Alianza Social Independiente 2, Colombia Renaciente 1, De La U 1, Democrata Colombiano 1, Independientes 1, Coalicion Juntos Turbo 1, Nuevo Liberalismo 1",
+"detalle": "Frente a 2019: Liberal +4, Coalicion Valiente +2, Alianza Social Independiente +2, Coalicion Juntos Turbo +1, Democrata Colombiano +1, Nuevo Liberalismo +1, Independientes +1, Civico Tu Eres Turbo -1, Centro Democratico-  Mira -2, Willista -2, Turbo Tierra De Todos -2, Cambio Radical -2, Politico Llenos De Fe -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la izquierda (+44 pp)",
+"detalle": "Alcaldía 2019: 0 votos (0%) → Alcaldía 2023: 21.076 votos (44%).",
+"valor": 0.4424,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece Liberal (+15 pp)",
+"detalle": "Concejo 2019: 2.750 votos (6%) → Concejo 2023: 9.414 votos (21%).",
+"valor": 0.1523,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Alcaldía: gana la derecha (Coalicion Turbo Esperanza De Vida) tras voto de izquierda en Presidencia 2022 2ª vuelta",
+"detalle": "En Presidencia 2022 2ª vuelta ganó Gustavo Petro (izquierda, 65%); en Alcaldía 2023 ganó Alejandro Abuchar Gonzalez (Coalicion Turbo Esperanza De Vida, derecha, 48%).",
+"valor": 0.4804,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 40%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 52%).",
+"valor": 0.5222,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Alejandro Abuchar Gonzalez (Coalicion Turbo Esperanza De Vida, centroderecha)",
+"detalle": "48% de los votos válidos (22.887 votos).",
+"valor": 0.4804,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "52% de los votos válidos (20.952 votos).",
+"valor": 0.5222,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae Liberal (-14 pp)",
+"detalle": "Senado 2022: 9.078 votos (30%) → Senado 2026: 6.387 votos (16%).",
+"valor": -0.1356,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece progresista (+14 pp)",
+"detalle": "Senado 2022: 3.998 votos (13%) → Senado 2026: 10.677 votos (27%).",
+"valor": 0.1401,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece liberal (-14 pp)",
+"detalle": "Cámara 2022: 5.605 votos (30%) → Cámara 2026: 5.980 votos (16%).",
+"valor": -0.1405,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: participación sube +95%",
+"detalle": "Votantes: 20.555 en Cámara 2022 → 40.170 en Cámara 2026.",
+"valor": 0.9543,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: Lidio Arturo García Turbay (Liberal Colombiano) elegido con base aquí",
+"detalle": "Lidio Arturo García Turbay (Liberal Colombiano, 2.087 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "giro",
+"titulo": "2026 · Senado: gana la izquierda (Pacto Histórico) tras voto de derecha en Alcaldía 2023",
+"detalle": "En Alcaldía 2023 ganó Alejandro Abuchar Gonzalez (derecha, 48%); en Senado 2026 ganó Pacto Histórico (Pacto Histórico, izquierda, 25%).",
+"valor": 0.2492,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-03",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: vías/infraestructura (5)",
+"detalle": "5 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

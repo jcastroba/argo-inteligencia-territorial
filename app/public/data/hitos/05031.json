@@ -1,0 +1,243 @@
+{
+"dane": "05031",
+"n": "Amalfi",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Rodrigo Alberto Mendoza Vega (De La U, 403 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): De La U 4, Alianza Social Independiente 2, Centro Democrático 2, Liberal 1, Cambio Radical 1, Conservador 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Federico Gil Jaramillo (A Gran Alianza Por Amalfi Junos Hacemos La Diferencia, centro / coaliciones)",
+"detalle": "66% de los votos válidos (6.003 votos).",
+"valor": 0.6595,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Andres Guerra (Centro Democrático, derecha)",
+"detalle": "40% de los votos válidos (2.979 votos).",
+"valor": 0.4029,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae centroderecha (-20 pp)",
+"detalle": "Senado 2018: 1.751 votos (45%) → Senado 2022: 860 votos (25%).",
+"valor": -0.1954,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae Cambio Radical (-30 pp)",
+"detalle": "Senado 2018: 1.272 votos (32%) → Senado 2022: 93 votos (3%).",
+"valor": -0.2975,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae centroderecha (-18 pp)",
+"detalle": "Cámara 2018: 1.893 votos (47%) → Cámara 2022: 990 votos (29%).",
+"valor": -0.1787,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: Cambio Radical no se presenta (tenía 36%)",
+"detalle": "Cámara 2018: 1.455 votos (36%) → Cámara 2022: 0 votos (0%).",
+"valor": -0.3631,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Juan Felipe Lemos Uribe (de la U) elegido con base aquí",
+"detalle": "Juan Felipe Lemos Uribe (de la U, 583 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-17 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 1.900 votos (32%) → Presidencia 2022 1ª vuelta: 898 votos (15%).",
+"valor": -0.1736,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 427 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae centroderecha (-12 pp)",
+"detalle": "Asamblea 2019: 1.616 votos (26%) → Asamblea 2023: 656 votos (14%).",
+"valor": -0.119,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: De La U no se presenta (tenía 17%)",
+"detalle": "Asamblea 2019: 1.086 votos (17%) → Asamblea 2023: 0 votos (0%).",
+"valor": -0.1736,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae centroderecha (-14 pp)",
+"detalle": "Concejo 2019: 2.946 votos (38%) → Concejo 2023: 1.556 votos (24%).",
+"valor": -0.1426,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): De La U 4, Conservador 3, Liberal 3, Alianza Social Independiente 1, Alianza Verde 1, Aico 1",
+"detalle": "Frente a 2019: Liberal +2, Conservador +2, Alianza Verde +1, Aico +1, Cambio Radical -1, Alianza Social Independiente -1, Centro Democrático -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+65 pp)",
+"detalle": "Alcaldía 2019: 0 votos (0%) → Alcaldía 2023: 5.020 votos (65%).",
+"valor": 0.6535,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+33 pp)",
+"detalle": "Gobernación 2019: 403 votos (5%) → Gobernación 2023: 2.369 votos (38%).",
+"valor": 0.3292,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece Conservador (+10 pp)",
+"detalle": "Concejo 2019: 583 votos (8%) → Concejo 2023: 1.156 votos (18%).",
+"valor": 0.1032,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Andres Guerra (derecha, 40%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 28%).",
+"valor": 0.2753,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Wilmar Alonso Velez Londoño (El Desarrollo Territorial Nos Junta, centroderecha)",
+"detalle": "35% de los votos válidos (2.651 votos).",
+"valor": 0.3451,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "28% de los votos válidos (1.700 votos).",
+"valor": 0.2753,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: De La U no se presenta (tenía 22%)",
+"detalle": "Cámara 2022: 741 votos (22%) → Cámara 2026: 0 votos (0%).",
+"valor": -0.2199,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+15 pp)",
+"detalle": "Senado 2022: 287 votos (8%) → Senado 2026: 956 votos (24%).",
+"valor": 0.1517,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+12 pp)",
+"detalle": "Cámara 2022: 354 votos (11%) → Cámara 2026: 870 votos (22%).",
+"valor": 0.1155,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-06-21",
+"eleccion": "presidencia2026_2v",
+"tipo": "crecimiento",
+"titulo": "2026 · Presidencia: crece la izquierda (+3 pp)",
+"detalle": "Presidencia 2022 2ª vuelta: 1.382 votos (21%) → Presidencia 2026 2ª vuelta: 2.147 votos (24%).",
+"valor": 0.0341,
+"fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"
+},
+{
+"fecha": "2026-06-21",
+"eleccion": "presidencia2026_2v",
+"tipo": "crecimiento",
+"titulo": "2026 · Presidencia: participación sube +34%",
+"detalle": "Votantes: 6.737 en Presidencia 2022 2ª vuelta → 9.017 en Presidencia 2026 2ª vuelta.",
+"valor": 0.3384,
+"fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"
+},
+{
+"fecha": "2026-11-04",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (1), vías/infraestructura (1), orden público (1)",
+"detalle": "3 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

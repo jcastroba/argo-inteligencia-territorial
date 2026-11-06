@@ -1,0 +1,196 @@
+{
+"dane": "05036",
+"n": "Angelopolis",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Juan Carlos Palacio Fernandez (Liberal, 399 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (9 curules): Centro Democrático 3, Conservador 2, Alianza Verde 1, Liberal 1, Mais 1, Cambio Radical 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Jaime Alberto Gomez Gomez (Creemos, centroderecha)",
+"detalle": "45% de los votos válidos (1.714 votos).",
+"valor": 0.4479,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "45% de los votos válidos (1.477 votos).",
+"valor": 0.4478,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: Cambio Radical no se presenta (tenía 13%)",
+"detalle": "Cámara 2018: 321 votos (13%) → Cámara 2022: 0 votos (0%).",
+"valor": -0.1329,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: 2 elegidos con base aquí",
+"detalle": "Maria Eugenia Lopera Monsalve (Liberal, 692 votos aquí); Andres Felipe Jimenez Vargas (Conservador, 626 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano) elegido con base aquí",
+"detalle": "Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano, 598 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+11 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 268 votos (10%) → Presidencia 2022 2ª vuelta: 557 votos (21%).",
+"valor": 0.112,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 350 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-60 pp)",
+"detalle": "Gobernación 2019: 2.921 votos (89%) → Gobernación 2023: 900 votos (28%).",
+"valor": -0.6012,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): Liberal 3, Conservador 2, Alianza Verde 2, Unidos Por Angelopolis 1, Centro Democrático 1",
+"detalle": "Frente a 2019: Liberal +2, Alianza Verde +1, Unidos Por Angelopolis +1, Mais -1, Cambio Radical -1, Centro Democrático -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la izquierda (+50 pp)",
+"detalle": "Alcaldía 2019: 0 votos (0%) → Alcaldía 2023: 1.907 votos (50%).",
+"valor": 0.4977,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece liberal (+13 pp)",
+"detalle": "Concejo 2019: 437 votos (12%) → Concejo 2023: 902 votos (26%).",
+"valor": 0.1336,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Alcaldía: gana la izquierda (Unidos Por El Cambio) tras voto de derecha en Presidencia 2022 2ª vuelta",
+"detalle": "En Presidencia 2022 2ª vuelta ganó Rodolfo Hernández (derecha, 76%); en Alcaldía 2023 ganó Jose Luis Montoya Quiceno (Unidos Por El Cambio, izquierda, 50%).",
+"valor": 0.4977,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 45%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 56%).",
+"valor": 0.5623,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Jose Luis Montoya Quiceno (Unidos Por El Cambio, verde / centroizquierda)",
+"detalle": "50% de los votos válidos (1.907 votos).",
+"valor": 0.4977,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "56% de los votos válidos (1.779 votos).",
+"valor": 0.5623,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae conservador (-17 pp)",
+"detalle": "Cámara 2022: 926 votos (38%) → Cámara 2026: 578 votos (21%).",
+"valor": -0.166,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece liberal (+19 pp)",
+"detalle": "Senado 2022: 836 votos (34%) → Senado 2026: 1.425 votos (53%).",
+"valor": 0.1922,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: 2 elegidos con base aquí",
+"detalle": "Leonardo de Jesús Gallego Arroyave (Liberal Colombiano, 871 votos aquí); Daniel Restrepo Carmona (Conservador Colombiano, 424 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "giro",
+"titulo": "2026 · Presidencia: gana la derecha (Defensores De La Patria) tras voto de izquierda en Alcaldía 2023",
+"detalle": "En Alcaldía 2023 ganó Jose Luis Montoya Quiceno (izquierda, 50%); en Presidencia 2026 1ª vuelta ganó Abelardo De La Espriella (Defensores De La Patria, derecha, 56%).",
+"valor": 0.5612,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-10-23",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: corrupción/contratos (2), orden público (2), medio ambiente/minería (1)",
+"detalle": "5 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

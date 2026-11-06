@@ -1,0 +1,143 @@
+{
+"dane": "05197",
+"n": "Cocorna",
+"hitos": [
+{
+"fecha": "2018-03-11",
+"eleccion": "congreso2018",
+"tipo": "electo_territorio",
+"titulo": "2018 · Senado: Juan Diego Gómez Jiménez (Conservador Colombiano) elegido con base aquí",
+"detalle": "Juan Diego Gómez Jiménez (Conservador Colombiano, 1.851 votos aquí).",
+"fuente": "Registraduría vía datos.gov.co (vkjr-c6fe, 75f2-fe2s)"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Juan Esteban Villegas Aristizabal (Conservador) con base aquí",
+"detalle": "Con base aquí: Juan Esteban Villegas Aristizabal (Conservador, 1.913 votos aquí). Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 1.913 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Conservador 4, Alianza Social Independiente 3, Liberal 2, Aico 1, Centro Democrático 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Saul Alberto Giraldo Gomez (Cambio Radical, centroderecha)",
+"detalle": "40% de los votos válidos (3.454 votos).",
+"valor": 0.3977,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Andres Guerra (Centro Democrático, derecha)",
+"detalle": "47% de los votos válidos (3.501 votos).",
+"valor": 0.4689,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: Andres Felipe Jimenez Vargas (Conservador) elegido con base aquí",
+"detalle": "Andres Felipe Jimenez Vargas (Conservador, 1.448 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano) elegido con base aquí",
+"detalle": "Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano, 1.526 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Juan Esteban Villegas Aristizabal (Conservador) con base aquí",
+"detalle": "Con base aquí: Juan Esteban Villegas Aristizabal (Conservador, 1.484 votos aquí). Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 1.484 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-39 pp)",
+"detalle": "Gobernación 2019: 6.656 votos (89%) → Gobernación 2023: 3.585 votos (50%).",
+"valor": -0.3933,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: Aico no se presenta (tenía 14%)",
+"detalle": "Concejo 2019: 1.046 votos (14%) → Concejo 2023: 0 votos (0%).",
+"valor": -0.137,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): Conservador 3, Liberal 2, Alianza Social Independiente 1, Salvación Nacional 1, Centro Democrático 1, Cambio Radical 1",
+"detalle": "Frente a 2019: Cambio Radical +1, Salvación Nacional +1, Aico -1, Conservador -1, Alianza Social Independiente -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece derecha (+16 pp)",
+"detalle": "Concejo 2019: 790 votos (10%) → Concejo 2023: 2.140 votos (27%).",
+"valor": 0.163,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana David Alejandro Gomez Hoyos (Coalicion Conservador, Liberal, Asi, Centro Democratico, conservador)",
+"detalle": "41% de los votos válidos (3.647 votos).",
+"valor": 0.4062,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "38% de los votos válidos (2.737 votos).",
+"valor": 0.3803,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+16 pp)",
+"detalle": "Senado 2022: 823 votos (15%) → Senado 2026: 1.910 votos (31%).",
+"valor": 0.1567,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+22 pp)",
+"detalle": "Cámara 2022: 818 votos (15%) → Cámara 2026: 2.312 votos (37%).",
+"valor": 0.2166,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+}
+]
+}

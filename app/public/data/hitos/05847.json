@@ -1,0 +1,217 @@
+{
+"dane": "05847",
+"n": "Urrao",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jorge Ivan Restrepo Restrepo (Centro Democrático, 712 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): Alianza Verde 3, Liberal 2, De La U 2, Centro Democrático 2, Conservador 1, Ada 1, Mais 1, De Reivindicacion Etnica\"Pre 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "giro",
+"titulo": "2019 · Alcaldía: gana la izquierda (Alianza Verde) tras voto de derecha en Presidencia 2018 2ª vuelta",
+"detalle": "En Presidencia 2018 2ª vuelta ganó Ivan Duque Marquez (derecha, 82%); en Alcaldía 2019 ganó Jhon Jairo Higuita Rueda (Alianza Verde, izquierda, 42%).",
+"valor": 0.4205,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Jhon Jairo Higuita Rueda (Alianza Verde, verde / centroizquierda)",
+"detalle": "42% de los votos válidos (4.724 votos).",
+"valor": 0.4205,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "74% de los votos válidos (7.330 votos).",
+"valor": 0.7431,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae centroderecha (-21 pp)",
+"detalle": "Senado 2018: 1.831 votos (34%) → Senado 2022: 646 votos (12%).",
+"valor": -0.2138,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae De La U (-16 pp)",
+"detalle": "Senado 2018: 1.431 votos (26%) → Senado 2022: 564 votos (11%).",
+"valor": -0.1557,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae centroderecha (-15 pp)",
+"detalle": "Cámara 2018: 1.847 votos (33%) → Cámara 2022: 904 votos (18%).",
+"valor": -0.1537,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "giro",
+"titulo": "2022 · Senado: gana la derecha (Conservador) tras voto de izquierda en Alcaldía 2019",
+"detalle": "En Alcaldía 2019 ganó Jhon Jairo Higuita Rueda (izquierda, 42%); en Senado 2022 ganó Conservador (Conservador, derecha, 21%).",
+"valor": 0.2148,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+9 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 1.147 votos (13%) → Presidencia 2022 2ª vuelta: 2.080 votos (22%).",
+"valor": 0.0851,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Veronica Arango Garcia (Centro Democrático, 308 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la izquierda (-50 pp)",
+"detalle": "Alcaldía 2019: 6.097 votos (54%) → Alcaldía 2023: 460 votos (4%).",
+"valor": -0.501,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-48 pp)",
+"detalle": "Gobernación 2019: 8.735 votos (89%) → Gobernación 2023: 3.768 votos (41%).",
+"valor": -0.4792,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: De La U no se presenta (tenía 14%)",
+"detalle": "Asamblea 2019: 1.137 votos (14%) → Asamblea 2023: 0 votos (0%).",
+"valor": -0.1374,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae verde / centroizquierda (-10 pp)",
+"detalle": "Concejo 2019: 2.482 votos (25%) → Concejo 2023: 1.454 votos (15%).",
+"valor": -0.1019,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): Liberal 3, Gente En 2, Alianza Verde 1, Conservador 1, Creemos 1, Mais 1, Alianza Social Independiente 1, Centro Democrático 1, Nueva Fuerza Democratica 1, Nuevo Liberalismo 1",
+"detalle": "Frente a 2019: Gente En +2, Nueva Fuerza Democratica +1, Creemos +1, Liberal +1, Nuevo Liberalismo +1, Alianza Social Independiente +1, Centro Democrático -1, Ada -1, De Reivindicacion Etnica\"Pre -1, Alianza Verde -2, De La U -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 74%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 37%).",
+"valor": 0.3655,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Nilson Javier Barrera Holguin (Trabajemos Por Urrao, centro / coaliciones)",
+"detalle": "31% de los votos válidos (3.451 votos).",
+"valor": 0.3126,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "37% de los votos válidos (3.390 votos).",
+"valor": 0.3655,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae centro / coaliciones (-19 pp)",
+"detalle": "Senado 2022: 972 votos (19%) → Senado 2026: 0 votos (0%).",
+"valor": -0.1872,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece Centro Democrático (+17 pp)",
+"detalle": "Senado 2022: 862 votos (17%) → Senado 2026: 2.227 votos (33%).",
+"valor": 0.1653,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+24 pp)",
+"detalle": "Cámara 2022: 832 votos (16%) → Cámara 2026: 2.712 votos (40%).",
+"valor": 0.2409,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: participación sube +32%",
+"detalle": "Votantes: 5.630 en Cámara 2022 → 7.421 en Cámara 2026.",
+"valor": 0.3181,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-02",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: vías/infraestructura (4), medio ambiente/minería (1), economía/empleo (1)",
+"detalle": "6 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

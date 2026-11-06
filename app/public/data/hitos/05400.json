@@ -1,0 +1,208 @@
+{
+"dane": "05400",
+"n": "La Union",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Maria Eugenia Lopera Monsalve (Liberal, 1.387 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Liberal 3, Cambio Radical 3, Alianza Verde 2, Centro Democrático 2, Conservador 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Edgar Alexander Osorio Londoño (La Union En Buenas Manos, liberal)",
+"detalle": "32% de los votos válidos (4.009 votos).",
+"valor": 0.3234,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "51% de los votos válidos (5.853 votos).",
+"valor": 0.5106,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: Cambio Radical no se presenta (tenía 21%)",
+"detalle": "Cámara 2018: 1.522 votos (21%) → Cámara 2022: 0 votos (0%).",
+"valor": -0.2105,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+15 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 1.200 votos (15%).",
+"valor": 0.1451,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-22 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 4.138 votos (37%) → Presidencia 2022 1ª vuelta: 1.955 votos (15%).",
+"valor": -0.2196,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+7 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 1.693 votos (15%) → Presidencia 2022 2ª vuelta: 2.788 votos (22%).",
+"valor": 0.0676,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Hernan Dario Torres Alzate (Liberal, 1.116 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae Cambio Radical (-12 pp)",
+"detalle": "Concejo 2019: 2.569 votos (22%) → Concejo 2023: 1.316 votos (10%).",
+"valor": -0.1172,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Liberal 4, Alianza Verde 2, Centro Democrático 1, Cambio Radical 1, Nuevo Liberalismo 1, De La U 1, Conservador 1",
+"detalle": "Frente a 2019: De La U +1, Liberal +1, Nuevo Liberalismo +1, Centro Democrático -1, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la izquierda (+46 pp)",
+"detalle": "Alcaldía 2019: 2.632 votos (21%) → Alcaldía 2023: 9.176 votos (67%).",
+"valor": 0.461,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+38 pp)",
+"detalle": "Gobernación 2019: 304 votos (3%) → Gobernación 2023: 5.053 votos (41%).",
+"valor": 0.3826,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Alcaldía: gana la izquierda (La Union Somos Todos) tras voto de derecha en Presidencia 2022 2ª vuelta",
+"detalle": "En Presidencia 2022 2ª vuelta ganó Rodolfo Hernández (derecha, 76%); en Alcaldía 2023 ganó Carmen Judith Valencia Moreno (La Union Somos Todos, izquierda, 46%).",
+"valor": 0.4571,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 51%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 36%).",
+"valor": 0.3603,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Carmen Judith Valencia Moreno (La Union Somos Todos, verde / centroizquierda)",
+"detalle": "46% de los votos válidos (6.230 votos).",
+"valor": 0.4571,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "36% de los votos válidos (4.450 votos).",
+"valor": 0.3603,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae centro / coaliciones (-15 pp)",
+"detalle": "Senado 2022: 1.200 votos (15%) → Senado 2026: 0 votos (0%).",
+"valor": -0.1451,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: Alianza Verde no se presenta (tenía 19%)",
+"detalle": "Cámara 2022: 1.579 votos (19%) → Cámara 2026: 0 votos (0%).",
+"valor": -0.1918,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece Centro Democrático (+12 pp)",
+"detalle": "Senado 2022: 1.867 votos (23%) → Senado 2026: 3.265 votos (34%).",
+"valor": 0.119,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece centroderecha (+17 pp)",
+"detalle": "Cámara 2022: 1.288 votos (16%) → Cámara 2026: 3.075 votos (32%).",
+"valor": 0.1675,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "giro",
+"titulo": "2026 · Senado: gana la derecha (Centro Democrático) tras voto de izquierda en Alcaldía 2023",
+"detalle": "En Alcaldía 2023 ganó Carmen Judith Valencia Moreno (izquierda, 46%); en Senado 2026 ganó Centro Democrático (Centro Democrático, derecha, 34%).",
+"valor": 0.3447,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-10-29",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: corrupción/contratos (4), seguridad (2), vías/infraestructura (1)",
+"detalle": "7 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

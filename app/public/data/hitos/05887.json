@@ -1,0 +1,208 @@
+{
+"dane": "05887",
+"n": "Yarumal",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 820 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (13 curules): Conservador 5, Centro Democrático 2, De La U 1, Liberal 1, Cambio Radical 1, Polo Democrático 1, Alianza Verde 1, Colombia Renaciente 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Miguel Angel Pelaez Henao (Conservador, conservador)",
+"detalle": "50% de los votos válidos (8.692 votos).",
+"valor": 0.5023,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "40% de los votos válidos (6.103 votos).",
+"valor": 0.4008,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae De La U (-19 pp)",
+"detalle": "Senado 2018: 2.042 votos (21%) → Senado 2022: 190 votos (2%).",
+"valor": -0.1946,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae centroderecha (-21 pp)",
+"detalle": "Cámara 2018: 2.751 votos (29%) → Cámara 2022: 663 votos (7%).",
+"valor": -0.2146,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae De La U (-15 pp)",
+"detalle": "Cámara 2018: 1.678 votos (17%) → Cámara 2022: 208 votos (2%).",
+"valor": -0.1521,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece centro / coaliciones (+31 pp)",
+"detalle": "Senado 2018: 0 votos (0%) → Senado 2022: 2.894 votos (31%).",
+"valor": 0.307,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-15 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 4.585 votos (32%) → Presidencia 2022 1ª vuelta: 2.507 votos (17%).",
+"valor": -0.1506,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+11 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 2.001 votos (14%) → Presidencia 2022 2ª vuelta: 3.726 votos (25%).",
+"valor": 0.1108,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Walter Adier Arias Tobon (Conservador, 410 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Alcaldía: cae la derecha (-44 pp)",
+"detalle": "Alcaldía 2019: 13.641 votos (79%) → Alcaldía 2023: 5.556 votos (35%).",
+"valor": -0.4399,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-30 pp)",
+"detalle": "Gobernación 2019: 12.019 votos (79%) → Gobernación 2023: 7.019 votos (49%).",
+"valor": -0.3014,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (13 curules): Yarumal Nos Une 3, Conservador 2, Liberal 2, Centro Democrático 2, Alianza Social Independiente 2, De La U 1, Cambio Radical 1",
+"detalle": "Frente a 2019: Yarumal Nos Une +3, Alianza Social Independiente +2, Liberal +1, Polo Democrático -1, Alianza Verde -1, Colombia Renaciente -1, Conservador -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece centro / coaliciones (+35 pp)",
+"detalle": "Asamblea 2019: 0 votos (0%) → Asamblea 2023: 4.808 votos (35%).",
+"valor": 0.3508,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece independientes / firmas (+19 pp)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 2.813 votos (19%).",
+"valor": 0.1866,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Cristian David Cespedes Correa (Yarumal Nos Une, independientes / firmas)",
+"detalle": "36% de los votos válidos (5.794 votos).",
+"valor": 0.3633,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "34% de los votos válidos (4.840 votos).",
+"valor": 0.3364,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae centro / coaliciones (-31 pp)",
+"detalle": "Senado 2022: 2.894 votos (31%) → Senado 2026: 0 votos (0%).",
+"valor": -0.307,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece Centro Democrático (+15 pp)",
+"detalle": "Senado 2022: 1.055 votos (11%) → Senado 2026: 3.010 votos (26%).",
+"valor": 0.1521,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece centroderecha (+21 pp)",
+"detalle": "Cámara 2022: 663 votos (7%) → Cámara 2026: 3.252 votos (29%).",
+"valor": 0.2141,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: aparece Creemos (17%)",
+"detalle": "Cámara 2022: 0 votos (0%) → Cámara 2026: 1.964 votos (17%).",
+"valor": 0.1725,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-05",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: orden público (3), seguridad (2), elecciones 2027 (1)",
+"detalle": "6 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

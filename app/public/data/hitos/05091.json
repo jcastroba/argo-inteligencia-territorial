@@ -1,0 +1,179 @@
+{
+"dane": "05091",
+"n": "Betania",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Juan Carlos Palacio Fernandez (Liberal) con base aquí",
+"detalle": "Con base aquí: Juan Carlos Palacio Fernandez (Liberal, 481 votos aquí). Diputado electo más votado aquí: Juan Carlos Palacio Fernandez (Liberal, 481 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Aico 3, Liberal 2, Alianza Verde 2, De La U 1, Conservador 1, Cambio Radical 1, Centro Democrático 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "giro",
+"titulo": "2019 · Alcaldía: gana la izquierda (Alianza Verde) tras voto de derecha en Presidencia 2018 2ª vuelta",
+"detalle": "En Presidencia 2018 2ª vuelta ganó Ivan Duque Marquez (derecha, 90%); en Alcaldía 2019 ganó Carlos Mario Villada Uribe (Alianza Verde, izquierda, 45%).",
+"valor": 0.4468,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Carlos Mario Villada Uribe (Alianza Verde, verde / centroizquierda)",
+"detalle": "45% de los votos válidos (2.093 votos).",
+"valor": 0.4468,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "61% de los votos válidos (2.096 votos).",
+"valor": 0.606,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Senado: crece liberal (+33 pp)",
+"detalle": "Senado 2018: 948 votos (34%) → Senado 2022: 2.043 votos (68%).",
+"valor": 0.3341,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece liberal (+14 pp)",
+"detalle": "Cámara 2018: 1.761 votos (61%) → Cámara 2022: 2.294 votos (75%).",
+"valor": 0.137,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Cámara: 2 elegidos con base aquí",
+"detalle": "Julian Peinado Ramirez (Liberal, 1.162 votos aquí); Luis Carlos Ochoa Tobon (Liberal, 842 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "giro",
+"titulo": "2022 · Presidencia: gana la derecha (Coalicion Equipo Por Colombia) tras voto de izquierda en Alcaldía 2019",
+"detalle": "En Alcaldía 2019 ganó Carlos Mario Villada Uribe (izquierda, 45%); en Presidencia 2022 1ª vuelta ganó Federico Gutiérrez (Coalicion Equipo Por Colombia, derecha, 59%).",
+"valor": 0.5913,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: Juan Carlos Palacio Fernandez (Liberal) con base aquí",
+"detalle": "Con base aquí: Juan Carlos Palacio Fernandez (Liberal, 628 votos aquí). Diputado electo más votado aquí: Juan Carlos Palacio Fernandez (Liberal, 628 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Aico 3, Liberal 2, Nuevo Liberalismo 2, Centro Democrático 1, Conservador 1, Alianza Verde 1, De La U 1",
+"detalle": "Frente a 2019: Nuevo Liberalismo +2, Alianza Verde -1, Cambio Radical -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+50 pp)",
+"detalle": "Alcaldía 2019: 223 votos (5%) → Alcaldía 2023: 2.660 votos (54%).",
+"valor": 0.4955,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+38 pp)",
+"detalle": "Gobernación 2019: 64 votos (2%) → Gobernación 2023: 1.574 votos (40%).",
+"valor": 0.3836,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: crece centro / coaliciones (+13 pp)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 601 votos (13%).",
+"valor": 0.1335,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Diego Arley De Jesus Guerra Gutierrez (Betania Nos Une, centroderecha)",
+"detalle": "52% de los votos válidos (2.547 votos).",
+"valor": 0.52,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Andres Julian Rendon Cardona (Por Antioquia Firme, centroderecha)",
+"detalle": "45% de los votos válidos (1.752 votos).",
+"valor": 0.4476,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Senado: cae liberal (-13 pp)",
+"detalle": "Senado 2022: 2.043 votos (68%) → Senado 2026: 1.744 votos (55%).",
+"valor": -0.1323,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "caida",
+"titulo": "2026 · Cámara: cae liberal (-17 pp)",
+"detalle": "Cámara 2022: 2.294 votos (75%) → Cámara 2026: 1.830 votos (58%).",
+"valor": -0.17,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: 2 elegidos con base aquí",
+"detalle": "Camilo Andres Gomez Mosquera (Liberal, 1.046 votos aquí); Diver Ney Franco Tejada (Liberal, 633 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Senado: Santiago Montoya Montoya (Liberal Colombiano) elegido con base aquí",
+"detalle": "Santiago Montoya Montoya (Liberal Colombiano, 978 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+}
+]
+}

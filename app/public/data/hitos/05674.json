@@ -1,0 +1,189 @@
+{
+"dane": "05674",
+"n": "San Vicente Ferrer",
+"hitos": [
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: Roque Eugenio Arismendy Jaramillo (Centro Democrático) con base aquí",
+"detalle": "Con base aquí: Roque Eugenio Arismendy Jaramillo (Centro Democrático, 1.398 votos aquí). Diputado electo más votado aquí: Roque Eugenio Arismendy Jaramillo (Centro Democrático, 1.398 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (11 curules): Conservador 3, Alianza Verde 2, De La U 2, Centro Democrático 2, Liberal 1, Aico 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Yimi Arley Giraldo Marin (Vive San Vicente, independientes / firmas)",
+"detalle": "46% de los votos válidos (4.825 votos).",
+"valor": 0.4551,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "56% de los votos válidos (5.228 votos).",
+"valor": 0.5595,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae derecha (-19 pp)",
+"detalle": "Senado 2018: 2.649 votos (44%) → Senado 2022: 1.556 votos (24%).",
+"valor": -0.1934,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: cae derecha (-28 pp)",
+"detalle": "Cámara 2018: 2.833 votos (45%) → Cámara 2022: 1.078 votos (17%).",
+"valor": -0.2834,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la izquierda (-12 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 2.292 votos (24%) → Presidencia 2022 1ª vuelta: 1.209 votos (12%).",
+"valor": -0.117,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Juan Esteban Villegas Aristizabal (Conservador, 301 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae De La U (-10 pp)",
+"detalle": "Concejo 2019: 1.659 votos (17%) → Concejo 2023: 706 votos (7%).",
+"valor": -0.1033,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (11 curules): Liberal 2, Centro Democrático 2, Conservador 2, Alianza Verde 1, Creemos 1, De La U 1, Cambio Radical 1, Aico 1",
+"detalle": "Frente a 2019: Cambio Radical +1, Creemos +1, Liberal +1, Alianza Verde -1, De La U -1, Conservador -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+18 pp)",
+"detalle": "Alcaldía 2019: 5.642 votos (53%) → Alcaldía 2023: 7.971 votos (71%).",
+"valor": 0.1809,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Gobernación: crece la izquierda (+42 pp)",
+"detalle": "Gobernación 2019: 271 votos (3%) → Gobernación 2023: 4.501 votos (45%).",
+"valor": 0.417,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: crece centroderecha (+23 pp)",
+"detalle": "Asamblea 2019: 1.026 votos (12%) → Asamblea 2023: 3.122 votos (35%).",
+"valor": 0.2301,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: aparece Juntos (27%)",
+"detalle": "Asamblea 2019: 0 votos (0%) → Asamblea 2023: 2.358 votos (27%).",
+"valor": 0.268,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 56%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 41%).",
+"valor": 0.4076,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Nelson De Jesus Henao Zapata (Conservador, conservador)",
+"detalle": "36% de los votos válidos (3.992 votos).",
+"valor": 0.3571,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "41% de los votos válidos (4.114 votos).",
+"valor": 0.4076,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece derecha (+20 pp)",
+"detalle": "Senado 2022: 1.556 votos (24%) → Senado 2026: 3.132 votos (44%).",
+"valor": 0.1998,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+31 pp)",
+"detalle": "Cámara 2022: 1.078 votos (17%) → Cámara 2026: 3.436 votos (48%).",
+"valor": 0.3113,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Juan David Zuluaga Zuluaga (Centro Democrático) elegido con base aquí",
+"detalle": "Juan David Zuluaga Zuluaga (Centro Democrático, 1.594 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-11-05",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: seguridad (2), vías/infraestructura (2)",
+"detalle": "4 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}

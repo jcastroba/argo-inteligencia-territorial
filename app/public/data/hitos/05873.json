@@ -1,0 +1,278 @@
+{
+"dane": "05873",
+"n": "Vigia del Fuerte",
+"hitos": [
+{
+"fecha": "2018-05-27",
+"eleccion": "presidencia2018_1v",
+"tipo": "giro",
+"titulo": "2018 · Presidencia: gana la izquierda (Coalicion Colombia) tras voto de derecha en Senado 2018",
+"detalle": "En Senado 2018 ganó Cambio Radical (derecha, 55%); en Presidencia 2018 1ª vuelta ganó Sergio Fajardo Valderrama (Coalicion Colombia, izquierda, 30%).",
+"valor": 0.2999,
+"fuente": "CEDE (Registraduría) por municipio"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "asamblea",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Ruben Dario Callejas Gomez (Liberal, 232 votos).",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "concejo",
+"titulo": "2019 · Concejo (9 curules): Mais 2, Cambio Radical 2, Alianza Verde 2, Aico 1, Liberal 1, Polo Democrático 1",
+"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Alcaldía: gana Felix Neftelio Santos Pestaña (Por Un Vigia Mejor El Cambio Es Ahora, independientes / firmas)",
+"detalle": "52% de los votos válidos (2.306 votos).",
+"valor": 0.5175,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2019-10-27",
+"eleccion": "territoriales2019",
+"tipo": "resultado",
+"titulo": "2019 · Gobernación: gana aquí Anibal Gaviria Correa (Es El Momento De Antioquia, centroderecha)",
+"detalle": "77% de los votos válidos (1.865 votos).",
+"valor": 0.7697,
+"fuente": "Registraduría MMV 2019 Antioquia"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Senado: cae centroderecha (-49 pp)",
+"detalle": "Senado 2018: 1.879 votos (69%) → Senado 2022: 591 votos (19%).",
+"valor": -0.4941,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "caida",
+"titulo": "2022 · Cámara: Cambio Radical no se presenta (tenía 57%)",
+"detalle": "Cámara 2018: 1.213 votos (57%) → Cámara 2022: 0 votos (0%).",
+"valor": -0.5698,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "crecimiento",
+"titulo": "2022 · Cámara: crece conservador (+27 pp)",
+"detalle": "Cámara 2018: 111 votos (5%) → Cámara 2022: 975 votos (32%).",
+"valor": 0.272,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "electo_territorio",
+"titulo": "2022 · Senado: Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano) elegido con base aquí",
+"detalle": "Nicolás Albeiro Echeverry Alvarán (Conservador Colombiano, 560 votos aquí).",
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-03-13",
+"eleccion": "congreso2022",
+"tipo": "giro",
+"titulo": "2022 · Senado: gana la derecha (Conservador) tras voto de izquierda en Presidencia 2018 2ª vuelta",
+"detalle": "En Presidencia 2018 2ª vuelta ganó Gustavo Francisco Petro Urrego (izquierda, 62%); en Senado 2022 ganó Conservador (Conservador, derecha, 36%).",
+"valor": 0.3627,
+"fuente": "Registraduría MMV Congreso 2022"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "caida",
+"titulo": "2022 · Presidencia: cae la derecha (-17 pp)",
+"detalle": "Presidencia 2018 1ª vuelta: 750 votos (37%) → Presidencia 2022 1ª vuelta: 418 votos (19%).",
+"valor": -0.1741,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-05-29",
+"eleccion": "presidencia2022_1v",
+"tipo": "giro",
+"titulo": "2022 · Presidencia: gana la izquierda (Pacto Histórico) tras voto de derecha en Senado 2022",
+"detalle": "En Senado 2022 ganó Conservador (derecha, 36%); en Presidencia 2022 1ª vuelta ganó Gustavo Petro (Pacto Histórico, izquierda, 71%).",
+"valor": 0.7068,
+"fuente": "Registraduría MMV Presidente 2022 1V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: crece la izquierda (+23 pp)",
+"detalle": "Presidencia 2018 2ª vuelta: 1.266 votos (62%) → Presidencia 2022 2ª vuelta: 2.284 votos (85%).",
+"valor": 0.2291,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2022-06-19",
+"eleccion": "presidencia2022_2v",
+"tipo": "crecimiento",
+"titulo": "2022 · Presidencia: participación sube +31%",
+"detalle": "Votantes: 2.076 en Presidencia 2018 2ª vuelta → 2.728 en Presidencia 2022 2ª vuelta.",
+"valor": 0.3141,
+"fuente": "Registraduría MMV Presidente 2022 2V"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "asamblea",
+"titulo": "2023 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jaime Alonso Cano Martinez (Conservador, 91 votos).",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Gobernación: cae la derecha (-71 pp)",
+"detalle": "Gobernación 2019: 2.173 votos (90%) → Gobernación 2023: 564 votos (18%).",
+"valor": -0.7139,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Asamblea: cae liberal (-13 pp)",
+"detalle": "Asamblea 2019: 593 votos (28%) → Asamblea 2023: 361 votos (14%).",
+"valor": -0.1346,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "caida",
+"titulo": "2023 · Concejo: cae progresista (-23 pp)",
+"detalle": "Concejo 2019: 1.246 votos (32%) → Concejo 2023: 398 votos (9%).",
+"valor": -0.2266,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "concejo",
+"titulo": "2023 · Concejo (9 curules): De La U 2, Conservador 2, Aico 1, Cambio Radical 1, Gente En 1, Mais 1, Ecologista Colombiano 1",
+"detalle": "Frente a 2019: De La U +2, Conservador +2, Gente En +1, Ecologista Colombiano +1, Mais -1, Polo Democrático -1, Cambio Radical -1, Liberal -1, Alianza Verde -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Alcaldía: crece la derecha (+45 pp)",
+"detalle": "Alcaldía 2019: 9 votos (0%) → Alcaldía 2023: 2.251 votos (45%).",
+"valor": 0.4471,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Asamblea: aparece Juntos (20%)",
+"detalle": "Asamblea 2019: 0 votos (0%) → Asamblea 2023: 516 votos (20%).",
+"valor": 0.2013,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "crecimiento",
+"titulo": "2023 · Concejo: aparece De La U (19%)",
+"detalle": "Concejo 2019: 0 votos (0%) → Concejo 2023: 856 votos (19%).",
+"valor": 0.1939,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Alcaldía: gana la derecha (Vigia Merece Mas) tras voto de izquierda en Presidencia 2022 2ª vuelta",
+"detalle": "En Presidencia 2022 2ª vuelta ganó Gustavo Petro (izquierda, 85%); en Alcaldía 2023 ganó Jhoselin Lozano Mena (Vigia Merece Mas, derecha, 45%).",
+"valor": 0.4491,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "giro",
+"titulo": "2023 · Gobernación: gana la izquierda (Piensa En Grande) tras voto de derecha en Gobernación 2019",
+"detalle": "En Gobernación 2019 ganó Anibal Gaviria Correa (derecha, 77%); en Gobernación 2023 ganó Luis Emilio Perez Gutierrez (Piensa En Grande, izquierda, 63%).",
+"valor": 0.6265,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Alcaldía: gana Jhoselin Lozano Mena (Vigia Merece Mas, centroderecha)",
+"detalle": "45% de los votos válidos (2.251 votos).",
+"valor": 0.4491,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2023-10-29",
+"eleccion": "territoriales2023",
+"tipo": "resultado",
+"titulo": "2023 · Gobernación: gana aquí Luis Emilio Perez Gutierrez (Piensa En Grande, verde / centroizquierda)",
+"detalle": "63% de los votos válidos (1.932 votos).",
+"valor": 0.6265,
+"fuente": "Registraduría MMV 2023-11-06"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Senado: crece centroderecha (+34 pp)",
+"detalle": "Senado 2022: 591 votos (19%) → Senado 2026: 1.959 votos (53%).",
+"valor": 0.337,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "crecimiento",
+"titulo": "2026 · Cámara: crece derecha (+41 pp)",
+"detalle": "Cámara 2022: 70 votos (2%) → Cámara 2026: 1.670 votos (43%).",
+"valor": 0.4091,
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-03-08",
+"eleccion": "congreso2026",
+"tipo": "electo_territorio",
+"titulo": "2026 · Cámara: Jose Gregorio Orjuela Perez (Centro Democrático) elegido con base aquí",
+"detalle": "Jose Gregorio Orjuela Perez (Centro Democrático, 1.603 votos aquí).",
+"fuente": "Registraduría MMV escrutinio 2026-07-17"
+},
+{
+"fecha": "2026-05-31",
+"eleccion": "presidencia2026_1v",
+"tipo": "giro",
+"titulo": "2026 · Presidencia: gana la izquierda (Pacto Histórico) tras voto de derecha en Senado 2026",
+"detalle": "En Senado 2026 ganó De La U (derecha, 50%); en Presidencia 2026 1ª vuelta ganó Iván Cepeda Castro (Pacto Histórico, izquierda, 76%).",
+"valor": 0.7628,
+"fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"
+},
+{
+"fecha": "2026-11-05",
+"eleccion": "",
+"tipo": "tema",
+"titulo": "2026 · Prensa: medio ambiente/minería (1)",
+"detalle": "1 notas clasificadas sobre el municipio.",
+"fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
+}
+]
+}
