@@ -1,0 +1,183 @@
+{
+  "id": "johnnatan-alexis-tamayo-usuga",
+  "nombre": "Johnnatan Alexis Tamayo Úsuga",
+  "cedula": "1020399675",
+  "tipo": "persona",
+  "rol_actual": "Candidato al Senado 2026 (no elegido); contratista de la Comisión Segunda de la Cámara desde agosto de 2026",
+  "partido": "Partido Conservador Colombiano",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05148",
+    "05440",
+    "05660",
+    "05697"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado nacido en la comuna 5 (Castilla) de Medellín. Es de la facción conservadora Unión Familia ('Marianos'). Fue asesor jurídico en la UAN del concejal de Medellín Brisvani Arenas (2024). En 2026 quedó a unos 1.500 votos de la última curul conservadora al Senado (77.317 votos, puesto 11 en una lista con 10 curules). Después de la elección firmó un contrato con la Comisión Segunda de la Cámara. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": "Abogado (inferido de sus contratos de asesoría jurídica)"
+  },
+  "timeline": [
+    {
+      "desde": "2024",
+      "hasta": "2024",
+      "cargo": "Asesor jurídico de la Unidad de Apoyo del concejal Brisvani Alexis Arenas Suaza",
+      "entidad": "Concejo de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5543936&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2024-01-30"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2026",
+      "cargo": "Contratista de análisis legal en la Comisión Segunda Constitucional",
+      "entidad": "Cámara de Representantes",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10777386&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2026-08-28"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 77317,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Brisvani Alexis Arenas Suaza",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Concejal de Medellín; Tamayo fue asesor jurídico de su UAN en 2024.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "verificado",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5543936&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2024-01-30"
+        }
+      ]
+    },
+    {
+      "con": "Unión Familia / 'Marianos' (facción conservadora)",
+      "tipo_entidad": "organizacion",
+      "relacion": "aliado",
+      "detalle": "Facción a la que pertenece.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/johnnatan-tamayo-senado-antioquia-resultados-2026-HH34550007",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-11"
+        }
+      ]
+    },
+    {
+      "con": "Santiago Barreto Triana",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Conservador del Tolima que le ganó la última curul por unos 1.487 votos en el preconteo.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/johnnatan-tamayo-senado-antioquia-resultados-2026-HH34550007",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-11"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.5846573",
+      "entidad": "CONCEJO MUNICIPAL DE MEDELLIN",
+      "contratista": "Johnnatan Alexis Tamayo Usuga",
+      "nit_contratista": "1020399675",
+      "objeto": "Prestar los servicios como Asesor Jurídico dentro de la Unidad de Apoyo del Concejal Brisvani Alexis Arenas Suaza brindando soporte Profesional para garantizar el cumplimiento de las funciones del Concejal de Medellín establecidas en la constitución y la Ley.",
+      "valor": 96000000,
+      "fecha_firma": "2024-01-30",
+      "duracion_dias": 320,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5543936&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.9860483",
+      "entidad": "CAMARA DE REPRESENTANTES",
+      "contratista": "Johnnatan Alexis Tamayo Usuga",
+      "nit_contratista": "1020399675",
+      "objeto": "PRESTACIÓN DE SERVICIOS EN LA COMISIÓN SEGUNDA CONSTITUCIONAL PERMANENTE DESEMPEÑANDO ACTIVIDADES JURÍDICAS DE ANÁLISIS LEGAL Y DEMÁS OBLIGACIONES QUE DESIGNE EL SECRETARIO.",
+      "valor": 36000000,
+      "fecha_firma": "2026-08-28",
+      "duracion_dias": 94,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10777386&isFromPublicArea=True&isModal=true&asPopupView=true"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "puerta_giratoria",
+      "descripcion": "Seis meses después de su derrota al Senado, firmó un contrato de prestación de servicios con la Cámara de Representantes (Comisión Segunda), por $36 millones entre agosto y noviembre de 2026.",
+      "severidad": "baja",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10777386&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2026-08-28"
+        }
+      ]
+    }
+  ],
+  "controversias": [
+    {
+      "titulo": "Su facción denunció mesas sin votos registrados para Tamayo durante el preconteo y pidió a los votantes enviar sus certificados electorales",
+      "estado": "denuncia_prensa",
+      "fecha": "2026-03-11",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/johnnatan-tamayo-senado-antioquia-resultados-2026-HH34550007",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-11"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

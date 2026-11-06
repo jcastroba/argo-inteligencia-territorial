@@ -7,9 +7,11 @@ import Contratos from './views/Contratos.jsx'
 import Transferencia from './views/Transferencia.jsx'
 import Escenarios from './views/Escenarios.jsx'
 import Bitacora from './views/Bitacora.jsx'
+import Tablero2027 from './views/Tablero2027.jsx'
 
 const VIEWS = [
   ['mapa', 'Mapa', Mapa, '¿Quién tiene fuerza en cada territorio?'],
+  ['tablero', 'Tablero 2027', Tablero2027, '¿Quién se mueve para 2027?'],
   ['actores', 'Actores', Actores, '¿Quién es quién?'],
   ['red', 'Red', Red, '¿Cómo se conectan?'],
   ['contratos', 'Contratos', Contratos, '¿Quién contrata con quién?'],

@@ -1,0 +1,175 @@
+{
+  "id": "melissa-orrego-eusse",
+  "nombre": "Melissa Orrego Eusse",
+  "cedula": "1152695103",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030 (Comisión Sexta)",
+  "partido": "Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05088",
+    "05125",
+    "05206",
+    "05353",
+    "05501",
+    "05670"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Comunicadora social de Bello, con estudios en gestión pública. Fue jefa de Comunicaciones y secretaria del Adulto Mayor de Bello en la alcaldía de Lorena González. Pertenece al grupo político del exalcalde de Bello Óscar Andrés Pérez, condenado por firmar contratos sin cumplir requisitos, cuyo poder pasa por la Alcaldía. Su fuerza está en el norte del Valle de Aburrá (gana en 6 municipios). Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. No se le atribuyen controversias personales. La Silla nombra a la alcaldesa 'Yulieth González' (Yulieth Lorena González Ospina). No aparece en SECOP por cédula.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Comunicación Social (con estudios en gestión pública y gobierno)"
+    ],
+    "profesion": "Comunicadora social"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Directora de Comunicaciones",
+      "entidad": "Alcaldía de Bello",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-melissa-orrego-eusse/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretaria del Adulto Mayor",
+      "entidad": "Alcaldía de Bello",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-melissa-orrego-eusse/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-melissa-orrego-eusse/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 64735,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "seguridad",
+      "postura": "a favor",
+      "evidencia": "Dice que defenderá las 'banderas clásicas del uribismo': seguridad, empleo y una agenda social para mujeres y adultos mayores.",
+      "fecha": "2026-08-17",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-melissa-orrego-eusse/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Óscar Andrés Pérez (exalcalde de Bello)",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Jefe del grupo político de Bello al que pertenece; condenado por firmar contratos sin cumplir requisitos.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-melissa-orrego-eusse/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "con": "Lorena González Ospina",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Alcaldesa de Bello en cuya administración fue secretaria.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-melissa-orrego-eusse/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "con": "Daniel Villa, Duván Bedoya, Jorge Arango",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Concejales que apoyaron su campaña.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-melissa-orrego-eusse/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "otro",
+      "descripcion": "Pasó de un cargo de libre nombramiento en la Alcaldía de Bello a la Cámara con el apoyo de la estructura que controla esa Alcaldía, según La Silla Vacía.",
+      "severidad": "baja",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-melissa-orrego-eusse/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    }
+  ],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

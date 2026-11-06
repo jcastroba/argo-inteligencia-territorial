@@ -1,0 +1,446 @@
+[
+  {
+    "id": "51ffa023-feaa-532a-adb1-386bd35ed5c2",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Colombiano (columna chismes), Alejandro Arbeláez aparece como posible aspirante: Gobernación (Antioquia). Estado: mencionada. Partido/movimiento: Centro Democrático (precandidato identificado por Uribe). Nota: Recorre municipios según El Colombiano. Su pareja, Lina Cuartas, era jefa de la Oficina Privada de la Gobernación (Blu Radio, 2026-06-25).",
+    "fuente": "El Colombiano https://www.elcolombiano.com/antioquia/centro-democratico-espera-2027-escoger-candidatos-y-otras-movidas-politicas-antioquia-CD43151003",
+    "territorio": "Antioquia",
+    "actores": [
+      "Alejandro Arbeláez"
+    ],
+    "verificado": false,
+    "fecha": "2026-11-03"
+  },
+  {
+    "id": "74cd86fe-4f86-5930-b2fa-6680154a4818",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según 360 Radio (noticia), Esteban Ramos Maya aparece como posible aspirante: Gobernación (o Asamblea) (Antioquia). Estado: mencionada. Partido/movimiento: Sin aval definido; cercano al uribismo. Nota: El Colombiano (2026-07-16) dijo que definiría entre Gobernación y Asamblea; en nov-2026 se reúne con empresarios para armar una coalición de derecha. La familia política se infiere de sus alianzas.",
+    "fuente": "360 Radio https://360radio.com.co/antioquia-2027-el-tablero-politico-empieza-a-definirse-por-la-gobernacion/228601/",
+    "territorio": "Antioquia",
+    "actores": [
+      "Esteban Ramos Maya"
+    ],
+    "verificado": false,
+    "fecha": "2026-07-25"
+  },
+  {
+    "id": "18721cae-1114-5418-ac08-5df082089e63",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Nuevo Siglo (noticia), Eugenio Prieto Soto aparece como posible aspirante: Gobernación (Antioquia). Estado: mencionada. Partido/movimiento: Origen liberal; no pertenece al CD. Nota: 'Todo indica' que aspirará, según El Nuevo Siglo. Hoy promueve el Sí en la consulta del Área Metropolitana del Oriente (29-nov-2026). La familia política es inferida.",
+    "fuente": "El Nuevo Siglo https://www.elnuevosiglo.com.co/politica/un-ano-de-las-urnas-crece-el-numero-de-exalcaldes-y-exgobernadores-que-buscan-repetir",
+    "territorio": "Antioquia",
+    "actores": [
+      "Eugenio Prieto Soto"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-20"
+  },
+  {
+    "id": "570c55b1-889d-58c2-9a27-81de796431db",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Colombiano (columna chismes), Rodrigo Hernández Alzate aparece como posible aspirante: Gobernación (cargo por definir) (Antioquia). Estado: mencionada. Partido/movimiento: Centro Democrático (espera el proceso interno). Nota: 'Se está mostrando en redes sociales' (El Colombiano, 2026-10-25). Fuerte en el Oriente. El Semáforo lo llama 'aspirante a la Gobernación'.",
+    "fuente": "El Colombiano https://www.elcolombiano.com/antioquia/movida-politica-antioquia-renuncia-itagui-encuentro-suroeste-GJ42870215",
+    "territorio": "Antioquia",
+    "actores": [
+      "Rodrigo Hernández Alzate"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-28"
+  },
+  {
+    "id": "6a63ef60-1bff-53d8-8eff-8f2b6ee442c1",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Colombiano (columna chismes), Luis Pérez Gutiérrez aparece como posible aspirante: Gobernación (Antioquia). Estado: mencionada. Partido/movimiento: No indicado. Nota: 'Estaría evaluando volver a lanzarse a la Gobernación'. La familia política es inferida, porque es transversal.",
+    "fuente": "El Colombiano https://www.elcolombiano.com/antioquia/movida-politica-antioquia-renuncia-itagui-encuentro-suroeste-GJ42870215",
+    "territorio": "Antioquia",
+    "actores": [
+      "Luis Pérez Gutiérrez"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-28"
+  },
+  {
+    "id": "ffef962f-fcbc-5dc8-8ad1-d8e20096133f",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Colombiano (vía Yahoo Noticias) (noticia), Paola Holguín aparece como posible aspirante: Gobernación (Antioquia). Estado: mencionada. Partido/movimiento: Sin partido (renunció al CD el 2026-06-18). Nota: No ha cerrado la puerta: dice que es 'temprano'.",
+    "fuente": "El Colombiano (vía Yahoo Noticias) https://es-us.noticias.yahoo.com/semana-presidenciales-antioquia-arranc%C3%B3-pulso-051901598.html",
+    "territorio": "Antioquia",
+    "actores": [
+      "Paola Holguín"
+    ],
+    "verificado": false,
+    "fecha": "2026-06-28"
+  },
+  {
+    "id": "ac9b297a-db3b-56c4-8e95-01d5300fcec1",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según 360 Radio (noticia), Braulio Espinosa aparece como posible aspirante: Gobernación (por firmas) (Antioquia). Estado: mencionada. Partido/movimiento: Independiente por firmas; renunció al Partido Liberal en ago-2026. Nota: En redes publicó '¡Valorización NO!' contra Rendón (La FM). Recorre el departamento y el Suroeste. Aún no hay declaración formal.",
+    "fuente": "360 Radio https://360radio.com.co/antioquia-2027-el-tablero-politico-empieza-a-definirse-por-la-gobernacion/228601/",
+    "territorio": "Antioquia",
+    "actores": [
+      "Braulio Espinosa"
+    ],
+    "verificado": false,
+    "fecha": "2026-07-25"
+  },
+  {
+    "id": "7d098a3d-af44-53ba-bb66-e69fa25eacd8",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según 360 Radio (noticia), León Fredy Muñoz Lopera aparece como posible aspirante: Gobernación (Antioquia). Estado: rumor_prensa. Partido/movimiento: Alianza Verde / sectores alternativos (al Senado 2026 fue por Alianza por Colombia). Nota: 'Empieza a sonar'.",
+    "fuente": "360 Radio https://360radio.com.co/antioquia-2027-el-tablero-politico-empieza-a-definirse-por-la-gobernacion/228601/",
+    "territorio": "Antioquia",
+    "actores": [
+      "León Fredy Muñoz Lopera"
+    ],
+    "verificado": false,
+    "fecha": "2026-07-25"
+  },
+  {
+    "id": "c94ec673-c0f6-5603-8bb1-7fe8baef7282",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según La Lengua Caribe (noticia), Isabel Zuleta aparece como posible aspirante: Gobernación (Antioquia). Estado: rumor_prensa. Partido/movimiento: Pacto Histórico. Nota: Solo circula en redes, sin confirmación oficial. El Pacto Histórico no ha nombrado a nadie para Antioquia (El Espectador, 2026-09-28).",
+    "fuente": "La Lengua Caribe https://lalenguacaribe.co/2026/nacional/en-redes-dicen-que-estos-serian-los-posibles-aspirantes-de-la-izquierda-para-las-elecciones-de-alcaldia-y-gobernacion-en-2027/",
+    "territorio": "Antioquia",
+    "actores": [
+      "Isabel Zuleta"
+    ],
+    "verificado": false,
+    "fecha": "2026-09-16"
+  },
+  {
+    "id": "f55603e8-599c-5017-951a-6e86a8acd3e9",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Colombiano (vía Yahoo Noticias) (noticia), Andrés Felipe Guerra Hoyos aparece como posible aspirante: Gobernación (escenario) (Antioquia). Estado: rumor_prensa. Partido/movimiento: Centro Democrático. Nota: Nombre preliminar. La misma nota menciona como otro escenario esperar a 2031.",
+    "fuente": "El Colombiano (vía Yahoo Noticias) https://es-us.noticias.yahoo.com/semana-presidenciales-antioquia-arranc%C3%B3-pulso-051901598.html",
+    "territorio": "Antioquia",
+    "actores": [
+      "Andrés Felipe Guerra Hoyos"
+    ],
+    "verificado": false,
+    "fecha": "2026-06-28"
+  },
+  {
+    "id": "77398125-d8de-52ef-a704-bbd306e25d14",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Colombiano (vía Yahoo Noticias) (noticia), Esteban Restrepo aparece como posible aspirante: Gobernación (Antioquia). Estado: rumor_prensa. Partido/movimiento: No indicado. Nota: La FM lo describe como mano derecha de Daniel Quintero; en redes chocó con Braulio Espinosa. Nombre preliminar. En las elecciones recientes solo ganó en Segovia y Remedios.",
+    "fuente": "El Colombiano (vía Yahoo Noticias) https://es-us.noticias.yahoo.com/semana-presidenciales-antioquia-arranc%C3%B3-pulso-051901598.html",
+    "territorio": "Antioquia",
+    "actores": [
+      "Esteban Restrepo"
+    ],
+    "verificado": false,
+    "fecha": "2026-06-28"
+  },
+  {
+    "id": "1e81dd06-901e-575e-83e2-ffce4ae3961e",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según Gran Ciudad (columna chismes), Mauricio Tobón Franco aparece como posible aspirante: Gobernación (Antioquia). Estado: rumor_prensa. Partido/movimiento: No indicado. Nota: Solo aparece en un sonajero. La familia política no tiene fuente.",
+    "fuente": "Gran Ciudad https://www.granciudad.net/en-antioquia-empezaran-a-llover-candidatos-para-todo-en-el-2027/",
+    "territorio": "Antioquia",
+    "actores": [
+      "Mauricio Tobón Franco"
+    ],
+    "verificado": false,
+    "fecha": "2026-06-23"
+  },
+  {
+    "id": "9db17d57-0bbb-5614-a5cf-53177780bd96",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según Gran Ciudad (columna chismes), Juan Diego Gómez Jiménez aparece como posible aspirante: Gobernación (Antioquia). Estado: rumor_prensa. Partido/movimiento: Partido Conservador. Nota: Solo aparece en un sonajero.",
+    "fuente": "Gran Ciudad https://www.granciudad.net/en-antioquia-empezaran-a-llover-candidatos-para-todo-en-el-2027/",
+    "territorio": "Antioquia",
+    "actores": [
+      "Juan Diego Gómez Jiménez"
+    ],
+    "verificado": false,
+    "fecha": "2026-06-23"
+  },
+  {
+    "id": "9759c10d-ce60-5e22-9f8f-6a7dce905600",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según Gran Ciudad (columna chismes), Juan Felipe Lemos Uribe aparece como posible aspirante: Gobernación (Antioquia). Estado: rumor_prensa. Partido/movimiento: Partido de la U. Nota: Solo aparece en un sonajero.",
+    "fuente": "Gran Ciudad https://www.granciudad.net/en-antioquia-empezaran-a-llover-candidatos-para-todo-en-el-2027/",
+    "territorio": "Antioquia",
+    "actores": [
+      "Juan Felipe Lemos Uribe"
+    ],
+    "verificado": false,
+    "fecha": "2026-06-23"
+  },
+  {
+    "id": "c9193bc4-0b15-59a6-9ec3-38ce4a91484c",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según Gran Ciudad (columna chismes), Luz María Múnera Medina aparece como posible aspirante: Gobernación (Antioquia). Estado: rumor_prensa. Partido/movimiento: Pacto Histórico. Nota: Solo aparece en un sonajero. Partido y cargo según conocimiento general, por verificar.",
+    "fuente": "Gran Ciudad https://www.granciudad.net/en-antioquia-empezaran-a-llover-candidatos-para-todo-en-el-2027/",
+    "territorio": "Antioquia",
+    "actores": [
+      "Luz María Múnera Medina"
+    ],
+    "verificado": false,
+    "fecha": "2026-06-23"
+  },
+  {
+    "id": "a36bdc33-115f-507b-8309-3cb1d7e7d92d",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según Pulzo (noticia), Sergio Fajardo aparece como posible aspirante: Gobernación o Alcaldía (Antioquia / Medellín). Estado: rumor_prensa. Partido/movimiento: Dignidad y Compromiso. Nota: 'Ninguno ha confirmado oficialmente'.",
+    "fuente": "Pulzo https://www.pulzo.com/nacion/elecciones-regionales-colombia-2027-candidatos-y-partidos-clave-en-bogota-antioquia-y-caribe-PP5327406A",
+    "territorio": "Antioquia / Medellín",
+    "actores": [
+      "Sergio Fajardo"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-10"
+  },
+  {
+    "id": "912c2e97-5828-54b9-a5f8-c26c55e0538d",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según Semana (columna chismes), Aníbal Gaviria Correa aparece como posible aspirante: Alcaldía (o Gobernación) (Medellín). Estado: mencionada. Partido/movimiento: No indicado (historia liberal y cívica). Nota: 'Suena con fuerza' para Medellín. Pulzo lo pone también para la Gobernación.",
+    "fuente": "Semana https://www.semana.com/confidenciales/articulo/batalla-por-la-alcaldia-de-medellin-los-candidatos-que-suenan-para-2027/202607/",
+    "territorio": "Medellín",
+    "actores": [
+      "Aníbal Gaviria Correa"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-03"
+  },
+  {
+    "id": "8c427440-e591-527f-b8b4-d6f1432649ec",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Colombiano (noticia), Manuel Villa Mejía aparece como posible aspirante: Alcaldía (Medellín). Estado: mencionada. Partido/movimiento: Creemos. Nota: La prensa lo llama precandidato de Creemos. Él dijo: 'Renuncio al cargo de secretario, pero no al compromiso'. Según Minuto30 no lo ha confirmado formalmente. Creemos elegirá entre Villa y Tobón.",
+    "fuente": "El Colombiano https://www.elcolombiano.com/amp/medellin/manuel-villa-renuncia-alcaldia-medellin-precandidato-creemos-2027-BN42837363",
+    "territorio": "Medellín",
+    "actores": [
+      "Manuel Villa Mejía"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-27"
+  },
+  {
+    "id": "859c2eb0-4600-5f06-81d8-04a97d9a34dd",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Colombiano (noticia), Andrés Felipe Tobón Villada aparece como posible aspirante: Alcaldía (Medellín). Estado: mencionada. Partido/movimiento: Creemos. Nota: Es una de las 'dos cartas más fuertes' de Creemos.",
+    "fuente": "El Colombiano https://www.elcolombiano.com/medellin/dilema-creemos-elecciones-de-2027-HC42159608",
+    "territorio": "Medellín",
+    "actores": [
+      "Andrés Felipe Tobón Villada"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-10"
+  },
+  {
+    "id": "f5571d67-2ead-55e9-b540-49dd82b65f29",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según Minuto60 (noticia), Andrés Felipe Rodríguez 'El Gury' aparece como posible aspirante: Alcaldía (Medellín). Estado: mencionada. Partido/movimiento: Centro Democrático. Nota:",
+    "fuente": "Minuto60 https://www.minuto60.com/politica/quienes-suenan-como-candidatos-centro-democratico/16185",
+    "territorio": "Medellín",
+    "actores": [
+      "Andrés Felipe Rodríguez 'El Gury'"
+    ],
+    "verificado": false,
+    "fecha": "2026-09-28"
+  },
+  {
+    "id": "2408855d-439f-5a57-882c-3cb95b750f46",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según En Otro Ángulo (noticia), Claudia Carrasquilla aparece como posible aspirante: Alcaldía (Medellín). Estado: rumor_prensa. Partido/movimiento: Centro Democrático. Nota:",
+    "fuente": "En Otro Ángulo https://enotroangulo.com.co/sonajero-candidatos-alcaldia-medellin/",
+    "territorio": "Medellín",
+    "actores": [
+      "Claudia Carrasquilla"
+    ],
+    "verificado": false,
+    "fecha": "2026-07-20"
+  },
+  {
+    "id": "28876dca-9365-55ce-ac1d-eadd9e20c2d9",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según IFM Noticias (noticia), José Nicolás Ríos Correa aparece como posible aspirante: Alcaldía (Medellín). Estado: rumor_prensa. Partido/movimiento: Creemos. Nota: No aparece en las notas de oct-2026, donde Creemos queda reducido a Villa y Tobón.",
+    "fuente": "IFM Noticias https://ifmnoticias.com/politica/empiezan-a-sonar-los-primeros-nombres-para-la-alcaldia-de-medellin-en-2027-estos-son-los-posibles-aspirantes/",
+    "territorio": "Medellín",
+    "actores": [
+      "José Nicolás Ríos Correa"
+    ],
+    "verificado": false,
+    "fecha": "2026-07-21"
+  },
+  {
+    "id": "797cef1a-e7d2-5206-800c-891dcc4fd21f",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según En Otro Ángulo (noticia), Orlando Uribe Villa aparece como posible aspirante: Alcaldía (Medellín). Estado: rumor_prensa. Partido/movimiento: No indicado. Nota:",
+    "fuente": "En Otro Ángulo https://enotroangulo.com.co/sonajero-candidatos-alcaldia-medellin/",
+    "territorio": "Medellín",
+    "actores": [
+      "Orlando Uribe Villa"
+    ],
+    "verificado": false,
+    "fecha": "2026-07-20"
+  },
+  {
+    "id": "76fde1e6-3265-5a49-a33b-aa22a4b25c24",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según Gran Ciudad (columna chismes), Albert Corredor aparece como posible aspirante: Alcaldía (Medellín). Estado: rumor_prensa. Partido/movimiento: No indicado. Nota:",
+    "fuente": "Gran Ciudad https://www.granciudad.net/en-antioquia-empezaran-a-llover-candidatos-para-todo-en-el-2027/",
+    "territorio": "Medellín",
+    "actores": [
+      "Albert Corredor"
+    ],
+    "verificado": false,
+    "fecha": "2026-06-23"
+  },
+  {
+    "id": "1240db54-ee83-5d36-855a-29c51323617b",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según Gran Ciudad (columna chismes), José Luis Marín aparece como posible aspirante: Alcaldía (Medellín). Estado: rumor_prensa. Partido/movimiento: Pacto Histórico. Nota: La fuente dice 'posiblemente'.",
+    "fuente": "Gran Ciudad https://www.granciudad.net/en-antioquia-empezaran-a-llover-candidatos-para-todo-en-el-2027/",
+    "territorio": "Medellín",
+    "actores": [
+      "José Luis Marín"
+    ],
+    "verificado": false,
+    "fecha": "2026-06-23"
+  },
+  {
+    "id": "3fc7b6d0-616b-568b-8390-ccbcdfd3f301",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según La Lengua Caribe (noticia), Daniel Quintero Calle aparece como posible aspirante: Alcaldía (Medellín). Estado: rumor_prensa. Partido/movimiento: No indicado (ligado a la izquierda). Nota: Solo circula en redes. Sebastián López advirtió que Quintero buscaría recuperar la ciudad 'directamente o con un candidato afín'.",
+    "fuente": "La Lengua Caribe https://lalenguacaribe.co/2026/nacional/en-redes-dicen-que-estos-serian-los-posibles-aspirantes-de-la-izquierda-para-las-elecciones-de-alcaldia-y-gobernacion-en-2027/",
+    "territorio": "Medellín",
+    "actores": [
+      "Daniel Quintero Calle"
+    ],
+    "verificado": false,
+    "fecha": "2026-09-16"
+  },
+  {
+    "id": "bdbcba29-77d3-5850-8482-c116c3abfd8b",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Colombiano (columna chismes), José Fernando Escobar aparece como posible aspirante: Alcaldía (Itagüí). Estado: rumor_prensa. Partido/movimiento: No indicado. Nota: Rompió con el alcalde Torres. La aspiración es implícita en la nota.",
+    "fuente": "El Colombiano https://www.elcolombiano.com/antioquia/movida-politica-antioquia-renuncia-itagui-encuentro-suroeste-GJ42870215",
+    "territorio": "Itagüí",
+    "actores": [
+      "José Fernando Escobar"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-28"
+  },
+  {
+    "id": "a852ae16-e6e9-5bfa-a8d9-91bac81b520e",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según Blu Radio (noticia), Rosa Acevedo aparece como posible aspirante: Alcaldía (Itagüí). Estado: rumor_prensa. Partido/movimiento: No indicado. Nota: 'Se espera que aspire a la Alcaldía de Itagüí'.",
+    "fuente": "Blu Radio https://www.bluradio.com/regiones/antioquia/andres-julian-rendon-pidio-renuncia-protocolaria-a-gabinete-5-funcionarios-irian-por-la-gobernacion-rg10",
+    "territorio": "Itagüí",
+    "actores": [
+      "Rosa Acevedo"
+    ],
+    "verificado": false,
+    "fecha": "2026-06-25"
+  },
+  {
+    "id": "e3fd5a3e-ce55-5ebc-a0d0-a9cd77df7beb",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Semáforo y Contravía (columna chismes), Edison Carrillo Barrios aparece como posible aspirante: Alcaldía (Turbo). Estado: rumor_prensa. Partido/movimiento: No indicado. Nota: La aspiración es implícita.",
+    "fuente": "El Semáforo y Contravía https://www.elsemaforoycontravia.com/regional/las-politinotas-del-domingo-ola-de-renuncia-de-funcionarios-que-buscan-alcaldias-en-uraba/",
+    "territorio": "Turbo",
+    "actores": [
+      "Edison Carrillo Barrios"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-25"
+  },
+  {
+    "id": "af4a53a7-96a7-5fdb-8d21-a4dfebe79efb",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Semáforo y Contravía (columna chismes), Dibia Escobar Mendoza aparece como posible aspirante: Alcaldía (Turbo). Estado: mencionada. Partido/movimiento: No indicado. Nota: Es la única mujer en la disputa.",
+    "fuente": "El Semáforo y Contravía https://www.elsemaforoycontravia.com/regional/las-politinotas-del-domingo-ola-de-renuncia-de-funcionarios-que-buscan-alcaldias-en-uraba/",
+    "territorio": "Turbo",
+    "actores": [
+      "Dibia Escobar Mendoza"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-25"
+  },
+  {
+    "id": "9c4d2ea3-e1fc-5085-851e-22f5ac2b1241",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Semáforo y Contravía (columna chismes), Cristian Cardona aparece como posible aspirante: Alcaldía (Apartadó). Estado: mencionada. Partido/movimiento: No indicado. Nota:",
+    "fuente": "El Semáforo y Contravía https://www.elsemaforoycontravia.com/regional/las-politinotas-del-domingo-ola-de-renuncia-de-funcionarios-que-buscan-alcaldias-en-uraba/",
+    "territorio": "Apartadó",
+    "actores": [
+      "Cristian Cardona"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-25"
+  },
+  {
+    "id": "0b515797-5094-5319-ab75-da529b07e001",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Semáforo y Contravía (columna chismes), Rubiel Montes aparece como posible aspirante: Alcaldía (Apartadó). Estado: mencionada. Partido/movimiento: Sector conservador. Nota: El municipio se infiere del contexto.",
+    "fuente": "El Semáforo y Contravía https://www.elsemaforoycontravia.com/regional/las-politinotas-del-domingo-ola-de-renuncia-de-funcionarios-que-buscan-alcaldias-en-uraba/",
+    "territorio": "Apartadó",
+    "actores": [
+      "Rubiel Montes"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-25"
+  },
+  {
+    "id": "bc6e8afc-0fdd-516a-98bd-6a42c916dcf5",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Semáforo y Contravía (columna chismes), Tony Lozano Berrocal aparece como posible aspirante: Alcaldía (Apartadó). Estado: rumor_prensa. Partido/movimiento: No indicado. Nota:",
+    "fuente": "El Semáforo y Contravía https://www.elsemaforoycontravia.com/regional/las-politinotas-del-domingo-listo-el-calendario-electoral-para-el-2027-se-mueven-las-precandidaturas-en-uraba/",
+    "territorio": "Apartadó",
+    "actores": [
+      "Tony Lozano Berrocal"
+    ],
+    "verificado": false,
+    "fecha": "2026-11-01"
+  },
+  {
+    "id": "cd445d43-496a-5989-9dc0-b9af4e7ce878",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Semáforo y Contravía (columna chismes), Eleazar Palacios aparece como posible aspirante: Alcaldía (Chigorodó). Estado: mencionada. Partido/movimiento: Partido Liberal. Nota: Chigorodó no está en la lista pedida; se incluye por su peso en Urabá.",
+    "fuente": "El Semáforo y Contravía https://www.elsemaforoycontravia.com/regional/las-politinotas-del-domingo-listo-el-calendario-electoral-para-el-2027-se-mueven-las-precandidaturas-en-uraba/",
+    "territorio": "Chigorodó",
+    "actores": [
+      "Eleazar Palacios"
+    ],
+    "verificado": false,
+    "fecha": "2026-11-01"
+  },
+  {
+    "id": "922c0745-0260-51bc-ad0d-6c4da1072791",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Semáforo y Contravía (columna chismes), Lidey Correa aparece como posible aspirante: Alcaldía (Chigorodó). Estado: mencionada. Partido/movimiento: Busca aval de partidos de derecha (CD). Nota:",
+    "fuente": "El Semáforo y Contravía https://www.elsemaforoycontravia.com/regional/las-politinotas-del-domingo-listo-el-calendario-electoral-para-el-2027-se-mueven-las-precandidaturas-en-uraba/",
+    "territorio": "Chigorodó",
+    "actores": [
+      "Lidey Correa"
+    ],
+    "verificado": false,
+    "fecha": "2026-11-01"
+  },
+  {
+    "id": "537eec75-f356-5fbf-a4d2-24894819dd8c",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Colombiano (vía Yahoo Noticias) (noticia), Ricardo Jaramillo aparece como posible aspirante: Concejo (Medellín). Estado: rumor_prensa. Partido/movimiento: No indicado. Nota: Rumor sin confirmar.",
+    "fuente": "El Colombiano (vía Yahoo Noticias) https://es-us.noticias.yahoo.com/saltaron-faltan-sumarse-pulso-poder-220047955.html",
+    "territorio": "Medellín",
+    "actores": [
+      "Ricardo Jaramillo"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-25"
+  },
+  {
+    "id": "e5876259-863a-586e-8c74-84103514afcc",
+    "tipo": "rumor",
+    "texto": "[No verificado] Según El Colombiano (vía Yahoo Noticias) (noticia), Camilo Cano aparece como posible aspirante: Asamblea (Antioquia). Estado: rumor_prensa. Partido/movimiento: No indicado. Nota: Rumor sin confirmar.",
+    "fuente": "El Colombiano (vía Yahoo Noticias) https://es-us.noticias.yahoo.com/saltaron-faltan-sumarse-pulso-poder-220047955.html",
+    "territorio": "Antioquia",
+    "actores": [
+      "Camilo Cano"
+    ],
+    "verificado": false,
+    "fecha": "2026-10-25"
+  }
+]

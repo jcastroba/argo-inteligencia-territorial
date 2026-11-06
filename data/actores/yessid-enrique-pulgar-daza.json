@@ -1,0 +1,352 @@
+{
+  "id": "yessid-enrique-pulgar-daza",
+  "nombre": "Yessid Enrique Pulgar Daza",
+  "cedula": "8761461",
+  "tipo": "persona",
+  "rol_actual": "Senador de la República 2026-2030",
+  "partido": "Partido Liberal Colombiano",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "08",
+    "08758"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado del clan Pulgar de Soledad (Atlántico). Es hermano del exsenador Eduardo Pulgar, condenado por la Corte Suprema por intentar sobornar a un juez e inhabilitado 12 años por la Procuraduría. Llegó al Senado en 2026 con 148.773 votos (146 mil según La Silla Vacía), sobre la estructura de su hermano, y La Silla lo describe como el principal alfil del clan en el Congreso. Entre 2019 y 2023 fue contratista de entidades de Soledad y de la Gobernación del Magdalena.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Abogado (según los objetos contractuales en SECOP)"
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2019",
+      "hasta": "2019",
+      "cargo": "Asesor jurídico de la Oficina Jurídica (contrato)",
+      "entidad": "Gobernación del Magdalena",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/resource/rpmr-utcd.json?documento_proveedor=8761461",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2023",
+      "cargo": "Abogado contratista",
+      "entidad": "EDUMAS - Establecimiento de Desarrollo Urbano y Medio Ambiente de Soledad",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/resource/rpmr-utcd.json?documento_proveedor=8761461",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2023",
+      "cargo": "Asesor contratista",
+      "entidad": "Instituto Municipal de Tránsito y Transporte de Soledad (IMTTRASOL)",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/resource/rpmr-utcd.json?documento_proveedor=8761461",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=453635",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-10-07"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 148773,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Eduardo Pulgar Daza",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Hermano; exsenador condenado por la Corte Suprema por intentar sobornar a un juez, destituido e inhabilitado 12 años por la Procuraduría. Su estructura le puso los votos a Yessid.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=453635",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-10-07"
+        },
+        {
+          "url": "https://www.bluradio.com/judicial/procuraduria-destituye-e-inhabilita-por-12-anos-a-eduardo-pulgar-daza",
+          "medio": "Blu Radio",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.consejodeestado.gov.co/wp-content/uploads/2021/10/PIEPulgar.pdf",
+          "medio": "Consejo de Estado",
+          "fecha": "2021-10"
+        }
+      ]
+    },
+    {
+      "con": "Isabella Pulgar Mota",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Sobrina (hija de Eduardo); exdiputada del Atlántico y aspirante a la Gobernación.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=453635",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-10-07"
+        }
+      ]
+    },
+    {
+      "con": "César Barrera y Elizabeth Molina",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Representantes aliados del clan Pulgar, según La Silla Vacía.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=453635",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-10-07"
+        }
+      ]
+    },
+    {
+      "con": "Alcaldía de Soledad / entidades descentralizadas",
+      "tipo_entidad": "entidad",
+      "relacion": "contratista",
+      "detalle": "La Silla Vacía la describe como el fortín político del clan Pulgar. El actor contrató con EDUMAS e IMTTRASOL (cruce por cédula).",
+      "desde": "",
+      "hasta": "",
+      "confianza": "verificado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=453635",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-10-07"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.3501519",
+      "entidad": "ESTABLECIMIENTO DE DESARROLLO URBANO Y MEDIO AMBIENTE DE SOLEDAD",
+      "contratista": "YESSID ENRIQUE PULGAR DAZA",
+      "nit_contratista": "8761461",
+      "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA \nAPOYAR LAS DIFERENTES ACTIVIDADES \nADMINISTRATIVAS DEL ESTABLECIMIENTO DE \nDESARROLLO URBANO Y MEDIO AMBIENTE DE SOLEDAD",
+      "valor": 24000000,
+      "fecha_firma": "2022-02-10",
+      "duracion_dias": 137,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2774063&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.5011870",
+      "entidad": "ESTABLECIMIENTO DE DESARROLLO URBANO Y MEDIO AMBIENTE DE SOLEDAD",
+      "contratista": "YESSID ENRIQUE PULGAR DAZA",
+      "nit_contratista": "8761461",
+      "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA APOYAR LAS DIFERENTES ACTIVIDADES ADMINISTRATIVAS Y MISIONALES DEL ESTABLECIMIENTO DE DESARROLLO URBANO Y MEDIO AMBIENTE DE SOLEDAD-EDUMAS",
+      "valor": 22500000,
+      "fecha_firma": "2023-06-07",
+      "duracion_dias": 121,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.4481991&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.4808664",
+      "entidad": "INSTITUTO MUNICIPAL DE TRANSITO Y TRANSPORTEDE SOLEDAD",
+      "contratista": "YESSID ENRIQUE PULGAR DAZA",
+      "nit_contratista": "8761461",
+      "objeto": "PRESTACION DE SERVICIOS PROFESIONALES DE ASESORIA EN MATERIALIZACION CON LA DEFENSA DE PROCESOS PROPIOS QUE SE ORIGINAN AL INTERIOR DE LA INSTITUCION.",
+      "valor": 20000000,
+      "fecha_firma": "2023-03-29",
+      "duracion_dias": 116,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.4219615&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.4385671",
+      "entidad": "ESTABLECIMIENTO DE DESARROLLO URBANO Y MEDIO AMBIENTE DE SOLEDAD",
+      "contratista": "YESSID ENRIQUE PULGAR DAZA",
+      "nit_contratista": "8761461",
+      "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA APOYAR LAS DIFERENTES ACTIVIDADES ADMINISTRATIVAS Y MISIONALES DEL ESTABLECIMIENTO DE DESARROLLO URBANO Y MEDIO AMBIENTE DE SOLEDAD-EDUMAS.",
+      "valor": 17600000,
+      "fecha_firma": "2023-01-12",
+      "duracion_dias": 108,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.3734917&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.5299008",
+      "entidad": "INSTITUTO MUNICIPAL DE TRANSITO Y TRANSPORTEDE SOLEDAD",
+      "contratista": "YESSID ENRIQUE PULGAR DAZA",
+      "nit_contratista": "8761461",
+      "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES DE ASESORÍA EN LA MATERIALIZACIÓN CON LA DEFENSA DE PROCESOS PROPIOS QUE SE ORIGINAN AL INTERIOR DE LA INSTITUCIÓN",
+      "valor": 15000000,
+      "fecha_firma": "2023-08-15",
+      "duracion_dias": 91,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.4844331&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "20-12-10500130",
+      "entidad": "ATLÁNTICO - EDUMAS - EMPRESA DE DESARROLLO URBANO Y MEDIO AMBIENTE DE SOLEDAD",
+      "contratista": "YESSID ENRIQUE PULGAR DAZA",
+      "nit_contratista": "",
+      "objeto": "PRESTACIoN DE SERVICIOS PROFESIONALES DE UN ABOGADO QUE APOYE EN EL SEGUIMIENTO DE LOS DIFERENTES PROCESOS QUE CURSAN EN LOS DESPACHOS JUDICIALES; ASi COMO EN LAS DIFERENTES ACTUACIONES DEL PROCESO DE SOPORTE JURiDICO",
+      "valor": 13500000,
+      "fecha_firma": "2020-02-17",
+      "duracion_dias": 90,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-12-10500130"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "20-12-11118656",
+      "entidad": "ATLÁNTICO - EDUMAS - EMPRESA DE DESARROLLO URBANO Y MEDIO AMBIENTE DE SOLEDAD",
+      "contratista": "YESSID ENRIQUE PULGAR DAZA",
+      "nit_contratista": "",
+      "objeto": "PRESTACIoN DE SERVICIOS PROFESIONALES DE UN ABOGADO QUE APOYE EN EL SEGUIMIENTO DE LOS DIFERENTES PROCESOS QUE SE CURSAN EN LOS DESPACHOS JUDICIALES; ASi COMO LAS DIFERENTES ACTUACIONES DEL PROCESO DE SOPORTE JURiDICO",
+      "valor": 13500000,
+      "fecha_firma": "2020-09-03",
+      "duracion_dias": 91,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-12-11118656"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.4305417",
+      "entidad": "INSTITUTO MUNICIPAL DE TRANSITO Y TRANSPORTEDE SOLEDAD",
+      "contratista": "YESSID ENRIQUE PULGAR DAZA",
+      "nit_contratista": "8761461",
+      "objeto": "PRESTACION DE SERVICIOS PROFESIONALES RELACIONADOS CON LAS POLITICAS Y ESTRATEGIA DEL IMTTRASOL.",
+      "valor": 5000000,
+      "fecha_firma": "2022-12-14",
+      "duracion_dias": 17,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.3629991&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.4261627",
+      "entidad": "ESTABLECIMIENTO DE DESARROLLO URBANO Y MEDIO AMBIENTE DE SOLEDAD",
+      "contratista": "YESSID ENRIQUE PULGAR DAZA",
+      "nit_contratista": "8761461",
+      "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES PARA APOYAR LAS DIFERENTES ACTIVIDADES ADMINISTRATIVAS Y MISIONALES DEL ESTABLECIMIENTO DE DESARRROLLO URBANO Y MEDIO AMBIENTE DE SOLEDAD-EDUMAS.",
+      "valor": 4800000,
+      "fecha_firma": "2022-11-30",
+      "duracion_dias": 29,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.3580861&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "20-12-10841711",
+      "entidad": "ATLÁNTICO - EDUMAS - EMPRESA DE DESARROLLO URBANO Y MEDIO AMBIENTE DE SOLEDAD",
+      "contratista": "YESSID ENRIQUE PULGAR DAZA",
+      "nit_contratista": "",
+      "objeto": "PRESTACIoN DE SERVICIOS PROFESIONALES DE UN ABOGADO QUE APOYE EN EL SEGUIMIENTO DE LOS DIFERENTES PROCESOS QUE CURSAN EN LOS DESPACHOS JUDICIALES ASI COMO LAS DIFERENTES ACTUACIONES DEL PROCESO DE SOPORTE JURIIDICO",
+      "valor": 4500000,
+      "fecha_firma": "2020-06-09",
+      "duracion_dias": 30,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-12-10841711"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "concentracion_contratos",
+      "descripcion": "Antes de ser senador, Yessid Pulgar Daza (cédula 8761461) tuvo 11 contratos con entidades del municipio de Soledad (EDUMAS e IMTTRASOL) entre 2020 y 2023, por $144.900.000. La Silla Vacía describe a Soledad como el fortín político del clan Pulgar.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=453635",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-10-07"
+        },
+        {
+          "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?documento_proveedor=8761461",
+          "medio": "SECOP II (datos.gov.co)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    }
+  ],
+  "controversias": [
+    {
+      "titulo": "Clan Pulgar: Eduardo Pulgar, hermano del senador, condenado por intentar sobornar a un juez",
+      "estado": "condena",
+      "fecha": "2021-2022",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=453635",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-10-07"
+        },
+        {
+          "url": "https://www.elespectador.com/judicial/pulgar-alardeaba-de-ser-senador-para-traficar-influencias-consejo-de-estado/",
+          "medio": "El Espectador",
+          "fecha": "2021"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

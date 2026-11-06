@@ -1,0 +1,136 @@
+{
+  "id": "sebastian-lopez-valencia",
+  "nombre": "Sebastián López Valencia",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exconcejal; aspirante a la Alcaldía de Medellín 2028-2031",
+  "partido": "Centro Democrático (evalúa ir por firmas)",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05001"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Concejal del Centro Democrático en Medellín por dos periodos (elegido en 2019 y 2023). Renunció el 4 de mayo de 2026 para hacer campaña por Paloma Valencia, con la mira puesta en la Alcaldía. Es una opción del CD, aunque duda entre ese aval y una candidatura independiente. Desde 2025 dice que buscará la Alcaldía, y recorre barrios. Ha sido un opositor frontal de Daniel Quintero.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2020",
+      "hasta": "2026-05-04",
+      "cargo": "Concejal",
+      "entidad": "Concejo de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/colombia/medellin/renuncio-el-concejal-sebastian-lopez-de-medellin-cuales-son-las-motivaciones/",
+          "medio": "El Espectador",
+          "fecha": "2026-05-04"
+        }
+      ]
+    },
+    {
+      "desde": "2026-05",
+      "hasta": "",
+      "cargo": "Aspirante a la Alcaldía",
+      "entidad": "",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/centro-democratico-espera-2027-escoger-candidatos-y-otras-movidas-politicas-antioquia-CD43151003",
+          "medio": "El Colombiano",
+          "fecha": "2026-11-03"
+        },
+        {
+          "url": "https://www.minuto60.com/politica/quienes-suenan-como-candidatos-centro-democratico/16185",
+          "medio": "Minuto60",
+          "fecha": "2026-09-28"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Centro Democrático",
+      "tipo_entidad": "partido",
+      "relacion": "aliado",
+      "detalle": "Opción del CD para Medellín; el partido busca un proceso interno",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/confidenciales/articulo/batalla-por-la-alcaldia-de-medellin-los-candidatos-que-suenan-para-2027/202607/",
+          "medio": "Semana",
+          "fecha": "2026-10-03"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/centro-democratico-espera-2027-escoger-candidatos-y-otras-movidas-politicas-antioquia-CD43151003",
+          "medio": "El Colombiano",
+          "fecha": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "con": "Paloma Valencia",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Lideró su campaña presidencial en Medellín",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/colombia/medellin/renuncio-el-concejal-sebastian-lopez-de-medellin-cuales-son-las-motivaciones/",
+          "medio": "El Espectador",
+          "fecha": "2026-05-04"
+        }
+      ]
+    },
+    {
+      "con": "daniel-quintero-calle",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Advierte que Quintero buscará recuperar la ciudad",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/colombia/medellin/renuncio-el-concejal-sebastian-lopez-de-medellin-cuales-son-las-motivaciones/",
+          "medio": "El Espectador",
+          "fecha": "2026-05-04"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Petro pidió a la Fiscalía investigarlo por afirmar que el presidente dirigía milicias",
+      "estado": "denuncia_prensa",
+      "fecha": "",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/medellin/petro-pide-investigar-a-concejal-medellin-sebastian-lopez-por-decir-que-dirige-milicias-MB26416794",
+          "medio": "El Colombiano",
+          "fecha": "s.f."
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

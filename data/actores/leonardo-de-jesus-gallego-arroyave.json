@@ -1,0 +1,208 @@
+{
+  "id": "leonardo-de-jesus-gallego-arroyave",
+  "nombre": "Leonardo de Jesús Gallego Arroyave",
+  "cedula": "71396267",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "Partido Liberal Colombiano",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05036",
+    "05206",
+    "05282",
+    "05467",
+    "05642"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado de la Universidad Libre de Cali, nacido en Medellín y radicado en el Valle del Cauca. Fue representante liberal por el Valle (2022-2026) y presidente de la Comisión de Acusaciones en 2024-2025. En 2026 pasó al Senado. Su votación es sobre todo del Valle: en Antioquia sacó 17.375 de sus 117.800 votos, aunque gana en 5 municipios antioqueños. Antes de llegar a la Cámara fue contratista de la Gobernación del Valle y de la Auditoría General (2020-2021). Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. No se verificaron controversias ni posturas (las fuentes de Cambio y Diario del Sur bloquearon el acceso). Perfil centrado en lo que hay en SECOP.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Derecho, Universidad Libre de Cali"
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2020",
+      "hasta": "2021",
+      "cargo": "Contratista abogado de la Secretaría de Desarrollo Rural, Agricultura y Pesca",
+      "entidad": "Gobernación del Valle del Cauca",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1683098&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2021-01-22"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2021",
+      "cargo": "Contratista de contenidos pedagógicos",
+      "entidad": "Auditoría General de la República",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1875810&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2021-03-29"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara por el Valle del Cauca (presidente de la Comisión de Acusaciones 2024-2025)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/colombia/2024/08/06/leonardo-gallego-se-quedo-con-la-presidencia-de-la-comision-de-acusaciones-katherine-miranda-es-la-vicepresidente/",
+          "medio": "Vanguardia",
+          "fecha": "2024-08-06"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://occidente.co/?p=423154",
+          "medio": "Occidente",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 117800,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Fabio Arroyave",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Dirigente liberal del Valle que respaldó su aspiración al Senado.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://occidente.co/?p=423154",
+          "medio": "Occidente",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.2388413",
+      "entidad": "AUDITORIA GENERAL DE LA REPUBLICA",
+      "contratista": "LEONARDO GALLEGO",
+      "nit_contratista": "71396267",
+      "objeto": "Prestación de servicios profesionales con plena autonomía técnica administrativa y financiera para apoyar a la Auditoría General de la República en la elaboración de contenidos pedagógicos y jornadas de divulgación capacitación y formación en para los funcionarios del control fiscal y ciudadanos en control social.",
+      "valor": 63000000,
+      "fecha_firma": "2021-03-29",
+      "duracion_dias": 275,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1875810&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.1606747",
+      "entidad": "AUDITORIA GENERAL DE LA REPUBLICA",
+      "contratista": "LEONARDO GALLEGO",
+      "nit_contratista": "71396267",
+      "objeto": "Prestación de servicios profesionales con plena autonomía técnica administrativa y financiera para brindar a la Auditoría General de la República apoyo en la elaboración de un documento con propósitos pedagógicos sobre los Objetivos de Desarrollo Sostenible ODS profundizando en los lineamientos y recomendaciones del control fiscal impartidas por las organizaciones internacionales de las entidades fiscalizadoras INTOSAI y OLACEFS asimismo brindar capacitación a funcionarios del control fiscal",
+      "valor": 42000000,
+      "fecha_firma": "2020-06-03",
+      "duracion_dias": 182,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1274532&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.2159878",
+      "entidad": "GOBERNACIÓN DEL VALLE DEL CAUCA - SECRETARÍA DE DESARROLLO RURAL AGRICULTURA Y PESCA",
+      "contratista": "LEONARDO GALLEGO",
+      "nit_contratista": "71396267",
+      "objeto": "PRESTAR LOS SERVICIOS PROFESIONALES COMO ABOGADO EN LA SECRETARIA DE DESARROLLO RURAL AGRICULTURA Y PESCA CON EL FIN DE APOYAR LA REALIZACION DE LAS ACTIVIDADES ASOCIADAS AL PROYECTO",
+      "valor": 22800000,
+      "fecha_firma": "2021-01-22",
+      "duracion_dias": 159,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1683098&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "20-12-10488631",
+      "entidad": "VALLE DEL CAUCA - GOBERNACIÓN",
+      "contratista": "LEONARDO DE JESUS GALLEGO ARROYAVE",
+      "nit_contratista": "71396267",
+      "objeto": "PRESTAR LOS SERVICIOS PROFESIONALES COMO ABOGADO EN LA SECRETARIA DE AMBIENTE AGRICULTURA Y PESCA CON EL FIN DE APOYAR LA REALIZACION DE LAS ACTIVIDADES ASOCIADAS AL PROYECTO DESARROLLO AGROPECUARIO Y PESQUERO DEL DPTO. DEL VALLE DEL CAUCA",
+      "valor": 22050000,
+      "fecha_firma": "2020-02-17",
+      "duracion_dias": 135,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-12-10488631"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.1782044",
+      "entidad": "GOBERNACIÓN DEL VALLE DEL CAUCA - SECRETARÍA DE DESARROLLO RURAL AGRICULTURA Y PESCA",
+      "contratista": "LEONARDO GALLEGO",
+      "nit_contratista": "71396267",
+      "objeto": "PRESTAR LOS SERVICIOS PROFESIONALES COMO ABOGADO EN LA SECRETARIA DE AMBIENTE AGRICULTURA Y PESCA CON EL FIN DE APOYAR LA REALIZACION DE LAS ACTIVIDADES ASOCIADAS AL PROYECTO FORTALECIMIENTO DE LA EMPRESARIZACIÓN DE LOS PRODUCTORES AGROPECUARIOS RURALES DEL VALLE DEL CAUCA",
+      "valor": 19000000,
+      "fecha_firma": "2020-08-19",
+      "duracion_dias": 134,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1400558&isFromPublicArea=True&isModal=true&asPopupView=true"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "otro",
+      "descripcion": "Tuvo cinco contratos de prestación de servicios con la Gobernación del Valle y la Auditoría General de la República (2020-2021, unos $169 millones en total) antes de ser elegido en 2022. La Auditoría General vigila a las contralorías, y él presidió después la Comisión de Acusaciones.",
+      "severidad": "baja",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1274532&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2020-06-03"
+        }
+      ]
+    }
+  ],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

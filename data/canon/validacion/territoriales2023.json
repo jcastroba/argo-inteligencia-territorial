@@ -56,9 +56,9 @@
  "puestos": 1202,
  "metodo": {
   "exacto": 511,
-  "codigo": 332,
-  "nuevo": 273,
-  "fuzzy": 86
+  "codigo": 399,
+  "nuevo": 197,
+  "fuzzy": 95
  },
- "match_rate": 0.7729
+ "match_rate": 0.8361
 }

@@ -1,0 +1,58 @@
+{
+ "eleccion_id": "territoriales2019",
+ "filas": 2029182,
+ "votos": 11478853,
+ "municipios": 125,
+ "filas_sin_municipio": 0,
+ "votos_sin_municipio": 0,
+ "por_corp": [
+  {
+   "corporacion": "alcalde",
+   "circunscripcion": "municipal",
+   "n": 124645,
+   "v": 2645642
+  },
+  {
+   "corporacion": "asamblea",
+   "circunscripcion": "departamental",
+   "n": 716208,
+   "v": 2568188
+  },
+  {
+   "corporacion": "concejo",
+   "circunscripcion": "municipal",
+   "n": 854964,
+   "v": 2617911
+  },
+  {
+   "corporacion": "gobernador",
+   "circunscripcion": "departamental",
+   "n": 142355,
+   "v": 2612049
+  },
+  {
+   "corporacion": "jal",
+   "circunscripcion": "jal",
+   "n": 191010,
+   "v": 1035063
+  }
+ ],
+ "fuente": {
+  "MMV_2019_01 gobernador": 2612049,
+  "MMV_2019_01 asamblea": 2568188,
+  "MMV_2019_01 alcalde": 2645642,
+  "MMV_2019_01 concejo": 2617911,
+  "MMV_2019_01 jal": 1035063
+ },
+ "notas": [
+  "CSV rejects: 0"
+ ],
+ "puestos": 1120,
+ "metodo": {
+  "exacto": 605,
+  "codigo": 404,
+  "fuzzy": 80,
+  "nuevo": 31
+ },
+ "match_rate": 0.9723
+}

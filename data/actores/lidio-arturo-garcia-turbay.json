@@ -1,0 +1,308 @@
+{
+  "id": "lidio-arturo-garcia-turbay",
+  "nombre": "Lidio Arturo García Turbay",
+  "cedula": "73547966",
+  "tipo": "persona",
+  "rol_actual": "Senador de la República 2026-2030; presidente del Senado 2025-2026",
+  "partido": "Partido Liberal Colombiano",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "13"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Nació en El Carmen de Bolívar y también ha sido cantante vallenato. Su carrera va de concejal (1994), a diputado (1997), representante (2006) y senador desde 2010. Fue presidente del Congreso en 2019-2020 y de nuevo del Senado en 2025-2026 (97 votos). Es del clan García-Turbay: su primo Dumek Turbay es alcalde de Cartagena y su hermano José Félix, diputado. La Corte declaró prescrita su investigación por parapolítica. En 2026 sacó 179.518 votos.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": "Político; cantante"
+  },
+  "timeline": [
+    {
+      "desde": "1994",
+      "hasta": "1997",
+      "cargo": "Concejal de El Carmen de Bolívar",
+      "entidad": "Concejo de El Carmen de Bolívar",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/el-vertiginoso-ascenso-politico-de-lidio-garcia-article-871651/",
+          "medio": "El Espectador",
+          "fecha": "2019-07-19"
+        }
+      ]
+    },
+    {
+      "desde": "1998",
+      "hasta": "2005",
+      "cargo": "Diputado a la Asamblea de Bolívar (Partido Liberal, tres periodos)",
+      "entidad": "Asamblea de Bolívar",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/el-vertiginoso-ascenso-politico-de-lidio-garcia-article-871651/",
+          "medio": "El Espectador",
+          "fecha": "2019-07-19"
+        }
+      ]
+    },
+    {
+      "desde": "2006",
+      "hasta": "2010",
+      "cargo": "Representante a la Cámara por Bolívar",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/el-vertiginoso-ascenso-politico-de-lidio-garcia-article-871651/",
+          "medio": "El Espectador",
+          "fecha": "2019-07-19"
+        }
+      ]
+    },
+    {
+      "desde": "2010",
+      "hasta": "2030",
+      "cargo": "Senador de la República (entró en 2010 como reemplazo de Piedad Córdoba)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/el-vertiginoso-ascenso-politico-de-lidio-garcia-article-871651/",
+          "medio": "El Espectador",
+          "fecha": "2019-07-19"
+        },
+        {
+          "url": "https://urosario.edu.co/en/node/3248",
+          "medio": "Universidad del Rosario - Grupo de Estudios de la Democracia",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2019",
+      "hasta": "2020",
+      "cargo": "Presidente del Congreso",
+      "entidad": "Congreso de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/el-vertiginoso-ascenso-politico-de-lidio-garcia-article-871651/",
+          "medio": "El Espectador",
+          "fecha": "2019-07-19"
+        },
+        {
+          "url": "https://www.las2orillas.co/los-turbay-de-la-costa-regresan-al-poder-nacional-y-ponen-presidente-del-congreso/",
+          "medio": "Las2orillas",
+          "fecha": "2025-07-21"
+        }
+      ]
+    },
+    {
+      "desde": "2025",
+      "hasta": "2026",
+      "cargo": "Presidente del Senado",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.bluradio.com/politica/lidio-garcia-es-el-nuevo-presidente-del-senado-obtuvo-97-votos-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2025-07-20"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 179518,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reformas del Gobierno Petro",
+      "postura": "matizada",
+      "evidencia": "Las2orillas dice que se ha opuesto a las reformas en esta legislatura; él dijo: 'No estoy en contra del gobierno, pero tampoco a merced de él'.",
+      "fecha": "2025",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/los-turbay-de-la-costa-regresan-al-poder-nacional-y-ponen-presidente-del-congreso/",
+          "medio": "Las2orillas",
+          "fecha": "2025-07-21"
+        },
+        {
+          "url": "https://www.elpais.com.co/colombia/no-estoy-en-contra-del-gobierno-pero-tampoco-a-merced-de-el-presidente-del-senado.html",
+          "medio": "El País",
+          "fecha": "2025"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Dumek Turbay Paz",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Primo; fue gobernador de Bolívar (2016-2019) con apoyo de Lidio y hoy es alcalde de Cartagena.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/los-turbay-de-la-costa-regresan-al-poder-nacional-y-ponen-presidente-del-congreso/",
+          "medio": "Las2orillas",
+          "fecha": "2025-07-21"
+        },
+        {
+          "url": "https://www.elespectador.com/politica/el-vertiginoso-ascenso-politico-de-lidio-garcia-article-871651/",
+          "medio": "El Espectador",
+          "fecha": "2019-07-19"
+        }
+      ]
+    },
+    {
+      "con": "José Félix García Turbay",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Hermano; diputado a la Asamblea de Bolívar.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/los-turbay-de-la-costa-regresan-al-poder-nacional-y-ponen-presidente-del-congreso/",
+          "medio": "Las2orillas",
+          "fecha": "2025-07-21"
+        }
+      ]
+    },
+    {
+      "con": "David Turbay Turbay",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Tío; exgobernador, exsenador y excontralor general, condenado en el proceso 8.000.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/los-turbay-de-la-costa-regresan-al-poder-nacional-y-ponen-presidente-del-congreso/",
+          "medio": "Las2orillas",
+          "fecha": "2025-07-21"
+        }
+      ]
+    },
+    {
+      "con": "Carlos Mario García (alias Gonzalo)",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Primo; según El Espectador fue enlace de 'Jorge 40' con la clase política.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/el-vertiginoso-ascenso-politico-de-lidio-garcia-article-871651/",
+          "medio": "El Espectador",
+          "fecha": "2019-07-19"
+        }
+      ]
+    },
+    {
+      "con": "César Gaviria y Simón Gaviria",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Cercano al jefe liberal, que respaldó su elección como presidente del Senado.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/los-turbay-de-la-costa-regresan-al-poder-nacional-y-ponen-presidente-del-congreso/",
+          "medio": "Las2orillas",
+          "fecha": "2025-07-21"
+        }
+      ]
+    },
+    {
+      "con": "Joaco Berrío",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Una fuente lo describe como su padrino político; García lo niega.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "inferido",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/el-vertiginoso-ascenso-politico-de-lidio-garcia-article-871651/",
+          "medio": "El Espectador",
+          "fecha": "2019-07-19"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Indagación de la Corte Suprema por parapolítica (señalamientos de 'Jorge 40'); en 2022 la Corte declaró la extinción de la acción penal por prescripción",
+      "estado": "archivado",
+      "fecha": "2022",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/nacion/articulo/corte-suprema-archivo-investigacion-al-senador-lidio-garcia-por-parapolitica/202258/",
+          "medio": "Semana",
+          "fecha": "2022"
+        },
+        {
+          "url": "https://www.elespectador.com/politica/el-vertiginoso-ascenso-politico-de-lidio-garcia-article-871651/",
+          "medio": "El Espectador",
+          "fecha": "2019-07-19"
+        }
+      ]
+    },
+    {
+      "titulo": "Investigación por presunta corrupción en la elección de la contralora distrital de Cartagena (2016)",
+      "estado": "investigación",
+      "fecha": "2016",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=122881",
+          "medio": "La Silla Vacía",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "titulo": "Mencionado en las pesquisas del 'Cartel de la Toga' por recibir en su oficina a dos funcionarios capturados",
+      "estado": "denuncia_prensa",
+      "fecha": "2019",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/el-vertiginoso-ascenso-politico-de-lidio-garcia-article-871651/",
+          "medio": "El Espectador",
+          "fecha": "2019-07-19"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

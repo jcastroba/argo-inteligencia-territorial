@@ -1,0 +1,201 @@
+{
+  "id": "hector-jaime-rendon-osorio",
+  "nombre": "Héctor Jaime Rendón Osorio",
+  "cedula": "70811360",
+  "tipo": "persona",
+  "rol_actual": "Excandidato a la Cámara por Antioquia 2026 (no elegido); exalcalde de Jardín",
+  "partido": "Creemos",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05",
+    "05364"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Fue alcalde de Jardín (Suroeste antioqueño) en el periodo 2020-2023; en 2023 asesinaron a su hermano, el comerciante Jorge Rendón Osorio. Antes había sido contratista del MEN (2011) y asesor de una UTL del Senado (2018); en 2024 contrató con Supersociedades. En 2026 fue el renglón 10 de Creemos a la Cámara, con 4.434 votos.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2011",
+      "hasta": "2011",
+      "cargo": "Contratista de servicios profesionales (planeación y sistemas)",
+      "entidad": "Ministerio de Educación Nacional",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/resource/rpmr-utcd.json?documento_proveedor=70811360",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2018",
+      "hasta": "2018",
+      "cargo": "Asesor grado II de UTL (contrato)",
+      "entidad": "Senado de la República",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/resource/rpmr-utcd.json?documento_proveedor=70811360",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2023",
+      "cargo": "Alcalde de Jardín",
+      "entidad": "Alcaldía de Jardín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/asesinan-a-jorge-rendon-osorio-comerciante-y-hermano-del-alcalde-de-jardin-CH23177270",
+          "medio": "El Colombiano",
+          "fecha": "2023"
+        },
+        {
+          "url": "https://www.eltiempo.com/colombia/medellin/sicarios-asesinan-al-hermano-del-alcalde-de-jardin-antioquia-828928",
+          "medio": "El Tiempo",
+          "fecha": "2023"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2024",
+      "cargo": "Asesor especializado de la Dirección de Tecnología (contrato)",
+      "entidad": "Superintendencia de Sociedades",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/resource/rpmr-utcd.json?documento_proveedor=70811360",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 4434,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Jorge Hernán Rendón Osorio",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Hermano, asesinado en Jardín en 2023.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/asesinan-a-jorge-rendon-osorio-comerciante-y-hermano-del-alcalde-de-jardin-CH23177270",
+          "medio": "El Colombiano",
+          "fecha": "2023"
+        },
+        {
+          "url": "https://www.eltiempo.com/colombia/medellin/sicarios-asesinan-al-hermano-del-alcalde-de-jardin-antioquia-828928",
+          "medio": "El Tiempo",
+          "fecha": "2023"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.6452047",
+      "entidad": "SUPERSOCIEDADES",
+      "contratista": "HÉCTOR JAIME RENDÓN OSORIO",
+      "nit_contratista": "",
+      "objeto": "Prestar servicios profesionales especializados para asesorar a la Dirección de Tecnología de la Información y las Comunicaciones en la implementación de políticas de TI de acuerdo con los lineamientos del Gobierno Nacional así como en el fortalecimiento de los Sistemas de Información y de Gestión",
+      "valor": 93600000,
+      "fecha_firma": "2024-06-21",
+      "duracion_dias": 182,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6293552&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "18-12-7677720",
+      "entidad": "CONGRESO DE LA REPÚBLICA (SENADO)",
+      "contratista": "HECTOR JAIME RENDON OSORIO",
+      "nit_contratista": "",
+      "objeto": "LA PRESTACIoN DE SERVICIOS PROFESIONALES COMO ASESOR GRADO II EN LA UTL DEL HONORABLE SENADOR DE LA REPuBLICA ALFREDO RAMOS MAYA",
+      "valor": 41483950,
+      "fecha_firma": "2018-01-25",
+      "duracion_dias": 174,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=18-12-7677720"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "12-12-984927",
+      "entidad": "MINISTERIO DE EDUCACIÓN NACIONAL (MEN)",
+      "contratista": "HECTOR JAIME RENDON OSORIO",
+      "nit_contratista": "",
+      "objeto": "PRESTACIoN DE SERVICIOS PROFESIONALES EN LA OFICINA DE TECNOLOGiA Y SISTEMAS DE INFORMACIoN DEL MINISTERIO DE EDUCACIoN NACIONAL PARA EL APOYO INTEGRAL A LOS DIVERSOS SISTEMAS DE INFORMACIoN ACTUALES Y LA ESTRUCTURACIoN Y DESARROLLO DE NUEVAS TECNOLOGiAS INFORMaTICAS Y SU PUESTA EN MARCHA EN EL SECTOR EDUCATIVO.",
+      "valor": 33708057,
+      "fecha_firma": "2011-04-01",
+      "duracion_dias": 104,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=12-12-984927"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "11-12-607718",
+      "entidad": "MINISTERIO DE EDUCACIÓN NACIONAL (MEN)",
+      "contratista": "HECTOR JAIME RENDON OSORIO",
+      "nit_contratista": "",
+      "objeto": "PRESTACIoN DE SERVICIOS PROFESIONALES EN LA OFICINA ASESORA DE PLANEACIoN FINANZAS Y SISTEMAS DE INFORMACIoN DEL MINISTERIO DE EDUCACIoN NACIONAL PARA EL APOYO INTEGRAL EN EL AJUSTE DE LOS SISTEMAS ACTUALES Y LA ESTRUCTURACIoN Y DESARROLLO DE NUEVAS TECNOLOGiAS INFORMaTICAS Y SU PUESTA EN MARCHA EN EL SECTOR EDUCATIVO.",
+      "valor": 31271769,
+      "fecha_firma": "2011-01-21",
+      "duracion_dias": 90,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=11-12-607718"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "12-12-983943",
+      "entidad": "MINISTERIO DE EDUCACIÓN NACIONAL (MEN)",
+      "contratista": "HECTOR JAIME RENDON OSORIO",
+      "nit_contratista": "",
+      "objeto": "PRESTACIoN DE SERVICIOS PROFESIONALES EN LA OFICINA ASESORA DE PLANEACIoN FINANZAS Y SISTEMAS DE INFORMACIoN DEL MINISTERIO DE EDUCACIoN NACIONAL PARA EL APOYO INTEGRAL EN EL AJUSTE DE LOS SISTEMAS ACTUALES Y LA ESTRUCTURACIoN Y DESARROLLO DE NUEVAS TECNOLOGiAS INFORMaTICAS Y SU PUESTA EN MARCHA EN EL SECTOR EDUCATIVO.",
+      "valor": 31271769,
+      "fecha_firma": "2011-01-21",
+      "duracion_dias": 90,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=12-12-983943"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

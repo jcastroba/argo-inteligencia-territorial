@@ -1,0 +1,233 @@
+{
+  "id": "jose-gregorio-orjuela-perez",
+  "nombre": "José Gregorio Orjuela Pérez",
+  "cedula": "15438256",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030 (Comisión Primera)",
+  "partido": "Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05002",
+    "05034",
+    "05093",
+    "05148",
+    "05172",
+    "05240",
+    "05306",
+    "05380",
+    "05425",
+    "05483",
+    "05541",
+    "05607",
+    "05615",
+    "05649",
+    "05652",
+    "05660",
+    "05664",
+    "05667",
+    "05690",
+    "05756",
+    "05761",
+    "05789",
+    "05809",
+    "05847",
+    "05873"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado de Rionegro (Oriente antioqueño). Fue concejal de Rionegro y dos veces diputado. En 2024 perdió su curul en la Asamblea por la inhabilidad de su hermano, funcionario de la Alcaldía de Rionegro. Sus fuentes de partido lo describen como el 'representante' del gobernador Andrés Julián Rendón, con quien trabaja hace 30 años. En 2026 fue el segundo más votado a la Cámara en Antioquia y gana en 25 municipios, con fuerza en el Oriente y el Suroeste. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. Las redes oficiales no se verificaron.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Derecho (con estudios en derecho administrativo y servicios públicos)"
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Concejal",
+      "entidad": "Concejo de Rionegro",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jose-gregorio-orjuela-perez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-27"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2024",
+      "cargo": "Diputado (dos periodos). La elección de 2023 fue anulada por el Consejo de Estado en julio de 2024",
+      "entidad": "Asamblea de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jose-gregorio-orjuela-perez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-27"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/asamblea-de-antioquia-gregorio-orjuela-diputado-pierde-curul-JD25040955",
+          "medio": "El Colombiano",
+          "fecha": "2024-07-19"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia, Comisión Primera",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jose-gregorio-orjuela-perez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-27"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 94727,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "descentralización / autonomía fiscal regional",
+      "postura": "a favor",
+      "evidencia": "Entre sus prioridades: autonomía fiscal de las regiones y el referendo de descentralización que impulsó el gobernador Rendón.",
+      "fecha": "2026-08-27",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jose-gregorio-orjuela-perez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-27"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Andrés Julián Rendón",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Gobernador de Antioquia. Fuentes del partido llaman a Orjuela su representante; él dice que trabajan juntos hace unos 30 años.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jose-gregorio-orjuela-perez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-27"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/asamblea-de-antioquia-gregorio-orjuela-diputado-pierde-curul-JD25040955",
+          "medio": "El Colombiano",
+          "fecha": "2024-07-19"
+        }
+      ]
+    },
+    {
+      "con": "Héctor Fabio Orjuela",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Hermano. Funcionario de carrera de la Alcaldía de Rionegro; en diciembre de 2022 fue secretario encargado de Gestión Humana, lo que causó la inhabilidad.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/asamblea-de-antioquia-gregorio-orjuela-diputado-pierde-curul-JD25040955",
+          "medio": "El Colombiano",
+          "fecha": "2024-07-19"
+        }
+      ]
+    },
+    {
+      "con": "Esteban Quintero y Juan Espinal",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fórmulas al Senado en 2026.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jose-gregorio-orjuela-perez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-27"
+        }
+      ]
+    },
+    {
+      "con": "Verónica Arango",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Diputada del Centro Democrático y parte de su equipo.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jose-gregorio-orjuela-perez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-27"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "otro",
+      "descripcion": "Fuentes de su partido le atribuyen manejo de burocracia departamental fuera del Valle de Aburrá antes de la elección; él lo niega. Su elección como diputado ya se había anulado por inhabilidad familiar.",
+      "severidad": "baja",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jose-gregorio-orjuela-perez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-27"
+        }
+      ]
+    }
+  ],
+  "controversias": [
+    {
+      "titulo": "Nulidad de su elección como diputado (2024) por inhabilidad: su hermano ejerció como secretario encargado en la Alcaldía de Rionegro. Decisión en firme del Consejo de Estado (segunda instancia).",
+      "estado": "archivado",
+      "fecha": "2024-07-19",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/asamblea-de-antioquia-gregorio-orjuela-diputado-pierde-curul-JD25040955",
+          "medio": "El Colombiano",
+          "fecha": "2024-07-19"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

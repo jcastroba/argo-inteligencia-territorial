@@ -1,0 +1,169 @@
+{
+  "id": "juan-felipe-lemos-uribe",
+  "nombre": "Juan Felipe Lemos Uribe",
+  "cedula": "71769373",
+  "tipo": "persona",
+  "rol_actual": "Exsenador (2018-2026); cabeza de lista de La U en 2026, no reelegido",
+  "partido": "Partido de la U",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05030",
+    "05034",
+    "05353",
+    "05364",
+    "05647",
+    "05656",
+    "05873"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Antioqueño con 16 años en el Congreso: representante (2010-2018) y senador (2018-2026), siempre en comisiones económicas. Presidió la Comisión Cuarta en 2023 y fue codirector de La U. Encabezó la lista de La U al Senado en 2026 y no alcanzó curul: quedó en el puesto 11 de una lista con 9 curules, con 72.757 votos. Gana en 7 municipios del Suroeste y el Occidente. Se presenta como defensor del sector cafetero y rural. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. No se encontraron controversias en las fuentes revisadas. El listado de proyectos en Congreso Visible no se desglosó. No aparece en SECOP.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2010",
+      "hasta": "2018",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/juan-felipe-lemos-cabeza-de-lista-partido-la-u-NF31522843",
+          "medio": "El Colombiano",
+          "fecha": "2025-12"
+        }
+      ]
+    },
+    {
+      "desde": "2018",
+      "hasta": "2026",
+      "cargo": "Senador (presidente de la Comisión Cuarta en 2023)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/4684-nuevo-presidente-de-la-comision-cuarta-manifesto-preocupacion-por-el-sector-cafetero",
+          "medio": "Senado",
+          "fecha": "2023-07"
+        }
+      ]
+    },
+    {
+      "desde": "2023",
+      "hasta": "",
+      "cargo": "Codirector",
+      "entidad": "Partido de la U",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/partidos-politicos/quien-sera-el-proximo-director-del-partido-de-la-u-habla-juan-felipe-lemos-846881",
+          "medio": "El Tiempo",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2025",
+      "hasta": "2026",
+      "cargo": "Cabeza de lista al Senado",
+      "entidad": "Partido de la U",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/colombia/2025/12/04/el-partido-de-la-u-escogio-a-juan-felipe-lemos-como-su-cabeza-de-lista-al-senado-de-la-republica/",
+          "medio": "Infobae",
+          "fecha": "2025-12-04"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2022",
+      "corporacion": "SENADO",
+      "votos": 87000,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/la-u-no-es-partido-de-opinion-sino-de-estructuras-regionales-entrevista-candiatos-congreso-juan-felipe-lemos-IJ32197942",
+          "medio": "El Colombiano (cifra aproximada: 'casi 87.000')",
+          "fecha": "2026-01-02"
+        }
+      ]
+    },
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 72757,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma a la salud",
+      "postura": "matizada",
+      "evidencia": "Propone una reforma 'desprovista de ideologías' que conserve lo que funciona.",
+      "fecha": "2026-01-02",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/la-u-no-es-partido-de-opinion-sino-de-estructuras-regionales-entrevista-candiatos-congreso-juan-felipe-lemos-IJ32197942",
+          "medio": "El Colombiano",
+          "fecha": "2026-01-02"
+        }
+      ]
+    },
+    {
+      "tema": "gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Critica al gobierno por desconocer la institucionalidad y por su política de salario mínimo; dice que La U busca un candidato que derrote al petrismo.",
+      "fecha": "2026-01-02",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/la-u-no-es-partido-de-opinion-sino-de-estructuras-regionales-entrevista-candiatos-congreso-juan-felipe-lemos-IJ32197942",
+          "medio": "El Colombiano",
+          "fecha": "2026-01-02"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Partido de la U (bancada: Ñoños, Besaile, Gnecco)",
+      "tipo_entidad": "partido",
+      "relacion": "aliado",
+      "detalle": "Defiende que las estructuras regionales no son exclusivas de La U.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/la-u-no-es-partido-de-opinion-sino-de-estructuras-regionales-entrevista-candiatos-congreso-juan-felipe-lemos-IJ32197942",
+          "medio": "El Colombiano",
+          "fecha": "2026-01-02"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

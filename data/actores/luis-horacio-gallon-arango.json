@@ -1,0 +1,188 @@
+{
+  "id": "luis-horacio-gallon-arango",
+  "nombre": "Luis Horacio Gallón Arango",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Precandidato a la Gobernación de Antioquia 2028-2031 (CD)",
+  "partido": "Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05034",
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "@horaciogallon",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Exsecretario de Infraestructura Física de Antioquia en el gobierno de Rendón, exrepresentante a la Cámara y exalcalde y exconcejal de Andes (Suroeste). Se presenta como precandidato del CD a la Gobernación, con el respaldo visible de Álvaro Uribe. Su gestión en Infraestructura (más de 1.100 km de pavimentación contratados) es su principal carta.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Concejal y alcalde",
+      "entidad": "Municipio de Andes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/amp/a-paso-firme-por-antioquia-asi-sera-la-gira-de-luis-horacio-gallon-por-el-oriente-antioqueno/1718602/",
+          "medio": "Minuto30",
+          "fecha": "2026-09-10"
+        },
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/andres-julian-rendon-pidio-renuncia-protocolaria-a-gabinete-5-funcionarios-irian-por-la-gobernacion-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2026-06-25"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/amp/a-paso-firme-por-antioquia-asi-sera-la-gira-de-luis-horacio-gallon-por-el-oriente-antioqueno/1718602/",
+          "medio": "Minuto30",
+          "fecha": "2026-09-10"
+        },
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/andres-julian-rendon-pidio-renuncia-protocolaria-a-gabinete-5-funcionarios-irian-por-la-gobernacion-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2026-06-25"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2026-07-01",
+      "cargo": "Secretario de Infraestructura Física",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/cambios-en-gobernacion-de-antioquia-se-agita-el-gabinete-andres-julian-rendon-anuncio-4-reemplazos-EB38930712",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-16"
+        },
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/andres-julian-rendon-pidio-renuncia-protocolaria-a-gabinete-5-funcionarios-irian-por-la-gobernacion-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2026-06-25"
+        }
+      ]
+    },
+    {
+      "desde": "2026-09",
+      "hasta": "",
+      "cargo": "Precandidato a la Gobernación",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/horacio-gallon-afianza-su-precandidatura-a-la-gobernacion-de-antioquia-con-el-respaldo-de-alvaro-uribe/1720549/",
+          "medio": "Minuto30",
+          "fecha": "2026-09-28"
+        },
+        {
+          "url": "https://www.elespectador.com/politica/centro-democratico-de-uribe-y-pacto-historico-de-petro-alistan-movimientos-para-revelar-candidatos-en-elecciones-del-2027/",
+          "medio": "El Espectador",
+          "fecha": "2026-09-28"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "alvaro-uribe-velez",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Uribe lo presentó como precandidato; Gallón destaca 'el total entusiasmo' de Uribe",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/horacio-gallon-afianza-su-precandidatura-a-la-gobernacion-de-antioquia-con-el-respaldo-de-alvaro-uribe/1720549/",
+          "medio": "Minuto30",
+          "fecha": "2026-09-28"
+        },
+        {
+          "url": "https://www.elespectador.com/politica/centro-democratico-de-uribe-y-pacto-historico-de-petro-alistan-movimientos-para-revelar-candidatos-en-elecciones-del-2027/",
+          "medio": "El Espectador",
+          "fecha": "2026-09-28"
+        }
+      ]
+    },
+    {
+      "con": "andres-julian-rendon-cardona",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Fue su secretario de Infraestructura",
+      "desde": "",
+      "hasta": "",
+      "confianza": "verificado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/cambios-en-gobernacion-de-antioquia-se-agita-el-gabinete-andres-julian-rendon-anuncio-4-reemplazos-EB38930712",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-16"
+        }
+      ]
+    },
+    {
+      "con": "alejandro-arbelaez",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Compite con él por el aval del CD; ambos salieron del gabinete de Rendón",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/centro-democratico-espera-2027-escoger-candidatos-y-otras-movidas-politicas-antioquia-CD43151003",
+          "medio": "El Colombiano",
+          "fecha": "2026-11-03"
+        },
+        {
+          "url": "https://es-us.noticias.yahoo.com/semana-presidenciales-antioquia-arranc%C3%B3-pulso-051901598.html",
+          "medio": "El Colombiano (vía Yahoo Noticias)",
+          "fecha": "2026-06-28"
+        }
+      ]
+    },
+    {
+      "con": "Centro Democrático",
+      "tipo_entidad": "partido",
+      "relacion": "aliado",
+      "detalle": "Precandidato del partido",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/horacio-gallon-afianza-su-precandidatura-a-la-gobernacion-de-antioquia-con-el-respaldo-de-alvaro-uribe/1720549/",
+          "medio": "Minuto30",
+          "fecha": "2026-09-28"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

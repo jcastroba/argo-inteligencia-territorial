@@ -18,6 +18,18 @@ function write(list) {
   subs.forEach(f => f())
 }
 const subscribe = f => (subs.add(f), () => subs.delete(f))
+
+// Seed rumours gathered from public press (data/out/bitacora_semilla.json) merge once per browser.
+const SEED_KEY = 'argo-bitacora-seed-v1'
+try {
+  if (!localStorage.getItem(SEED_KEY)) {
+    fetch('/data/bitacora_semilla.json').then(r => (r.ok ? r.json() : [])).then(seed => {
+      const ids = new Set(read().map(n => n.id))
+      write([...read(), ...seed.filter(n => n.id && !ids.has(n.id))])
+      localStorage.setItem(SEED_KEY, '1')
+    }).catch(() => {})
+  }
+} catch {}
 export const useNotas = () => useSyncExternalStore(subscribe, read)
 export const notasDe = actorId => read().filter(n => n.actores?.includes(actorId))
 export const notasNoVerificadas = () => read().filter(n => !n.verificado && n.actores?.length >= 2)

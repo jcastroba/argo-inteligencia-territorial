@@ -1,0 +1,187 @@
+{
+  "id": "jaime-alonso-cano-martinez",
+  "nombre": "Jaime Alonso Cano Martínez",
+  "cedula": "8404046",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030 (Comisión Séptima)",
+  "partido": "Partido Conservador Colombiano",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05079",
+    "05086",
+    "05145",
+    "05150",
+    "05310",
+    "05347",
+    "05360",
+    "05856"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Varias veces diputado de Antioquia. En 2025 el Consejo de Estado lo dejó sin curul por doble militancia. Es del equipo de Carlos Andrés Trujillo (Itagüí), una estructura de conservadores que apoyaron algunas reformas del gobierno Petro, y reemplazó en la Cámara a Daniel Restrepo. Sus banderas son el medio ambiente, el bienestar animal y las personas mayores. Su fuerza está en Itagüí, Barbosa y el Norte y el Suroeste (gana en 8 municipios). Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. El único registro de SECOP con su cédula es un comodato de 2013 de bienes muebles de la Gobernación a la Asamblea; no es un contrato personal. No se halló formación académica.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "2025",
+      "cargo": "Diputado (varios periodos; se le anuló la curul por doble militancia en mayo de 2025)",
+      "entidad": "Asamblea de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jaime-alonso-cano-martinez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senador-carlos-andres-trujillo-corrupcion-ungrd-buscara-la-alcaldia-de-itagui-KB30139443",
+          "medio": "El Colombiano",
+          "fecha": "2025-10-20"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jaime-alonso-cano-martinez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 64184,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "medio ambiente y bienestar animal",
+      "postura": "a favor",
+      "evidencia": "Son sus banderas declaradas.",
+      "fecha": "2026-08-24",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jaime-alonso-cano-martinez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Carlos Andrés Trujillo González",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Senador y exalcalde de Itagüí. Cano hace parte de su equipo.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jaime-alonso-cano-martinez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senador-carlos-andres-trujillo-corrupcion-ungrd-buscara-la-alcaldia-de-itagui-KB30139443",
+          "medio": "El Colombiano",
+          "fecha": "2025-10-20"
+        }
+      ]
+    },
+    {
+      "con": "daniel-restrepo-carmona",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Del mismo grupo; Cano lo reemplazó en la Cámara.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senador-carlos-andres-trujillo-corrupcion-ungrd-buscara-la-alcaldia-de-itagui-KB30139443",
+          "medio": "El Colombiano",
+          "fecha": "2025-10-20"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "14-4-2266224",
+      "entidad": "ANTIOQUIA - GOBERNACIÓN",
+      "contratista": "ASMBLEA DEPARTAMENTAL DE ANTIOQUIA",
+      "nit_contratista": "8404046",
+      "objeto": "EL DEPARTAMENTO DE ANTIOQUIA ENTREGA A TITULO DE COMODATO A LA ASAMBLEA DEPARTAMENTAL DE ANTIOQUIA BIENES MUEBLES DE OFICINA PARA CUMPLIR CON FUNCIONES ADMINISTRATIVAS",
+      "valor": 128870775,
+      "fecha_firma": "2013-11-25",
+      "duracion_dias": 1065,
+      "vinculo": "Comodato de bienes muebles de la Gobernación a la Asamblea; SECOP registra la cédula del actor como contraparte (probablemente firmó como directivo de la Asamblea, inferido). No es un contrato personal.",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=14-4-2266224"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "otro",
+      "descripcion": "Críticos del trujillismo denuncian que la Alcaldía de Itagüí (de Diego León Torres, protegido de Trujillo) le aprobó de forma exprés los permisos de propaganda electoral.",
+      "severidad": "baja",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jaime-alonso-cano-martinez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "controversias": [
+    {
+      "titulo": "El Consejo de Estado anuló su curul de diputado por doble militancia en las elecciones regionales de 2023. Después presentó renuncia.",
+      "estado": "archivado",
+      "fecha": "2025-05",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senador-carlos-andres-trujillo-corrupcion-ungrd-buscara-la-alcaldia-de-itagui-KB30139443",
+          "medio": "El Colombiano",
+          "fecha": "2025-10-20"
+        },
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jaime-alonso-cano-martinez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

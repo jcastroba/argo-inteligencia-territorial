@@ -1,0 +1,281 @@
+{
+  "id": "juan-diego-gomez-jimenez",
+  "nombre": "Juan Diego Gómez Jiménez",
+  "cedula": "71758156",
+  "tipo": "persona",
+  "rol_actual": "Expresidente del Congreso (2021-2022); candidato al Senado no elegido en 2026",
+  "partido": "Partido Conservador Colombiano",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05093",
+    "05142",
+    "05197",
+    "05576",
+    "05652",
+    "05847",
+    "05893"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado de la Universidad de Medellín, nacido en 1975. Se formó en El Coraje, el movimiento de Fabio Valencia Cossio, y heredó la base de su tío, el representante Pedro Jiménez. Fue diputado (2004-2009), representante (2010-2014), senador (2014-2022) y presidente del Congreso en 2021-2022. Perdió la Gobernación en 2023. En 2024 tuvo contratos con la CAR de Cundinamarca y la Contraloría por $187,8 millones. En 2026 no logró volver al Senado (puesto 15 en una lista con 10 curules). Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Derecho, Universidad de Medellín",
+      "Maestría en Estudios Políticos"
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2004",
+      "hasta": "2009",
+      "cargo": "Diputado",
+      "entidad": "Asamblea de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2018-2022/congresistas/senado/juan-diego-gomez-jimenez",
+          "medio": "Universidad del Rosario",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2010",
+      "hasta": "2014",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2018-2022/congresistas/senado/juan-diego-gomez-jimenez",
+          "medio": "Universidad del Rosario",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2014",
+      "hasta": "2022",
+      "cargo": "Senador (presidente del Senado y del Congreso 2021-2022)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/juan-diego-gomez-presidente-del-senado-heredero-del-poderoso-fabio-valencia-cossio/",
+          "medio": "Las2orillas",
+          "fecha": "2021-07-20"
+        }
+      ]
+    },
+    {
+      "desde": "2023",
+      "hasta": "2023",
+      "cargo": "Candidato a la Gobernación de Antioquia (no elegido)",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-juan-diego-gomez-candidato-a-gobernacion-de-antioquia-MG21052835",
+          "medio": "El Colombiano",
+          "fecha": "2023"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2024",
+      "cargo": "Contratista: asesor de la Unidad de Reacción Inmediata (CGR) y asesor jurídico legislativo (CAR Cundinamarca)",
+      "entidad": "Contraloría General / CAR Cundinamarca",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5921588&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2024-04-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2018",
+      "corporacion": "SENADO",
+      "votos": 74243,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/elecciones-2026-candidatos-conservador-congreso-DE28681828",
+          "medio": "El Colombiano",
+          "fecha": "2025-08-21"
+        }
+      ]
+    },
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 45543,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Fabio Valencia Cossio",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Jefe del movimiento conservador El Coraje, en el que se formó.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/juan-diego-gomez-presidente-del-senado-heredero-del-poderoso-fabio-valencia-cossio/",
+          "medio": "Las2orillas",
+          "fecha": "2021-07-20"
+        }
+      ]
+    },
+    {
+      "con": "Pedro Jiménez",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Tío materno, exrepresentante por Antioquia, cuya base electoral heredó.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/juan-diego-gomez-presidente-del-senado-heredero-del-poderoso-fabio-valencia-cossio/",
+          "medio": "Las2orillas",
+          "fecha": "2021-07-20"
+        }
+      ]
+    },
+    {
+      "con": "Orlando Gómez",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Padre. Mencionado en una indagación por presunto acceso irregular a tierras que, según la fuente, no prosperó.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/juan-diego-gomez-presidente-del-senado-heredero-del-poderoso-fabio-valencia-cossio/",
+          "medio": "Las2orillas",
+          "fecha": "2021-07-20"
+        }
+      ]
+    },
+    {
+      "con": "nicolas-albeiro-echeverry-alvaran",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fórmula a la Cámara en 2026 (Conservadores de Vida / Conservadores por Naturaleza).",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/elecciones-2026-candidatos-conservador-congreso-DE28681828",
+          "medio": "El Colombiano",
+          "fecha": "2025-08-21"
+        }
+      ]
+    },
+    {
+      "con": "Juan Esteban Villegas",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Diputado de su equipo en 2026.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/elecciones-2026-candidatos-conservador-congreso-DE28681828",
+          "medio": "El Colombiano",
+          "fecha": "2025-08-21"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.6165826",
+      "entidad": "CORPORACION AUTONOMA REGIONAL DE CUNDINAMARCA - CAR.",
+      "contratista": "JUAN DIEGO GOMEZ JIMENEZ",
+      "nit_contratista": "71758156",
+      "objeto": "Prestar servicios profesionales a la Dirección Jurídica de la Corporación Autónoma Regional de Cundinamarca - CAR en la gestión jurídica de los asuntos legislativos en especial el seguimiento y análisis permanente de los proyectos de ley y actos legislativos que involucren temas de interés de la Corporación.",
+      "valor": 135000000,
+      "fecha_firma": "2024-04-03",
+      "duracion_dias": 272,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5921588&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.5977917",
+      "entidad": "CGR-NIVEL CENTRAL",
+      "contratista": "JUAN DIEGO GOMEZ JIMENEZ",
+      "nit_contratista": "71758156",
+      "objeto": "ASESORAR SOBRE ASUNTOS ESTRATÉGICOS ACORDES A LA MISIONALIDAD DE LA UNIDAD DE REACCIÓN INMEDIATA DE LA DIARI",
+      "valor": 52800000,
+      "fecha_firma": "2024-02-20",
+      "duracion_dias": 131,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5695291&isFromPublicArea=True&isModal=true&asPopupView=true"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "puerta_giratoria",
+      "descripcion": "Tras perder la Gobernación (octubre de 2023), firmó en 2024 dos contratos de prestación de servicios: asesoría estratégica a la Unidad de Reacción Inmediata de la Contraloría General ($52,8 millones) y asesoría jurídica legislativa a la CAR de Cundinamarca ($135 millones). En 2026 volvió a ser candidato al Congreso.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5695291&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2024-02-20"
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5921588&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2024-04-03"
+        }
+      ]
+    }
+  ],
+  "controversias": [
+    {
+      "titulo": "Mencionado entre personas que presuntamente se reunieron con directivos de Odebrecht; las investigaciones no prosperaron",
+      "estado": "archivado",
+      "fecha": "2021-07-20",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/juan-diego-gomez-presidente-del-senado-heredero-del-poderoso-fabio-valencia-cossio/",
+          "medio": "Las2orillas",
+          "fecha": "2021-07-20"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

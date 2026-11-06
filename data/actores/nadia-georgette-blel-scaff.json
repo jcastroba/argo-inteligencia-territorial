@@ -1,0 +1,206 @@
+{
+  "id": "nadia-georgette-blel-scaff",
+  "nombre": "Nadia Georgette Blel Scaff",
+  "cedula": "52890539",
+  "tipo": "persona",
+  "rol_actual": "Senadora de la República 2026-2030 (cuarto periodo)",
+  "partido": "Partido Conservador Colombiano",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "13"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogada de Cartagena, nacida en 1981, senadora desde 2014. En 2024 se convirtió en la primera mujer en presidir el Partido Conservador y luego renunció a la presidencia. Es hija del exsenador Vicente Blel Saad, condenado por la Corte Suprema por concierto para delinquir agravado (alianzas con paramilitares), y hermana del exgobernador de Bolívar Vicente Blel Scaff. En 2026 fue la mujer más votada al Senado (182.333 según el MMV).",
+  "perfil_tecnico": {
+    "formacion": [
+      "Abogada"
+    ],
+    "profesion": "Abogada"
+  },
+  "timeline": [
+    {
+      "desde": "2014",
+      "hasta": "2030",
+      "cargo": "Senadora de la República (2014-2018, 2018-2022, 2022-2026, 2026-2030)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nadia_Blel",
+          "medio": "Wikipedia",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.valoraanalitik.com/nadia-blel-del-caribe-y-daniel-briceno-se-convierten-en-los-mas-votados-en-colombia-otras-figuras-politicas-se-quedan-por-fuera/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-03"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2025",
+      "cargo": "Presidenta del Partido Conservador",
+      "entidad": "Partido Conservador Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.eluniversal.com.co/politica/2024/07/25/nadia-blel-se-convierte-en-la-primera-mujer-presidenta-del-partido-conservador/",
+          "medio": "El Universal",
+          "fecha": "2024-07-25"
+        },
+        {
+          "url": "https://www.bluradio.com/politica/senadora-nadia-blel-renuncio-a-la-presidencia-del-partido-conservador-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2025-12"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 182333,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma a la salud",
+      "postura": "en contra",
+      "evidencia": "Se le reconoce haber liderado el hundimiento de la reforma en la Comisión Séptima del Senado; dijo que fue una decisión de bancada.",
+      "fecha": "2024-04",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/politica/articulo/nadia-blel-el-gobierno-debe-sentarse-a-resolver-la-sostenibilidad-financiera-del-sistema-de-salud/202445/",
+          "medio": "Semana",
+          "fecha": "2024-04"
+        }
+      ]
+    },
+    {
+      "tema": "reforma laboral",
+      "postura": "en contra",
+      "evidencia": "Firmó la ponencia de archivo en la Comisión Séptima; Petro la criticó públicamente.",
+      "fecha": "2025",
+      "fuentes": [
+        {
+          "url": "https://www.bluradio.com/nacion/la-historia-detras-de-los-conservadores-que-respaldaron-la-reforma-laboral-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2025"
+        },
+        {
+          "url": "https://www.semana.com/politica/articulo/petro-acuso-a-la-senadora-nadia-blel-de-meterse-en-las-casas-de-los-trabajadores-para-quitarles-el-descanso-y-el-mercado/202537/",
+          "medio": "Semana",
+          "fecha": "2025"
+        }
+      ]
+    },
+    {
+      "tema": "reforma pensional",
+      "postura": "en contra",
+      "evidencia": "Como presidenta del partido dijo que no acompañaba la pensional del gobierno y sancionó a representantes que la votaron.",
+      "fecha": "2024",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/politica/articulo/nadia-blel-el-gobierno-debe-sentarse-a-resolver-la-sostenibilidad-financiera-del-sistema-de-salud/202445/",
+          "medio": "Semana",
+          "fecha": "2024-04"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Vicente Blel Saad",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Padre; exsenador condenado por la Corte Suprema por concierto para delinquir agravado (alianzas con paramilitares en Bolívar).",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nadia_Blel",
+          "medio": "Wikipedia",
+          "fecha": ""
+        },
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2024/7/quien-es-nadia-blel-la-nueva-presidenta-del-partido-conservador",
+          "medio": "Cambio",
+          "fecha": "2024-07"
+        }
+      ]
+    },
+    {
+      "con": "Vicente Blel Scaff",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Hermano; gobernador de Bolívar 2020-2023.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nadia_Blel",
+          "medio": "Wikipedia",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "con": "Yamil Arana (gobernador de Bolívar)",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "La Silla Vacía dice que Arana contó con el apoyo de Vicente Blel Saad en 2022.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/maria-camila-salas-salas",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Partido Conservador Colombiano",
+      "tipo_entidad": "partido",
+      "relacion": "aliado",
+      "detalle": "Fue su presidenta.",
+      "desde": "2024-07-25",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.eluniversal.com.co/politica/2024/07/25/nadia-blel-se-convierte-en-la-primera-mujer-presidenta-del-partido-conservador/",
+          "medio": "El Universal",
+          "fecha": "2024-07-25"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

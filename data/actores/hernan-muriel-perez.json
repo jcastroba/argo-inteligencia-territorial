@@ -1,0 +1,136 @@
+{
+  "id": "hernan-muriel-perez",
+  "nombre": "Hernán Muriel Pérez",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030 (cabeza de lista del Pacto Histórico)",
+  "partido": "Pacto Histórico",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05",
+    "05001"
+  ],
+  "redes": {
+    "x": "@Hernan_MurielP",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Creador de contenido de la comuna 4 (Aranjuez) de Medellín, conocido en redes como 'Cofradía para el Cambio' y coordinador de la campaña de Iván Cepeda en Antioquia. Ganó la consulta interna del Pacto con unos 41.600 votos y encabezó la lista cerrada a la Cámara. En mayo de 2026 lideró una protesta frente a la casa de Álvaro Uribe en Llanogrande que terminó en confrontación.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": "Creador de contenido; activista"
+  },
+  "timeline": [
+    {
+      "desde": "2025",
+      "hasta": "2026",
+      "cargo": "Coordinador de la campaña de Iván Cepeda en Antioquia",
+      "entidad": "Pacto Histórico",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/silla-nacional/cepeda-organizo-una-militancia-en-antioquia-para-pelear-en-la-casa-de-uribe/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-05"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/hernan-muriel-perez",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.elcolombiano.com/colombia/camara-de-representantes-lista-completa-20262030-BO35085721",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-30"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": null,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/camara-de-representantes-lista-completa-20262030-BO35085721",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-30"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Iván Cepeda",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Coordinador de su campaña en Antioquia.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/silla-nacional/cepeda-organizo-una-militancia-en-antioquia-para-pelear-en-la-casa-de-uribe/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-05"
+        }
+      ]
+    },
+    {
+      "con": "Álvaro Uribe Vélez",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Lo señaló de dirigir la protesta en su casa.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/colombia/2026/05/20/quien-es-hernan-muriel-el-congresista-lider-de-la-violenta-protesta-frente-a-la-casa-de-alvaro-uribe/",
+          "medio": "Vanguardia",
+          "fecha": "2026-05-20"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Protesta frente a la casa de Álvaro Uribe en Llanogrande (Rionegro) con confrontaciones con militantes del CD; no se reportó acción legal",
+      "estado": "denuncia_prensa",
+      "fecha": "2026-05-19",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/colombia/2026/05/20/quien-es-hernan-muriel-el-congresista-lider-de-la-violenta-protesta-frente-a-la-casa-de-alvaro-uribe/",
+          "medio": "Vanguardia",
+          "fecha": "2026-05-20"
+        },
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/protesta-de-pacto-historico-cerca-a-la-finca-del-expresidente-alvaro-uribe-suspendio-su-agenda-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2026-05"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Votos: lista cerrada, no hay votos individuales.",
+  "actualizado": "2026-11-06"
+}

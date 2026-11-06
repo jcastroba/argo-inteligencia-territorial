@@ -22,8 +22,9 @@ function style() {
   return [
     { selector: 'node', style: {
       shape: n => SHAPE[n.data('tipo')] || 'ellipse', 'background-color': n => n.data('fill'), 'border-width': 1.5, 'border-color': text,
-      width: n => n.data('size'), height: n => n.data('size'), label: 'data(short)', 'font-family': 'Montserrat', 'font-size': 9,
-      color: text, 'text-valign': 'bottom', 'text-margin-y': 3, 'text-outline-color': surface, 'text-outline-width': 2, 'min-zoomed-font-size': 7 } },
+      width: n => n.data('size'), height: n => n.data('size'), label: 'data(short)', 'font-family': 'Montserrat', 'font-size': 11, 'font-weight': 600,
+      color: text, 'text-valign': 'bottom', 'text-margin-y': 3, 'text-outline-color': surface, 'text-outline-width': 2, 'min-zoomed-font-size': 3, 'text-max-width': 110, 'text-wrap': 'ellipsis' } },
+    { selector: 'node[tipo="empresa"], node[tipo="entidad"], node[tipo="medio"]', style: { 'font-size': 8, 'font-weight': 400 } },
     { selector: 'node[?electo]', style: { 'border-width': 3, 'border-color': css('--accent') } },
     { selector: 'node[tipo="empresa"]', style: { 'background-color': surface, 'border-color': css('--highlight-text') } },
     { selector: 'node[tipo="entidad"]', style: { 'background-color': css('--surface-2'), 'border-color': css('--primary'), 'border-width': 2 } },

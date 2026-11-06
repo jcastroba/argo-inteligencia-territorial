@@ -1,0 +1,202 @@
+{
+  "id": "camilo-andres-gomez-mosquera",
+  "nombre": "Camilo Andrés Gómez Mosquera",
+  "cedula": "1037606179",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030 (Comisión Tercera)",
+  "partido": "Partido Liberal Colombiano",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05031",
+    "05051",
+    "05091",
+    "05107",
+    "05129",
+    "05212",
+    "05234",
+    "05266",
+    "05284",
+    "05321",
+    "05585",
+    "05543",
+    "05591",
+    "05631",
+    "05736",
+    "05895"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado de Envigado, con estudios en contratación estatal y seguridad social. Fue concejal de Envigado, asesor jurídico de Plaza Mayor y miembro del consejo directivo de la Universidad de Envigado. Es la ficha a la Cámara del grupo liberal de Héctor Londoño y Braulio Espinosa, en reemplazo de Julián Peinado, y fue el liberal más votado a la Cámara en Antioquia en 2026. Gana en 16 municipios, con el mismo mapa de su fórmula, Santiago Montoya. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. No aparece como contratista en SECOP (búsqueda por cédula). Las redes oficiales no se verificaron.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Derecho (con estudios en contratación estatal y seguridad social)"
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Asesor jurídico",
+      "entidad": "Plaza Mayor Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-camilo-andres-gomez-mosquera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Miembro del consejo directivo",
+      "entidad": "Institución Universitaria de Envigado",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-camilo-andres-gomez-mosquera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2025",
+      "cargo": "Concejal (renunció para aspirar a la Cámara)",
+      "entidad": "Concejo de Envigado",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-camilo-andres-gomez-mosquera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-camilo-andres-gomez-mosquera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 73726,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma a la salud y pensional",
+      "postura": "matizada",
+      "evidencia": "Dice que los debates sobre salud y pensiones deben ser técnicos y no políticos. Su interés declarado es vigilar la regla fiscal.",
+      "fecha": "2026-08-17",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-camilo-andres-gomez-mosquera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Héctor Londoño",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Exalcalde de Envigado y 'cacique' del municipio, según La Silla Vacía. Lo juzgan por corrupción junto al alcalde Raúl Cardona.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-camilo-andres-gomez-mosquera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "con": "Braulio Espinosa",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Exalcalde de Envigado que lo respalda.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-camilo-andres-gomez-mosquera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "con": "santiago-montoya-montoya",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fórmula al Senado.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-camilo-andres-gomez-mosquera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "con": "Julián Peinado",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Representante del mismo grupo; Gómez lo reemplaza.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-camilo-andres-gomez-mosquera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

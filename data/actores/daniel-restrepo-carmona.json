@@ -1,0 +1,221 @@
+{
+  "id": "daniel-restrepo-carmona",
+  "nombre": "Daniel Restrepo Carmona",
+  "cedula": "1036635133",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030 (Comisión Sexta)",
+  "partido": "Partido Conservador Colombiano",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05002",
+    "05079",
+    "05086",
+    "05145",
+    "05150",
+    "05190",
+    "05310",
+    "05347",
+    "05360",
+    "05380",
+    "05670",
+    "05756",
+    "05837",
+    "05842",
+    "05856"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado de Medellín, nacido en 1991. Es el heredero político de Carlos Andrés Trujillo, el 'hegemón de Itagüí'. Fue concejal de Itagüí (2016-2022), funcionario de la Secretaría de Hacienda de Itagüí y representante a la Cámara (2022-2026). Votó a favor de la reforma pensional y el partido lo sancionó por eso. Es mencionado en la investigación de la Corte Suprema por contratos de Invías. En 2026 pasó al Senado en el cupo de Trujillo. Su fuerza está en Itagüí, La Estrella y el Norte y el Oriente lejano (gana en 15 municipios). Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. No aparece como contratista en SECOP por cédula. Las coincidencias solo por nombre (14) no se atribuyen por riesgo de homónimos.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Derecho",
+      "Especialización en Contratación Estatal, Institución Universitaria de Envigado"
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Funcionario de la Secretaría de Hacienda (dos años, en la alcaldía de Carlos Andrés Trujillo)",
+      "entidad": "Alcaldía de Itagüí",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=243776",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "desde": "2016",
+      "hasta": "2022",
+      "cargo": "Concejal (elegido en 2015 por Itagüí Somos Todos y en 2019 por el Partido Conservador)",
+      "entidad": "Concejo de Itagüí",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=243776",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara por Antioquia (Comisión Tercera y Comisión de Acusaciones)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/daniel-restrepo-carmona",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=243776",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2022",
+      "corporacion": "CAMARA",
+      "votos": 78187,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/elecciones-2026-candidatos-conservador-congreso-DE28681828",
+          "medio": "El Colombiano",
+          "fecha": "2025-08-21"
+        }
+      ]
+    },
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 124011,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma pensional",
+      "postura": "a favor",
+      "evidencia": "Votó a favor; la veeduría del Partido Conservador lo sancionó con 90 días sin voz ni voto.",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=243776",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "tema": "reforma a la salud",
+      "postura": "matizada",
+      "evidencia": "Votó los impedimentos en la plenaria de la Cámara, lo que según La Silla ayudó a despejar el trámite.",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=243776",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Carlos Andrés Trujillo González",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Exalcalde de Itagüí (2012-2015) y senador desde 2018. Lo anunció como su reemplazo en el Senado. Trujillo aparece salpicado por el caso UNGRD.",
+      "desde": "2015",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senador-carlos-andres-trujillo-corrupcion-ungrd-buscara-la-alcaldia-de-itagui-KB30139443",
+          "medio": "El Colombiano",
+          "fecha": "2025-10-20"
+        }
+      ]
+    },
+    {
+      "con": "jaime-alonso-cano-martinez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Del mismo grupo (Equipo de Antioquia); lo reemplazó en la Cámara.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senador-carlos-andres-trujillo-corrupcion-ungrd-buscara-la-alcaldia-de-itagui-KB30139443",
+          "medio": "El Colombiano",
+          "fecha": "2025-10-20"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Mencionado entre los congresistas de la indagación de la Corte Suprema por presunta corrupción en contratos de Invías",
+      "estado": "investigación",
+      "fecha": "2025",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=243776",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "titulo": "Sancionado por la veeduría del Partido Conservador con 90 días sin voz ni voto por apoyar la reforma pensional",
+      "estado": "archivado",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=243776",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

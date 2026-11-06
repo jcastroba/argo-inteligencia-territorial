@@ -1,0 +1,168 @@
+{
+  "id": "martha-isabel-ruiz-solera",
+  "nombre": "Martha Isabel Ruiz Solera",
+  "cedula": "50935618",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Córdoba 2026-2030",
+  "partido": "Pr1mero Córdoba (coalición del gobernador Erasmo Zuleta)",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "23"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Psicóloga y exgestora social de Córdoba durante la gobernación de su esposo, el liberal Orlando Benítez Mora (2020-2023). Fue su primera aspiración electoral: llegó a la Cámara con 104.645 votos en la coalición del gobernador Zuleta, con apoyo de una parte del liberalismo (el senador Fabio Amín, entre otros).",
+  "perfil_tecnico": {
+    "formacion": [
+      "Psicóloga",
+      "Especialista en gerencia de la salud y en gobierno"
+    ],
+    "profesion": "Psicóloga"
+  },
+  "timeline": [
+    {
+      "desde": "2020",
+      "hasta": "2023",
+      "cargo": "Gestora social del departamento",
+      "entidad": "Gobernación de Córdoba",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/martha-isabel-ruiz-solera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Córdoba (Comisión Primera)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/martha-isabel-ruiz-solera/",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        },
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/martha-isabel-ruiz-solera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 104645,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Orlando Benítez Mora",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Esposo; gobernador liberal de Córdoba 2020-2023; la apoya.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/martha-isabel-ruiz-solera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Fabio Amín",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Senador liberal; la respalda.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/martha-isabel-ruiz-solera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Erasmo Zuleta Bechara",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Gobernador; Pr1mero Córdoba es su coalición.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/martha-isabel-ruiz-solera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Jorge David 'Davo' Pastrana",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Exalcalde de Sahagún y aspirante al Senado (Colombia Renaciente).",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/martha-isabel-ruiz-solera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Lormandy Martínez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Exalcalde de San Antero.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/martha-isabel-ruiz-solera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

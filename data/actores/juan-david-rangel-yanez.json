@@ -1,0 +1,147 @@
+{
+  "id": "juan-david-rangel-yanez",
+  "nombre": "Juan David Rangel Yanez",
+  "cedula": "10784332",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Córdoba 2026-2030",
+  "partido": "Pr1mero Córdoba (coalición del gobernador Erasmo Zuleta)",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "23",
+    "23001"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Le dicen 'El 20'. Fue concejal de Montería (2022-2025) por Colombia Renaciente, conocido como 'el concejal del deporte'. Viene del equipo de barrio de los hermanos Besaile y fue el candidato del gobernador Erasmo Zuleta Bechara. Encabezó la coalición Pr1mero Córdoba, que fue la más votada a la Cámara en Córdoba (131.486 votos).",
+  "perfil_tecnico": {
+    "formacion": [
+      "Tecnólogo en administración de negocios agropecuarios"
+    ],
+    "profesion": "Tecnólogo"
+  },
+  "timeline": [
+    {
+      "desde": "2022",
+      "hasta": "2025",
+      "cargo": "Concejal de Montería (Colombia Renaciente)",
+      "entidad": "Concejo de Montería",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-rangel-yanez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Córdoba",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-rangel-yanez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 131486,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Erasmo Zuleta Bechara",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Gobernador de Córdoba; Rangel 'es el candidato del gobernador'.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-rangel-yanez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Edwin Besaile",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Exgobernador destituido e inhabilitado; lo respalda.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-rangel-yanez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Jhony Besaile",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Congresista acusado de falsedad ideológica en documento público; lo respalda.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-rangel-yanez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "martha-isabel-ruiz-solera",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Compañera de la lista Pr1mero Córdoba.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "verificado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/martha-isabel-ruiz-solera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

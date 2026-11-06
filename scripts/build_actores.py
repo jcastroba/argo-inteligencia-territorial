@@ -32,15 +32,40 @@ def load():
     return actores, errores
 
 
+CANON = [  # first match wins; specific before generic
+    (r"NUEVO LIBERALISMO", "Nuevo Liberalismo"), (r"CENTRO DEMOCR", "Centro Democrático"),
+    (r"PACTO HIST", "Pacto Histórico"), (r"CONSERVADOR", "Partido Conservador"), (r"LIBERAL", "Partido Liberal"),
+    (r"PARTIDO DE LA U|UNI.N POR LA GENTE", "Partido de la U"), (r"CAMBIO RADICAL", "Cambio Radical"),
+    (r"ALIANZA VERDE", "Alianza Verde"), (r"CREEMOS", "Creemos"), (r"SALVACI.N NACIONAL|DEFENSORES DE LA PATRIA", "Salvación Nacional"),
+    (r"DIGNIDAD", "Dignidad y Compromiso"), (r"AHORA COLOMBIA", "Ahora Colombia"), (r"PR1MERO C.RDOBA", "Pr1mero Córdoba"),
+]
+
+
+def partido_canon(p):
+    up = unicodedata.normalize("NFKD", p).encode("ascii", "ignore").decode().upper()
+    for pat, name in CANON:
+        if re.search(pat, up):
+            return name
+    return re.sub(r"\s*\(.*?\)", "", p).split(" / ")[0].strip()
+
+
 def build_graph(actores):
     nodes, edges = {}, []
     ids = {a["id"] for a in actores}
     by_name = {slug(a.get("nombre", "")): a["id"] for a in actores}
 
+    is_slug = lambda s: bool(re.fullmatch(r"[a-z0-9-]+", s or ""))
+
     def node(nid, label, tipo, **extra):
+        # Relations sometimes cite another actor by slug: show a readable name, and upgrade it if a real name appears later.
         if nid not in nodes:
-            nodes[nid] = {"id": nid, "label": label, "tipo": tipo, **extra}
+            nodes[nid] = {"id": nid, "label": label.replace("-", " ").title() if is_slug(label) else label,
+                          "tipo": tipo, "_slug": is_slug(label), **extra}
+        elif nodes[nid]["_slug"] and not is_slug(label):
+            nodes[nid].update(label=label, _slug=False)
         return nid
+
+    NO_PARTIDO = re.compile(r"no indicado|sin aval|sin partido|^origen|por definir", re.I)
 
     def edge(a, b, rel, **extra):
         edges.append({"id": f"e{len(edges)}", "source": a, "target": b, "rel": rel, **extra})
@@ -49,12 +74,16 @@ def build_graph(actores):
         pid = node(a["id"], a.get("nombre", a["id"]), "persona", partido=a.get("partido", ""),
                    electo=any(e.get("elegido") for e in a.get("electoral", [])),
                    votos=max([e.get("votos") or 0 for e in a.get("electoral", [])] or [0]))
-        if a.get("partido"):
-            edge(pid, node("partido:" + slug(a["partido"]), a["partido"], "partido", partido=a["partido"]), "militancia")
+        if a.get("partido") and not NO_PARTIDO.search(a["partido"]):
+            pc = partido_canon(a["partido"])
+            edge(pid, node("partido:" + slug(pc), pc, "partido", partido=pc), "militancia")
         for r in a.get("relaciones", []):
             con = r.get("con") or ""
             target = con if con in ids else by_name.get(slug(con))
             tipo = r.get("tipo_entidad", "persona")
+            if tipo == "partido":
+                con = partido_canon(con)
+                target = None
             if not target:
                 target = node(f"{tipo}:{slug(con)}", con, tipo)
             edge(pid, target, r.get("relacion", "otro"), detalle=r.get("detalle", ""),
@@ -79,7 +108,7 @@ def build_graph(actores):
         if e["source"] != e["target"] and k not in seen:
             seen.add(k)
             uniq.append(e)
-    return list(nodes.values()), uniq
+    return [{k: v for k, v in n.items() if k != "_slug"} for n in nodes.values()], uniq
 
 
 def main():

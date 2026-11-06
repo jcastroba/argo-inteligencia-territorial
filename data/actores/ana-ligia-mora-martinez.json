@@ -1,0 +1,147 @@
+{
+  "id": "ana-ligia-mora-martinez",
+  "nombre": "Ana Ligia Mora Martínez",
+  "cedula": "32105713",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030 (Comisión Quinta)",
+  "partido": "Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05101",
+    "05209",
+    "05308",
+    "05885"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Ingeniera de la Universidad de Medellín y ambientalista. Fue diputada (2016-2019), directora de Corantioquia (reelegida para 2020-2023) y secretaria de Medio Ambiente de Medellín. Llegó a la Cámara en 2026 por el Centro Democrático, en fórmula con el senador Hernán Darío Cadavid. Gana en 4 municipios. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. No se encontraron controversias en las fuentes revisadas. Las fechas de Corantioquia y la Secretaría de Medio Ambiente están incompletas. No aparece en SECOP por cédula.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Ingeniería, Universidad de Medellín"
+    ],
+    "profesion": "Ingeniera"
+  },
+  "timeline": [
+    {
+      "desde": "2016",
+      "hasta": "2019",
+      "cargo": "Diputada",
+      "entidad": "Asamblea de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-ana-ligia-mora-martinez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-31"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2023",
+      "cargo": "Directora (reelegida para 2020-2023)",
+      "entidad": "Corantioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/?p=54965",
+          "medio": "Valora Analitik",
+          "fecha": "2019"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretaria de Medio Ambiente",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/colombia/medellin/asi-quedo-la-camara-de-representantes-por-antioquia-solo-cuatro-lograron-conservar-su-curul/",
+          "medio": "El Espectador",
+          "fecha": "2026-03-09"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/definida-lista-camara-representantes-centro-democratico-antioquia-CP31582044",
+          "medio": "El Colombiano",
+          "fecha": "2025-12"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-ana-ligia-mora-martinez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-31"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 43122,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "medio ambiente",
+      "postura": "a favor",
+      "evidencia": "Es reconocida como ambientalista de la región.",
+      "fecha": "2026-03-09",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/colombia/medellin/asi-quedo-la-camara-de-representantes-por-antioquia-solo-cuatro-lograron-conservar-su-curul/",
+          "medio": "El Espectador",
+          "fecha": "2026-03-09"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Hernán Darío Cadavid",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Senador del Centro Democrático; fórmula en 2026.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-ana-ligia-mora-martinez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-31"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

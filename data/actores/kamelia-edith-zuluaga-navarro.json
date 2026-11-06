@@ -1,0 +1,237 @@
+{
+  "id": "kamelia-edith-zuluaga-navarro",
+  "nombre": "Kamelia Edith Zuluaga Navarro",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Senadora de la República 2026-2030",
+  "partido": "Pacto Histórico",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05",
+    "05154"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Historiadora de 30 años de la UdeA, con raíces en Caucasia (Bajo Cauca). Su padre fue sindicalista y su madre, líder social. Fue la sorpresa de la consulta interna del Pacto (34.636 votos). La Silla Vacía reporta que sacó miles de votos en municipios que nunca visitó y que el entonces director de la DIAN, Luis Eduardo Llinás, favoreció su candidatura; ella niega ese apoyo. Es senadora por la lista cerrada (Comisión Cuarta).",
+  "perfil_tecnico": {
+    "formacion": [
+      "Historiadora (Universidad de Antioquia)"
+    ],
+    "profesion": "Historiadora"
+  },
+  "timeline": [
+    {
+      "desde": "2014",
+      "hasta": "2015",
+      "cargo": "Operadora de línea (contrato)",
+      "entidad": "Secretaría Distrital de Seguridad de Bogotá",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7868543&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2022",
+      "cargo": "Apoyo a la gestión (contrato)",
+      "entidad": "Alcaldía de Caucasia",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7868543&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2025",
+      "cargo": "Contratista de servicios profesionales",
+      "entidad": "Colombia Compra Eficiente",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7868543&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senadora de la República (Comisión Cuarta)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        },
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-kamelia-edith-zuluaga-navarro/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": null,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        },
+        {
+          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/lista-de-senadores-elegidos-2026-del-pacto-historico-el-partido-del-presidente-gustavo-petro-quienes-son-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Luis y José Ignacio Llinás",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Según La Silla Vacía, Luis Eduardo Llinás (director de la DIAN) favoreció su candidatura y su hermano José Ignacio coordinó alianzas con maquinarias; ella lo niega.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/david-alejandro-toro-ramirez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.lasillavacia.com/?p=437452",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-03"
+        }
+      ]
+    },
+    {
+      "con": "david-alejandro-toro-ramirez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Trabajan cerca.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/david-alejandro-toro-ramirez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.7678105",
+      "entidad": "COLOMBIA COMPRA EFICIENTE",
+      "contratista": "KAMELIA EDITH ZULUAGA NAVARRO",
+      "nit_contratista": "1010222747",
+      "objeto": "Prestar servicios profesionales a la Agencia Nacional de contratación pública para apoyar el desarrollo y seguimiento de las actividades derivadas de la gestión del relacionamiento con los diferentes actores del sistema de compra pública y el fortalecimiento de los proyectos de formación en el marco",
+      "valor": 26062394,
+      "fecha_firma": "2025-03-21",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo. Los contratos de Caucasia y de Colombia Compra Eficiente son consistentes con su perfil.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7868543&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "15-12-3768153",
+      "entidad": "BOGOTÁ D.C.  - SECRETARÍA DISTRITAL DE SEGURIDAD CONVIVENCIA Y JUSTICIA - BOGOTÁ",
+      "contratista": "KAMELIA EDITH ZULUAGA NAVARRO",
+      "nit_contratista": "1010222747",
+      "objeto": "PRESTAR SERVICIOS DE APOYO A LA GESTION COMO OPERADOR DE LINEA EN EL MARCO DEL PROYECTO 383 EN LA RECEPCION Y TRAMITE HACIA LAS AGENCIAS DE LAS LLAMADAS QUE SEAN RECIBIDAS EN LA LINEA 123",
+      "valor": 16800000,
+      "fecha_firma": "2015-03-27",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo. Los contratos de Caucasia y de Colombia Compra Eficiente son consistentes con su perfil.",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=15-12-3768153"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.3547259",
+      "entidad": "ALCALDIA DE CAUCASIA",
+      "contratista": "KAMELIA EDITH ZULUAGA NAVARRO",
+      "nit_contratista": "1010222747",
+      "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTION PARA\nBRINDAR ACOMPAÑAMIENTO A LA ALCALDIA MUNICIPAL DE\nCAUCASIA EN LO REFERENTE A LOS SERVICIOS DE\nMENSAJERIA EN LA CIUDAD DE MEDELLIN",
+      "valor": 10800000,
+      "fecha_firma": "2022-02-02",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo. Los contratos de Caucasia y de Colombia Compra Eficiente son consistentes con su perfil.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2810031&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.6945353",
+      "entidad": "COLOMBIA COMPRA EFICIENTE",
+      "contratista": "KAMELIA EDITH ZULUAGA NAVARRO",
+      "nit_contratista": "1010222747",
+      "objeto": "Prestar servicios profesionales para apoyar la ejecución de programas de capacitación y asistencia técnica dirigidos a los participantes en el sistema de contratación pública; en el marco de la Estrategia 'Ruta de la Democratización de las Compras Públicas",
+      "valor": 10452000,
+      "fecha_firma": "2024-10-25",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo. Los contratos de Caucasia y de Colombia Compra Eficiente son consistentes con su perfil.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6943166&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "14-12-3102273",
+      "entidad": "BOGOTÁ D.C.  - SECRETARÍA DISTRITAL DE SEGURIDAD CONVIVENCIA Y JUSTICIA - BOGOTÁ",
+      "contratista": "KAMELIA EDITH ZULUAGA NAVARRO",
+      "nit_contratista": "1010222747",
+      "objeto": "SERVICIOS DE APOYO A LA GESTION COMO OPERADOR",
+      "valor": 6400000,
+      "fecha_firma": "2014-10-30",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo. Los contratos de Caucasia y de Colombia Compra Eficiente son consistentes con su perfil.",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=14-12-3102273"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Votación de miles de votos en municipios que nunca visitó y señalamiento de que el director de la DIAN, Luis Eduardo Llinás, favoreció su candidatura; ella lo niega",
+      "estado": "denuncia_prensa",
+      "fecha": "2026-03",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=437452",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Votos: lista cerrada, no hay votos individuales. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

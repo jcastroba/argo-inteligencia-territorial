@@ -1,0 +1,145 @@
+{
+  "id": "oscar-mauricio-giraldo-hernandez",
+  "nombre": "Óscar Mauricio Giraldo Hernández",
+  "cedula": "71275554",
+  "tipo": "persona",
+  "rol_actual": "Senador 2022-2026; no reelegido en 2026",
+  "partido": "Partido Conservador Colombiano",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05",
+    "05313"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Nació en Granada (Antioquia). Senador conservador en varios periodos; en 2022 volvió con 105.690 votos, sobre todo de comunidades católicas. Su agenda es la vida, la familia y la fe. Presidió la Comisión Segunda del Senado. En 2026 quedó de 19 en la lista conservadora con 27.936 votos y no fue reelegido; Unión Familia no lo respaldó.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Senador de la República (Partido Conservador)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/historia-del-senador-mauricio-giraldo-y-el-representante-electo-luis-miguel-lopez-OP16919465",
+          "medio": "El Colombiano",
+          "fecha": "2022"
+        },
+        {
+          "url": "https://www.lasillavacia.com/?p=236522",
+          "medio": "La Silla Vacía",
+          "fecha": "2022"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Presidente de la Comisión Segunda del Senado",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/6770-elegida-nueva-mesa-directiva-de-la-comision-segunda",
+          "medio": "Senado de la República",
+          "fecha": "2025"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 27936,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "aborto, eutanasia y legalización de la marihuana",
+      "postura": "en contra",
+      "evidencia": "Se ha opuesto a la despenalización del aborto, a la eutanasia y a la legalización de la marihuana (La Silla Vacía).",
+      "fecha": "",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=236522",
+          "medio": "La Silla Vacía",
+          "fecha": "2022"
+        }
+      ]
+    },
+    {
+      "tema": "Partido Conservador como bancada de gobierno",
+      "postura": "en contra",
+      "evidencia": "Se opuso con Luis Miguel López a que el partido se declarara de gobierno.",
+      "fecha": "2022",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/historia-del-senador-mauricio-giraldo-y-el-representante-electo-luis-miguel-lopez-OP16919465",
+          "medio": "El Colombiano",
+          "fecha": "2022"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "luis-miguel-lopez-aristizabal",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fórmula a la Cámara en 2022.",
+      "desde": "2022",
+      "hasta": "2025",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/historia-del-senador-mauricio-giraldo-y-el-representante-electo-luis-miguel-lopez-OP16919465",
+          "medio": "El Colombiano",
+          "fecha": "2022"
+        }
+      ]
+    },
+    {
+      "con": "Unión Familia",
+      "tipo_entidad": "organizacion",
+      "relacion": "aliado",
+      "detalle": "Movimiento católico; según La Silla Vacía no respaldó su reelección en 2026.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/luis-miguel-lopez-aristizabal",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

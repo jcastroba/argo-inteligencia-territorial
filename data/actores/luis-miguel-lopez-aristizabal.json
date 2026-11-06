@@ -1,0 +1,255 @@
+{
+  "id": "luis-miguel-lopez-aristizabal",
+  "nombre": "Luis Miguel López Aristizábal",
+  "cedula": "1017210517",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030 (reelegido)",
+  "partido": "Partido Conservador Colombiano",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05",
+    "05313",
+    "05440"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Medellín, 1993. Llegó a la Cámara en 2022 como el único conservador elegido por Antioquia y fue reelegido en 2026 con 46.353 votos (segundo de su lista). Su base electoral son las comunidades católicas marianas y cristianas del Valle de Aburrá y el Oriente; dentro del conservatismo pertenece a la línea Unión Familia.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Maestría en administración (en curso, según La Silla Vacía)"
+    ],
+    "profesion": "Negociador internacional y misionero católico"
+  },
+  "timeline": [
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara por Antioquia (Comisión Segunda)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/luis-miguel-lopez-aristizabal",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/historia-del-senador-mauricio-giraldo-y-el-representante-electo-luis-miguel-lopez-OP16919465",
+          "medio": "El Colombiano",
+          "fecha": "2022"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/camara-de-representantes-lista-completa-20262030-BO35085721",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-30"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Miembro de juntas: La Mayorista de Antioquia, Fundación Central Mayorista, Red Antioquia Provida",
+      "entidad": "La Mayorista de Antioquia / Fundación Central Mayorista / Red Antioquia Provida",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/luis-miguel-lopez-aristizabal",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 46353,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [
+    {
+      "periodo": "2022-2026",
+      "proyecto": "Ley 'Sello hecho en familia' (apoyo técnico y mejores tasas de crédito a empresas familiares)",
+      "numero": "",
+      "rol": "autor",
+      "estado": "ley",
+      "tema": "empresas familiares",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/luis-miguel-lopez-aristizabal",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "periodo": "2022-2026",
+      "proyecto": "Iniciativas para población habitante de calle y para la participación de los padres en la educación",
+      "numero": "",
+      "rol": "autor",
+      "estado": "radicado",
+      "tema": "social / educación",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/luis-miguel-lopez-aristizabal",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "periodo": "2025-2026",
+      "proyecto": "Informe de gestión legislativa 2025-2026",
+      "numero": "",
+      "rol": "autor",
+      "estado": "radicado",
+      "tema": "varios (ver informe)",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/wp-content/uploads/2026/07/Representantes/representante-152/informes-de-gestion-legislativa/LUIS-MIGUEL-LOPEZ-2025-2026.pdf",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "posturas": [
+    {
+      "tema": "reforma a la salud",
+      "postura": "en contra",
+      "evidencia": "No votó la reforma a la salud (La Silla Vacía).",
+      "fecha": "2023-2024",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/luis-miguel-lopez-aristizabal",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "tema": "reforma laboral",
+      "postura": "en contra",
+      "evidencia": "No votó la reforma laboral (La Silla Vacía).",
+      "fecha": "2023-2025",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/luis-miguel-lopez-aristizabal",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "tema": "reforma pensional",
+      "postura": "en contra",
+      "evidencia": "Votó en contra de la reforma pensional (La Silla Vacía).",
+      "fecha": "2024",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/luis-miguel-lopez-aristizabal",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "tema": "Partido Conservador como bancada de gobierno",
+      "postura": "en contra",
+      "evidencia": "Con Óscar Mauricio Giraldo se opuso a que el partido se declarara de gobierno, por razones religiosas.",
+      "fecha": "2022",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/historia-del-senador-mauricio-giraldo-y-el-representante-electo-luis-miguel-lopez-OP16919465",
+          "medio": "El Colombiano",
+          "fecha": "2022"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "oscar-mauricio-giraldo-hernandez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fue su fórmula en 2022 (Senado-Cámara). Unión Familia no respaldó la reelección de Giraldo en 2026.",
+      "desde": "2022",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/historia-del-senador-mauricio-giraldo-y-el-representante-electo-luis-miguel-lopez-OP16919465",
+          "medio": "El Colombiano",
+          "fecha": "2022"
+        },
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/luis-miguel-lopez-aristizabal",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Jhonatan (Johnnatan) Tamayo",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fórmula al Senado en 2026; misionero.",
+      "desde": "2025",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/luis-miguel-lopez-aristizabal",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Unión Familia (matiz del Partido Conservador)",
+      "tipo_entidad": "organizacion",
+      "relacion": "aliado",
+      "detalle": "Movimiento católico por el que llegó a la Cámara.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/luis-miguel-lopez-aristizabal",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

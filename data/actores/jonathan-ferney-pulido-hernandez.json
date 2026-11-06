@@ -1,0 +1,163 @@
+{
+  "id": "jonathan-ferney-pulido-hernandez",
+  "nombre": "Jonathan Ferney Pulido Hernández ('Jota Pe Hernández')",
+  "cedula": "1095927582",
+  "tipo": "persona",
+  "rol_actual": "Senador de la República 2026-2030 (reelegido)",
+  "partido": "Alianza por Colombia (coalición Alianza Verde - En Marcha)",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "68"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Youtuber y creador de contenido. Llegó al Senado en 2022 por la Alianza Verde como uno de los más votados del país (más de 189 mil votos) y se volvió un opositor duro del gobierno Petro dentro de un partido de gobierno. Fue precandidato presidencial en 2025. Perdió la cabeza de lista frente a Lucho Garzón, quedó en el último renglón y aun así fue el más votado de la coalición en 2026 (160.599 votos).",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": "Creador de contenido digital (YouTube)"
+  },
+  "timeline": [
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Senador de la República (Alianza Verde)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/noticias/2022/03/14/un-youtuber-llega-al-senado-como-uno-de-los-mas-votados-del-pais/",
+          "medio": "Publimetro",
+          "fecha": "2022-03-14"
+        }
+      ]
+    },
+    {
+      "desde": "2025",
+      "hasta": "2025",
+      "cargo": "Precandidato presidencial",
+      "entidad": "Alianza Verde",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elheraldo.co/politica/2025/05/07/senador-jota-pe-hernandez-anuncia-que-sera-precandidato-presidencial/",
+          "medio": "El Heraldo",
+          "fecha": "2025-05-07"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.rtvcnoticias.com/politica/jonathan-ferney-pulido-el-youtuber-con-la-tercera-votacion-mas-alta-al-senado",
+          "medio": "RTVC Noticias",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 160599,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Es una de las figuras de oposición más representativas y ataca con dureza al presidente Petro.",
+      "fecha": "2025-2026",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/aalianz-verde-eligio-su-cabeza-de-lista-lucho-garzon-derroto-a-jotape-hernandez-y-angelica-lozano-noticias-hoy/",
+          "medio": "El Espectador",
+          "fecha": "2025-12"
+        },
+        {
+          "url": "https://www.noticiasrcn.com/colombia/jota-pe-hernandez-en-entrevista-con-noticias-rcn-443641",
+          "medio": "Noticias RCN",
+          "fecha": ""
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Lucho Garzón",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Le ganó la cabeza de lista al Senado de la coalición verde (20-7-5 votos internos).",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/aalianz-verde-eligio-su-cabeza-de-lista-lucho-garzon-derroto-a-jotape-hernandez-y-angelica-lozano-noticias-hoy/",
+          "medio": "El Espectador",
+          "fecha": "2025-12"
+        }
+      ]
+    },
+    {
+      "con": "Alianza Verde",
+      "tipo_entidad": "partido",
+      "relacion": "aliado",
+      "detalle": "Su partido, con el que tiene conflictos internos.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/aalianz-verde-eligio-su-cabeza-de-lista-lucho-garzon-derroto-a-jotape-hernandez-y-angelica-lozano-noticias-hoy/",
+          "medio": "El Espectador",
+          "fecha": "2025-12"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Disputas internas con la Alianza Verde por la cabeza de lista y su oposición a Petro",
+      "estado": "denuncia_prensa",
+      "fecha": "2025-12",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/aalianz-verde-eligio-su-cabeza-de-lista-lucho-garzon-derroto-a-jotape-hernandez-y-angelica-lozano-noticias-hoy/",
+          "medio": "El Espectador",
+          "fecha": "2025-12"
+        },
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2026/2/lista-senado-2026-coalicion-alianza-verde-en-marcha-asi-perfiles-cuestionamientos-candidatos/",
+          "medio": "Cambio",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

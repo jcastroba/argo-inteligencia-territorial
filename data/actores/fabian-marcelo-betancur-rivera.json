@@ -1,0 +1,94 @@
+{
+  "id": "fabian-marcelo-betancur-rivera",
+  "nombre": "Fabián Marcelo Betancur Rivera",
+  "cedula": "70754497",
+  "tipo": "persona",
+  "rol_actual": "Excandidato a la Cámara por Antioquia 2026 (no elegido)",
+  "partido": "Ahora Colombia",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05",
+    "05318"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Fue candidato a la Cámara por Antioquia en la lista de Ahora Colombia en 2026, con 8.112 votos; en Antioquia ganó en Guarne. No se encontraron perfiles de prensa. En SECOP, por cédula, aparece como contratista del Inder Sabaneta en 2018 (entrenador de voleibol) y del Municipio de Barbosa en octubre de 2026.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2018",
+      "hasta": "2018",
+      "cargo": "Entrenador de voleibol (contrato de apoyo a la gestión)",
+      "entidad": "Instituto para el Deporte y la Recreación de Sabaneta",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/resource/rpmr-utcd.json?documento_proveedor=70754497",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2026",
+      "cargo": "Contratista de servicios profesionales (atención al ciudadano)",
+      "entidad": "Municipio de Barbosa",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/resource/rpmr-utcd.json?documento_proveedor=70754497",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 8112,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [],
+  "contratos": [
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.10047412",
+      "entidad": "MUNICIPIO DE BARBOSA",
+      "contratista": "FABIAN MARCELO BETANCUR RIVERA",
+      "nit_contratista": "70754497",
+      "objeto": "Prestar servicios profesionales para el fortalecimiento de los procesos de atención al ciudadano del Municipio de Barbosa; mediante capacitación; sensibilización; acompañamiento técnico y orientación a los funcionarios responsables de la atención y gestión de solicitudes ciudadanas; promoviendo la a",
+      "valor": 10694443,
+      "fecha_firma": "2026-10-07",
+      "duracion_dias": 77,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11029750&isFromPublicArea=True&isModal=true&asPopupView=true"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

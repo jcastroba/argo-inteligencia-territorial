@@ -1,0 +1,297 @@
+{
+  "id": "diana-carolina-corcho-mejia",
+  "nombre": "Diana Carolina Corcho Mejía",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Senadora de la República 2026-2030 (cabeza de lista del Pacto Histórico)",
+  "partido": "Pacto Histórico",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Médica de la UdeA, psiquiatra de la Universidad Nacional y politóloga. Fue ministra de Salud de Petro (2022-2023): impulsó la reforma a la salud y salió en el remezón de abril de 2023. Quedó segunda en la consulta presidencial del Pacto y encabezó la lista cerrada al Senado tras disputarla con María José Pizarro. Es hija de Freddy Corcho, exdiputado asesinado en 1995, y de Luz Amparo Mejía, exalcaldesa de Zaragoza.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Médica (Universidad de Antioquia)",
+      "Psiquiatra (Universidad Nacional)",
+      "Maestría en estudios políticos"
+    ],
+    "profesion": "Médica psiquiatra"
+  },
+  "timeline": [
+    {
+      "desde": "2017",
+      "hasta": "2018",
+      "cargo": "Psiquiatra contratista (ESE Hospital Regional de Sogamoso y Duitama)",
+      "entidad": "ESE Hospital Regional de Sogamoso / Duitama",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=17-4-6498564",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2023",
+      "cargo": "Ministra de Salud y Protección Social",
+      "entidad": "Ministerio de Salud",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        },
+        {
+          "url": "https://www.eltiempo.com/salud/carolina-corcho-razones-de-la-salida-de-la-ministra-de-salud-de-petro-763864",
+          "medio": "El Tiempo",
+          "fecha": "2023-04"
+        }
+      ]
+    },
+    {
+      "desde": "2025",
+      "hasta": "2025",
+      "cargo": "Precandidata presidencial (segunda en la consulta del Pacto)",
+      "entidad": "Pacto Histórico",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/elecciones-colombia-2026/consulta-pacto-historico-la-derrota-de-carolina-corcho-con-600-mil-votos-y-a-pelea-por-lista-al-senado-noticias-hoy/",
+          "medio": "El Espectador",
+          "fecha": "2025-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senadora de la República; jefa de la bancada antioqueña del Pacto",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        },
+        {
+          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/lista-de-senadores-elegidos-2026-del-pacto-historico-el-partido-del-presidente-gustavo-petro-quienes-son-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": null,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        },
+        {
+          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/lista-de-senadores-elegidos-2026-del-pacto-historico-el-partido-del-presidente-gustavo-petro-quienes-son-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma a la salud",
+      "postura": "a favor",
+      "evidencia": "Como ministra centró su gestión en impulsar la reforma radicada en el Congreso; la sigue defendiendo como exministra.",
+      "fecha": "2023-2024",
+      "fuentes": [
+        {
+          "url": "https://www.bluradio.com/politica/la-reforma-a-la-salud-se-destraba-con-la-salida-de-carolina-corcho-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2023-04"
+        },
+        {
+          "url": "https://www.eluniversal.com.co/politica/2024/11/16/exministra-carolina-corcho-defiende-reforma-y-mira-a-la-presidencia/",
+          "medio": "El Universal",
+          "fecha": "2024-11-16"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Freddy Hernán Corcho Romero",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Padre; exconcejal de El Bagre y exdiputado de Antioquia, asesinado en 1995.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/las-10-paisas-de-posturas-opuestas-que-conquistaron-el-congreso/",
+          "medio": "Las2orillas (Nota Ciudadana)",
+          "fecha": "2026-07-24"
+        }
+      ]
+    },
+    {
+      "con": "Luz Amparo Mejía Moreno",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Madre; primera alcaldesa elegida de Zaragoza (1990-1992).",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/las-10-paisas-de-posturas-opuestas-que-conquistaron-el-congreso/",
+          "medio": "Las2orillas (Nota Ciudadana)",
+          "fecha": "2026-07-24"
+        }
+      ]
+    },
+    {
+      "con": "María José Pizarro",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Disputa por la cabeza de lista al Senado.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/elecciones-colombia-2026/maria-jose-pizarro-carolina-corcho-choquen-por-cabeza-de-lista-al-senado-del-pacto-historico-gustavo-petro-noticias-hoy/",
+          "medio": "El Espectador",
+          "fecha": "2025"
+        }
+      ]
+    },
+    {
+      "con": "Gustavo Petro",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "La nombró ministra.",
+      "desde": "2022",
+      "hasta": "2023",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/salud/carolina-corcho-razones-de-la-salida-de-la-ministra-de-salud-de-petro-763864",
+          "medio": "El Tiempo",
+          "fecha": "2023-04"
+        }
+      ]
+    },
+    {
+      "con": "José Antonio Ocampo",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Atribuyó su salida a 'la intransigencia de la ministra Corcho'.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2023/5/esta-crisis-politica-tiene-un-nombre-se-llama-la-ministra-corcho-jose-antonio-ocampo",
+          "medio": "Cambio",
+          "fecha": "2023-05"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "17-4-6498564",
+      "entidad": "BOYACÁ - E.S.E. HOSPITAL REGIONAL DE SOGAMOSO",
+      "contratista": "DIANA CAROLINA CORCHO MEJIA",
+      "nit_contratista": "43913613",
+      "objeto": "PRESTAR SERVICIOS PROFESIONALES EN LA ESPECIALIDAD DE PSIQUIATRIA PARA LA REALIZACIoN DE CONSULTA ESPECIALIZADA ATENCIoN DE URGENCIAS E INTERNACIoN EN OBSERVACIoN DE DICHA ESPECIALIDAD A LOS PACIENTES QUE ACUDEN AL HOSPITAL REGIONAL DE SOGAMOSO CON OPORTUNIDAD EFICIENCIA Y EFICACIA.",
+      "valor": 23261400,
+      "fecha_firma": "2017-04-06",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo. El objeto (psiquiatría) es consistente con su profesión.",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=17-4-6498564"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "18-4-7795817",
+      "entidad": "BOYACÁ - E.S.E. HOSPITAL REGIONAL DE SOGAMOSO",
+      "contratista": "DIANA CAROLINA CORCHO MEJIA",
+      "nit_contratista": "43913613",
+      "objeto": "PRESTAR SERVICIOS PROFESIONALES EN LA ESPECIALIDAD DE PSIQUIATRIA PARA LA REALIZACIoN DE CONSULTA ESPECIALIZADA ATENCIoN DE URGENCIAS E INTERNACIoN EN OBSERVACIoN DE DICHA ESPECIALIDAD A LOS PACIENTES QUE ACUDEN AL HOSPITAL REGIONAL DE SOGAMOSO CON OPORTUNIDAD EFICIENCIA Y EFICACIA",
+      "valor": 18000000,
+      "fecha_firma": "2018-01-01",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo. El objeto (psiquiatría) es consistente con su profesión.",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=18-4-7795817"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "17-4-6101889",
+      "entidad": "BOYACÁ - E.S.E. HOSPITAL REGIONAL DE SOGAMOSO",
+      "contratista": "DIANA CAROLINA CORCHO MEJIA",
+      "nit_contratista": "43913613",
+      "objeto": "PRESTAR SERVICIOS PROFESIONALES EN LA ESPECIALIDAD DE PSIQUIATRIA PARA LA REALIZACIoN DE CONSULTA ESPECIALIZADA ATENCIoN DE URGENCIAS E INTERNACIoN EN OBSERVACIoN DE DICHA ESPECIALIDAD A LOS PACIENTES QUE ACUDEN AL HOSPITAL REGIONAL DE SOGAMOSO CON OPORTUNIDAD EFICIENCIA Y EFICACIA.",
+      "valor": 5169200,
+      "fecha_firma": "2017-01-27",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo. El objeto (psiquiatría) es consistente con su profesión.",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=17-4-6101889"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "17-4-6784693",
+      "entidad": "BOYACÁ - E.S.E. HOSPITAL REGIONAL - DUITAMA",
+      "contratista": "DIANA CAROLINA CORCHO MEJIA",
+      "nit_contratista": "43913613",
+      "objeto": "PROCESO MEDICINA ESPECIALIZADA EN PSIQUIATRIA",
+      "valor": 4000000,
+      "fecha_firma": "2017-07-01",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo. El objeto (psiquiatría) es consistente con su profesión.",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=17-4-6784693"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Crisis política en el gabinete por su postura frente a la reforma a la salud; salió del ministerio en abril de 2023",
+      "estado": "denuncia_prensa",
+      "fecha": "2023-04",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/salud/carolina-corcho-razones-de-la-salida-de-la-ministra-de-salud-de-petro-763864",
+          "medio": "El Tiempo",
+          "fecha": "2023-04"
+        },
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2023/5/esta-crisis-politica-tiene-un-nombre-se-llama-la-ministra-corcho-jose-antonio-ocampo",
+          "medio": "Cambio",
+          "fecha": "2023-05"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Votos: lista cerrada, no hay votos individuales. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

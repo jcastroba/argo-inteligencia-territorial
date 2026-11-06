@@ -1,0 +1,414 @@
+{
+  "id": "maria-eugenia-lopera-monsalve",
+  "nombre": "María Eugenia Lopera Monsalve",
+  "cedula": "43639656",
+  "tipo": "persona",
+  "rol_actual": "Senadora 2026-2030 (Comisión Quinta; vicepresidenta de la Comisión de Ética)",
+  "partido": "Partido Liberal Colombiano",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05021",
+    "05038",
+    "05040",
+    "05042",
+    "05044",
+    "05120",
+    "05134",
+    "05147",
+    "05154",
+    "05209",
+    "05172",
+    "05240",
+    "05250",
+    "05264",
+    "05306",
+    "05308",
+    "05315",
+    "05361",
+    "05400",
+    "05390",
+    "05475",
+    "05480",
+    "05501",
+    "05579",
+    "05604",
+    "05659",
+    "05664",
+    "05679",
+    "05690",
+    "05761",
+    "05792",
+    "05858",
+    "05861",
+    "05887",
+    "05890"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Ingeniera sanitaria de Entrerríos (norte de Antioquia). Pasó de la Asamblea de Antioquia (2020-2021) a la Cámara (2022-2026), donde su voto salvó la ponencia de la reforma a la salud en 2023, contra la línea de César Gaviria. En 2026 llegó al Senado con la tercera votación liberal. Su fuerza viene de la estructura de Renovación Liberal de Julián Bedoya y de las giras por municipios con el entonces ministro de Salud Guillermo Alfonso Jaramillo. Gana en 35 municipios, sobre todo del Norte, el Nordeste, el Bajo Cauca y Urabá. No aparece como contratista en SECOP (búsqueda por cédula). Limitaciones: Cuentas Claras: no se consultaron los donantes de 2022 ni de 2026 (la plataforma no permite consulta pública automatizada). El Colombiano reportó en febrero de 2026 que no había registros de ingresos. Las redes oficiales no se verificaron.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Ingeniería Sanitaria, Universidad de Antioquia",
+      "Especialización en Alta Gerencia, Universidad de Medellín"
+    ],
+    "profesion": "Ingeniera sanitaria"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretaria de Planeación",
+      "entidad": "Alcaldías de Entrerríos y Belmira",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-eugenia-lopera-monsalve/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2011",
+      "hasta": "2011",
+      "cargo": "Subdirectora de Planeación y Estrategias Corporativas",
+      "entidad": "Corantioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-eugenia-lopera-monsalve/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2012",
+      "hasta": "",
+      "cargo": "Subdirectora de Dotación de Vivienda y Hábitat",
+      "entidad": "Isvimed (alcaldía de Aníbal Gaviria)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-eugenia-lopera-monsalve/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2016",
+      "hasta": "2016",
+      "cargo": "Gerente (tres días en el cargo)",
+      "entidad": "Metroparques (alcaldía de Federico Gutiérrez)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-eugenia-lopera-monsalve/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2021",
+      "cargo": "Diputada (elegida en 2019 con unos 45.000 votos; renunció en noviembre de 2021)",
+      "entidad": "Asamblea de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-eugenia-lopera-monsalve/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara por Antioquia (presidenta de la Comisión Séptima 2023-2024)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.noticiasrcn.com/colombia/maria-eugenia-lopera-presidenta-comision-septima-camara-450565",
+          "medio": "Noticias RCN",
+          "fecha": "2023"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/maria-eugenia-lopera-maquinaria-politica-antioquia-ministro-de-salud-MB33238510",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-05"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senadora (Comisión Quinta; vicepresidenta de la Comisión de Ética desde agosto de 2026)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/polemica-llegada-maria-eugenia-lopera-comision-etica-senado-JB40630889",
+          "medio": "El Colombiano",
+          "fecha": "2026-09-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2022",
+      "corporacion": "CAMARA",
+      "votos": 86330,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/maria-eugenia-lopera-maquinaria-politica-antioquia-ministro-de-salud-MB33238510",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-05"
+        }
+      ]
+    },
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 129348,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [
+    {
+      "periodo": "2022-2026",
+      "proyecto": "Informe de gestión legislativa 2025-2026 (por desglosar en Congreso Visible)",
+      "numero": "",
+      "rol": "autor",
+      "estado": "radicado",
+      "tema": "varios",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/wp-content/uploads/2026/07/Representantes/representante-106/informes-de-gestion-legislativa/MARIA-EUGENIA-LOPERA-2025-2026.pdf",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "posturas": [
+    {
+      "tema": "reforma a la salud",
+      "postura": "a favor",
+      "evidencia": "En abril de 2023 votó la ponencia positiva en la Comisión Séptima de la Cámara contra la instrucción de César Gaviria, y con ese voto la reforma siguió su trámite.",
+      "fecha": "2023-04",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/politica/articulo/la-polemica-congresista-maria-eugenia-lopera-desobedecio-a-cesar-gaviria-se-entrego-al-gobierno-y-apoyo-la-reforma-a-la-salud-recibio-mermelada/202358/",
+          "medio": "Semana",
+          "fecha": "2023"
+        },
+        {
+          "url": "https://www.elcolombiano.com/colombia/maria-eugenia-lopera-no-sera-investigada-en-el-partido-liberal-reforma-a-la-salud-LE21252845",
+          "medio": "El Colombiano",
+          "fecha": "2023"
+        }
+      ]
+    },
+    {
+      "tema": "gobierno Petro (reformas en general)",
+      "postura": "a favor",
+      "evidencia": "La Silla Vacía la ubica entre las 'Sin Piedad', liberales que apoyaron las reformas del gobierno Petro.",
+      "fecha": "2026-08-12",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-eugenia-lopera-monsalve/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Julián Bedoya",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Exsenador liberal y jefe de Renovación Liberal. Respaldó su campaña a la Asamblea en 2019 y se le describe como figura central de su ascenso.",
+      "desde": "2018",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/maria-eugenia-lopera-maquinaria-politica-antioquia-ministro-de-salud-MB33238510",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-05"
+        }
+      ]
+    },
+    {
+      "con": "Eugenio Prieto",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Exsenador liberal. Ella fue su 'cuota' en Corantioquia y Metroparques; se alejó de su grupo en 2018.",
+      "desde": "2011",
+      "hasta": "2018",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-eugenia-lopera-monsalve/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "con": "Juan Diego Echavarría",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Senador liberal; fueron fórmula Senado-Cámara en 2022.",
+      "desde": "2021",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/maria-eugenia-lopera-maquinaria-politica-antioquia-ministro-de-salud-MB33238510",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-05"
+        }
+      ]
+    },
+    {
+      "con": "Guillermo Alfonso Jaramillo",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Como ministro de Salud visitó con ella al menos 14 municipios de Antioquia en el año previo a la elección de 2026.",
+      "desde": "2025",
+      "hasta": "2026",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/maria-eugenia-lopera-maquinaria-politica-antioquia-ministro-de-salud-MB33238510",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-05"
+        }
+      ]
+    },
+    {
+      "con": "diver-ney-franco-tejada",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fue miembro de su UTL; candidato a la Cámara de su grupo en 2026.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-diver-nei-franco-tejada/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "con": "nestor-david-restrepo-bonnett",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Candidato a la Cámara apoyado por su estructura en 2026.",
+      "desde": "2026",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/maria-eugenia-lopera-maquinaria-politica-antioquia-ministro-de-salud-MB33238510",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-05"
+        }
+      ]
+    },
+    {
+      "con": "Partido Liberal Colombiano (dirección de César Gaviria)",
+      "tipo_entidad": "partido",
+      "relacion": "rival",
+      "detalle": "Desobedeció la línea del partido en la reforma a la salud de 2023; el partido no la investigó.",
+      "desde": "2023",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/maria-eugenia-lopera-no-sera-investigada-en-el-partido-liberal-reforma-a-la-salud-LE21252845",
+          "medio": "El Colombiano",
+          "fecha": "2023"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "otro",
+      "descripcion": "Durante la campaña de 2026 recorrió municipios con el ministro de Salud, anunciando inversiones en hospitales (por ejemplo, $83.000 millones para una torre médica en Yolombó). El Colombiano no registró que esas inversiones se hubieran materializado. Al cierre de esa nota no había reportes de ingresos ni gastos en Cuentas Claras.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/maria-eugenia-lopera-maquinaria-politica-antioquia-ministro-de-salud-MB33238510",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-05"
+        }
+      ]
+    }
+  ],
+  "controversias": [
+    {
+      "titulo": "Pliego de cargos de la Personería de Medellín por el proyecto de vivienda Torres del Este (Isvimed); ella interpuso una acción de nulidad",
+      "estado": "investigación",
+      "fecha": "2020",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-eugenia-lopera-monsalve/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "titulo": "Acusaciones de 'mermelada' (cargos burocráticos) a cambio de su voto en la reforma a la salud",
+      "estado": "denuncia_prensa",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/politica/articulo/la-polemica-congresista-maria-eugenia-lopera-desobedecio-a-cesar-gaviria-se-entrego-al-gobierno-y-apoyo-la-reforma-a-la-salud-recibio-mermelada/202358/",
+          "medio": "Semana",
+          "fecha": "2023"
+        }
+      ]
+    },
+    {
+      "titulo": "Testimonios de presuntas promesas de inversiones en salud a cambio de votos en la campaña de 2026; polémica por su llegada a la vicepresidencia de la Comisión de Ética",
+      "estado": "denuncia_prensa",
+      "fecha": "2026-09-03",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/polemica-llegada-maria-eugenia-lopera-comision-etica-senado-JB40630889",
+          "medio": "El Colombiano",
+          "fecha": "2026-09-03"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

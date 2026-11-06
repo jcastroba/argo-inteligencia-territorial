@@ -1,0 +1,144 @@
+{
+  "id": "esteban-ramos-maya",
+  "nombre": "Esteban Ramos Maya",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exgerente de la FLA; posible aspirante a la Gobernación de Antioquia",
+  "partido": "Sin aval definido (cercano al uribismo)",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Hijo del exgobernador Luis Alfredo Ramos. Fue gerente de la Fábrica de Licores de Antioquia (2024-2026) y dejó el cargo en julio de 2026 con un balance de ventas récord. 360 Radio lo perfila como posible unificador de la centro-derecha, cercano a Rendón, Gutiérrez y De la Espriella. Hoy se reúne con empresarios y líderes para armar una coalición de derecha.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2024",
+      "hasta": "2026-07",
+      "cargo": "Gerente general",
+      "entidad": "Fábrica de Licores de Antioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lafm.com.co/colombia/esteban-ramos-hijo-de-luis-alfredo-ramos-es-el-nuevo-gerente-de-la-fabrica-de-licores-de",
+          "medio": "La FM",
+          "fecha": "2023-12"
+        },
+        {
+          "url": "https://www.larepublica.co/empresas/esteban-ramos-anuncia-su-renuncia-como-gerente-de-la-fabrica-de-licores-de-antioquia-4437565",
+          "medio": "La República",
+          "fecha": "2026-07-16"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07",
+      "hasta": "",
+      "cargo": "Posible aspirante a la Gobernación o a la Asamblea",
+      "entidad": "",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/cambios-en-gobernacion-de-antioquia-se-agita-el-gabinete-andres-julian-rendon-anuncio-4-reemplazos-EB38930712",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-16"
+        },
+        {
+          "url": "https://360radio.com.co/antioquia-2027-el-tablero-politico-empieza-a-definirse-por-la-gobernacion/228601/",
+          "medio": "360 Radio",
+          "fecha": "2026-07-25"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Luis Alfredo Ramos Botero",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Padre; exgobernador de Antioquia",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lafm.com.co/colombia/esteban-ramos-hijo-de-luis-alfredo-ramos-es-el-nuevo-gerente-de-la-fabrica-de-licores-de",
+          "medio": "La FM",
+          "fecha": "2023-12"
+        }
+      ]
+    },
+    {
+      "con": "andres-julian-rendon-cardona",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Rendón lo nombró gerente de la FLA",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lafm.com.co/colombia/esteban-ramos-hijo-de-luis-alfredo-ramos-es-el-nuevo-gerente-de-la-fabrica-de-licores-de",
+          "medio": "La FM",
+          "fecha": "2023-12"
+        },
+        {
+          "url": "https://360radio.com.co/antioquia-2027-el-tablero-politico-empieza-a-definirse-por-la-gobernacion/228601/",
+          "medio": "360 Radio",
+          "fecha": "2026-07-25"
+        }
+      ]
+    },
+    {
+      "con": "federico-gutierrez-zuluaga",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Trabajó con él, según 360 Radio",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://360radio.com.co/antioquia-2027-el-tablero-politico-empieza-a-definirse-por-la-gobernacion/228601/",
+          "medio": "360 Radio",
+          "fecha": "2026-07-25"
+        }
+      ]
+    },
+    {
+      "con": "abelardo-de-la-espriella",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "360 Radio lo describe como cercano al presidente",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://360radio.com.co/antioquia-2027-el-tablero-politico-empieza-a-definirse-por-la-gobernacion/228601/",
+          "medio": "360 Radio",
+          "fecha": "2026-07-25"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

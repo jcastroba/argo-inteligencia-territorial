@@ -52,6 +52,8 @@ h2.title::after { content: ''; display: block; width: 24px; height: 2px; backgro
 h3 { font-size: 16px; font-weight: 700; margin: 0 0 8px; }
 .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px; min-width: 0; }
 .grid { display: grid; gap: 16px; }
+.grid > * { min-width: 0; }
+.side-panel select, .side-panel input { width: 100%; }
 .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .muted { color: var(--muted); }
 .small { font-size: 13px; }
@@ -59,7 +61,7 @@ h3 { font-size: 16px; font-weight: 700; margin: 0 0 8px; }
 .btn { background: var(--primary); color: var(--on-primary); border: 0; border-radius: 4px; padding: 7px 14px; cursor: pointer; font-size: 13px; font-weight: 600; }
 .btn.ghost { background: transparent; color: var(--primary); border: 1px solid var(--border); }
 .btn:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--primary); outline-offset: 1px; }
-select, input, textarea { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 6px 10px; font-size: 13px; }
+select, input, textarea { max-width: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 6px 10px; font-size: 13px; }
 .chip { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; border-radius: 999px; padding: 2px 8px; background: var(--surface-2); color: var(--muted); white-space: nowrap; }
 .chip.alert { background: transparent; border: 1px solid var(--accent); color: var(--accent); }
 .chip.ok { background: transparent; border: 1px solid var(--ok); color: var(--ok); }

@@ -1,0 +1,234 @@
+{
+  "id": "daniel-felipe-briceno-montes",
+  "nombre": "Daniel Felipe Briceño Montes",
+  "cedula": "1010199050",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Bogotá 2026-2030",
+  "partido": "Partido Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "11"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Fue concejal de Bogotá por el CD desde 2024 y se hizo conocido por sus denuncias sobre la contratación del gobierno Petro. Renunció en diciembre de 2025 para aspirar a la Cámara y fue el congresista más votado del país (263.179 votos según el MMV), por encima de la lista cerrada de su propio partido. Hoy enfrenta una demanda de pérdida de investidura y una denuncia penal relacionadas con su campaña.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2015",
+      "hasta": "2016",
+      "cargo": "Contratista de apoyo y servicios profesionales en derecho (Subdirección de Protección)",
+      "entidad": "Unidad Nacional de Protección",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/resource/rpmr-utcd.json?documento_proveedor=1010199050",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2025",
+      "cargo": "Concejal de Bogotá (Centro Democrático)",
+      "entidad": "Concejo de Bogotá",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/daniel-briceno-renuncia-concejo-bogota-aspirar-camara-representantes-FH31414001",
+          "medio": "El Colombiano",
+          "fecha": "2025-12"
+        },
+        {
+          "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/quien-es-daniel-briceno-el-congresista-mas-votado-en-colombia-en-las-elecciones-del-8-de-marzo-3538620",
+          "medio": "El Tiempo",
+          "fecha": "2026-03"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Bogotá",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/quien-es-daniel-briceno-el-congresista-mas-votado-en-colombia-en-las-elecciones-del-8-de-marzo-3538620",
+          "medio": "El Tiempo",
+          "fecha": "2026-03"
+        },
+        {
+          "url": "https://www.vanguardia.com/politica/elecciones/2026/03/09/fenomeno-briceno-el-candidato-a-la-camara-que-saco-mas-votos-que-todo-el-senado-en-colombia/",
+          "medio": "Vanguardia",
+          "fecha": "2026-03-09"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 263179,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Gustavo Bolívar",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Denunció al DPS de Bolívar por la compra de tiquetes aéreos; hubo cruces públicos.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/concejal-bogota-daniel-briceno-denuncio-a-gustavo-bolivar-por-comprar-tiquetes-aereos-para-dps-CM23944600",
+          "medio": "El Colombiano",
+          "fecha": "2024"
+        }
+      ]
+    },
+    {
+      "con": "Gustavo Petro",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Una denuncia suya llevó a que la Comisión de Acusación abriera una investigación previa contra el presidente.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/noticias/2024/11/14/abren-investigacion-previa-contra-el-presidente-petro-en-la-comision-de-acusacion-de-la-camara/",
+          "medio": "Publimetro",
+          "fecha": "2024-11-14"
+        }
+      ]
+    },
+    {
+      "con": "Gloria Cuartas",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Accionante de la tutela de retractación por cuyo desacato un juzgado lo sancionó con arresto.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/ningun-juez-me-ha-notificado-de-alguna-orden-de-captura-o-sanciondaniel-briceno-anular-sancion-por-desacato-tutela-de-gloria-cuartas-AP37387733",
+          "medio": "El Colombiano",
+          "fecha": "2026-06"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "16-12-4654995",
+      "entidad": "UNIDAD NACIONAL DE PROTECCIÓN (UNP)",
+      "contratista": "DANIEL FELIPE BRICENO MONTES",
+      "nit_contratista": "",
+      "objeto": "PRESTAR LOS SERVICIOS PROFESIONALES EN EL GRUPO DE SOLICITUDES DE PROTECCIoN DE LA SUBDIRECCIoN DE PROTECCIoN.",
+      "valor": 22000000,
+      "fecha_firma": "2016-01-05",
+      "duracion_dias": 236,
+      "vinculo": "Contratista es el actor (cruce por cédula; el MMV omite la Ñ)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=16-12-4654995"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "15-12-4204986",
+      "entidad": "UNIDAD NACIONAL DE PROTECCIÓN (UNP)",
+      "contratista": "DANIEL FELIPE BRICENO MONTES",
+      "nit_contratista": "",
+      "objeto": "PRESTAR LOS SERVICIOS PROFESIONALES EN DERECHO A LA SUBDIRECCIoN DE LA UNP NECESARIOS PARA APOYAR LA ACTIVIDAD ATENIENTE A LA IMPLEMENTACIoN DE MEDIDAS REALIZANDO LA DEBIDA GESTIoN LEGAL Y ADMINISTRATIVA.",
+      "valor": 10000000,
+      "fecha_firma": "2015-08-31",
+      "duracion_dias": 120,
+      "vinculo": "Contratista es el actor (cruce por cédula; el MMV omite la Ñ)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=15-12-4204986"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "15-12-3747600",
+      "entidad": "UNIDAD NACIONAL DE PROTECCIÓN (UNP)",
+      "contratista": "DANIEL FELIPE BRICENO MONTES",
+      "nit_contratista": "",
+      "objeto": "PRESTAR LOS SERVICIOS TeCNICOS NECESARIOS PARA APOYAR ADMINISTRATIVAMENTE A LA SUBDIRECCIoN DE PROTECCIoN EN LA IMPLEMENTACIoN DE MEDIDAS DE PROTECCIoN.",
+      "valor": 8864286,
+      "fecha_firma": "2015-02-23",
+      "duracion_dias": 158,
+      "vinculo": "Contratista es el actor (cruce por cédula; el MMV omite la Ñ)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=15-12-3747600"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "El Consejo de Estado admitió una demanda de pérdida de investidura (presentada por Angélica María Monsalve)",
+      "estado": "investigación",
+      "fecha": "2026-09-17",
+      "fuentes": [
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2026/10/daniel-briceno-podria-perder-su-curul-en-el-congreso-consejo-de-estado-admite-estudiar-perdida-de-investidura",
+          "medio": "Cambio",
+          "fecha": "2026-10"
+        }
+      ]
+    },
+    {
+      "titulo": "Denuncia penal por las más de 600 casas usadas como sedes de su campaña",
+      "estado": "investigación",
+      "fecha": "2026-10",
+      "fuentes": [
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2026/10/daniel-briceno-responde-a-denuncias-y-demandas-la-estrategia-de-la-izquierda-en-colombia-es-meternos-a-la-carcel-o-quitarnos-la-curul/",
+          "medio": "Cambio",
+          "fecha": "2026-10"
+        }
+      ]
+    },
+    {
+      "titulo": "Un juzgado le impuso arresto por desacato de una orden de retractación (tutela de Gloria Cuartas); él dice que no fue notificado",
+      "estado": "investigación",
+      "fecha": "2026-06",
+      "fuentes": [
+        {
+          "url": "https://www.portafolio.co/economia/gobierno/daniel-briceno-recibe-sancion-de-arresto-por-incumplir-orden-judicial-de-retractacion-en-bogota-500788",
+          "medio": "Portafolio",
+          "fecha": "2026-06"
+        },
+        {
+          "url": "https://www.elcolombiano.com/colombia/ningun-juez-me-ha-notificado-de-alguna-orden-de-captura-o-sanciondaniel-briceno-anular-sancion-por-desacato-tutela-de-gloria-cuartas-AP37387733",
+          "medio": "El Colombiano",
+          "fecha": "2026-06"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

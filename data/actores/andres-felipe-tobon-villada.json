@@ -1,0 +1,121 @@
+{
+  "id": "andres-felipe-tobon-villada",
+  "nombre": "Andrés Felipe Tobón Villada",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Concejal de Medellín; precandidato de Creemos a la Alcaldía 2028-2031",
+  "partido": "Creemos",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05001"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Concejal de Medellín para 2024-2027 y el más votado de Creemos en 2023. Presidió el Concejo en 2024. Fue secretario de Seguridad en la primera alcaldía de Federico Gutiérrez, y ya en 2022 se mostraba como precandidato a la Alcaldía. Hoy es una de las 'dos cartas más fuertes' de Creemos, junto a Manuel Villa.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2016",
+      "hasta": "2019",
+      "cargo": "Secretario de Seguridad",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/noticias/2022/10/26/andres-tobon-exsecretario-de-seguridad-de-medellin-quiere-ser-el-proximo-alcalde-de-medellin/",
+          "medio": "Publimetro",
+          "fecha": "2022-10-26"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2027",
+      "cargo": "Concejal",
+      "entidad": "Concejo de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/amp/andres-tobon-creemos-concejo-medellin/1461559/",
+          "medio": "Minuto30",
+          "fecha": "s.f."
+        },
+        {
+          "url": "https://www.elcolombiano.com/medellin/mesa-directiva-del-concejo-de-medellin-para-2024-BA23455631",
+          "medio": "El Colombiano",
+          "fecha": "2024-01"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2024",
+      "cargo": "Presidente",
+      "entidad": "Concejo de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/medellin/mesa-directiva-del-concejo-de-medellin-para-2024-BA23455631",
+          "medio": "El Colombiano",
+          "fecha": "2024-01"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "federico-gutierrez-zuluaga",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Es concejal de Creemos y uno de sus posibles candidatos",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/medellin/dilema-creemos-elecciones-de-2027-HC42159608",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-10"
+        },
+        {
+          "url": "https://www.elcolombiano.com/amp/medellin/manuel-villa-renuncia-alcaldia-medellin-precandidato-creemos-2027-BN42837363",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "con": "manuel-villa-mejia",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Disputa interna en Creemos",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/amp/medellin/manuel-villa-renuncia-alcaldia-medellin-precandidato-creemos-2027-BN42837363",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-27"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

@@ -1,0 +1,159 @@
+{
+  "id": "marcos-javier-madera-camero",
+  "nombre": "Marcos Javier Madera Camero",
+  "cedula": "9142768",
+  "tipo": "persona",
+  "rol_actual": "Excandidato a la Cámara por Antioquia 2026 (no elegido); exalcalde de Nechí",
+  "partido": "Coalición Alianza Verde, En Marcha, ASI",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05",
+    "05495"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Fue alcalde de Nechí (Bajo Cauca) entre 2020 y 2023 por el Partido de la U. En 2023 la Procuraduría lo suspendió provisionalmente por presunta participación en política, y la Fiscalía fue informada de audios sobre presuntos delitos electorales. En 2024 tuvo contratos con el Senado. En 2026 fue a la Cámara en la coalición verde con 7.647 votos, sin curul.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2020",
+      "hasta": "2023",
+      "cargo": "Alcalde de Nechí (Partido de la U)",
+      "entidad": "Alcaldía de Nechí",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/politica/elecciones-registraduria-confirmo-a-marcos-madera-como-alcalde-de-nechi-MB11893870",
+          "medio": "El Colombiano",
+          "fecha": "2019"
+        },
+        {
+          "url": "https://www.antioquia.gov.co/images/normativa/decretos/2023/2023070004916.pdf",
+          "medio": "Gobernación de Antioquia (decreto 2023070004916)",
+          "fecha": "2023"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2024",
+      "cargo": "Contratista de servicios profesionales (Secretaría General-CAEL y Comisión Primera)",
+      "entidad": "Senado de la República",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/resource/rpmr-utcd.json?documento_proveedor=9142768",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 7647,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Partido de la U",
+      "tipo_entidad": "partido",
+      "relacion": "aliado",
+      "detalle": "Aval de su alcaldía en 2019.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/politica/elecciones-registraduria-confirmo-a-marcos-madera-como-alcalde-de-nechi-MB11893870",
+          "medio": "El Colombiano",
+          "fecha": "2019"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.6885879",
+      "entidad": "CONGRESO DE LA REPÚBLICA - HONORABLE SENADO DE LA REPÚBLICA",
+      "contratista": "MARCOS JAVIER MADERA CAMERO",
+      "nit_contratista": "9142768",
+      "objeto": "Prestación de servicios profesionales en la Comisión Primera Constitucional permanente del Senado de la República.",
+      "valor": 21666667,
+      "fecha_firma": "2024-10-11",
+      "duracion_dias": 66,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6869767&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.6297637",
+      "entidad": "CONGRESO DE LA REPÚBLICA - HONORABLE SENADO DE LA REPÚBLICA",
+      "contratista": "MARCOS JAVIER MADERA CAMERO",
+      "nit_contratista": "9142768",
+      "objeto": "Prestación de servicios profesionales en la Secretaria General -CAEL del Senado de la República.",
+      "valor": 17500000,
+      "fecha_firma": "2024-05-09",
+      "duracion_dias": 35,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6086305&isFromPublicArea=True&isModal=true&asPopupView=true"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "La Procuraduría lo suspendió provisionalmente como alcalde de Nechí por presunta participación en política; la Gobernación encargó la alcaldía",
+      "estado": "investigación",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://www.antioquia.gov.co/images/normativa/decretos/2023/2023070004916.pdf",
+          "medio": "Gobernación de Antioquia (decreto 2023070004916)",
+          "fecha": "2023"
+        },
+        {
+          "url": "https://www.eltiempo.com/justicia/investigacion/estos-son-los-alcaldes-suspendidos-por-participacion-en-politica-para-elecciones-818993",
+          "medio": "El Tiempo",
+          "fecha": "2023"
+        }
+      ]
+    },
+    {
+      "titulo": "Audios sobre presuntos delitos electorales que involucrarían al alcalde, familiares y funcionarios; él dijo no haber sido notificado",
+      "estado": "investigación",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://www.bluradio.com/blu360/antioquia/piden-investigacion-al-alcalde-de-nechi-en-antioquia-por-presuntos-delitos-electorales-pr30",
+          "medio": "Blu Radio",
+          "fecha": "2023"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

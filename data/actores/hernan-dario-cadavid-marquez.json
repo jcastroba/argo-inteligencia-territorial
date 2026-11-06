@@ -1,0 +1,165 @@
+{
+  "id": "hernan-dario-cadavid-marquez",
+  "nombre": "Hernán Darío Cadavid Márquez",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Senador de la República 2026-2030",
+  "partido": "Partido Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05",
+    "05079"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado de Barbosa, de 39 años, que fue asistente del expresidente Álvaro Uribe. Antes fue asesor legislativo en el Senado y director jurídico de la Oficina del Alto Comisionado para la Paz, y representante desde 2022. Fue el cuarto renglón de la lista cerrada del CD al Senado y hoy es vocero de la bancada (Comisión Primera).",
+  "perfil_tecnico": {
+    "formacion": [
+      "Abogado"
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Asesor legislativo",
+      "entidad": "Senado de la República",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Director jurídico",
+      "entidad": "Oficina del Alto Comisionado para la Paz",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Asistente del expresidente Álvaro Uribe",
+      "entidad": "Oficina de Álvaro Uribe Vélez",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/lista-de-senadores-elegidos-2026-del-centro-democratico-el-partido-del-expresidente-alvaro-uribe-velez-quienes-son-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-03"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senador de la República (renglón 4 de la lista cerrada del CD)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/noticias/2025/12/05/con-uribe-en-la-casilla-25-el-centro-democratico-define-su-lista-cerrada-al-senado-para-2026/",
+          "medio": "Publimetro",
+          "fecha": "2025-12-05"
+        },
+        {
+          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/lista-de-senadores-elegidos-2026-del-centro-democratico-el-partido-del-expresidente-alvaro-uribe-velez-quienes-son-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": null,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        },
+        {
+          "url": "https://www.publimetro.co/noticias/2025/12/05/con-uribe-en-la-casilla-25-el-centro-democratico-define-su-lista-cerrada-al-senado-para-2026/",
+          "medio": "Publimetro",
+          "fecha": "2025-12-05"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "paz total",
+      "postura": "en contra",
+      "evidencia": "Su primera propuesta será derogar la ley de paz total, que según él 'permitió el fortalecimiento de los grupos armados'.",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-propuestas-centro-democratico-pacto-historico-KL38995942",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Álvaro Uribe Vélez",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Fue su asistente.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/lista-de-senadores-elegidos-2026-del-centro-democratico-el-partido-del-expresidente-alvaro-uribe-velez-quienes-son-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Votos: lista cerrada, no hay votos individuales. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

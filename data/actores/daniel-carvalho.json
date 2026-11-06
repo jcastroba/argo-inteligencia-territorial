@@ -1,0 +1,143 @@
+{
+  "id": "daniel-carvalho",
+  "nombre": "Daniel Carvalho",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exrepresentante a la Cámara; aspirante a la Alcaldía de Medellín 2028-2031",
+  "partido": "Dignidad y Compromiso (según Pulzo)",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05001"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Urbanista y activista de movilidad. Fue concejal de Medellín y representante a la Cámara por Antioquia (2022-2026), y Cifras & Conceptos lo eligió varias veces mejor representante del departamento. No buscó la reelección para aspirar a la Alcaldía de Medellín en 2027. Dice que buscará primero a las 'fuerzas de la ciudad' y no a los políticos, y que Daniel Quintero es su línea roja. Es la principal carta del centro independiente.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": "Urbanista"
+  },
+  "timeline": [
+    {
+      "desde": "2016",
+      "hasta": "2019",
+      "cargo": "Concejal",
+      "entidad": "Concejo de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/daniel-carvalho-habla-de-las-elecciones-a-presidencia-FH35236470",
+          "medio": "El Colombiano",
+          "fecha": "2026-04-06"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/daniel-carvalho-habla-de-las-elecciones-a-presidencia-FH35236470",
+          "medio": "El Colombiano",
+          "fecha": "2026-04-06"
+        }
+      ]
+    },
+    {
+      "desde": "2026-04",
+      "hasta": "",
+      "cargo": "Aspirante a la Alcaldía de Medellín",
+      "entidad": "",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/daniel-carvalho-habla-de-las-elecciones-a-presidencia-FH35236470",
+          "medio": "El Colombiano",
+          "fecha": "2026-04-06"
+        },
+        {
+          "url": "https://www.semana.com/confidenciales/articulo/batalla-por-la-alcaldia-de-medellin-los-candidatos-que-suenan-para-2027/202607/",
+          "medio": "Semana",
+          "fecha": "2026-10-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "alianzas para 2027",
+      "postura": "matizada",
+      "evidencia": "'Primero, no con políticos, sino con fuerzas de la ciudad'",
+      "fecha": "2026-04-06",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/daniel-carvalho-habla-de-las-elecciones-a-presidencia-FH35236470",
+          "medio": "El Colombiano",
+          "fecha": "2026-04-06"
+        }
+      ]
+    },
+    {
+      "tema": "participación en política del presidente Petro",
+      "postura": "en contra",
+      "evidencia": "Denunció a Petro ante la Comisión de Acusaciones",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/daniel-carvalho-habla-de-las-elecciones-a-presidencia-FH35236470",
+          "medio": "El Colombiano",
+          "fecha": "2026-04-06"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Dignidad y Compromiso",
+      "tipo_entidad": "partido",
+      "relacion": "aliado",
+      "detalle": "Pulzo lo ubica como precandidato del partido de Fajardo; la decisión depende de negociaciones internas",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.pulzo.com/nacion/elecciones-regionales-colombia-2027-candidatos-y-partidos-clave-en-bogota-antioquia-y-caribe-PP5327406A",
+          "medio": "Pulzo",
+          "fecha": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "con": "daniel-quintero-calle",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Lo llama su 'línea roja'",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/daniel-carvalho-habla-de-las-elecciones-a-presidencia-FH35236470",
+          "medio": "El Colombiano",
+          "fecha": "2026-04-06"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

@@ -1,0 +1,154 @@
+{
+  "id": "anibal-gaviria-correa",
+  "nombre": "Aníbal Gaviria Correa",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exgobernador; posible aspirante a la Alcaldía de Medellín (o a la Gobernación)",
+  "partido": "No indicado (trayectoria liberal y cívica)",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05001",
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Gobernó Antioquia dos veces (2004-2007 y 2020-2023) y fue alcalde de Medellín entre 2012 y 2015. En marzo de 2026 fue precandidato presidencial por firmas en la Gran Consulta de centro-derecha. Semana y El Colombiano dicen que 'suena con fuerza' para la Alcaldía de Medellín; Pulzo también lo menciona para la Gobernación. Es hermano de Guillermo Gaviria Correa, gobernador asesinado por las FARC.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2004",
+      "hasta": "2007",
+      "cargo": "Gobernador de Antioquia",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/anibal-gaviria-correa",
+          "medio": "La Silla Vacía",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2012",
+      "hasta": "2015",
+      "cargo": "Alcalde de Medellín",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elnuevosiglo.com.co/politica/un-ano-de-las-urnas-crece-el-numero-de-exalcaldes-y-exgobernadores-que-buscan-repetir",
+          "medio": "El Nuevo Siglo",
+          "fecha": "2026-10-20"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2023",
+      "cargo": "Gobernador de Antioquia",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/anibal-gaviria-correa",
+          "medio": "La Silla Vacía",
+          "fecha": "s.f."
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/anibal-gaviria-retoma-sus-funciones-como-gobernador-de-antioquia-AP13857447",
+          "medio": "El Colombiano",
+          "fecha": "2020"
+        }
+      ]
+    },
+    {
+      "desde": "2025",
+      "hasta": "2026-03",
+      "cargo": "Precandidato presidencial (Gran Consulta, por firmas)",
+      "entidad": "",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/especiales/elecciones-2026/en-vivo-entrevista-con-el-exgobernador-anibal-gaviria-precandidato-a-la-presidencia-PF33277796",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elnuevosiglo.com.co/politica/un-ano-de-las-urnas-crece-el-numero-de-exalcaldes-y-exgobernadores-que-buscan-repetir",
+          "medio": "El Nuevo Siglo",
+          "fecha": "2026-10-20"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Guillermo Gaviria Correa",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Hermano; gobernador asesinado por las FARC",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elnuevosiglo.com.co/politica/un-ano-de-las-urnas-crece-el-numero-de-exalcaldes-y-exgobernadores-que-buscan-repetir",
+          "medio": "El Nuevo Siglo",
+          "fecha": "2026-10-20"
+        }
+      ]
+    },
+    {
+      "con": "eugenio-prieto-soto",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Prieto lo reemplazó como gobernador encargado en 2002-2003, tras el secuestro de su hermano (relación inferida de la sucesión)",
+      "desde": "",
+      "hasta": "",
+      "confianza": "inferido",
+      "fuentes": [
+        {
+          "url": "https://www.elnuevosiglo.com.co/politica/un-ano-de-las-urnas-crece-el-numero-de-exalcaldes-y-exgobernadores-que-buscan-repetir",
+          "medio": "El Nuevo Siglo",
+          "fecha": "2026-10-20"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Proceso penal que lo apartó temporalmente de la Gobernación en 2020; luego retomó funciones",
+      "estado": "investigación",
+      "fecha": "2020",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/anibal-gaviria-retoma-sus-funciones-como-gobernador-de-antioquia-AP13857447",
+          "medio": "El Colombiano",
+          "fecha": "2020"
+        },
+        {
+          "url": "https://cambiocolombia.com/elecciones-colombia-2026/articulo/2026/2/anibal-gaviria-entrevista-gran-consulta-colombia-elecciones-2026-propuestas-investigaciones",
+          "medio": "Cambio",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

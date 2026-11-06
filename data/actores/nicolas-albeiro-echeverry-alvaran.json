@@ -1,0 +1,232 @@
+{
+  "id": "nicolas-albeiro-echeverry-alvaran",
+  "nombre": "Nicolás Albeiro Echeverry Alvarán",
+  "cedula": "71675316",
+  "tipo": "persona",
+  "rol_actual": "Exsenador (2022-2026); candidato a la Cámara en 2026, no elegido",
+  "partido": "Partido Conservador Colombiano",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05142",
+    "05197",
+    "05411",
+    "05576"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Conservador de Medellín de larga carrera: cuatro veces concejal de Medellín, diputado (2001-2003), secretario de Medio Ambiente de Antioquia, representante (2014-2022) y senador (2022-2026, 100.888 votos). En 2026 bajó a la Cámara en fórmula con Juan Diego Gómez y no salió elegido (cuarto en una lista con 2 curules). Pertenece al ala conservadora crítica del gobierno Petro y votó contra la reforma pensional. Fue mencionado en la denuncia de 'cuotas' en la DIAN y lo niega. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. No se encontró su formación académica. No aparece en SECOP.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "1995",
+      "hasta": "2015",
+      "cargo": "Concejal (1995-2000 y 2008-2015)",
+      "entidad": "Concejo de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2014-2018/congresistas/camara/nicolas-albeiro-echeverry-alvaran",
+          "medio": "Universidad del Rosario",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2001",
+      "hasta": "2003",
+      "cargo": "Diputado",
+      "entidad": "Asamblea de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2014-2018/congresistas/camara/nicolas-albeiro-echeverry-alvaran",
+          "medio": "Universidad del Rosario",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretario de Medio Ambiente",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-nicolas-albeiro-echeverry-conservador-camara-elecciones-2026-PC34059170",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-03"
+        }
+      ]
+    },
+    {
+      "desde": "2014",
+      "hasta": "2022",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/index.php/representantes/nicolas-albeiro-echeverry-alvaran",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/elecciones-2026-candidatos-conservador-congreso-DE28681828",
+          "medio": "El Colombiano",
+          "fecha": "2025-08-21"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2022",
+      "corporacion": "SENADO",
+      "votos": 100888,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/elecciones-2026-candidatos-conservador-congreso-DE28681828",
+          "medio": "El Colombiano",
+          "fecha": "2025-08-21"
+        }
+      ]
+    },
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 24275,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma pensional",
+      "postura": "en contra",
+      "evidencia": "No respaldó la reforma pensional en el Senado (2024).",
+      "fecha": "2024-04",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/reforma-pensional-voto-de-los-paisas-en-congreso-EA24351173",
+          "medio": "El Colombiano",
+          "fecha": "2024-04"
+        }
+      ]
+    },
+    {
+      "tema": "reforma a la salud",
+      "postura": "matizada",
+      "evidencia": "Dice que hay que retomar el modelo y corregir sus errores.",
+      "fecha": "2026-03-03",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-nicolas-albeiro-echeverry-conservador-camara-elecciones-2026-PC34059170",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-03"
+        }
+      ]
+    },
+    {
+      "tema": "paz total",
+      "postura": "en contra",
+      "evidencia": "Dice que el gobierno Petro no entregó la paz prometida y que las 'vías para la paz' fueron políticas.",
+      "fecha": "2026-03-03",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-nicolas-albeiro-echeverry-conservador-camara-elecciones-2026-PC34059170",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-03"
+        }
+      ]
+    },
+    {
+      "tema": "seguridad",
+      "postura": "a favor",
+      "evidencia": "Pide coordinación real entre las Fuerzas Militares, la Policía y la Fiscalía para lograr condenas.",
+      "fecha": "2026-03-03",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-nicolas-albeiro-echeverry-conservador-camara-elecciones-2026-PC34059170",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-03"
+        }
+      ]
+    },
+    {
+      "tema": "impuestos",
+      "postura": "en contra",
+      "evidencia": "Rechaza nuevos impuestos y propone bajar el IVA y eliminar entidades como el DPS y los ministerios del Deporte, Cultura, Vivienda y Ambiente.",
+      "fecha": "2026-03-03",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-nicolas-albeiro-echeverry-conservador-camara-elecciones-2026-PC34059170",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-03"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "juan-diego-gomez-jimenez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fórmula Senado-Cámara en 2026 (Conservadores de Vida).",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/elecciones-2026-candidatos-conservador-congreso-DE28681828",
+          "medio": "El Colombiano",
+          "fecha": "2025-08-21"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Mencionado en reportes de prensa entre los congresistas que habrían pedido cargos al director de la DIAN Luis Carlos Reyes. Lo negó: dijo no conocer a la persona señalada y anunció acciones legales.",
+      "estado": "denuncia_prensa",
+      "fecha": "2025-02-18",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/content/article/13-senadores/6230-senador-nicolas-echeverry-desmintio-cualquier-lobby-ante-la-dian",
+          "medio": "Senado",
+          "fecha": "2025-02-18"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

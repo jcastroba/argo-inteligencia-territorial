@@ -1,0 +1,275 @@
+{
+  "id": "santiago-montoya-montoya",
+  "nombre": "Santiago Montoya Montoya",
+  "cedula": "8105862",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030 (Comisión Séptima)",
+  "partido": "Partido Liberal Colombiano",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05031",
+    "05045",
+    "05051",
+    "05091",
+    "05113",
+    "05107",
+    "05129",
+    "05212",
+    "05234",
+    "05266",
+    "05321",
+    "05368",
+    "05585",
+    "05543",
+    "05591",
+    "05631",
+    "05736",
+    "05895"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado y exalcalde de Sabaneta (2020-2023). Fue concejal por Cambio Radical y secretario de Movilidad en el gobierno de Iván Alonso Montoya. Hoy es la ficha al Senado del grupo liberal de Héctor Londoño (Envigado), en reemplazo de Julián Peinado, investigado por el caso UNGRD. Tiene cargos disciplinarios de la Procuraduría por omisiones en el SIGEP. Su fuerza está en el sur del Valle de Aburrá (Envigado, Sabaneta, Caldas) y en municipios del Magdalena Medio y el Nordeste (gana en 18). Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Derecho"
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2012",
+      "hasta": "2015",
+      "cargo": "Concejal (Cambio Radical)",
+      "entidad": "Concejo de Sabaneta",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-montoya-montoya/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "desde": "2016",
+      "hasta": "2019",
+      "cargo": "Secretario de Movilidad",
+      "entidad": "Alcaldía de Sabaneta (Iván Alonso Montoya)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-montoya-montoya/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2023",
+      "cargo": "Alcalde",
+      "entidad": "Alcaldía de Sabaneta",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://telemedellin.tv/?p=155133",
+          "medio": "Telemedellín",
+          "fecha": "2025"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2024",
+      "cargo": "Contratista de apoyo jurídico, Contraloría Delegada para el Sector Agropecuario",
+      "entidad": "Contraloría General de la República",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6314155&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2024-06-28"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-montoya-montoya/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 89501,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "familia y valores",
+      "postura": "a favor",
+      "evidencia": "Campaña con discurso cristiano de defensa de 'la familia y los valores que honran a Dios'.",
+      "fecha": "2026-08-24",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-montoya-montoya/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Héctor Londoño",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Cuatro veces alcalde de Envigado y jefe del grupo liberal que respaldó su alcaldía y su candidatura al Senado.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-montoya-montoya/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "con": "Julián Peinado",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Representante liberal del grupo Londoño, a quien apoyó en 2018. Lo reemplaza como ficha del grupo; Peinado es investigado por la Corte Suprema por el caso UNGRD.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-montoya-montoya/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "con": "camilo-andres-gomez-mosquera",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fórmula a la Cámara en 2026 (Liberales de Envigado).",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-camilo-andres-gomez-mosquera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "con": "Contraloría General de la República",
+      "tipo_entidad": "entidad",
+      "relacion": "contratista",
+      "detalle": "Contrato de apoyo jurídico por $28 millones (junio a octubre de 2024), después de dejar la Alcaldía.",
+      "desde": "2024",
+      "hasta": "2024",
+      "confianza": "verificado",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6314155&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2024-06-28"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.6467557",
+      "entidad": "CGR-NIVEL CENTRAL",
+      "contratista": "SANTIAGO MONTOYA MONTOYA",
+      "nit_contratista": "8105862",
+      "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES DE APOYO JURÍDICO AL DESPACHO DEL CONTRALOR DELEGADO PARA EL SECTOR AGROPECUARIO AL IGUAL QUE EN LAS DIRECCIONES DE LA MISMA CONTRALORÍA DELEGADA EN LOS ASUNTOS DE NATURALEZA MISIONAL ADMINISTRATIVA Y LEGAL PROPIOS DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA ASÍ COMO LAS LABORES MISIONALES LE SEAN PUESTOS A SU CONSIDERACIÓN.",
+      "valor": 28000000,
+      "fecha_firma": "2024-06-28",
+      "duracion_dias": 103,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6314155&isFromPublicArea=True&isModal=true&asPopupView=true"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "puerta_giratoria",
+      "descripcion": "Seis meses después de terminar su periodo como alcalde, firmó un contrato de prestación de servicios con la Contraloría General (Delegada para el Sector Agropecuario), que es un órgano de control fiscal.",
+      "severidad": "baja",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6314155&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2024-06-28"
+        }
+      ]
+    }
+  ],
+  "controversias": [
+    {
+      "titulo": "Cargos disciplinarios de la Procuraduría por presunta omisión en la publicación de su información financiera y de conflictos de interés (SIGEP) cuando era alcalde de Sabaneta",
+      "estado": "investigación",
+      "fecha": "2025",
+      "fuentes": [
+        {
+          "url": "https://telemedellin.tv/?p=155133",
+          "medio": "Telemedellín",
+          "fecha": "2025"
+        },
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-montoya-montoya/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "titulo": "Asistió con su esposa al viaje a Turquía de concejales de Sabaneta que investiga la Procuraduría (la investigación es contra los concejales)",
+      "estado": "denuncia_prensa",
+      "fecha": "",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/procuraduria-investigara-concejales-de-sabaneta-por-viaje-a-turquia-CC24370763",
+          "medio": "El Colombiano",
+          "fecha": ""
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

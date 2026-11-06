@@ -1,0 +1,158 @@
+{
+  "id": "alejandro-arbelaez",
+  "nombre": "Alejandro Arbeláez",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Precandidato a la Gobernación de Antioquia 2028-2031 (CD)",
+  "partido": "Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Gerente de la Sociedad Hidroituango hasta julio de 2026, cuando la empresa registró utilidades por primera vez en 27 años y concilió con EPM. Uribe lo identificó como precandidato del CD a la Gobernación, y desde entonces recorre municipios. Su fuerza viene de la gestión técnica en Hidroituango y del aparato uribista.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "2026-07-15",
+      "cargo": "Gerente general",
+      "entidad": "Sociedad Hidroituango S.A. E.S.P.",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/alejandro-arbelaez-gerente-de-hidroituango-deja-su-cargo-este-15-de-julio/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-07"
+        },
+        {
+          "url": "https://www.larepublica.co/empresas/alejandro-arbelaez-deja-gerencia-de-hidroituango-tras-dar-primeras-utilidades-4436578",
+          "medio": "La República",
+          "fecha": "2026-07-15"
+        }
+      ]
+    },
+    {
+      "desde": "2026-09",
+      "hasta": "",
+      "cargo": "Precandidato a la Gobernación",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/centro-democratico-de-uribe-y-pacto-historico-de-petro-alistan-movimientos-para-revelar-candidatos-en-elecciones-del-2027/",
+          "medio": "El Espectador",
+          "fecha": "2026-09-28"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/centro-democratico-espera-2027-escoger-candidatos-y-otras-movidas-politicas-antioquia-CD43151003",
+          "medio": "El Colombiano",
+          "fecha": "2026-11-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "conciliación Hidroituango-EPM",
+      "postura": "a favor",
+      "evidencia": "Presentó la conciliación con EPM como un logro de su gestión",
+      "fecha": "2026-07",
+      "fuentes": [
+        {
+          "url": "https://www.larepublica.co/empresas/alejandro-arbelaez-deja-gerencia-de-hidroituango-tras-dar-primeras-utilidades-4436578",
+          "medio": "La República",
+          "fecha": "2026-07-15"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "alvaro-uribe-velez",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Uribe lo identificó como precandidato a la Gobernación",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.minuto60.com/politica/quienes-suenan-como-candidatos-centro-democratico/16185",
+          "medio": "Minuto60",
+          "fecha": "2026-09-28"
+        },
+        {
+          "url": "https://www.elespectador.com/politica/centro-democratico-de-uribe-y-pacto-historico-de-petro-alistan-movimientos-para-revelar-candidatos-en-elecciones-del-2027/",
+          "medio": "El Espectador",
+          "fecha": "2026-09-28"
+        }
+      ]
+    },
+    {
+      "con": "andres-julian-rendon-cardona",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fue gerente de Hidroituango durante el gobierno de Rendón",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://es-us.noticias.yahoo.com/semana-presidenciales-antioquia-arranc%C3%B3-pulso-051901598.html",
+          "medio": "El Colombiano (vía Yahoo Noticias)",
+          "fecha": "2026-06-28"
+        }
+      ]
+    },
+    {
+      "con": "Lina Cuartas",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Su pareja; era jefa de la Oficina Privada de la Gobernación, y Blu Radio dijo que debía renunciar para evitar problemas",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/andres-julian-rendon-pidio-renuncia-protocolaria-a-gabinete-5-funcionarios-irian-por-la-gobernacion-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2026-06-25"
+        }
+      ]
+    },
+    {
+      "con": "luis-horacio-gallon-arango",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Compite por el aval del CD",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/centro-democratico-espera-2027-escoger-candidatos-y-otras-movidas-politicas-antioquia-CD43151003",
+          "medio": "El Colombiano",
+          "fecha": "2026-11-03"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

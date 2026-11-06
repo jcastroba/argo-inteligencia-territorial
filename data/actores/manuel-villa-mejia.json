@@ -1,0 +1,160 @@
+{
+  "id": "manuel-villa-mejia",
+  "nombre": "Manuel Villa Mejía",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Precandidato de Creemos a la Alcaldía de Medellín 2028-2031",
+  "partido": "Creemos",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05001"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado de la UPB, con especialización en economía en Los Andes. Fue secretario privado de Federico Gutiérrez entre 2016 y 2019 y su secretario de Seguridad desde enero de 2024 hasta el 27 de octubre de 2026, cuando renunció. Fue alcalde encargado en 2026. Es una de las dos cartas de Creemos para suceder a Gutiérrez, y Semana dice que Salvación Nacional y Defensores de la Patria lo acompañarían.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Derecho (UPB)",
+      "Especialización en economía (Universidad de los Andes)",
+      "Diplomado en Seguridad y Defensa Nacional"
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2016",
+      "hasta": "2019",
+      "cargo": "Secretario privado",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/manuel-villa-mejia-se-va-de-la-secretaria-de-seguridad-de-medellin-tras-mil-dias-en-el-cargo/1725021/",
+          "medio": "Minuto30",
+          "fecha": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "desde": "2024-01-01",
+      "hasta": "2026-10-27",
+      "cargo": "Secretario de Seguridad y Convivencia",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/manuel-villa-mejia-se-va-de-la-secretaria-de-seguridad-de-medellin-tras-mil-dias-en-el-cargo/1725021/",
+          "medio": "Minuto30",
+          "fecha": "2026-10-27"
+        },
+        {
+          "url": "https://telemedellin.tv/?p=202409",
+          "medio": "Telemedellín",
+          "fecha": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2026",
+      "cargo": "Alcalde (encargado)",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/fico-gutierrez-vacaciones-manuel-villa/1720814/",
+          "medio": "Minuto30",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-10-27",
+      "hasta": "",
+      "cargo": "Precandidato a la Alcaldía",
+      "entidad": "Creemos",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/amp/medellin/manuel-villa-renuncia-alcaldia-medellin-precandidato-creemos-2027-BN42837363",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-27"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/movida-politica-antioquia-renuncia-itagui-encuentro-suroeste-GJ42870215",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-28"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "federico-gutierrez-zuluaga",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Semana lo presenta como 'el aspirante de Federico Gutiérrez'",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/confidenciales/articulo/batalla-por-la-alcaldia-de-medellin-los-candidatos-que-suenan-para-2027/202607/",
+          "medio": "Semana",
+          "fecha": "2026-10-03"
+        },
+        {
+          "url": "https://www.elcolombiano.com/amp/medellin/manuel-villa-renuncia-alcaldia-medellin-precandidato-creemos-2027-BN42837363",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "con": "Salvación Nacional / Defensores de la Patria",
+      "tipo_entidad": "partido",
+      "relacion": "aliado",
+      "detalle": "Acompañarían su aspiración, según Semana",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/confidenciales/articulo/batalla-por-la-alcaldia-de-medellin-los-candidatos-que-suenan-para-2027/202607/",
+          "medio": "Semana",
+          "fecha": "2026-10-03"
+        }
+      ]
+    },
+    {
+      "con": "andres-felipe-tobon-villada",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Creemos debe elegir entre los dos",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/amp/medellin/manuel-villa-renuncia-alcaldia-medellin-precandidato-creemos-2027-BN42837363",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-27"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

@@ -1,0 +1,199 @@
+{
+  "id": "luis-carlos-ochoa-tobon",
+  "nombre": "Luis Carlos Ochoa Tobón",
+  "cedula": "71172510",
+  "tipo": "persona",
+  "rol_actual": "Exrepresentante a la Cámara (2022-2026); no reelegido en 2026",
+  "partido": "Partido Liberal Colombiano",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05036",
+    "05190",
+    "05282",
+    "05490",
+    "05642",
+    "05659",
+    "05854"
+  ],
+  "redes": {
+    "x": "https://x.com/lochoatobon",
+    "instagram": "https://instagram.com/luiscarlosochoatobon",
+    "facebook": "https://facebook.com/LOchoaTobon",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Administrador de empresas de Cisneros, especialista en gerencia y gestión ambiental. Hizo carrera en la administración hospitalaria del Norte y el Nordeste antioqueño. Fue alcalde de Cisneros, diputado (elegido en 2015 y reelegido) y representante liberal (2022-2026, vicepresidente de la Comisión Sexta). Encabezó la lista liberal a la Cámara en 2026 pero no conservó la curul (tercero en una lista con 2 curules). Gana en 7 municipios. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. No se encontraron controversias, posturas documentadas ni padrinos en las fuentes revisadas. La página de la Cámara no lista proyectos de ley.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Tecnología en Costos y Auditoría",
+      "Administración de Empresas",
+      "Especialización en Gerencia",
+      "Especialización en Gestión Ambiental, UPB",
+      "Maestría en Gobierno y Políticas Públicas, EAFIT (en curso)"
+    ],
+    "profesion": "Administrador de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Subdirector administrativo de los hospitales de Sabanalarga y Sopetrán; administrador del Hospital San Antonio de Cisneros",
+      "entidad": "ESE hospitalarias de Antioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/luis-carlos-ochoa-tobon",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Director Local de Salud",
+      "entidad": "Alcaldía de Turbo",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/luis-carlos-ochoa-tobon",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Alcalde",
+      "entidad": "Alcaldía de Cisneros",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/luis-carlos-ochoa-tobon",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2013",
+      "hasta": "2014",
+      "cargo": "Contratista de la Unidad de Apoyo a Concejal",
+      "entidad": "Concejo de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=13-12-1934871",
+          "medio": "SECOP I",
+          "fecha": "2013-02-14"
+        }
+      ]
+    },
+    {
+      "desde": "2016",
+      "hasta": "2022",
+      "cargo": "Diputado (elegido en 2015 y reelegido)",
+      "entidad": "Asamblea de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/luis-carlos-ochoa-tobon",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara por Antioquia (Comisión Sexta; vicepresidente 2025-2026)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/nueva-direccion-en-la-comision-sexta-liderazgo-renovado-para-el-ultimo-ano-legislativo/",
+          "medio": "Cámara de Representantes",
+          "fecha": "2025-06"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2022",
+      "corporacion": "CAMARA",
+      "votos": 47470,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/luis-carlos-ochoa-tobon",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 32067,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [],
+  "contratos": [
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "14-12-2278474",
+      "entidad": "ANTIOQUIA - CONCEJO MUNICIPIO DE MEDELLÍN",
+      "contratista": "LUIS CARLOS OCHOA TOBON",
+      "nit_contratista": "71172510",
+      "objeto": "UNIDAD DE APOYO A CONCEJAL",
+      "valor": 14713920,
+      "fecha_firma": "2014-01-15",
+      "duracion_dias": 181,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=14-12-2278474"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "13-12-1934871",
+      "entidad": "ANTIOQUIA - CONCEJO MUNICIPIO DE MEDELLÍN",
+      "contratista": "LUIS CARLOS OCHOA TOBON",
+      "nit_contratista": "71172510",
+      "objeto": "UNIDAD DE APOYO A CONCEJAL",
+      "valor": 12969000,
+      "fecha_firma": "2013-02-14",
+      "duracion_dias": 304,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=13-12-1934871"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "14-12-2843363",
+      "entidad": "ANTIOQUIA - CONCEJO MUNICIPIO DE MEDELLÍN",
+      "contratista": "LUIS CARLOS OCHOA TOBON",
+      "nit_contratista": "71172510",
+      "objeto": "UNIDAD DE APOYO DE CONCEJAL",
+      "valor": 9196200,
+      "fecha_firma": "2014-07-17",
+      "duracion_dias": 151,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=14-12-2843363"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

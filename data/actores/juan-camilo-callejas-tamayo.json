@@ -1,0 +1,154 @@
+{
+  "id": "juan-camilo-callejas-tamayo",
+  "nombre": "Juan Camilo Callejas Tamayo",
+  "cedula": "1035421658",
+  "tipo": "persona",
+  "rol_actual": "Candidato a la Cámara 2026 (no elegido)",
+  "partido": "Partido Conservador Colombiano",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05004",
+    "05138",
+    "05628",
+    "05658",
+    "05665"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Político conservador de Bello. Fue presidente del Concejo de Bello y diputado de Antioquia. Fue a la Cámara en 2022 (unos 49.000 votos, sin curul) y otra vez en 2026 como fórmula de Germán Blanco en el grupo Consenso; tampoco salió elegido (tercero en una lista con 2 curules). Gana en 5 municipios. Hay poca información pública sobre él. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. Perfil corto por la poca información pública. No se confirmaron las fechas de sus cargos.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2014",
+      "hasta": "2014",
+      "cargo": "Contratista de apoyo a la gestión (comparendo ambiental)",
+      "entidad": "Alcaldía de Bello",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=14-12-2504198",
+          "medio": "SECOP I",
+          "fecha": "2014-01-17"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Concejal y presidente del Concejo",
+      "entidad": "Concejo de Bello",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/amp/juan-camilo-callejas-candidato-a-la-asamblea-quiere-descentralizar-las-herramientas-administrativas-de-antioquia/884067/",
+          "medio": "Minuto30",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Diputado",
+      "entidad": "Asamblea de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/elecciones-2026-candidatos-conservador-congreso-DE28681828",
+          "medio": "El Colombiano",
+          "fecha": "2025-08-21"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2022",
+      "corporacion": "CAMARA",
+      "votos": 49000,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/elecciones-2026-candidatos-conservador-congreso-DE28681828",
+          "medio": "El Colombiano (cifra aproximada)",
+          "fecha": "2025-08-21"
+        }
+      ]
+    },
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 25060,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "descentralización",
+      "postura": "a favor",
+      "evidencia": "Como candidato a la Asamblea propuso descentralizar las herramientas administrativas de Antioquia.",
+      "fecha": "",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/amp/juan-camilo-callejas-candidato-a-la-asamblea-quiere-descentralizar-las-herramientas-administrativas-de-antioquia/884067/",
+          "medio": "Minuto30",
+          "fecha": ""
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "german-alcides-blanco-alvarez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fórmula Senado-Cámara en 2026 (grupo Consenso).",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/elecciones-2026-candidatos-conservador-congreso-DE28681828",
+          "medio": "El Colombiano",
+          "fecha": "2025-08-21"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "14-12-2504198",
+      "entidad": "ANTIOQUIA - ALCALDÍA MUNICIPIO DE BELLO",
+      "contratista": "JUAN CAMILO CALLEJAS TAMAYO",
+      "nit_contratista": "1035421658",
+      "objeto": "PRESTACION DE SERVICIOS DE APOYO A LA GESTION PARA EL DESARROLLO DE ACTIVIDADES DE IMPLEMENTACION DEL COMPARENDO AMBIENTAL EN EL MUNICIPIO DE BELLO.",
+      "valor": 11200000,
+      "fecha_firma": "2014-01-17",
+      "duracion_dias": 344,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=14-12-2504198"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

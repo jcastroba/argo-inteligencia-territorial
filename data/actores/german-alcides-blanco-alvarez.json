@@ -1,0 +1,255 @@
+{
+  "id": "german-alcides-blanco-alvarez",
+  "nombre": "Germán Alcides Blanco Álvarez",
+  "cedula": "71668028",
+  "tipo": "persona",
+  "rol_actual": "Exsenador (2022-2026); no reelegido en 2026",
+  "partido": "Partido Conservador Colombiano",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05004",
+    "05059",
+    "05125",
+    "05138",
+    "05284",
+    "05318",
+    "05411",
+    "05483",
+    "05495",
+    "05628",
+    "05649",
+    "05658",
+    "05665",
+    "05667",
+    "05674",
+    "05789",
+    "05790",
+    "05809",
+    "05819",
+    "05854",
+    "05885"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado de Medellín, nacido en 1965. Es un conservador de carrera: diputado (2001-2007), representante a la Cámara (2010-2022), presidente de la Cámara (2020-2021) y senador (2022-2026), donde presidió la Comisión Primera en 2023-2024 en una derrota para el gobierno. Lidera el grupo 'Consenso'. En 2026 no alcanzó curul: quedó en el puesto 13 de la lista, que obtuvo 10 curules. Gana en 21 municipios, sobre todo del Occidente, el Norte y el Nordeste. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. El listado de proyectos en Congreso Visible no se desglosó.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Derecho, Universidad Autónoma Latinoamericana",
+      "Maestría en Gobierno, Universidad de Medellín",
+      "Especialización en Administración Pública, ESAP",
+      "Especialización en Derechos Humanos, Universidad Sergio Arboleda"
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "1992",
+      "hasta": "1993",
+      "cargo": "Secretario de Gobierno",
+      "entidad": "Alcaldía de Támesis",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Germ%C3%A1n_Blanco_%C3%81lvarez",
+          "medio": "Wikipedia",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "1999",
+      "hasta": "2000",
+      "cargo": "Gerente seccional Antioquia",
+      "entidad": "Instituto de Seguros Sociales",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Germ%C3%A1n_Blanco_%C3%81lvarez",
+          "medio": "Wikipedia",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2001",
+      "hasta": "2007",
+      "cargo": "Diputado",
+      "entidad": "Asamblea de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Germ%C3%A1n_Blanco_%C3%81lvarez",
+          "medio": "Wikipedia",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2008",
+      "hasta": "2009",
+      "cargo": "Presidente del Directorio Conservador de Antioquia",
+      "entidad": "Partido Conservador",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Germ%C3%A1n_Blanco_%C3%81lvarez",
+          "medio": "Wikipedia",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2010",
+      "hasta": "2022",
+      "cargo": "Representante a la Cámara por Antioquia (tres periodos; presidente de la Cámara 2020-2021)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2018-2022/congresistas/camara/german-alcides-blanco",
+          "medio": "Universidad del Rosario",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.elcolombiano.com/colombia/politica/german-blanco-es-elegido-presidente-de-la-camara-de-representantes-BF13345657",
+          "medio": "El Colombiano",
+          "fecha": "2020-07-20"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Senador (presidente de la Comisión Primera 2023-2024)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/4691-senador-german-blanco-elegido-presidente-de-la-comision-primera-de-senado",
+          "medio": "Senado",
+          "fecha": "2023"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2022",
+      "corporacion": "SENADO",
+      "votos": 93548,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/elecciones-2026-candidatos-conservador-congreso-DE28681828",
+          "medio": "El Colombiano",
+          "fecha": "2025-08-21"
+        }
+      ]
+    },
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 56734,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma pensional",
+      "postura": "en contra",
+      "evidencia": "No apoyó la reforma pensional en el Senado (2024).",
+      "fecha": "2024-04",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/reforma-pensional-voto-de-los-paisas-en-congreso-EA24351173",
+          "medio": "El Colombiano",
+          "fecha": "2024-04"
+        },
+        {
+          "url": "https://www.vanguardia.com/colombia/2024/04/24/uno-a-uno-asi-votaron-los-senadores-la-reforma-pensional-del-gobierno-nacional/",
+          "medio": "Vanguardia",
+          "fecha": "2024-04-24"
+        }
+      ]
+    },
+    {
+      "tema": "reforma a la salud",
+      "postura": "matizada",
+      "evidencia": "Se apartó de la comisión de apelación de la reforma a la salud por un posible conflicto de interés de su esposa.",
+      "fecha": "2024-04-17",
+      "fuentes": [
+        {
+          "url": "https://www.elheraldo.co/politica/2024/04/17/comision-de-la-apelacion-de-la-reforma-a-la-salud-va-a-paso-lento-1086993/",
+          "medio": "El Heraldo",
+          "fecha": "2024-04-17"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "juan-camilo-callejas-tamayo",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fórmula a la Cámara en 2026 (grupo Consenso).",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/elecciones-2026-candidatos-conservador-congreso-DE28681828",
+          "medio": "El Colombiano",
+          "fecha": "2025-08-21"
+        }
+      ]
+    },
+    {
+      "con": "Jorge Correa, David Alfredo Jaramillo, Álvaro Múnera, Albeiro Valencia",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Diputado, exdiputado y exconcejales de su equipo, según El Colombiano.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/elecciones-2026-candidatos-conservador-congreso-DE28681828",
+          "medio": "El Colombiano",
+          "fecha": "2025-08-21"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Se apartó de la apelación de la reforma a la salud porque su esposa está vinculada a una empresa del sector (posible conflicto de interés declarado)",
+      "estado": "denuncia_prensa",
+      "fecha": "2024-04-17",
+      "fuentes": [
+        {
+          "url": "https://www.elheraldo.co/politica/2024/04/17/comision-de-la-apelacion-de-la-reforma-a-la-salud-va-a-paso-lento-1086993/",
+          "medio": "El Heraldo",
+          "fecha": "2024-04-17"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

@@ -1,0 +1,179 @@
+{
+  "id": "andres-felipe-guerra-hoyos",
+  "nombre": "Andrés Felipe Guerra Hoyos",
+  "cedula": "71394456",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030",
+  "partido": "Partido Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05",
+    "05001"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Medellín, 1973. Es hijo del exsenador liberal Bernardo Guerra Serna. Fue director del CD en Antioquia, segundo en la carrera a la Gobernación en 2019, diputado y senador 2022-2026. Precandidato presidencial del CD para 2026; renunció y encabezó la lista a la Cámara, donde fue el más votado de Antioquia (115.307 votos).",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2017",
+      "hasta": "2019",
+      "cargo": "Director departamental del Centro Democrático en Antioquia",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/andres-guerra-hoyos/",
+          "medio": "La Silla Vacía",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2019",
+      "hasta": "2019",
+      "cargo": "Candidato a la Gobernación de Antioquia (segundo lugar)",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/andres-guerra-hoyos/",
+          "medio": "La Silla Vacía",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2021",
+      "cargo": "Diputado a la Asamblea de Antioquia (coordinador de la bancada CD)",
+      "entidad": "Asamblea Departamental de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/diputado-andres-guerra-se-retira-de-la-asamblea-para-aspirar-al-congreso-GK15978952",
+          "medio": "El Colombiano",
+          "fecha": "2021"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/confidenciales/articulo/este-senador-del-centro-democratico-se-mete-en-la-campana-presidencial-y-anuncia-su-precandidatura-para-2026/202413/",
+          "medio": "Semana",
+          "fecha": "2024"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2025",
+      "cargo": "Precandidato presidencial del Centro Democrático",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/confidenciales/articulo/este-senador-del-centro-democratico-se-mete-en-la-campana-presidencial-y-anuncia-su-precandidatura-para-2026/202413/",
+          "medio": "Semana",
+          "fecha": "2024"
+        },
+        {
+          "url": "https://www.asuntoslegales.com.co/actualidad/centro-democratico-invito-a-andres-guerra-a-encabezar-lista-a-la-camara-por-antioquia-4280259",
+          "medio": "Asuntos Legales",
+          "fecha": "2025"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia (cabeza de lista CD)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/camara-de-representantes-lista-completa-20262030-BO35085721",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-30"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/top-cinco-representantes-camara-votados-antioquia-AN34399548",
+          "medio": "El Colombiano",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 115307,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Bernardo Guerra Serna",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Padre; exsenador liberal antioqueño.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/andres-guerra-hoyos/",
+          "medio": "La Silla Vacía",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "con": "Álvaro Uribe Vélez",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Lo nombró director del CD en Antioquia en 2017 y otra vez en 2019.",
+      "desde": "2017",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/andres-guerra-hoyos/",
+          "medio": "La Silla Vacía",
+          "fecha": ""
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

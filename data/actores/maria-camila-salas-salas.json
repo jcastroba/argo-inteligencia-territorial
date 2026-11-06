@@ -1,0 +1,193 @@
+{
+  "id": "maria-camila-salas-salas",
+  "nombre": "María Camila Salas Salas",
+  "cedula": "45546190",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Bolívar 2026-2030",
+  "partido": "Partido Conservador Colombiano",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "13",
+    "13001"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Administradora de empresas con carrera en el sector privado: dirigió Invest in Cartagena (2014-2023) y fue gerente en Comfenalco. Fue secretaria de Hacienda de Cartagena con el alcalde Dumek Turbay. Encabezó la lista conservadora en Bolívar de la mano de su cuñado, el gobernador Yamil Arana, y fue la más votada del departamento (142.094 según el MMV).",
+  "perfil_tecnico": {
+    "formacion": [
+      "Administradora de empresas",
+      "Maestría en comercio internacional y dirección de mercadeo"
+    ],
+    "profesion": "Administradora de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "2014",
+      "hasta": "2023",
+      "cargo": "Directora ejecutiva",
+      "entidad": "Invest in Cartagena (agencia de promoción de inversión)",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/maria-camila-salas-salas",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2023",
+      "hasta": "2024",
+      "cargo": "Gerente de Relacionamiento",
+      "entidad": "Comfenalco",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/maria-camila-salas-salas",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2025",
+      "cargo": "Secretaria de Hacienda de Cartagena",
+      "entidad": "Alcaldía de Cartagena",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/maria-camila-salas-salas",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elespectador.com/colombia/cartagena/resultados-de-la-camara-por-bolivar-2026-conservadores-mantienen-liderazgo/",
+          "medio": "El Espectador",
+          "fecha": "2026-03"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Bolívar",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.eluniversal.com.co/politica/2026/03/11/maria-camila-salas-la-representante-a-la-camara-mas-votada-de-bolivar-habla-de-sus-retos/",
+          "medio": "El Universal",
+          "fecha": "2026-03-11"
+        },
+        {
+          "url": "https://www.camara.gov.co/representantes/maria-camila-salas-salas",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 142094,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Yamil Arana",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Cuñado; gobernador de Bolívar. Llega a la cabeza de lista 'de la mano' de él.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/maria-camila-salas-salas",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elespectador.com/colombia/cartagena/resultados-de-la-camara-por-bolivar-2026-conservadores-mantienen-liderazgo/",
+          "medio": "El Espectador",
+          "fecha": "2026-03"
+        }
+      ]
+    },
+    {
+      "con": "Vicente Blel Saad",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "La Silla Vacía dice que Arana contó con su apoyo; Blel Saad fue condenado por parapolítica.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/maria-camila-salas-salas",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Dumek Turbay",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Fue su secretaria de Hacienda.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/maria-camila-salas-salas",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "puerta_giratoria",
+      "descripcion": "Pasó de la Secretaría de Hacienda de Cartagena (gobierno de Dumek Turbay) a encabezar la lista conservadora a la Cámara por Bolívar, con el respaldo de su cuñado, el gobernador. Es un hecho de trayectoria y no implica irregularidad.",
+      "severidad": "baja",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/maria-camila-salas-salas",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elespectador.com/colombia/cartagena/resultados-de-la-camara-por-bolivar-2026-conservadores-mantienen-liderazgo/",
+          "medio": "El Espectador",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

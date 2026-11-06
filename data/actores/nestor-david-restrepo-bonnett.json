@@ -1,0 +1,153 @@
+{
+  "id": "nestor-david-restrepo-bonnett",
+  "nombre": "Néstor David Restrepo Bonnett",
+  "cedula": "98669380",
+  "tipo": "persona",
+  "rol_actual": "Candidato a la Cámara 2026 (no elegido)",
+  "partido": "Partido Liberal Colombiano",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05038",
+    "05040",
+    "05059",
+    "05361",
+    "05656",
+    "05861",
+    "05893"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Exsacerdote, filósofo y teólogo con maestría en Filosofía de la Universidad Gregoriana. Fue secretario de Educación de Antioquia (El Colombiano también lo reporta como exsecretario de Salud) y es cercano al exgobernador Luis Pérez. Fue candidato a la Alcaldía de Bello en 2023 (33,1%, segundo). En 2026 fue a la Cámara por el Partido Liberal con el apoyo de la estructura de María Eugenia Lopera y no salió elegido (cuarto en una lista con 2 curules). Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. Perfil corto. Hay contradicción entre fuentes sobre si fue secretario de Educación o de Salud de Antioquia, y las fechas no están confirmadas.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Filosofía y Teología",
+      "Maestría en Filosofía, Pontificia Universidad Gregoriana"
+    ],
+    "profesion": "Filósofo y teólogo (exsacerdote)"
+  },
+  "timeline": [
+    {
+      "desde": "2015",
+      "hasta": "2015",
+      "cargo": "Contratista: ajuste del manual de funciones y competencias laborales",
+      "entidad": "Alcaldía de Quibdó",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=15-4-4112680",
+          "medio": "SECOP I",
+          "fecha": "2015-05-05"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretario de Educación",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/se-destapan-las-formulas-a-camara-y-senado-de-cercanos-a-fico-quintero-y-julian-bedoya-en-antioquia-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2025-08-27"
+        }
+      ]
+    },
+    {
+      "desde": "2023",
+      "hasta": "2023",
+      "cargo": "Candidato a la Alcaldía de Bello (no elegido; 33,1%)",
+      "entidad": "Alcaldía de Bello",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/colombia/medellin/quien-es-la-nueva-alcaldesa-de-bello-en-antioquia/",
+          "medio": "El Espectador",
+          "fecha": "2023-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 25777,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "maria-eugenia-lopera-monsalve",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Candidato a la Cámara apoyado por su estructura y en su reemplazo.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/maria-eugenia-lopera-maquinaria-politica-antioquia-ministro-de-salud-MB33238510",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-05"
+        },
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/se-destapan-las-formulas-a-camara-y-senado-de-cercanos-a-fico-quintero-y-julian-bedoya-en-antioquia-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2025-08-27"
+        }
+      ]
+    },
+    {
+      "con": "Luis Pérez Gutiérrez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Exgobernador de Antioquia; El Colombiano lo describe como cercano a él.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/maria-eugenia-lopera-maquinaria-politica-antioquia-ministro-de-salud-MB33238510",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-05"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "15-4-4112680",
+      "entidad": "CHOCÓ - ALCALDÍA MUNICIPIO DE QUIBDÓ",
+      "contratista": "NESTOR DAVID RESTREPO BONNETT",
+      "nit_contratista": "98669380",
+      "objeto": "REALIZAR EL PROYECTO AJUSTE DEL MANUAL DE FUNCIONES Y COMPETENCIAS LABORALES",
+      "valor": 55475139,
+      "fecha_firma": "2015-05-05",
+      "duracion_dias": 60,
+      "vinculo": "El actor es el contratista (coincidencia exacta de cédula en SECOP Integrado rpmr-utcd)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=15-4-4112680"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

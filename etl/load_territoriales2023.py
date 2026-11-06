@@ -12,7 +12,7 @@ CIRC = {"001": "departamental", "002": "departamental", "003": "municipal", "004
 con = connect()
 con.execute(f"""create table src as select * from read_csv('{SRC.as_posix()}', header=true, names={N}, all_varchar=true,
                 store_rejects=true) where dep='01'""")
-rej = con.execute("select count(*) from reject_errors").fetchone()[0]
+rej = con.execute("select count(*) from reject_errors").fetchall()[0][0]
 con.execute(f"""create table raw as select case corp {' '.join(f"when '{k}' then '{v}'" for k, v in CORP.items())} end corporacion,
   case corp {' '.join(f"when '{k}' then '{v}'" for k, v in CIRC.items())} end circunscripcion,
   mun, zona, puesto, puesn puesto_nombre, mesa, com comuna_cod, comn comuna_nombre, par partido_cod, parn partido_nombre,

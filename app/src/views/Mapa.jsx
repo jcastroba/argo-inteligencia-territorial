@@ -10,14 +10,16 @@ const METRICAS = [
 ]
 const titulo = s => s.toLowerCase().replace(/(^|\s)\S/g, m => m.toUpperCase())
 
-function useSize(ref) {
+// Callback-ref sizing: the box mounts after data loads, so a plain ref effect would miss it.
+function useSize() {
+  const [el, setEl] = useState(null)
   const [s, set] = useState({ w: 0, h: 0 })
   useLayoutEffect(() => {
-    const el = ref.current; if (!el) return
+    if (!el) return
     const ro = new ResizeObserver(([e]) => set({ w: e.contentRect.width, h: e.contentRect.height }))
     ro.observe(el); return () => ro.disconnect()
-  }, [])
-  return s
+  }, [el])
+  return [setEl, s]
 }
 
 export default function Mapa({ params }) {
@@ -39,8 +41,8 @@ export default function Mapa({ params }) {
   const comData = useJSON(base && mun === '05001' ? `${base}/comunas/05001.json` : null)
   const idx = useMemo(() => indices(data), [data])
 
-  const box = useRef(), svgRef = useRef(), gRef = useRef(), zoomRef = useRef()
-  const { w, h } = useSize(box)
+  const svgRef = useRef(), gRef = useRef(), zoomRef = useRef()
+  const [box, { w, h }] = useSize()
   const [k, setK] = useState(1)
   const [tip, setTip] = useState(null)
 
@@ -124,6 +126,7 @@ export default function Mapa({ params }) {
               {path && geo.features.map(f => {
                 const d = f.properties.code
                 if (mun && d !== mun && k > 4) return null
+                if (path.area(f) * k * k < 700) return null // too small on screen for a label at this zoom
                 const [x, y] = path.centroid(f)
                 return <text key={d} x={x} y={y} className="map-label" fontSize={labelSize} strokeWidth={3 / k} textAnchor="middle" dominantBaseline="middle">
                   {k >= 6 && d === mun ? '' : codigos[d]?.c}

@@ -84,6 +84,15 @@ def normalize_puesto_name(name):
     return re.sub(r"\s+", " ", s).strip()
 
 
+GENERIC = {"IE", "IER", "CER", "CE", "ESC", "SEC", "COL", "SEDE", "SD", "RURAL", "URBANA", "PRINCIPAL", "CENTRAL",
+           "CENTRO", "EDUCATIVO", "EDUCATIVA", "INSTITUCION", "INST", "EDU", "EDUC", "IEDU", "DE", "LA", "EL", "LOS", "LAS", "DEL"}
+
+
+def core(k):
+    """Puesto name without type words (IE/CER/ESC/...): 'IER PORCESITO' -> 'PORCESITO'. Used for fuzzy scores."""
+    return " ".join(t for t in k.split() if t not in GENERIC) or k
+
+
 def clean_comuna(s):
     """'01COMUNA 1 POPULAR' / 'COMUNA 1 POPULAR' -> 'POPULAR'; 'CORR.  SAN ANTONIO DE PRADO' -> 'CORREGIMIENTO SAN ANTONIO DE PRADO'."""
     s = re.sub(r"^\d+\s*", "", norm(s)).replace("CORREGIMIENT O", "CORREGIMIENTO")
@@ -174,7 +183,9 @@ def match_puestos(eid, P):
     xw = xw[xw.eleccion_id != eid]
     reg = reg[(reg.fuente != eid) | reg.pid.isin(xw.pid)]  # re-run safe: drop pids this election created
     reg = reg.assign(k=reg.nombre.map(normalize_puesto_name))
+    reg["c"] = reg.k.map(core)
     P = P.assign(k=P.nombre.map(normalize_puesto_name)).reset_index(drop=True)
+    P["c"] = P.k.map(core)
     res, taken = {}, set()
 
     def greedy(pairs, metodo):
@@ -204,7 +215,9 @@ def match_puestos(eid, P):
                     continue
                 if step == "codigo" and not same_code:
                     continue
-                sc = fuzz.token_set_ratio(p.k, r.k)
+                sc = max(fuzz.token_set_ratio(p.k, r.k), fuzz.ratio(p.c, r.c))
+                if step == "codigo" and "CABECERA MUNICIPAL" in p.k:  # aggregated urban puesto of small municipios
+                    sc = max(sc, 70)
                 if sc >= (90 if step == "fuzzy" else 70):
                     pairs.append((sc, i, r.pid))
         greedy(pairs, step)
@@ -242,8 +255,8 @@ def finish(con, eid, source_check=None, notes=()):
         con.execute("create or replace table r2 as select raw.*, m.mun reg3, raw.dane_mun dane from raw left join m on m.dane=raw.dane_mun")
     else:
         con.execute("create or replace table r2 as select raw.*, m.mun reg3, m.dane from raw left join m using (mun)")
-    bad = con.execute("select count(*), sum(votos) from r2 where reg3 is null").fetchone()
-    nmun = con.execute("select count(distinct dane) from r2 where reg3 is not null").fetchone()[0]
+    bad = con.execute("select count(*), sum(votos) from r2 where reg3 is null").fetchall()[0]
+    nmun = con.execute("select count(distinct dane) from r2 where reg3 is not null").fetchall()[0][0]
     con.execute("delete from r2 where reg3 is null")
     # puestos -> pid
     xw = None

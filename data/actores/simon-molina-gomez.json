@@ -1,0 +1,178 @@
+{
+  "id": "simon-molina-gomez",
+  "nombre": "Simón Molina Gómez",
+  "cedula": "15272564",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030; primer vicepresidente de la Cámara 2026-2027",
+  "partido": "Creemos",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05",
+    "05887"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Fue dos veces concejal de Medellín por el CD (2016 y 2020), del grupo de Paola Holguín y Juan Espinal. Dejó el partido en 2022 y fue secretario privado del alcalde Federico Gutiérrez. En 2026 llegó a la Cámara por Creemos con 64.252 votos; en Antioquia ganó en Yarumal. Es la voz de 'Fico' en el Congreso.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Administrador ambiental, con estudios en proyectos y sostenibilidad"
+    ],
+    "profesion": "Administrador ambiental"
+  },
+  "timeline": [
+    {
+      "desde": "2016",
+      "hasta": "2023",
+      "cargo": "Concejal de Medellín (dos periodos, Centro Democrático)",
+      "entidad": "Concejo de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/simon-molina-gomez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2025",
+      "cargo": "Secretario privado del alcalde",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/simon-molina-gomez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia (Comisión Segunda)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/camara-de-representantes-lista-completa-20262030-BO35085721",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-30"
+        },
+        {
+          "url": "https://www.camara.gov.co/representantes/simon-molina-gomez",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2027",
+      "cargo": "Primer vicepresidente de la Cámara",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/simon-molina-de-creemos-es-primer-vicepresidente-de-la-camara/1713680/",
+          "medio": "Minuto30",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 64252,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "gestión de la salud del Gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Radicó una proposición para citar a un debate de control político al superintendente de Salud, Daniel Quintero, por el deterioro del sistema de salud.",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.elpais.com.co/colombia/congresista-simon-molina-pide-a-daniel-quintero-que-responda-en-control-politico-por-deterioro-del-sistema-de-salud-2223.html",
+          "medio": "El País",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Federico Gutiérrez",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Fue su secretario privado; el alcalde impulsó su llegada a la Cámara.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/simon-molina-gomez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Paola Holguín y Juan Espinal",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Hizo parte de 'los Paolos' cuando estaba en el CD.",
+      "desde": "",
+      "hasta": "2022",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/simon-molina-gomez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Creemos",
+      "tipo_entidad": "partido",
+      "relacion": "aliado",
+      "detalle": "Partido por el que fue elegido.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "verificado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/camara-de-representantes-lista-completa-20262030-BO35085721",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-30"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

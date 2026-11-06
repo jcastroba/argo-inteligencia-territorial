@@ -1,0 +1,217 @@
+{
+  "id": "andres-felipe-bedoya-rendon",
+  "nombre": "Andrés Felipe Bedoya Rendón",
+  "cedula": "71368344",
+  "tipo": "persona",
+  "rol_actual": "Excandidato al Senado 2026 (no elegido); exdiputado de Antioquia",
+  "partido": "Creemos",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05",
+    "05425"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Politólogo del círculo de Federico Gutiérrez desde 2015. Fue secretario de Participación de Medellín y luego diputado de Antioquia por Creemos (más de 40 mil votos). Renunció a la Asamblea para ir al Senado como segundo renglón de Creemos, detrás de Juliana Gutiérrez, y sacó 33.300 votos. Creemos no superó el umbral.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Politólogo, con estudios en gestión pública"
+    ],
+    "profesion": "Politólogo"
+  },
+  "timeline": [
+    {
+      "desde": "2009",
+      "hasta": "2011",
+      "cargo": "Contratista de servicios profesionales (coordinación y asesoría)",
+      "entidad": "Municipio de Medellín",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/andres-felipe-bedoya-rendon",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2015",
+      "hasta": "",
+      "cargo": "Secretario de Participación Ciudadana",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/andres-felipe-bedoya-rendon",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2020",
+      "cargo": "Asesor político temático en la UTL del concejal Albert Corredor (contrato)",
+      "entidad": "Concejo de Medellín",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/andres-felipe-bedoya-rendon",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2025",
+      "cargo": "Diputado a la Asamblea de Antioquia (Creemos)",
+      "entidad": "Asamblea Departamental de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/andres-felipe-bedoya-rendon",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.minuto30.com/fico-gutierrez-le-apuesta-al-congreso-con-su-ficha-fuerte-andres-bedoya-se-lanza-al-senado/1690823/",
+          "medio": "Minuto30",
+          "fecha": "2025-12"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 33300,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Federico Gutiérrez",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Alineado con 'Fico' desde 2015; tuvo un papel activo en su campaña presidencial de 2022.",
+      "desde": "2015",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/andres-felipe-bedoya-rendon",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Juliana Gutiérrez Zuluaga",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Cabeza de la lista de Creemos al Senado 2026; hermana del alcalde.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.bluradio.com/politica/juliana-gutierrez-hermana-del-alcalde-de-medellin-lidera-la-lista-al-senado-de-creemos-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2025-12"
+        }
+      ]
+    },
+    {
+      "con": "Albert Corredor",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "A finales de 2020 tuvo un contrato en la UTL de Corredor, que después se alió con Daniel Quintero.",
+      "desde": "2020",
+      "hasta": "2020",
+      "confianza": "verificado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/andres-felipe-bedoya-rendon",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "11-12-434848",
+      "entidad": "ANTIOQUIA - DISTRITO ESPECIAL DE CIENCIA TECNOLOGICA E INNOVACION DE MEDELLIN",
+      "contratista": "BEDOYA RENDON ANDRES FELIPE",
+      "nit_contratista": "",
+      "objeto": "PRESTACIoN DE SERVICIOS PROFESIONALES ESPECIALIZADOS PARA EL APOYO Y ACOMPAÑAMIENTO A LA ADMINISTRACIoN MUNICIPAL PARA LA ARTICULACIoN GENERAL DEL PLAN DE INTERVENCIoN INTEGRAL EN LA CUENCA DE LA IGUANA Y SU aREA DE INFLUENCIA",
+      "valor": 74750000,
+      "fecha_firma": "2011-01-14",
+      "duracion_dias": 345,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=11-12-434848"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "10-12-306133",
+      "entidad": "ANTIOQUIA - DISTRITO ESPECIAL DE CIENCIA TECNOLOGICA E INNOVACION DE MEDELLIN",
+      "contratista": "ANDRES FELIPE BEDOYA RENDON",
+      "nit_contratista": "",
+      "objeto": "PRESTACION DE SERVICIOS PROFESIONALES ESPECIALIZADOS PARA LA COORDINACION GENERAL CONTROL SUPERVISION ASESORIA TECNICA Y ARTICULACION DEL PALN DE INTERVENCION INTEGRAL DE LA IGUANA Y SU AREA DE INFLUENCIA",
+      "valor": 72450000,
+      "fecha_firma": "2010-01-13",
+      "duracion_dias": 345,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=10-12-306133"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "09-12-254959",
+      "entidad": "ANTIOQUIA - DISTRITO ESPECIAL DE CIENCIA TECNOLOGICA E INNOVACION DE MEDELLIN",
+      "contratista": "ANDRES FELIPE BEDOYA RENDON",
+      "nit_contratista": "",
+      "objeto": "PRESTACIoN DE SERVICIOS PROFESIONALES ESPECIALIZADOS PARA LA COORDINACIoN GENERAL CONTROL SUPERVISIoN ASESORiA TeCNICA Y ARTICULACIoN DEL PLAN DE INTERVENCIoN INTEGRAL DE LA CUENCA DE LA IGUANA Y SU aREA DE INFLUENCIA",
+      "valor": 25200000,
+      "fecha_firma": "2009-08-28",
+      "duracion_dias": 122,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=09-12-254959"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "20-12-11418653",
+      "entidad": "ANTIOQUIA - CONCEJO MUNICIPIO DE MEDELLÍN",
+      "contratista": "ANDRES FELIPE BEDOYA RENDON",
+      "nit_contratista": "",
+      "objeto": "PRESTAR LOS SERVICIOS COMO ASESOR POLiTICO TEMaTICO DENTRO DE LA UNIDAD DE APOYO DEL CONCEJAL ALBERT YORDANO CORREDOR BUSTAMANTE.",
+      "valor": 7000000,
+      "fecha_firma": "2020-12-10",
+      "duracion_dias": 20,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-12-11418653"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

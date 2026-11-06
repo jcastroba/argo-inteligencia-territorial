@@ -1,0 +1,186 @@
+{
+  "id": "german-dario-hoyos-giraldo",
+  "nombre": "Germán Darío Hoyos Giraldo",
+  "cedula": "71679356",
+  "tipo": "persona",
+  "rol_actual": "Excandidato a la Cámara por Antioquia 2026 (no elegido); exsenador",
+  "partido": "Creemos",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05",
+    "05134"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Contador. Fue concejal de Medellín (1998-2006), representante (2006-2010) y senador por La U (2010-2022). Rompió con La U en 2023 y en 2026 fue el renglón 117 de Creemos a la Cámara, con 31.094 votos, sin curul. Su hermano Óscar Hoyos fue concejal y funcionario de 'Fico'.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Contador",
+      "Estudios en alta gerencia y auditoría financiera"
+    ],
+    "profesion": "Contador"
+  },
+  "timeline": [
+    {
+      "desde": "1998",
+      "hasta": "2006",
+      "cargo": "Concejal de Medellín",
+      "entidad": "Concejo de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/apoyo-del-clan-hoyos-a-la-coalicion-centro-esperanza-levanta-polemica-en-antioquia-CC16636576",
+          "medio": "El Colombiano",
+          "fecha": "2022"
+        }
+      ]
+    },
+    {
+      "desde": "2006",
+      "hasta": "2010",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/apoyo-del-clan-hoyos-a-la-coalicion-centro-esperanza-levanta-polemica-en-antioquia-CC16636576",
+          "medio": "El Colombiano",
+          "fecha": "2022"
+        }
+      ]
+    },
+    {
+      "desde": "2010",
+      "hasta": "2022",
+      "cargo": "Senador de la República (Partido de la U)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/apoyo-del-clan-hoyos-a-la-coalicion-centro-esperanza-levanta-polemica-en-antioquia-CC16636576",
+          "medio": "El Colombiano",
+          "fecha": "2022"
+        },
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2014-2018/congresistas/senado/german-dario-hoyos-giraldo",
+          "medio": "Universidad del Rosario - Grupo de Estudios de la Democracia",
+          "fecha": ""
+        },
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/german-dario-hoyos-giraldo",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 31094,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Óscar Hoyos",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Hermano; exconcejal de Medellín y funcionario en la primera alcaldía de 'Fico'; candidato a la Cámara por Centro Esperanza en 2022.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/german-dario-hoyos-giraldo",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/apoyo-del-clan-hoyos-a-la-coalicion-centro-esperanza-levanta-polemica-en-antioquia-CC16636576",
+          "medio": "El Colombiano",
+          "fecha": "2022"
+        }
+      ]
+    },
+    {
+      "con": "Federico Gutiérrez / Creemos",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Candidato de Creemos; según La Silla Vacía también busca ayudar a Juliana Gutiérrez a llegar al Senado.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/german-dario-hoyos-giraldo",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Partido de la U",
+      "tipo_entidad": "partido",
+      "relacion": "aliado",
+      "detalle": "Fue su partido hasta 2023.",
+      "desde": "",
+      "hasta": "2023",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/german-dario-hoyos-giraldo",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "La Silla Vacía lo señala de liderar un clan político al que asocia con malos manejos en el hospital de Caucasia (señalamiento de prensa; no se encontró proceso judicial)",
+      "estado": "denuncia_prensa",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/german-dario-hoyos-giraldo",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "titulo": "Polémica por el apoyo del 'clan Hoyos' a la Coalición Centro Esperanza en 2022",
+      "estado": "denuncia_prensa",
+      "fecha": "2022",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/apoyo-del-clan-hoyos-a-la-coalicion-centro-esperanza-levanta-polemica-en-antioquia-CC16636576",
+          "medio": "El Colombiano",
+          "fecha": "2022"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

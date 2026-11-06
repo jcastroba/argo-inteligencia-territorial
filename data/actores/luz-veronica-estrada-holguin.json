@@ -1,0 +1,93 @@
+{
+  "id": "luz-veronica-estrada-holguin",
+  "nombre": "Luz Verónica Estrada Holguín",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030",
+  "partido": "Pacto Histórico",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Segunda de la lista cerrada del Pacto Histórico a la Cámara por Antioquia. El 19 de junio de 2026, ya electa, denunció un atentado armado contra ella y su esquema en la vía Urrao-Betulia, del que salió ilesa. No se encontraron perfiles de prensa con su trayectoria; en SECOP figura un contrato con la DIAN en 2025 (coincidencia exacta de nombre).",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2025",
+      "hasta": "2025",
+      "cargo": "Contratista de servicios profesionales",
+      "entidad": "DIAN",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7810090&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/camara-de-representantes-lista-completa-20262030-BO35085721",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-30"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": null,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/camara-de-representantes-lista-completa-20262030-BO35085721",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-30"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [],
+  "contratos": [
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.7633738",
+      "entidad": "DIRECCION DE IMPUESTOS Y ADUANAS NACIONALES*",
+      "contratista": "LUZ VERONICA ESTRADA HOLGUIN",
+      "nit_contratista": "1038627558",
+      "objeto": "Prestación de servicios profesionales para brindar apoyo y acompañamiento a la Dirección General en la elaboración de estudios; lineamientos y políticas tendientes a fortalecer las acciones control y fiscalización en el sector minero.",
+      "valor": 78000000,
+      "fecha_firma": "2025-03-12",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7810090&isFromPublicArea=True&isModal=true&asPopupView=true"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Votos: lista cerrada, no hay votos individuales. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

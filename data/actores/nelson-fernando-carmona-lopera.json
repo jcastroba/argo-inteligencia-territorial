@@ -1,0 +1,159 @@
+{
+  "id": "nelson-fernando-carmona-lopera",
+  "nombre": "Nelson Fernando Carmona Lopera",
+  "cedula": "1040033642",
+  "tipo": "persona",
+  "rol_actual": "Excandidato a la Cámara por Antioquia 2026 (no elegido)",
+  "partido": "Ahora Colombia (aval de Nuevo Liberalismo)",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05",
+    "05376",
+    "05400"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Exalcalde de La Ceja (2020-2023) por la ASI y dos veces concejal de ese municipio (2012-2019). En 2026 aspiró a la Cámara con Nuevo Liberalismo, dentro de la coalición Ahora Colombia, y sacó 18.142 votos; su fuerza está en el Oriente antioqueño. La lista no ganó curul.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Abogado, con estudios en derecho administrativo y políticas públicas"
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2012",
+      "hasta": "2019",
+      "cargo": "Concejal de La Ceja (dos periodos)",
+      "entidad": "Concejo de La Ceja",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/nelson-fernando-carmona-lopera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2023",
+      "cargo": "Alcalde de La Ceja (ASI-Liberal)",
+      "entidad": "Alcaldía de La Ceja",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/nelson-fernando-carmona-lopera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.confecoopantioquia.coop/CkEditor//UserFiles/File/articulos/2019/planes-de-gobierno/oriente/pg-la-ceja-20-23.pdf",
+          "medio": "Programa de gobierno La Ceja 2020-2023 (Confecoop Antioquia)",
+          "fecha": "2019"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 18142,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Nuevo Liberalismo",
+      "tipo_entidad": "partido",
+      "relacion": "aliado",
+      "detalle": "Aval 2026; dice tener el respaldo de 36 de los 43 concejales del partido en Antioquia.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/nelson-fernando-carmona-lopera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Carlos Pérez (estratega de campaña)",
+      "tipo_entidad": "persona",
+      "relacion": "contratista",
+      "detalle": "Según La Silla Vacía, como alcalde contrató una asesoría en comunicaciones que favoreció a su estratega de campaña.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/nelson-fernando-carmona-lopera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "otro",
+      "descripcion": "La Silla Vacía reporta que, como alcalde, contrató una asesoría en comunicaciones que favoreció a su estratega de campaña (Carlos Pérez). La búsqueda por cédula en SECOP no arrojó contratos a su nombre.",
+      "severidad": "baja",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/nelson-fernando-carmona-lopera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "controversias": [
+    {
+      "titulo": "Se cuestionó un contrato de asesoría en comunicaciones de la Alcaldía de La Ceja que benefició a su estratega de campaña",
+      "estado": "denuncia_prensa",
+      "fecha": "",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/nelson-fernando-carmona-lopera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "titulo": "Llamado de atención de la Procuraduría porque se encontró carne de caballo en el PAE de La Ceja",
+      "estado": "denuncia_prensa",
+      "fecha": "",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/nelson-fernando-carmona-lopera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

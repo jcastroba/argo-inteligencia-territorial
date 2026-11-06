@@ -1,0 +1,159 @@
+{
+  "id": "diver-ney-franco-tejada",
+  "nombre": "Diver Ney Franco Tejada",
+  "cedula": "98703318",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030 (Comisión Sexta)",
+  "partido": "Partido Liberal Colombiano",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05021",
+    "05030",
+    "05042",
+    "05044",
+    "05045",
+    "05113",
+    "05120",
+    "05147",
+    "05154",
+    "05250",
+    "05315",
+    "05390",
+    "05475",
+    "05480",
+    "05579",
+    "05604",
+    "05679",
+    "05790",
+    "05792",
+    "05837",
+    "05842",
+    "05858",
+    "05890"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Administrador de Bello, con estudios en gerencia tributaria. Trabajó en la UTL de María Eugenia Lopera y la reemplazó en la Cámara en 2026. Pertenece a Renovación Liberal, la corriente de Julián Bedoya, que es su padrino político. Su fuerza es la red de Lopera y Bedoya en el Bajo Cauca, Urabá, el Nordeste y el Occidente (gana en 23 municipios). Hay poca información pública sobre él: no tuvo cargos de elección antes de 2026 y no aparece en SECOP. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. Perfil corto por la poca información pública. Las redes oficiales no se verificaron.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Administración (con estudios en gerencia tributaria)"
+    ],
+    "profesion": "Administrador"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Miembro de la Unidad de Trabajo Legislativo (UTL) de María Eugenia Lopera",
+      "entidad": "Cámara de Representantes",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-diver-nei-franco-tejada/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/diver-ney-franco-tejada",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-diver-nei-franco-tejada/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 59713,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma laboral / derechos de los trabajadores",
+      "postura": "a favor",
+      "evidencia": "Dice que llegó al Congreso a defender los derechos de los trabajadores y las familias; su corriente impulsó los proyectos del gobierno Petro.",
+      "fecha": "2026-08-24",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-diver-nei-franco-tejada/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Julián Bedoya",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Jefe de Renovación Liberal en Antioquia. Bedoya perdió su título de abogado de la Universidad de Medellín y la Procuraduría lo inhabilitó por diez meses en 2024.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-diver-nei-franco-tejada/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "con": "maria-eugenia-lopera-monsalve",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Trabajó en su UTL. Fue su candidato a la Cámara en 2026.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-diver-nei-franco-tejada/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/maria-eugenia-lopera-maquinaria-politica-antioquia-ministro-de-salud-MB33238510",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-05"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

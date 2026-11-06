@@ -1,0 +1,206 @@
+{
+  "id": "wadith-alberto-manzur-imbett",
+  "nombre": "Wadith Alberto Manzur Imbett",
+  "cedula": "1064982651",
+  "tipo": "persona",
+  "rol_actual": "Senador electo 2026-2030 (con medida de aseguramiento y llamado a juicio)",
+  "partido": "Partido Conservador Colombiano",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "23"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Es hijo del exsenador Julio Manzur Abdala, cacique conservador de Córdoba procesado por parapolítica, y heredero de su caudal. Fue representante por Córdoba y presidente de la Comisión de Acusación (2024). Olmedo López lo señaló en el escándalo de la UNGRD. Ganó el Senado en 2026 (139.413 votos según el MMV) y días después la Corte Suprema le dictó medida de aseguramiento; en 2026 quedó en firme su llamado a juicio.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2012",
+      "hasta": "2012",
+      "cargo": "Contratista de la Oficina Coordinadora de Control Interno",
+      "entidad": "Senado de la República",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/resource/rpmr-utcd.json?documento_proveedor=1064982651",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara por Córdoba; presidente de la Comisión de Acusación (2024)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/colombia/2024/05/23/olmedo-lopez-dice-que-presidente-de-la-comision-de-acusaciones-fue-uno-de-los-beneficiados-en-escandalo-de-la-ungrd/",
+          "medio": "Vanguardia",
+          "fecha": "2024-05-23"
+        },
+        {
+          "url": "https://www.las2orillas.co/la-caida-de-los-manzur-la-poderosa-familia-conservadora-de-cordoba-que-termino-muy-mal/",
+          "medio": "Las2orillas",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senador electo",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/wadith-manzur-investigado-escandalo-de-la-ungrd-gana-senado-eleciones-2026-KD34378570",
+          "medio": "El Colombiano",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 139413,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Julio Alberto Manzur Abdala",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Padre; exsenador conservador procesado por parapolítica (Pacto de Ralito); la JEP lo expulsó de su jurisdicción.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/la-caida-de-los-manzur-la-poderosa-familia-conservadora-de-cordoba-que-termino-muy-mal/",
+          "medio": "Las2orillas",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.elespectador.com/judicial/jep-expulsa-a-excongresista-julio-manzur-presunto-miembro-del-pacto-de-ralito/",
+          "medio": "El Espectador",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "con": "Clan García (Córdoba)",
+      "tipo_entidad": "organizacion",
+      "relacion": "aliado",
+      "detalle": "Las2orillas dice que llegó al Congreso respaldado por su padre y por el clan García.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/la-caida-de-los-manzur-la-poderosa-familia-conservadora-de-cordoba-que-termino-muy-mal/",
+          "medio": "Las2orillas",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "con": "Olmedo López",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Exdirector de la UNGRD que lo señaló; Manzur lo denunció por calumnia.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/colombia/2024/05/23/olmedo-lopez-dice-que-presidente-de-la-comision-de-acusaciones-fue-uno-de-los-beneficiados-en-escandalo-de-la-ungrd/",
+          "medio": "Vanguardia",
+          "fecha": "2024-05-23"
+        },
+        {
+          "url": "https://www.bluradio.com/nacion/wadith-manzur-denuncio-ante-la-fiscalia-a-olmedo-lopez-miente-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2024-05"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "12-12-1309910",
+      "entidad": "CONGRESO DE LA REPÚBLICA (SENADO)",
+      "contratista": "WADITH ALBERTO MANZUR IMBETT",
+      "nit_contratista": "",
+      "objeto": "PRESTACIoN DE SERVICIOS PROFESIONALES EN LA OFICINA COORDINADORA DE CONTROL INTERNO.",
+      "valor": 6120000,
+      "fecha_firma": "2012-11-06",
+      "duracion_dias": 53,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=12-12-1309910"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Caso UNGRD-carrotanques: la Corte Suprema le dictó medida de aseguramiento privativa de la libertad (11-mar-2026) por presunta negociación de votos en la Comisión Interparlamentaria de Crédito Público; quedó en firme el llamado a juicio y él niega negociar con la justicia",
+      "estado": "investigación",
+      "fecha": "2026-03-11",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/wadith-manzur-investigado-escandalo-de-la-ungrd-gana-senado-eleciones-2026-KD34378570",
+          "medio": "El Colombiano",
+          "fecha": "2026-03"
+        },
+        {
+          "url": "https://www.vanguardia.com/colombia/2026/03/30/polemica-senador-wadith-manzur-busca-posesionarse-desde-la-carcel/",
+          "medio": "Vanguardia",
+          "fecha": "2026-03-30"
+        },
+        {
+          "url": "https://www.vanguardia.com/colombia/2026/09/24/wadith-manzur-niega-negociacion-con-la-justicia-por-caso-ungrd-y-asegura-que-ira-a-juicio-no-tengo-nada-que-ventilar/",
+          "medio": "Vanguardia",
+          "fecha": "2026-09-24"
+        }
+      ]
+    },
+    {
+      "titulo": "Señalamientos de Olmedo López (2024) de que se 'vendió' al Gobierno siendo presidente de la Comisión de Acusación",
+      "estado": "investigación",
+      "fecha": "2024-05",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/colombia/2024/05/23/olmedo-lopez-dice-que-presidente-de-la-comision-de-acusaciones-fue-uno-de-los-beneficiados-en-escandalo-de-la-ungrd/",
+          "medio": "Vanguardia",
+          "fecha": "2024-05-23"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

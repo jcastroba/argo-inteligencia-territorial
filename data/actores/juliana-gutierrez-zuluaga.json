@@ -1,0 +1,180 @@
+{
+  "id": "juliana-gutierrez-zuluaga",
+  "nombre": "Juliana Gutiérrez Zuluaga",
+  "cedula": "43263428",
+  "tipo": "persona",
+  "rol_actual": "Ministra del Deporte (designada por Abelardo de la Espriella, desde el 7 de agosto de 2026). Candidata al Senado no elegida en 2026.",
+  "partido": "Creemos",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05001",
+    "05055",
+    "05088",
+    "05101",
+    "05237",
+    "05376",
+    "05541",
+    "05607",
+    "05615",
+    "05686"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Administradora de empresas con maestría en administración de riesgos. Su trayectoria está en el sector privado y el trabajo social con familias de niños con cáncer. Es hermana del alcalde de Medellín, Federico Gutiérrez, fundador de Creemos. Encabezó la lista de Creemos al Senado en 2026 y no salió elegida (la lista no obtuvo curul en el Senado), aunque ganó en Medellín, Bello y el Oriente cercano. En julio de 2026 el presidente electo De la Espriella la nombró ministra del Deporte. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. No aparece en SECOP. La posesión como ministra (7 de agosto) se reporta como prevista y no se verificó la nota de posesión.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Administración de Empresas",
+      "Maestría en Administración de Riesgos"
+    ],
+    "profesion": "Administradora de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "2025",
+      "hasta": "2026",
+      "cargo": "Cabeza de lista al Senado",
+      "entidad": "Creemos",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/esta-es-juliana-gutierrez-cabeza-de-lista-a-senado-por-creemos/1690850/",
+          "medio": "Minuto30",
+          "fecha": "2025-12-04"
+        },
+        {
+          "url": "https://www.bluradio.com/politica/juliana-gutierrez-hermana-del-alcalde-de-medellin-lidera-la-lista-al-senado-de-creemos-rg10",
+          "medio": "Blu Radio",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "",
+      "cargo": "Ministra del Deporte",
+      "entidad": "Ministerio del Deporte",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/juliana-gutierrez-asumira-ministerio-del-deporte-CG38588921",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-07"
+        },
+        {
+          "url": "https://www.valoraanalitik.com/juliana-gutierrez-zuluaga-sera-la-ministra-del-deporte-en-el-gobierno-de-abelardo-de-la-espriella/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 96481,
+      "elegido": false,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Federico Gutiérrez",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Hermano. Alcalde de Medellín y fundador de Creemos.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/juliana-gutierrez-asumira-ministerio-del-deporte-CG38588921",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-07"
+        }
+      ]
+    },
+    {
+      "con": "Abelardo de la Espriella",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Presidente que la nombró ministra. Creemos se unió a su campaña en enero de 2026.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/medellin/federico-gutierrez-creemos-apoyara-la-candidatura-presidencial-de-abelardo-de-la-espriella-GJ32911676",
+          "medio": "El Colombiano",
+          "fecha": "2026-01"
+        },
+        {
+          "url": "https://www.elcolombiano.com/colombia/juliana-gutierrez-asumira-ministerio-del-deporte-CG38588921",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-07"
+        }
+      ]
+    },
+    {
+      "con": "Simón Molina",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Exconcejal y exfuncionario de Federico Gutiérrez; su fórmula a la Cámara.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/se-destapan-las-formulas-a-camara-y-senado-de-cercanos-a-fico-quintero-y-julian-bedoya-en-antioquia-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2025-08-27"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "otro",
+      "descripcion": "Una candidata derrotada al Senado y hermana del alcalde de Medellín fue nombrada ministra por el presidente al que apoyó el partido de su hermano. Hay cuestionamientos públicos de nepotismo; ella responde que el cargo no se lo impuso su hermano.",
+      "severidad": "baja",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/juliana-gutierrez-asumira-ministerio-del-deporte-CG38588921",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-07"
+        }
+      ]
+    }
+  ],
+  "controversias": [
+    {
+      "titulo": "Cuestionamientos por su parentesco con Federico Gutiérrez (candidatura y nombramiento ministerial)",
+      "estado": "denuncia_prensa",
+      "fecha": "2026-07-07",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/juliana-gutierrez-asumira-ministerio-del-deporte-CG38588921",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-07"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

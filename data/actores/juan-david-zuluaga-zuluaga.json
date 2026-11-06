@@ -1,0 +1,244 @@
+{
+  "id": "juan-david-zuluaga-zuluaga",
+  "nombre": "Juan David Zuluaga Zuluaga",
+  "cedula": "1128269690",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030",
+  "partido": "Partido Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05",
+    "05674",
+    "05697"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Exalcalde de El Santuario (Oriente antioqueño) por el Partido Conservador y exgerente del programa departamental de alimentación MANÁ en la gobernación de Andrés Julián Rendón. Llegó a la Cámara en 2026 por el Centro Democrático con 39.353 votos, apoyado por la Casa Ramos.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Abogado",
+      "Maestría en Gestión Territorial y Planeación Ambiental (Universidad de Barcelona, según La Silla Vacía)"
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2010",
+      "hasta": "2010",
+      "cargo": "Asesor del representante conservador Obed Zuluaga",
+      "entidad": "Cámara de Representantes",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-zuluaga-zuluaga",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Funcionario",
+      "entidad": "Contraloría General de Antioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-zuluaga-zuluaga",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2023",
+      "cargo": "Alcalde de El Santuario (Partido Conservador)",
+      "entidad": "Alcaldía de El Santuario",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-zuluaga-zuluaga",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elespectador.com/colombia/medellin/asi-quedo-la-camara-de-representantes-por-antioquia-solo-cuatro-lograron-conservar-su-curul/",
+          "medio": "El Espectador",
+          "fecha": "2026-03"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2024",
+      "cargo": "Gerente del programa MANÁ",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-zuluaga-zuluaga",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elespectador.com/colombia/medellin/asi-quedo-la-camara-de-representantes-por-antioquia-solo-cuatro-lograron-conservar-su-curul/",
+          "medio": "El Espectador",
+          "fecha": "2026-03"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/camara-de-representantes-lista-completa-20262030-BO35085721",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-30"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 39353,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Gobierno Petro / Partido Conservador",
+      "postura": "en contra",
+      "evidencia": "Según La Silla Vacía, se pasó al CD 'cuando vio al Partido Conservador entregado a Petro'.",
+      "fecha": "2025",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-zuluaga-zuluaga",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Alfredo Ramos (Casa Ramos)",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "La Silla Vacía lo describe como 'nueva carta de la Casa Ramos', estructura que lidera Alfredo Ramos, condenado por parapolítica.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-zuluaga-zuluaga",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Andrés Julián Rendón",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Fue gerente de MANÁ en su gobernación.",
+      "desde": "2024",
+      "hasta": "2024",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-zuluaga-zuluaga",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "José Obdulio Gaviria",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Mencionado como apoyo.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-zuluaga-zuluaga",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Martín Duque (alcalde de El Santuario)",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Lo apoyó y después rompió con él.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-zuluaga-zuluaga",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Partido Conservador Colombiano",
+      "tipo_entidad": "partido",
+      "relacion": "aliado",
+      "detalle": "Fue su partido como alcalde antes de pasar al CD.",
+      "desde": "",
+      "hasta": "2025",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-zuluaga-zuluaga",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Denuncia sobre su hoja de vida (título de maestría) durante la campaña a la Alcaldía de El Santuario; La Silla Vacía confirmó el título",
+      "estado": "archivado",
+      "fecha": "2019",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-zuluaga-zuluaga",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

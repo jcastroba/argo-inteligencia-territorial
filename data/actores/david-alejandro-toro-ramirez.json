@@ -1,0 +1,255 @@
+{
+  "id": "david-alejandro-toro-ramirez",
+  "nombre": "David Alejandro Toro Ramírez",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030 (reelegido)",
+  "partido": "Pacto Histórico (aval Colombia Humana)",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Administrador público y de empresas. Fue cabeza de lista del Pacto a la Cámara por Antioquia en 2022 y repite curul en 2026 como tercero de la lista cremallera (segundo en la consulta, con más de 21 mil votos). Presidió la Comisión Segunda (2024-2025) y votó a favor de todas las reformas del gobierno. La Silla Vacía lo describe como aliado de Daniel Quintero.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Administrador público y de empresas",
+      "Estudios en inteligencia artificial"
+    ],
+    "profesion": "Administrador"
+  },
+  "timeline": [
+    {
+      "desde": "2020",
+      "hasta": "2020",
+      "cargo": "Asistente de asesoría y estrategias (contrato)",
+      "entidad": "Telemedellín",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-12-11021074",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia (Comisión Segunda; presidente 2024-2025)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/david-alejandro-toro-ramirez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elcolombiano.com/colombia/camara-de-representantes-lista-completa-20262030-BO35085721",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-30"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": null,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/camara-de-representantes-lista-completa-20262030-BO35085721",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-30"
+        }
+      ]
+    }
+  ],
+  "legislativo": [
+    {
+      "periodo": "2022-2026",
+      "proyecto": "Salario mínimo para soldados regulares y policías bachilleres",
+      "numero": "",
+      "rol": "ponente",
+      "estado": "radicado",
+      "tema": "fuerza pública",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/david-alejandro-toro-ramirez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "periodo": "2022-2026",
+      "proyecto": "Convención internacional contra el mercenarismo",
+      "numero": "",
+      "rol": "ponente",
+      "estado": "radicado",
+      "tema": "relaciones exteriores",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/david-alejandro-toro-ramirez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "posturas": [
+    {
+      "tema": "reformas del Gobierno Petro (salud, laboral, pensional)",
+      "postura": "a favor",
+      "evidencia": "'Toro ha votado positivas todas las reformas del gobierno'.",
+      "fecha": "2022-2026",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/david-alejandro-toro-ramirez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Daniel Quintero",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "La Silla Vacía lo describe como aliado del exalcalde.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/david-alejandro-toro-ramirez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Pedro Flórez (Clan Torres)",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Lo apoyó en la consulta de octubre de 2025.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/david-alejandro-toro-ramirez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "isabel-cristina-zuleta-lopez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Trabajan cerca.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/david-alejandro-toro-ramirez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Familia de Alejandro Toro",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Según La Silla Vacía, su familia recibió contratos por $500 millones en una estrategia de medios digitales durante la alcaldía de Quintero.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/david-alejandro-toro-ramirez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "20-12-11021074",
+      "entidad": "ANTIOQUIA - ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLÍN - TELEMEDELLIN -",
+      "contratista": "DAVID ALEJANDRO TORO RAMIREZ",
+      "nit_contratista": "71790301",
+      "objeto": "PRESTACION DE SERVICIOS COMO ASISTENTE EN LA ASESORIA Y ACOMPAÑAMIENTO DE LAS ESTRATEGIAS DE COMUNICACIoN DE LA SECRETARiA DE PARTICIPACIoN CIUDADANA",
+      "valor": 8266667,
+      "fecha_firma": "2020-08-14",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo.",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-12-11021074"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "18-4-8573764",
+      "entidad": "SAN ANDRÉS PROVIDENCIA Y SANTA CATALINA - INSTITUCION EDUCATIVA DE LA SAGRADA FAMILIA",
+      "contratista": "DAVID ALEJANDRO TORO RAMIREZ",
+      "nit_contratista": "71790301",
+      "objeto": "SERVICIOS PERSONALES DE CONFERENCISTA EN JORNADA PEDAGoGICA DE LA IE DE LA SAGRADA FAMILIA-",
+      "valor": 1500000,
+      "fecha_firma": "2018-10-17",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo.",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=18-4-8573764"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "familiar_contratista",
+      "descripcion": "La Silla Vacía reporta que la familia del representante recibió contratos por unos $500 millones en una estrategia de medios digitales durante la alcaldía de Daniel Quintero, de quien es aliado. No se identificaron en SECOP los contratos concretos ni los nombres de los familiares.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/david-alejandro-toro-ramirez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "controversias": [
+    {
+      "titulo": "Demanda de pérdida de investidura; el Consejo de Estado la negó en primera instancia porque no se probó que hubiera gestionado o firmado un contrato",
+      "estado": "archivado",
+      "fecha": "2024",
+      "fuentes": [
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/representante-a-la-camara-alejandro-toro-conserva-su-curul-tras-decision-del-consejo-de-estado-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2024"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/demanda-curul-alejandro-toro-camara-DF24301460",
+          "medio": "El Colombiano",
+          "fecha": "2024"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Votos: lista cerrada, no hay votos individuales. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

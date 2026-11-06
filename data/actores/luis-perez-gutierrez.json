@@ -1,0 +1,112 @@
+{
+  "id": "luis-perez-gutierrez",
+  "nombre": "Luis Pérez Gutiérrez",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exgobernador; evalúa aspirar de nuevo a la Gobernación de Antioquia",
+  "partido": "No indicado",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05001",
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Exalcalde de Medellín y gobernador de Antioquia entre 2016 y 2019. Quedó segundo en la elección a la Gobernación de 2023, perdida ante Rendón. El Colombiano dice que estaría evaluando sobre todo volver a lanzarse a la Gobernación, y que en 2023 los votantes le cobraron su cercanía con Daniel Quintero. Su base es transversal y tiene peso en los barrios populares de Medellín (inferido de su trayectoria).",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Alcalde de Medellín",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/quienes-son-los-candidatos-a-la-gobernacion-de-antioquia-MA22881490",
+          "medio": "El Colombiano",
+          "fecha": "2023"
+        }
+      ]
+    },
+    {
+      "desde": "2016",
+      "hasta": "2019",
+      "cargo": "Gobernador de Antioquia",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/quienes-son-los-candidatos-a-la-gobernacion-de-antioquia-MA22881490",
+          "medio": "El Colombiano",
+          "fecha": "2023"
+        }
+      ]
+    },
+    {
+      "desde": "2026-10",
+      "hasta": "",
+      "cargo": "Evalúa candidatura a la Gobernación",
+      "entidad": "",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/movida-politica-antioquia-renuncia-itagui-encuentro-suroeste-GJ42870215",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-28"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "daniel-quintero-calle",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "En 2023 el electorado castigó su cercanía con Quintero",
+      "desde": "2023",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/movida-politica-antioquia-renuncia-itagui-encuentro-suroeste-GJ42870215",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "con": "andres-julian-rendon-cardona",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Lo derrotó en la elección a la Gobernación de 2023",
+      "desde": "2023",
+      "hasta": "",
+      "confianza": "verificado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/luis-perez-cancelo-evento-en-el-que-queria-celebrar-la-victoria-a-la-gobernacion-CB23006545",
+          "medio": "El Colombiano",
+          "fecha": "2023-10-29"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

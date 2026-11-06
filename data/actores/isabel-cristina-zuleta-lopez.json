@@ -1,0 +1,193 @@
+{
+  "id": "isabel-cristina-zuleta-lopez",
+  "nombre": "Isabel Cristina Zuleta López",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Senadora de la República 2026-2030 (reelegida)",
+  "partido": "Pacto Histórico",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05",
+    "05361"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Socióloga ambientalista de Ituango, desplazada por la violencia a los 14 años. Es senadora desde 2022 y repite curul en 2026. Coordinó, a pedido de Petro, la mesa de paz urbana con las bandas de Medellín en la cárcel de Itagüí. Hoy la Corte Suprema la investiga por su actuación en un operativo en La Picota (caso 'Pipe Tuluá').",
+  "perfil_tecnico": {
+    "formacion": [
+      "Socióloga (Universidad de Antioquia)"
+    ],
+    "profesion": "Socióloga; ambientalista"
+  },
+  "timeline": [
+    {
+      "desde": "2022",
+      "hasta": "2030",
+      "cargo": "Senadora de la República (Comisión Primera)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    },
+    {
+      "desde": "2023",
+      "hasta": "2026",
+      "cargo": "Coordinadora de la mesa de paz urbana del Valle de Aburrá (cárcel de Itagüí), a pedido del presidente",
+      "entidad": "Gobierno nacional",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": null,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        },
+        {
+          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/lista-de-senadores-elegidos-2026-del-pacto-historico-el-partido-del-presidente-gustavo-petro-quienes-son-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "paz total / paz urbana",
+      "postura": "a favor",
+      "evidencia": "Coordinó la mesa con estructuras criminales de Medellín en la cárcel de Itagüí y defendió la participación de sus voceros.",
+      "fecha": "2023-2026",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    },
+    {
+      "tema": "reelección presidencial de Petro",
+      "postura": "a favor",
+      "evidencia": "Propuso la reelección; el Gobierno se desmarcó ('el Gobierno no está en eso').",
+      "fecha": "2024-05",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/colombia/2024/05/28/el-gobierno-no-esta-en-eso-velasco-sobre-senadora-zuleta-que-pide-reeleccion-presidencial/",
+          "medio": "Vanguardia",
+          "fecha": "2024-05-28"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Gustavo Petro",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Le encargó la mesa de paz urbana.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    },
+    {
+      "con": "Madre de Isabel Zuleta",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Fue candidata al Concejo de Ituango en 2023 y confirmó que financiaría al partido petrista.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/madre-de-senadora-isabel-zuleta-es-candidata-al-concejo-de-ituango-y-confirmo-que-financiara-al-partido-petrista/",
+          "medio": "El Espectador",
+          "fecha": "2023"
+        }
+      ]
+    },
+    {
+      "con": "kamelia-edith-zuluaga-navarro",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Trabajan juntas, según el perfil de Toro.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/david-alejandro-toro-ramirez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Investigación formal e indagatoria de la Corte Suprema por su actuación en un operativo en La Picota (caso 'Pipe Tuluá')",
+      "estado": "investigación",
+      "fecha": "2026-08-21",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/colombia/2026/08/21/isabel-zuleta-citada-a-indagatoria-por-caso-pipe-tulua-investigan-su-actuacion-en-operativo-de-la-picota/",
+          "medio": "Vanguardia",
+          "fecha": "2026-08-21"
+        },
+        {
+          "url": "https://www.vanguardia.com/politica/2026/09/17/por-que-la-senadora-isabel-zuleta-llego-a-la-corte-suprema-de-justicia-este-jueves/",
+          "medio": "Vanguardia",
+          "fecha": "2026-09-17"
+        }
+      ]
+    },
+    {
+      "titulo": "Pérdida de investidura por el 'tarimazo' de Medellín: el Consejo de Estado le mantuvo la investidura",
+      "estado": "archivado",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.noticiasrcn.com/colombia/consejo-de-estado-mantiene-investidura-de-isabel-zuleta-y-descarta-su-muerte-politica-1016155",
+          "medio": "Noticias RCN",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Votos: lista cerrada, no hay votos individuales. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

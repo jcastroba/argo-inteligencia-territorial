@@ -1,0 +1,202 @@
+{
+  "id": "jhon-jairo-berrio-lopez",
+  "nombre": "Jhon Jairo Berrío López",
+  "cedula": "70977297",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030 (Comisión Tercera)",
+  "partido": "Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05055",
+    "05237",
+    "05264",
+    "05467",
+    "05647",
+    "05819"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Administrador de empresas de Donmatías. Fue dos veces concejal y dos veces alcalde de Donmatías, y representante del Centro Democrático (2018-2022). En 2023 recuperó una curul para 2022-2026 cuando el Consejo de Estado, por una demanda suya, anuló la elección de Luz María Múnera (Pacto Histórico). Fue citado a pérdida de investidura por la 'vaca' de las vías 4G de Antioquia. Su base está en el Norte (gana en 6 municipios). Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. No se verificó el resultado del proceso de pérdida de investidura. No aparece en SECOP.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Administración de Empresas (con estudios en mercadeo)"
+    ],
+    "profesion": "Administrador de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "1990",
+      "hasta": "2000",
+      "cargo": "Concejal (1990-1992 y 1998-2000)",
+      "entidad": "Concejo de Donmatías",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/node/3115",
+          "medio": "Universidad del Rosario",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2001",
+      "hasta": "2011",
+      "cargo": "Alcalde (2001-2003 y 2008-2011)",
+      "entidad": "Alcaldía de Donmatías",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/node/3115",
+          "medio": "Universidad del Rosario",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2018",
+      "hasta": "2022",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/node/3115",
+          "medio": "Universidad del Rosario",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2023",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara (curul recuperada por fallo de nulidad)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/colombia/2023/08/05/consejo-de-estado-anulo-la-eleccion-de-representante-a-la-camara-del-pacto-historico/",
+          "medio": "Infobae",
+          "fecha": "2023-08-05"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/jhon-jairo-berrio-lopez/",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 37715,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [
+    {
+      "periodo": "2018-2022",
+      "proyecto": "9 proyectos de ley radicados (2 territoriales, 2 de honores, 2 de salud, 1 cultural, 1 electoral, 1 de educación)",
+      "numero": "",
+      "rol": "autor",
+      "estado": "radicado",
+      "tema": "varios",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/node/3115",
+          "medio": "Universidad del Rosario",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "periodo": "2022-2026",
+      "proyecto": "Informe de gestión legislativa 2025-2026",
+      "numero": "",
+      "rol": "autor",
+      "estado": "radicado",
+      "tema": "varios",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/wp-content/uploads/2026/07/Representantes/representante-156/informes-de-gestion-legislativa/JHON-JAIRO-BERRIO-2025-2026.pdf",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "posturas": [
+    {
+      "tema": "gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Uribista de oposición; en 2025 llamó a Petro 'el campeón del sacaculismo'.",
+      "fecha": "2025-06-20",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/colombia/2025/06/20/representante-uribista-se-desato-y-le-dio-nuevo-calificativo-a-gustavo-petro-es-el-campeon-del-sacaculismo/",
+          "medio": "Infobae",
+          "fecha": "2025-06-20"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Luz María Múnera",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Representante del Pacto Histórico cuya elección anuló el Consejo de Estado por la demanda de Berrío.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "verificado",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/colombia/2023/08/05/consejo-de-estado-anulo-la-eleccion-de-representante-a-la-camara-del-pacto-historico/",
+          "medio": "Infobae",
+          "fecha": "2023-08-05"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Citado a audiencia de pérdida de investidura ante el Consejo de Estado, con otros congresistas del CD, por promover la 'vaca' para financiar las vías 4G de Antioquia. La fuente no reporta fallo.",
+      "estado": "investigación",
+      "fecha": "2024-05-27",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/medellin/2024/05/27/la-vaca-por-antioquia-metio-en-tremendo-lio-a-congresistas-del-centro-democratico-peligra-su-cargo/",
+          "medio": "Publimetro",
+          "fecha": "2024-05-27"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

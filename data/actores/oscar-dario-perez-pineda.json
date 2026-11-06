@@ -1,0 +1,276 @@
+{
+  "id": "oscar-dario-perez-pineda",
+  "nombre": "Óscar Darío Pérez Pineda",
+  "cedula": "70049979",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030",
+  "partido": "Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05368",
+    "05686"
+  ],
+  "redes": {
+    "x": "https://x.com/oscardarioperez",
+    "instagram": "https://instagram.com/oscardarioperez",
+    "facebook": "https://facebook.com/oscardarioperezp",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Contador público de Támesis, nacido en 1952. Es uno de los congresistas más veteranos del uribismo: concejal de Medellín, secretario de Hacienda de Antioquia, gerente del IDEA, y representante desde 1998 casi sin interrupción, además de senador y presidente de la Cámara. Llegó al Centro Democrático desde el conservatismo con la Casa Ramos. Votó contra las reformas a la salud, pensional y política. Es señalado en la denuncia de 'cuotas' en la DIAN. Gana en 2 municipios; su voto es urbano y disperso. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. No aparece en SECOP por cédula.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Contaduría Pública, Universidad de Medellín",
+      "Tecnología en Costos y Auditoría, Politécnico Colombiano Jaime Isaza Cadavid"
+    ],
+    "profesion": "Contador público"
+  },
+  "timeline": [
+    {
+      "desde": "1986",
+      "hasta": "1990",
+      "cargo": "Concejal",
+      "entidad": "Concejo de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2018-2022/congresistas/camara/oscar-dario-perez-pineda",
+          "medio": "Universidad del Rosario",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretario de Hacienda",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/oscar-dario-perez-pineda",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Gerente",
+      "entidad": "Instituto para el Desarrollo de Antioquia (IDEA)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/oscar-dario-perez-pineda",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "1998",
+      "hasta": "2022",
+      "cargo": "Representante a la Cámara por Antioquia (seis periodos)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2018-2022/congresistas/camara/oscar-dario-perez-pineda",
+          "medio": "Universidad del Rosario",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara (Comisión Tercera)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/oscar-dario-perez-pineda",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-dario-perez-pineda/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 52916,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [
+    {
+      "periodo": "2022-2026",
+      "proyecto": "Ley de 'Escalera de la Formalidad'",
+      "numero": "",
+      "rol": "autor",
+      "estado": "ley",
+      "tema": "formalización empresarial",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-dario-perez-pineda/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "periodo": "2014-2018",
+      "proyecto": "11 proyectos de ley radicados (2 de economía y sistema financiero)",
+      "numero": "",
+      "rol": "autor",
+      "estado": "radicado",
+      "tema": "varios",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2014-2018/congresistas/camara/oscar-dario-perez-pineda",
+          "medio": "Universidad del Rosario",
+          "fecha": ""
+        }
+      ]
+    }
+  ],
+  "posturas": [
+    {
+      "tema": "reforma a la salud",
+      "postura": "en contra",
+      "evidencia": "Votó en contra.",
+      "fecha": "2022-2026",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-dario-perez-pineda/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "tema": "reforma pensional",
+      "postura": "en contra",
+      "evidencia": "Votó en contra.",
+      "fecha": "2022-2026",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-dario-perez-pineda/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "tema": "impuestos / reformas tributarias",
+      "postura": "en contra",
+      "evidencia": "Se opuso a las leyes de financiamiento y busca reducir impuestos a las empresas.",
+      "fecha": "2026-08-24",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-dario-perez-pineda/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Alfredo Ramos (Casa Ramos)",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Lo respalda la Casa Ramos; La Silla describe a Ramos como condenado por parapolítica. Pérez y el ramismo dejaron el Partido Conservador para fundar el CD con Uribe.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-dario-perez-pineda/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        },
+        {
+          "url": "https://www.lasillavacia.com/?p=31822",
+          "medio": "La Silla Vacía",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "con": "Álvaro Uribe Vélez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Lo ubican entre los hombres más cercanos a Uribe en el partido.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=31822",
+          "medio": "La Silla Vacía",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "con": "Leticia Orrego y Luis Gabriel Gómez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Concejala de Medellín y diputado de su equipo.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-dario-perez-pineda/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Señalado entre los congresistas antioqueños que habrían pedido 'cuotas' al director de la DIAN Luis Carlos Reyes. No se reporta proceso formal.",
+      "estado": "denuncia_prensa",
+      "fecha": "2025",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-dario-perez-pineda/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-11-06"
+}

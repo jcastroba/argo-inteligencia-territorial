@@ -1,0 +1,288 @@
+{
+  "id": "maria-clara-posada-caicedo",
+  "nombre": "María Clara Posada Caicedo",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Senadora de la República 2026-2030",
+  "partido": "Partido Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogada, columnista y estratega política, con maestría en ciencia política y estudios internacionales. Fue el octavo renglón de la lista cerrada del CD y es una de las dos nuevas senadoras antioqueñas del partido. En 2026 ha sido una de las críticas más duras de la JEP y chocó con la defensora del Pueblo por divulgar videos de audiencias reservadas.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Abogada",
+      "Maestría en ciencia política y estudios internacionales"
+    ],
+    "profesion": "Abogada; columnista; estratega política"
+  },
+  "timeline": [
+    {
+      "desde": "2020",
+      "hasta": "2023",
+      "cargo": "Contratista de servicios profesionales (análisis, apoyo técnico y asesoría jurídica)",
+      "entidad": "Defensoría del Pueblo / Ministerio de Defensa / Contraloría de Bogotá",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2577193&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP (datos.gov.co, cruce por cédula o nombre)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senadora de la República",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": null,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "JEP / justicia transicional",
+      "postura": "en contra",
+      "evidencia": "Hace control político a la JEP y no se retractó de sus denuncias pese a la solicitud de la defensora Iris Marín.",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.elpais.com.co/politica/maria-clara-posada-mantendra-sus-denuncias-contra-la-jep-pese-a-solicitud-de-rectificacion-de-iris-marin-no-me-retractare-ni-detendre-mis-denuncias-2409.html",
+          "medio": "El País",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.bluradio.com/judicial/no-es-una-persecucion-personal-senadora-maria-clara-posada-sobre-control-politico-a-la-jep-pr30",
+          "medio": "Blu Radio",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.semana.com/politica/articulo/maria-clara-posada-le-responde-a-timochenko-los-de-su-calana-no-me-asustan/202616/",
+          "medio": "Semana",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "tema": "Gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "'Petro sembró división de forma intencional entre colombianos'.",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/petro-sembro-division-de-forma-intencional-entre-colombianos-maria-clara-posada-GD34262488",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Iris Marín (defensora del Pueblo)",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Le pidió rectificar; Posada se negó.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elpais.com.co/politica/maria-clara-posada-mantendra-sus-denuncias-contra-la-jep-pese-a-solicitud-de-rectificacion-de-iris-marin-no-me-retractare-ni-detendre-mis-denuncias-2409.html",
+          "medio": "El País",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Defensoría del Pueblo",
+      "tipo_entidad": "entidad",
+      "relacion": "contratista",
+      "detalle": "Contratos 2020-2023 (coincidencia exacta de nombre, documento 32295185).",
+      "desde": "",
+      "hasta": "",
+      "confianza": "inferido",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2577193&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP II",
+          "fecha": "2026-11-06"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.3261899",
+      "entidad": "DEFENSORÍA DEL PUEBLO",
+      "contratista": "MARIA CLARA POSADA CAICEDO",
+      "nit_contratista": "32295185",
+      "objeto": "Brindar apoyo técnico a la Defensoría del Pueblo de Colombia en el acompañamiento a la preparación del diseño e implementación de una estrategia de gestión persuasiva; promoción; divulgación y comunicaciones de la oferta institucional de la DPC; en el marco del Proyecto de Fortalecimiento de la Capa",
+      "valor": 184320000,
+      "fecha_firma": "2022-01-17",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2577193&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.2247047",
+      "entidad": "DEFENSORÍA DEL PUEBLO",
+      "contratista": "MARIA CLARA POSADA CAICEDO",
+      "nit_contratista": "32295185",
+      "objeto": "Brindar apoyo técnico a la Defensoría del Pueblo de Colombia en el acompañamiento a la preparación del diseño e implementación de una estrategia de gestión persuasiva; promoción; divulgación y comunicaciones de la oferta institucional de la DPC; en el marco del Proyecto de Fortalecimiento de la Capa",
+      "valor": 163328000,
+      "fecha_firma": "2021-02-10",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1752626&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.4914237",
+      "entidad": "DEFENSORÍA DEL PUEBLO",
+      "contratista": "MARIA CLARA POSADA CAICEDO",
+      "nit_contratista": "32295185",
+      "objeto": "Prestación de servicios profesionales para asesorar jurídicamente a la Secretaría General en la gestión; estructuración y ejecución de los proyectos administrativos y financieros que requiera adelantar la Defensoría del Pueblo.",
+      "valor": 96000000,
+      "fecha_firma": "2023-04-30",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.4358441&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.6375746",
+      "entidad": "CONTRALORIA DE BOGOTA",
+      "contratista": "MARIA CLARA POSADA CAICEDO",
+      "nit_contratista": "32295185",
+      "objeto": "Prestar servicios profesionales para apoyar la gestión de Vigilancia y Control y demás actuaciones fiscales que realice la Dirección de Participación Ciudadana y Desarrollo Local de la Contraloría de Bogotá D.C. En el marco del proyecto de inversión 7627 meta 7",
+      "valor": 31500000,
+      "fecha_firma": "",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6189264&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.2007852",
+      "entidad": "MINISTERIO DE DEFENSA NACIONAL",
+      "contratista": "MARIA CLARA POSADA CAICEDO",
+      "nit_contratista": "32295185",
+      "objeto": "Prestación de servicios profesionales de asesoría jurídica y política a la Dirección de Comunicación Sectorial para el diseño y desarrollo de las comunicaciones estratégicas del Ministerio de Defensa Nacional; la promoción de las políticas misionales del Sector Defensa y la reputación Institucional.",
+      "valor": 30000000,
+      "fecha_firma": "2020-11-20",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1569544&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.6442041",
+      "entidad": "CONTRALORIA DE BOGOTA",
+      "contratista": "MARIA CLARA POSADA CAICEDO",
+      "nit_contratista": "32295185",
+      "objeto": "Prestar servicios profesionales para apoyar la gestión de Vigilancia y Control y demás actuaciones fiscales que realice la Dirección de Participación Ciudadana y Desarrollo Local de la Contraloría de Bogotá D.C.",
+      "valor": 27000000,
+      "fecha_firma": "",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6279978&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.5212867",
+      "entidad": "CONTRALORIA DE BOGOTA",
+      "contratista": "MARIA CLARA POSADA CAICEDO",
+      "nit_contratista": "32295185",
+      "objeto": "Prestar los servicios profesionales en derecho para que apoye\nla sustanciación y proyecte las decisiones de fondo de los procesos de responsabilidad fiscal que se adelantan en la Contraloría de Bogotá D.C.; en el marco del proyecto de inversión 7627 meta 6.",
+      "valor": 22500000,
+      "fecha_firma": "2023-07-14",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.4725520&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.4725026",
+      "entidad": "DEFENSORÍA DEL PUEBLO",
+      "contratista": "MARIA CLARA POSADA CAICEDO",
+      "nit_contratista": "32295185",
+      "objeto": "Servicios de consultoría individual para brindar apoyo técnico a la DPC en el acompañamiento a la implementación de la estrategia de comunicaciones para promover e integrar los servicios de la defensoria a traves del ecosistema digital y herramientas de participación ciudadana de la entidad; así com",
+      "valor": 20520000,
+      "fecha_firma": "2023-03-03",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.4110342&isFromPublicArea=True&isModal=true&asPopupView=true"
+    },
+    {
+      "fuente": "SECOP II",
+      "id_contrato": "CO1.PCCNTR.1991560",
+      "entidad": "DEFENSORÍA DEL PUEBLO",
+      "contratista": "MARIA CLARA POSADA CAICEDO",
+      "nit_contratista": "32295185",
+      "objeto": "para realizar un análisis y seguimiento del momento actual que vive la sociedad colombiana; respecto a la confianza mutua entre fuerza pública y la ciudadanía en general; y proponer estrategias para que dentro de las reuniones territoriales entre fuerza pública y ciudadanía que se realizarán en muni",
+      "valor": 19500000,
+      "fecha_firma": "2020-11-13",
+      "duracion_dias": 0,
+      "vinculo": "Coincidencia exacta de nombre en SECOP (no hay cédula oficial para cruzar). Puede ser un homónimo; verificar el documento antes de usarlo.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1556717&isFromPublicArea=True&isModal=true&asPopupView=true"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Divulgación de videos de audiencias reservadas de la JEP; la defensora del Pueblo le pidió rectificar",
+      "estado": "denuncia_prensa",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.elpais.com.co/politica/maria-clara-posada-mantendra-sus-denuncias-contra-la-jep-pese-a-solicitud-de-rectificacion-de-iris-marin-no-me-retractare-ni-detendre-mis-denuncias-2409.html",
+          "medio": "El País",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.bluradio.com/judicial/no-es-una-persecucion-personal-senadora-maria-clara-posada-sobre-control-politico-a-la-jep-pr30",
+          "medio": "Blu Radio",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Votos: lista cerrada, no hay votos individuales. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

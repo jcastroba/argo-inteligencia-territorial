@@ -1,0 +1,475 @@
+{
+  "id": "ana-paola-garcia-soto",
+  "nombre": "Ana Paola García Soto",
+  "cedula": "26040130",
+  "tipo": "persona",
+  "rol_actual": "Senadora de la República 2026-2030",
+  "partido": "Partido de la Unión por la Gente - Partido de la U",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "23",
+    "05490"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogada de Planeta Rica (Córdoba), especialista en contratación estatal. Asesoró a varias alcaldías de Córdoba y del Bajo Cauca antioqueño entre 2005 y 2021. Fue representante por Córdoba (2022-2026, 57 mil votos) y presidenta de la Comisión Primera de la Cámara en 2024. En 2026 llegó al Senado por La U con 93.422 votos; en Antioquia ganó en Necoclí. Fue fórmula de Julio Elías Vidal, del clan Elías.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Abogada (Universidad Pontificia Bolivariana)",
+      "Especialización en Derecho Administrativo y en Contratación Estatal",
+      "Maestría en Gobierno y Desarrollo de Entidades Territoriales (Universidad Externado)"
+    ],
+    "profesion": "Abogada"
+  },
+  "timeline": [
+    {
+      "desde": "2005",
+      "hasta": "",
+      "cargo": "Comisaria de Familia de La Apartada",
+      "entidad": "Alcaldía de La Apartada (Córdoba)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/ana-paola-garcia-soto",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.eltiempo.com/politica/congreso/ana-paola-garcia-elegida-como-presidenta-de-la-comision-primera-de-camara-de-representantes-3364938",
+          "medio": "El Tiempo",
+          "fecha": "2024"
+        }
+      ]
+    },
+    {
+      "desde": "2007",
+      "hasta": "2009",
+      "cargo": "Asesora jurídica",
+      "entidad": "Alcaldía de La Apartada (Córdoba)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/ana-paola-garcia-soto",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2012",
+      "hasta": "2021",
+      "cargo": "Asesora jurídica externa por contrato de varias alcaldías de Córdoba y de Cáceres (Antioquia); 32 contratos en SECOP I",
+      "entidad": "Alcaldías de Buenavista, Puerto Libertador, Puerto Escondido, Los Córdobas, Montelíbano, Ciénaga de Oro, Cáceres y La Unión (Sucre)",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/ana-paola-garcia-soto",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara por Córdoba; presidenta de la Comisión Primera (2024)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/congreso/ana-paola-garcia-elegida-como-presidenta-de-la-comision-primera-de-camara-de-representantes-3364938",
+          "medio": "El Tiempo",
+          "fecha": "2024"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senadora; presidenta de la Comisión Legal de Infancia y Adolescencia (sept. 2026)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/content/article/13-senadores/7588-la-senadora-ana-paola-garcia-presidira-la-comision-de-infancia-y-adolescencia",
+          "medio": "Senado de la República",
+          "fecha": "2026-09"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 93422,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/",
+          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
+          "fecha": "2026-03-14"
+        }
+      ]
+    }
+  ],
+  "legislativo": [
+    {
+      "periodo": "2022-2026",
+      "proyecto": "Proyecto de ley de sometimiento de bandas criminales",
+      "numero": "",
+      "rol": "ponente",
+      "estado": "radicado",
+      "tema": "paz total / sometimiento",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/ana-paola-garcia-soto",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "periodo": "2026-2030",
+      "proyecto": "Tres proyectos de ley para proteger la niñez y fortalecer la educación",
+      "numero": "",
+      "rol": "autor",
+      "estado": "radicado",
+      "tema": "niñez / educación",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/content/article/13-senadores/7483-la-senadora-ana-paola-garcia-radica-tres-proyectos-de-ley-para-proteger-la-ninez-y-fortalecer-la-educacion-en-colombia",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "posturas": [
+    {
+      "tema": "agenda de reformas del Gobierno Petro",
+      "postura": "a favor",
+      "evidencia": "La Silla Vacía dice que ha respaldado las principales iniciativas del gobierno Petro.",
+      "fecha": "2022-2026",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/ana-paola-garcia-soto",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "tema": "paz total (sometimiento de bandas)",
+      "postura": "a favor",
+      "evidencia": "Coordinadora ponente del proyecto de sometimiento de bandas criminales.",
+      "fecha": "2022-2026",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/ana-paola-garcia-soto",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Félix Gutiérrez Córdoba",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Esposo, según La Silla Vacía. Exalcalde de Buenavista (Córdoba): electo para 2012-2015 y alcalde de nuevo en 2020; en 2012 hablaba de su 'tercer mandato'. Exintegrantes del Clan del Golfo lo señalan de haber colaborado con ese grupo (no hay condena). Aspira a la Gobernación de Córdoba.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/ana-paola-garcia-soto",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.eluniversal.com.co/regional/2011/11/06/retos-del-felix-gutierrez-alcalde-electo-de-buenavista/",
+          "medio": "El Universal",
+          "fecha": "2011-11-06"
+        },
+        {
+          "url": "https://www.eluniversal.com.co/regional/2012/04/08/el-alcalde-de-buenavista-analiza-primeros-100-dias-de-su-gobierno/",
+          "medio": "El Universal",
+          "fecha": "2012-04-08"
+        },
+        {
+          "url": "https://www.ramajudicial.gov.co/documents/34953002/37380340/SENTENCIA+2020-00108+CIL.pdf/be8e4d0c-7594-476e-a1ca-d96b0b5f7a4b",
+          "medio": "Tribunal Administrativo de Córdoba (Rama Judicial)",
+          "fecha": "2020"
+        }
+      ]
+    },
+    {
+      "con": "Luis Miguel Rojas",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Primo; diputado.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/ana-paola-garcia-soto",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Julio Elías Vidal",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fue su fórmula; es hermano de Bernardo 'El Ñoño' Elías.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/ana-paola-garcia-soto",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "Alcaldía de Buenavista (Córdoba)",
+      "tipo_entidad": "entidad",
+      "relacion": "contratista",
+      "detalle": "En SECOP I tiene 10 contratos de asesoría jurídica con esta alcaldía entre 2012 y 2020 (cruce por cédula).",
+      "desde": "",
+      "hasta": "",
+      "confianza": "verificado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/ana-paola-garcia-soto",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "20-12-10342973",
+      "entidad": "CÓRDOBA - ALCALDÍA MUNICIPIO DE BUENAVISTA",
+      "contratista": "ANA PAOLA GARCIA SOTO",
+      "nit_contratista": "",
+      "objeto": "PRESTACION DE SERVICIO PROFESIONALES DE UN ABOGADO ESPECIALIZADO PARA BRINDAR ASESORIA Y APOYO EN LAS ESTAPAS PRECONTRACTUAL CONTRACTUAL POSCONTRACTUAL DE LOS PRECESOS QUE ADELANTE EL MUNICIPIO DE BUENAVISTA CORDOBA",
+      "valor": 69960000,
+      "fecha_firma": "2020-01-07",
+      "duracion_dias": 335,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-12-10342973"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "19-12-8927838",
+      "entidad": "CÓRDOBA - ALCALDÍA MUNICIPIO DE BUENAVISTA",
+      "contratista": "ANA PAOLA GARCIA SOTO",
+      "nit_contratista": "",
+      "objeto": "PRESTACION DE SERVICIOS PROFESIONALES PARA APOYAR A LA OFICINA DE JURIDICA EN MATERIA DE CONTRATACION ESTATAL EN EL MUNICIPIO DE BUENAVISTA CORDOBA.",
+      "valor": 66000000,
+      "fecha_firma": "2019-01-03",
+      "duracion_dias": 365,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=19-12-8927838"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "18-12-7509277",
+      "entidad": "CÓRDOBA - ALCALDÍA MUNICIPIO DE BUENAVISTA",
+      "contratista": "ANA PAOLA GARCIA SOTO",
+      "nit_contratista": "",
+      "objeto": "PRESTACION DE SERVICIO PROFESIONALES DE UN ABOGADO ESPECIALIZADO PARA BRINDAR ASESORIA Y APOYO EN LAS ESTAPAS PRECONTRACTUAL CONTRACTUAL POSCONTRACTUAL DE LOS PRECESOS QUE ADELANTE EL MUNICIPIO DE BUENAVISTA CORDOBA",
+      "valor": 59833333,
+      "fecha_firma": "2018-01-05",
+      "duracion_dias": 334,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=18-12-7509277"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "17-12-6039014",
+      "entidad": "CÓRDOBA - ALCALDÍA MUNICIPIO DE BUENAVISTA",
+      "contratista": "ANA PAOLA GARCIA SOTO",
+      "nit_contratista": "",
+      "objeto": "PRESTACION DE SERVICIOS PROFESIONALES DE UN ABOGADO ESPECIALIZADO PARA BRINDAR ASESORIA Y APOYO EN LAS ETAPAS PRECONTRACTUAL CONTRACTUAL Y POSCONTRACTUAL DE LOS PROCESOS QUE ADELANTE EL MUNICIPIO DE BUENAVISTA CORDOBA",
+      "valor": 54142000,
+      "fecha_firma": "2017-01-16",
+      "duracion_dias": 345,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=17-12-6039014"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "13-12-1672156",
+      "entidad": "CÓRDOBA - ALCALDÍA MUNICIPIO DE BUENAVISTA",
+      "contratista": "ANA PAOLA GARCIA SOTO",
+      "nit_contratista": "",
+      "objeto": "PRESTACION DE SERVICIOS PROFESIONALES Y DE APOYO A LA GESTION COMO ASESORA JURIDICA EXTERNA EN LOS PROCESOS CONTRACTUALES DE LA ALCALDIA MUNICIPAL DE BUENAVISTA CORDOBA",
+      "valor": 42000000,
+      "fecha_firma": "2013-02-01",
+      "duracion_dias": 303,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=13-12-1672156"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "15-12-3519531",
+      "entidad": "CÓRDOBA - ALCALDÍA MUNICIPIO DE BUENAVISTA",
+      "contratista": "ANA PAOLA GARCIA SOTO",
+      "nit_contratista": "",
+      "objeto": "PRESTACION DE SERVICIOS PROFESIONALES Y DE APOYO A LA GESTION COMO ASESORA JURIDICA EXTERNA EN LOS PROCESOS CONTRACTUALES DE LA ALCALDIA MUNICIPAL DE BUENAVISTA",
+      "valor": 40425000,
+      "fecha_firma": "2015-01-29",
+      "duracion_dias": 334,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=15-12-3519531"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "14-12-2626161",
+      "entidad": "CÓRDOBA - ALCALDÍA MUNICIPIO DE BUENAVISTA",
+      "contratista": "ANA PAOLA GARCIA SOTO",
+      "nit_contratista": "",
+      "objeto": "PRESTACIoN DE SERVICIOS PROFESIONALES Y DE APOYO A LA GESTIoN COMO ASESORA JURiDICA EXTERNA EN LOS PROCESOS CONTRACTUALES DE LA ALCALDiA MUNICIPAL DE BUENAVISTA CoRDOBA.",
+      "valor": 40425000,
+      "fecha_firma": "2014-01-20",
+      "duracion_dias": 334,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=14-12-2626161"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "13-12-1895545",
+      "entidad": "CÓRDOBA - ALCALDÍA MUNICIPIO DE BUENAVISTA",
+      "contratista": "ANA PAOLA GARCIA SOTO",
+      "nit_contratista": "",
+      "objeto": "PRESTACION DE SERVICIOS PROFESIONALES COMO ASESORA JIRIDICA EXTERNA EN LOS PCESOS CONTRACTUALES DE LA ALCALDIA MUNICIPAL DE BUENAVISTA CORDOBA",
+      "valor": 15600000,
+      "fecha_firma": "2012-07-27",
+      "duracion_dias": 153,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=13-12-1895545"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "13-12-1455494",
+      "entidad": "CÓRDOBA - ALCALDÍA MUNICIPIO DE BUENAVISTA",
+      "contratista": "ANA PAOLA GARCIA SOTO",
+      "nit_contratista": "",
+      "objeto": "PRESTACION DE SERVICIOS PROFESIONALES COMO ASESORA JURIDICA EXTERNA EN EL PROSESOS CONTRACTUALES DE LA ALCLADIA MUNICIPAL DE BUENAVISTA CORDOBA",
+      "valor": 15600000,
+      "fecha_firma": "2012-07-24",
+      "duracion_dias": 153,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=13-12-1455494"
+    },
+    {
+      "fuente": "SECOP I",
+      "id_contrato": "21-12-11801979",
+      "entidad": "CÓRDOBA - ALCALDÍA MUNICIPIO DE PUERTO LIBERTADOR",
+      "contratista": "ANA PAOLA GARCIA SOTO",
+      "nit_contratista": "",
+      "objeto": "PRESTACION DE SERVICIOS PROFESIONALES DE UN ABOGADO ESPECIALISTA EN EL DERECHO ADMINISTRATIVO Y CONTRATACION ESTATALPARA BRINDAR ASESORIA Y FORTALECIMIENTO INSTITUCIONAL A LA ALCALDIA DE PUERTO LIBERTADOR - CORDOBA ESPECIALMENTE EN MATERIA CONTRACTUAL DE LAS MODALIDADES DE MINIMA CUANTIA LICITACION PUBLICA SELECCION ABREVIADA Y CONCURSO DE MERITOS.",
+      "valor": 70926000,
+      "fecha_firma": "2021-01-20",
+      "duracion_dias": 346,
+      "vinculo": "Contratista es el actor (cruce por cédula)",
+      "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=21-12-11801979"
+    }
+  ],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "familiar_contratista",
+      "descripcion": "SECOP I (cruce por cédula 26040130) registra 9 contratos de asesoría jurídica de Ana Paola García Soto con la Alcaldía de Buenavista (Córdoba) entre 2012 y 2020, por $403.985.333. De ellos, 6 ($224.010.000) se firmaron en años en que la prensa ubica como alcalde a Félix Gutiérrez Córdoba (electo para 2012-2015 y alcalde en 2020), a quien La Silla Vacía identifica como su esposo. No se estableció desde cuándo existe el vínculo conyugal ni quién era alcalde entre 2016 y 2019.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/ana-paola-garcia-soto",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.eluniversal.com.co/regional/2011/11/06/retos-del-felix-gutierrez-alcalde-electo-de-buenavista/",
+          "medio": "El Universal",
+          "fecha": "2011-11-06"
+        },
+        {
+          "url": "https://www.ramajudicial.gov.co/documents/34953002/37380340/SENTENCIA+2020-00108+CIL.pdf/be8e4d0c-7594-476e-a1ca-d96b0b5f7a4b",
+          "medio": "Tribunal Administrativo de Córdoba (Rama Judicial)",
+          "fecha": "2020"
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-12-10342973",
+          "medio": "SECOP I",
+          "fecha": "2020-01-07"
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=13-12-1672156",
+          "medio": "SECOP I",
+          "fecha": "2013-02-01"
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=15-12-3519531",
+          "medio": "SECOP I",
+          "fecha": "2015-01-29"
+        }
+      ]
+    },
+    {
+      "patron": "concentracion_contratos",
+      "descripcion": "Entre 2012 y 2021 tuvo 31 contratos de prestación de servicios con 9 alcaldías de Córdoba, Antioquia y Sucre, por $1.451.317.989, antes de llegar a la Cámara en 2022.",
+      "severidad": "baja",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/resource/rpmr-utcd.json?documento_proveedor=26040130",
+          "medio": "SECOP Integrado (datos.gov.co)",
+          "fecha": "2026-11-06"
+        }
+      ]
+    }
+  ],
+  "controversias": [
+    {
+      "titulo": "La Procuraduría abrió en 2023 una indagación por presunta compra de votos: se le atribuye haber ofrecido pagar los derechos de grado de un colegio a cambio de votos para su primo",
+      "estado": "investigación",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/ana-paola-garcia-soto",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "titulo": "Exintegrantes del Clan del Golfo señalan a su esposo, Félix Gutiérrez, de haber colaborado con ese grupo",
+      "estado": "denuncia_prensa",
+      "fecha": "",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/ana-paola-garcia-soto",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

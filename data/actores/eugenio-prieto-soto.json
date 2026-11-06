@@ -1,0 +1,159 @@
+{
+  "id": "eugenio-prieto-soto",
+  "nombre": "Eugenio Prieto Soto",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exdirector de Planeación de Antioquia; posible aspirante a la Gobernación 2028-2031",
+  "partido": "Origen Partido Liberal (no pertenece al CD)",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Dirigente de origen liberal. Fue gobernador encargado (2002-2003, tras el secuestro y asesinato de Guillermo Gaviria por las FARC), senador y director del AMVA y del IDEA. En 2023 se alió con Rendón, y luego fue su secretario de Hacienda y su director de Planeación. Renunció en julio de 2026 y 'todo indica' que aspirará a la Gobernación. Hoy impulsa el Sí en la consulta del Área Metropolitana del Oriente.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2002",
+      "hasta": "2003",
+      "cargo": "Gobernador (encargado)",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elnuevosiglo.com.co/politica/un-ano-de-las-urnas-crece-el-numero-de-exalcaldes-y-exgobernadores-que-buscan-repetir",
+          "medio": "El Nuevo Siglo",
+          "fecha": "2026-10-20"
+        },
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/andres-julian-rendon-pidio-renuncia-protocolaria-a-gabinete-5-funcionarios-irian-por-la-gobernacion-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2026-06-25"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Senador; director del IDEA y del Área Metropolitana del Valle de Aburrá",
+      "entidad": "",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/andres-julian-rendon-pidio-renuncia-protocolaria-a-gabinete-5-funcionarios-irian-por-la-gobernacion-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2026-06-25"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "",
+      "cargo": "Secretario de Hacienda",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/eugenio-prieto-nuevo-secretario-de-hacienda-de-antioquia-JH23247538",
+          "medio": "El Colombiano",
+          "fecha": "2023-12"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2026-07",
+      "cargo": "Director del Departamento Administrativo de Planeación",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/cambios-en-gobernacion-de-antioquia-se-agita-el-gabinete-andres-julian-rendon-anuncio-4-reemplazos-EB38930712",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-16"
+        },
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/andres-julian-rendon-pidio-renuncia-protocolaria-a-gabinete-5-funcionarios-irian-por-la-gobernacion-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2026-06-25"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Área Metropolitana del Oriente (consulta del 29-nov-2026)",
+      "postura": "a favor",
+      "evidencia": "Está concentrado en promover el Sí en la consulta",
+      "fecha": "2026-11-03",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/centro-democratico-espera-2027-escoger-candidatos-y-otras-movidas-politicas-antioquia-CD43151003",
+          "medio": "El Colombiano",
+          "fecha": "2026-11-03"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/area-metropolitana-de-oriente-entrevista-eugenio-prieto-HD27426111",
+          "medio": "El Colombiano",
+          "fecha": "2025"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "andres-julian-rendon-cardona",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Sellaron una alianza en la campaña de 2023",
+      "desde": "2023",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/eugenio-prieto-y-andres-julian-rendon-sellan-alianza-para-competir-por-gobernacion-antioquia-AH22256897",
+          "medio": "El Colombiano",
+          "fecha": "2023"
+        }
+      ]
+    },
+    {
+      "con": "Partido Liberal Colombiano",
+      "tipo_entidad": "partido",
+      "relacion": "aliado",
+      "detalle": "Es de origen liberal",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/centro-democratico-espera-2027-escoger-candidatos-y-otras-movidas-politicas-antioquia-CD43151003",
+          "medio": "El Colombiano",
+          "fecha": "2026-11-03"
+        },
+        {
+          "url": "https://es-us.noticias.yahoo.com/semana-presidenciales-antioquia-arranc%C3%B3-pulso-051901598.html",
+          "medio": "El Colombiano (vía Yahoo Noticias)",
+          "fecha": "2026-06-28"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-11-06"
+}

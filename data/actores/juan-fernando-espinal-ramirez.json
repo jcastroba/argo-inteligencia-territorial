@@ -1,0 +1,159 @@
+{
+  "id": "juan-fernando-espinal-ramirez",
+  "nombre": "Juan Fernando Espinal Ramírez",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Senador de la República 2026-2030; presidente de la Comisión Quinta 2026-2027",
+  "partido": "Partido Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05",
+    "05368"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Nació en Jericó en 1982. Abogado, fue concejal y secretario de Gobierno, y dos veces representante por Antioquia (2018-2026). Es cercano a Uribe y forma dupla con Paola Holguín. Llegó al Senado por la lista cerrada del CD y preside la Comisión Quinta (minas, energía y agro).",
+  "perfil_tecnico": {
+    "formacion": [
+      "Abogado (Universidad Católica Luis Amigó)",
+      "Especialista en Derecho Administrativo (UPB)"
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Concejal y secretario de Gobierno",
+      "entidad": "Administración municipal (no especificada)",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    },
+    {
+      "desde": "2018",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara por Antioquia (dos periodos)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        },
+        {
+          "url": "https://www.lasillavacia.com/?p=244451",
+          "medio": "La Silla Vacía",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senador de la República; presidente de la Comisión Quinta 2026-2027",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/senador-antioqueno-juan-espinal-comision-quinta-congreso-DK39445996",
+          "medio": "El Colombiano",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": null,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        },
+        {
+          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/lista-de-senadores-elegidos-2026-del-centro-democratico-el-partido-del-expresidente-alvaro-uribe-velez-quienes-son-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "política minero-energética / consulta previa",
+      "postura": "a favor",
+      "evidencia": "Propone hacer de la energía una política de Estado, facilitar los trámites minero-ambientales, reglamentar la consulta previa y sacar adelante la hidroeléctrica Espíritu Santo.",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-propuestas-centro-democratico-pacto-historico-KL38995942",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elespectador.com/politica/elecciones-colombia-2026/estas-son-las-propuestas-de-juan-espinal-para-llegar-al-senado-en-por-que-votar-por-noticias-hoy/",
+          "medio": "El Espectador",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Álvaro Uribe Vélez",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Cercano al expresidente.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    },
+    {
+      "con": "simon-molina-gomez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Molina hizo parte de 'los Paolos', el equipo de la dupla Holguín-Espinal.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/simon-molina-gomez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Votos: lista cerrada, no hay votos individuales. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "julia-correa-nuttin",
+  "nombre": "Julia Correa Nuttin",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Senadora de la República 2026-2030",
+  "partido": "Partido Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05",
+    "05001"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Medellín. Primera vez en el Congreso, por la lista cerrada del CD. El Colombiano la describe como abogada especializada en derecho de los negocios, y Las2orillas dice que trabajó más de una década en el sector privado e inmobiliario (Londoño Gómez) y en la corporación Por Nuestro País. Es cercana a la línea directa del uribismo.",
+  "perfil_tecnico": {
+    "formacion": [
+      "Abogada especializada en derecho de los negocios (El Colombiano). Las2orillas dice en cambio que es ingeniera sanitaria de la UdeA con MBA: dato no conciliado"
+    ],
+    "profesion": "Abogada"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Sector privado e inmobiliario (Londoño Gómez)",
+      "entidad": "Londoño Gómez",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/?p=1009335",
+          "medio": "Las2orillas",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.las2orillas.co/las-10-paisas-de-posturas-opuestas-que-conquistaron-el-congreso/",
+          "medio": "Las2orillas (Nota Ciudadana)",
+          "fecha": "2026-07-24"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Trabajo político en Medellín",
+      "entidad": "Corporación Por Nuestro País",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/?p=1009335",
+          "medio": "Las2orillas",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senadora de la República",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": null,
+      "elegido": true,
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Álvaro Uribe Vélez",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Las2orillas la describe como cercana al uribismo y mano derecha del expresidente en su regreso político.",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/?p=1009335",
+          "medio": "Las2orillas",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.las2orillas.co/las-10-paisas-de-posturas-opuestas-que-conquistaron-el-congreso/",
+          "medio": "Las2orillas (Nota Ciudadana)",
+          "fecha": "2026-07-24"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Votos: lista cerrada, no hay votos individuales. Redes: no se verificaron handles oficiales.",
+  "actualizado": "2026-11-06"
+}
