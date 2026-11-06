@@ -17,22 +17,28 @@ const REL_STYLE = {
   socio: ['solid', '--muted'], medio_afin: ['dotted', '--muted'], no_verificado: ['dashed', '--unverified'],
 }
 
+// Readability rules borrowed from Kumu/Linkurious/Gephi practice: labels by level of detail (hubs always,
+// the rest on zoom or focus), quiet edges until a node is focused, and room for labels in the layout.
 function style() {
   const text = css('--text'), surface = css('--surface')
   return [
     { selector: 'node', style: {
-      shape: n => SHAPE[n.data('tipo')] || 'ellipse', 'background-color': n => n.data('fill'), 'border-width': 1.5, 'border-color': text,
-      width: n => n.data('size'), height: n => n.data('size'), label: 'data(short)', 'font-family': 'Montserrat', 'font-size': 11, 'font-weight': 600,
-      color: text, 'text-valign': 'bottom', 'text-margin-y': 3, 'text-outline-color': surface, 'text-outline-width': 2, 'min-zoomed-font-size': 3, 'text-max-width': 110, 'text-wrap': 'ellipsis' } },
-    { selector: 'node[tipo="empresa"], node[tipo="entidad"], node[tipo="medio"]', style: { 'font-size': 8, 'font-weight': 400 } },
+      shape: n => SHAPE[n.data('tipo')] || 'ellipse', 'background-color': n => n.data('fill'), 'border-width': 1, 'border-color': surface,
+      width: n => n.data('size'), height: n => n.data('size'), label: '', 'font-family': 'Montserrat, sans-serif', 'font-size': 11, 'font-weight': 600,
+      color: text, 'text-valign': 'bottom', 'text-margin-y': 4, 'text-background-color': surface, 'text-background-opacity': 0.85,
+      'text-background-padding': 2, 'text-background-shape': 'roundrectangle', 'min-zoomed-font-size': 7, 'text-max-width': 120, 'text-wrap': 'ellipsis' } },
+    { selector: 'node.hub, node.lbl, node.focus, node.path, node:selected', style: { label: 'data(short)' } },
+    { selector: 'node.hub', style: { 'font-size': 12, 'font-weight': 700, 'z-index': 5 } },
+    { selector: 'node[tipo="empresa"], node[tipo="entidad"], node[tipo="medio"]', style: { 'font-size': 9, 'font-weight': 400 } },
     { selector: 'node[?electo]', style: { 'border-width': 3, 'border-color': css('--accent') } },
-    { selector: 'node[tipo="empresa"]', style: { 'background-color': surface, 'border-color': css('--highlight-text') } },
+    { selector: 'node[tipo="empresa"]', style: { 'background-color': surface, 'border-color': css('--highlight-text'), 'border-width': 1.5 } },
     { selector: 'node[tipo="entidad"]', style: { 'background-color': css('--surface-2'), 'border-color': css('--primary'), 'border-width': 2 } },
     { selector: 'edge', style: {
-      width: e => e.data('w'), 'line-color': e => e.data('color'), 'line-style': e => e.data('ls'), 'curve-style': 'bezier', opacity: 0.75,
+      width: e => e.data('w'), 'line-color': e => e.data('color'), 'line-style': e => e.data('ls'), 'curve-style': 'bezier', opacity: 0.28,
       'target-arrow-shape': e => (['contrato', 'financiacion', 'empleador', 'vinculo_contrato'].includes(e.data('rel')) ? 'triangle' : 'none'),
-      'target-arrow-color': e => e.data('color'), 'arrow-scale': 0.7 } },
-    { selector: '.dim', style: { opacity: 0.12 } },
+      'target-arrow-color': e => e.data('color'), 'arrow-scale': 0.6 } },
+    { selector: 'edge.focus', style: { opacity: 0.95, 'z-index': 8 } },
+    { selector: '.dim', style: { opacity: 0.08, 'text-opacity': 0 } },
     { selector: '.path', style: { 'line-color': css('--accent'), 'target-arrow-color': css('--accent'), width: 4, opacity: 1, 'z-index': 9 } },
     { selector: 'node.path', style: { 'border-color': css('--accent'), 'border-width': 4 } },
     { selector: ':selected', style: { 'border-color': css('--accent'), 'border-width': 4 } },
@@ -45,6 +51,7 @@ export default function Red({ params }) {
   const box = useRef(), cyRef = useRef()
   const [tipos, setTipos] = useState({ persona: true, partido: true, empresa: true, entidad: true, medio: true, organizacion: true })
   const [verNoVerif, setVerNoVerif] = useState(false)
+  const [nucleo, setNucleo] = useState(false)
   const [sel, setSel] = useState(null)
   const [a, setA] = useState(''), [b, setB] = useState('')
   const [msg, setMsg] = useState('')
@@ -58,41 +65,65 @@ export default function Red({ params }) {
     if (verNoVerif) for (const n of notas.filter(n => !n.verificado && n.actores?.length >= 2))
       for (let i = 1; i < n.actores.length; i++)
         edges.push({ id: `nv-${n.id}-${i}`, source: n.actores[0], target: n.actores[i], rel: 'no_verificado', detalle: n.texto, confianza: 'no verificado', fuentes: [] })
-    const es = edges.filter(e => ids.has(e.source) && ids.has(e.target))
+    let es = edges.filter(e => ids.has(e.source) && ids.has(e.target))
     es.forEach(e => { deg[e.source] = (deg[e.source] || 0) + 1; deg[e.target] = (deg[e.target] || 0) + 1 })
+    // 7 in 10 nodes hang from a single link; "solo núcleo" hides them to read the structure.
+    const vis = nucleo ? nodes.filter(n => (deg[n.id] || 0) > 1) : nodes
+    if (nucleo) { const v = new Set(vis.map(n => n.id)); es = es.filter(e => v.has(e.source) && v.has(e.target)) }
+    const hubs = new Set([...vis].sort((x, y) => (deg[y.id] || 0) - (deg[x.id] || 0)).slice(0, 30).map(n => n.id))
     return [
-      ...nodes.map(n => ({ data: { ...n, short: n.label.length > 26 ? n.label.slice(0, 24) + '…' : n.label,
+      ...vis.map(n => ({ classes: hubs.has(n.id) || n.tipo === 'partido' ? 'hub' : '', data: { ...n, deg: deg[n.id] || 0, short: n.label.length > 26 ? n.label.slice(0, 24) + '…' : n.label,
         fill: n.tipo === 'persona' || n.tipo === 'partido' ? (n.partido ? hexPartido(n.partido) : FAMILIAS.otros.hex) : '#ccc',
-        size: n.tipo === 'partido' ? 44 : n.tipo === 'persona' ? 18 + Math.min(38, Math.sqrt(n.votos || 0) / 12 + (deg[n.id] || 0) * 2) : 16 + Math.min(30, (deg[n.id] || 0) * 3) } })),
+        size: n.tipo === 'partido' ? 30 + Math.min(30, Math.sqrt(deg[n.id] || 0) * 3) : n.tipo === 'persona' ? 14 + Math.min(34, Math.sqrt(n.votos || 0) / 14 + Math.sqrt(deg[n.id] || 0) * 4) : 12 + Math.min(20, Math.sqrt(deg[n.id] || 0) * 5) } })),
       ...es.map(e => {
         const [ls, c] = REL_STYLE[e.rel] || ['solid', '--muted']
         return { data: { ...e, ls, color: c ? css(c) : '#999', w: e.valor ? Math.min(8, 1 + Math.log10(e.valor + 1) / 2) : e.rel === 'aliado' ? 3 : 1.5 } }
       }),
     ]
-  }, [red, tipos, verNoVerif, notas])
+  }, [red, tipos, verNoVerif, notas, nucleo])
 
   useEffect(() => {
     if (!box.current || !elements.length) return
-    const cy = cytoscape({ container: box.current, elements, style: style(), wheelSensitivity: 0.3, minZoom: 0.1, maxZoom: 4 })
-    cy.layout({ name: 'fcose', animate: false, nodeRepulsion: 9000, idealEdgeLength: 90, randomize: true }).run()
+    const cy = cytoscape({ container: box.current, elements, style: style(), wheelSensitivity: 0.3, minZoom: 0.05, maxZoom: 4 })
+    // Leaves sit close to their hub; links between hubs get long, so clusters separate and labels have room.
+    const leaf = e => Math.min(e.source().data('deg'), e.target().data('deg')) <= 1
+    cy.layout({ name: 'fcose', quality: 'proof', animate: false, randomize: true, numIter: 4000, nodeDimensionsIncludeLabels: true,
+      nodeRepulsion: () => 60000, idealEdgeLength: e => (leaf(e) ? 55 : 150 + 8 * Math.sqrt(Math.max(e.source().data('deg'), e.target().data('deg')))),
+      edgeElasticity: e => (leaf(e) ? 0.6 : 0.2), nodeSeparation: 120, gravity: 0.12, gravityRange: 4, tile: true, packComponents: true }).run()
+    cy.fit(undefined, 30)
+    // Labels for everyone once the user zooms in to ~2.2× the overview.
+    const base = cy.zoom()
+    // Hub labels keep ~11px on screen when zoomed out; normal size once zoomed in.
+    let raf = 0
+    const hubFont = () => { raf = 0; const z = cy.zoom(); cy.style().selector('node.hub').style({ 'font-size': Math.max(12, 11 / z), 'min-zoomed-font-size': 0, 'text-max-width': Math.max(120, 110 / z) }).update() }
+    hubFont()
+    cy.on('zoom', () => {
+      if (!raf) raf = requestAnimationFrame(hubFont)
+      const z = cy.zoom() > base * 2.2; if (z !== cy.scratch('lbl')) { cy.scratch('lbl', z); cy.nodes().toggleClass('lbl', z) }
+    })
+    let fijo = null
+    const enfocar = n => { cy.elements().removeClass('focus').addClass('dim'); n.closedNeighborhood().removeClass('dim').addClass('focus') }
+    const limpiar = () => cy.elements().removeClass('dim focus path')
+    cy.on('mouseover', 'node', e => { if (!fijo) enfocar(e.target) })
+    cy.on('mouseout', 'node', () => { if (!fijo) limpiar() })
     cy.on('tap', 'node', e => {
-      const n = e.target
-      cy.elements().addClass('dim'); n.closedNeighborhood().removeClass('dim')
+      const n = fijo = e.target
+      limpiar(); enfocar(n)
       setSel({ node: n.data(), edges: n.connectedEdges().map(x => ({ ...x.data(), otro: (x.source().id() === n.id() ? x.target() : x.source()).data('label') })) })
     })
-    cy.on('tap', e => { if (e.target === cy) { cy.elements().removeClass('dim path'); setSel(null) } })
+    cy.on('tap', e => { if (e.target === cy) { fijo = null; limpiar(); setSel(null) } })
     cyRef.current = cy
     if (params.foco) {
       const n = cy.getElementById(params.foco)
       if (n.nonempty()) { n.select(); n.emit('tap'); cy.animate({ center: { eles: n }, zoom: 1.4 }, { duration: 400 }) }
     }
-    return () => cy.destroy()
+    return () => { cancelAnimationFrame(raf); cy.destroy() }
   }, [elements, params.foco])
 
   const camino = () => {
     const cy = cyRef.current; if (!cy) return
-    cy.elements().removeClass('dim path')
-    const r = cy.elements().aStar({ root: cy.getElementById(a), goal: cy.getElementById(b) })
+    cy.elements().removeClass('dim path focus')
+    const r =cy.elements().aStar({ root: cy.getElementById(a), goal: cy.getElementById(b) })
     if (!r.found) { setMsg('No hay camino entre esos actores con los filtros actuales.'); return }
     cy.elements().addClass('dim'); r.path.removeClass('dim').addClass('path')
     cy.animate({ fit: { eles: r.path, padding: 60 } }, { duration: 400 })
@@ -111,6 +142,7 @@ export default function Red({ params }) {
             <label key={t} className="row"><input type="checkbox" checked={tipos[t]} onChange={e => setTipos({ ...tipos, [t]: e.target.checked })} /> {t}</label>
           ))}
           <label className="row" title="Vínculos de la Bitácora sin fuente pública"><input type="checkbox" checked={verNoVerif} onChange={e => setVerNoVerif(e.target.checked)} /> mostrar no verificado</label>
+          <label className="row" title="Oculta los nodos con una sola conexión"><input type="checkbox" checked={nucleo} onChange={e => setNucleo(e.target.checked)} /> solo núcleo</label>
           <button className="btn ghost" onClick={() => cyRef.current?.fit(undefined, 30)}>Encuadrar</button>
         </div>
         <div ref={box} className="cy" style={{ flex: 1 }} />
