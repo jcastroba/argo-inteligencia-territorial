@@ -2,7 +2,8 @@ import { useJSON } from '../lib/data.js'
 
 const iniciales = s => String(s || '').split(/\s+/).filter(w => w.length > 2 || /^[A-ZÁÉÍÓÚÑ]/.test(w)).slice(0, 2).map(w => w[0]).join('').toUpperCase()
 
-// Photo or logo from Wikimedia Commons (scripts/fotos.py); initials when there is none.
+// Photo or logo (scripts/fotos.py): Wikimedia Commons with its license, or an official portrait / party
+// logo used for academic purposes with its source cited. Initials when there is none.
 export function useFotos() { return useJSON('/data/fotos.json') || {} }
 
 export default function Avatar({ id, nombre, size = 32, color = 'var(--primary)', logo, credito }) {
@@ -16,7 +17,9 @@ export default function Avatar({ id, nombre, size = 32, color = 'var(--primary)'
     <figure style={{ margin: 0, display: 'grid', gap: 4, justifyItems: 'center' }}>
       {img}
       <figcaption className="src" style={{ maxWidth: size + 40, textAlign: 'center' }}>
-        <a href={f.pagina} target="_blank" rel="noreferrer noopener">{f.autor || 'Wikimedia Commons'}</a>{f.licencia && ` · ${f.licencia}`}
+        {f.fuente
+          ? <span title={f.licencia}>Fuente: <a href={f.pagina} target="_blank" rel="noreferrer noopener">{f.autor}</a></span>
+          : <><a href={f.pagina} target="_blank" rel="noreferrer noopener">{f.autor || 'Wikimedia Commons'}</a>{f.licencia && ` · ${f.licencia}`}</>}
       </figcaption>
     </figure>
   )

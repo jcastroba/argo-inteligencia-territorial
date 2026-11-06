@@ -9,7 +9,7 @@ python -I scripts/build_actores.py                 # data/actores/*.json → app
 python etl/run_all.py                              # ETL electoral completo (~6 min) → data/canon + app/public/data/elecciones
 python -I scripts/medios.py                        # monitoreo de medios (~25 min) → app/public/data/medios.json
 python scripts/ideologia_partidos.py --cobertura   # puntajes ideológicos → app/src/lib/ideologia.json
-python -I scripts/fotos.py                         # fotos y logos (Wikidata + Commons, licencia libre) → app/public/fotos
+python -I scripts/fotos.py                         # fotos y logos (Commons; si falta, Senado/Cámara/Asamblea/partidos) → app/public/fotos
 node app/src/lib/modelos.test.mjs                  # pruebas de D'Hondt, escenarios y flujos
 ```
 
@@ -57,7 +57,7 @@ node app/src/lib/modelos.test.mjs                  # pruebas de D'Hondt, escenar
 - **Puestos:** las equivalencias entre años con puntaje 70–80 en `puesto_crosswalk.csv` merecen revisión manual.
 - **Medios:** el conteo de nombres comunes (Diego Torres, Juan Espinal) está inflado por homónimos, y las figuras nacionales salen dominadas por noticias de fuera de Antioquia.
 - **Ideología:** las coaliciones locales sin aval verificable quedan sin puntaje y fuera del índice. Si menos del 60% de los votos está clasificado, el territorio queda sin etiqueta.
-- **Fotos:** 65 de 471 nodos y aspirantes. Solo Wikimedia Commons con licencia libre y crédito visible; el emparejamiento estricto descarta homónimos y nodos compuestos. Muchos congresistas (Briceño, Blel, Manzur) están en Wikidata pero sin foto libre: muestran iniciales.
+- **Fotos:** 107 de 471 nodos y aspirantes (87 personas). Primero Wikimedia Commons (licencia libre); si falta, retrato oficial del Senado, la Cámara o la Asamblea de Antioquia, o logo de la web del partido, para uso académico con la fuente en `fotos.json` y en el pie de foto. El emparejamiento descarta homónimos, choques de apellido y nodos compuestos. Sin foto: Manzur (no figura en el listado del Senado) y la mayoría de familiares, contratistas y concejales (el Concejo de Medellín no asocia nombres a sus fotos).
 - **Bitácora:** vive en el navegador (localStorage). Hay que exportar el JSON como respaldo.
 
 ## Pendiente
