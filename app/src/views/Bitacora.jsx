@@ -1,0 +1,101 @@
+import { useState, useSyncExternalStore } from 'react'
+import { useJSON } from '../lib/data.js'
+
+// ponytail: notes live in this browser's localStorage, with JSON export/import as backup.
+// Move to a shared store (SQLite/Supabase) when more than one analyst edits.
+const KEY = 'argo-bitacora-v1'
+const subs = new Set()
+let cache = null
+
+function read() {
+  if (cache) return cache
+  try { cache = JSON.parse(localStorage.getItem(KEY) || '[]') } catch { cache = [] }
+  return cache
+}
+function write(list) {
+  cache = list
+  try { localStorage.setItem(KEY, JSON.stringify(list)) } catch (e) { alert('No se pudo guardar en este navegador: exporte la bitácora. ' + e) }
+  subs.forEach(f => f())
+}
+const subscribe = f => (subs.add(f), () => subs.delete(f))
+export const useNotas = () => useSyncExternalStore(subscribe, read)
+export const notasDe = actorId => read().filter(n => n.actores?.includes(actorId))
+export const notasNoVerificadas = () => read().filter(n => !n.verificado && n.actores?.length >= 2)
+
+const TIPOS = ['rumor', 'reunión', 'dato de campo', 'declaración', 'alianza', 'otro']
+
+export default function Bitacora({ params }) {
+  const notas = useNotas()
+  const actores = useJSON('/data/actores.json') || []
+  const [f, setF] = useState({ tipo: 'rumor', texto: '', fuente: '', territorio: '', actores: params.actor ? [params.actor] : [], verificado: false })
+  const [filtro, setFiltro] = useState('')
+
+  const add = e => {
+    e.preventDefault()
+    if (!f.texto.trim()) return
+    write([{ ...f, id: crypto.randomUUID(), fecha: new Date().toISOString().slice(0, 16).replace('T', ' ') }, ...notas])
+    setF({ ...f, texto: '', fuente: '' })
+  }
+  const toggle = id => write(notas.map(n => (n.id === id ? { ...n, verificado: !n.verificado } : n)))
+  const del = id => confirm('¿Eliminar la nota?') && write(notas.filter(n => n.id !== id))
+
+  const exportar = () => {
+    const url = URL.createObjectURL(new Blob([JSON.stringify(notas, null, 2)], { type: 'application/json' }))
+    Object.assign(document.createElement('a'), { href: url, download: `bitacora-argo-${new Date().toISOString().slice(0, 10)}.json` }).click()
+    URL.revokeObjectURL(url)
+  }
+  const importar = async e => {
+    const file = e.target.files?.[0]; if (!file) return
+    try {
+      const nuevas = JSON.parse(await file.text())
+      const ids = new Set(notas.map(n => n.id))
+      write([...nuevas.filter(n => n.id && !ids.has(n.id)), ...notas])
+    } catch (err) { alert('Archivo inválido: ' + err.message) }
+  }
+
+  const nombre = id => actores.find(a => a.id === id)?.nombre || id
+  const vis = notas.filter(n => !filtro || JSON.stringify(n).toLowerCase().includes(filtro.toLowerCase()))
+
+  return (
+    <div className="grid" style={{ gridTemplateColumns: 'minmax(0,1fr) minmax(0,2fr)' }}>
+      <form className="panel grid" onSubmit={add} style={{ alignContent: 'start' }}>
+        <p className="eyebrow">Nueva nota</p>
+        <select value={f.tipo} onChange={e => setF({ ...f, tipo: e.target.value })} aria-label="Tipo">{TIPOS.map(t => <option key={t}>{t}</option>)}</select>
+        <textarea rows={5} placeholder="Qué se dice, quién lo dice, contexto…" value={f.texto} onChange={e => setF({ ...f, texto: e.target.value })} aria-label="Texto" />
+        <input placeholder="Fuente (persona, medio, URL)" value={f.fuente} onChange={e => setF({ ...f, fuente: e.target.value })} aria-label="Fuente" />
+        <input placeholder="Territorio (municipio, comuna)" value={f.territorio} onChange={e => setF({ ...f, territorio: e.target.value })} aria-label="Territorio" />
+        <label className="small">Actores involucrados (2 o más crean un vínculo no verificado en la Red)
+          <select multiple size={6} value={f.actores} onChange={e => setF({ ...f, actores: [...e.target.selectedOptions].map(o => o.value) })} style={{ width: '100%' }}>
+            {actores.map(a => <option key={a.id} value={a.id}>{a.nombre}</option>)}
+          </select>
+        </label>
+        <label className="small row"><input type="checkbox" checked={f.verificado} onChange={e => setF({ ...f, verificado: e.target.checked })} /> Verificado con fuente pública</label>
+        <button className="btn">Guardar</button>
+        <p className="src">Lo no verificado nunca se mezcla con los hechos: se marca en gris y se oculta por defecto en la Red.</p>
+      </form>
+
+      <div className="grid" style={{ alignContent: 'start' }}>
+        <div className="row">
+          <input placeholder="Filtrar notas…" value={filtro} onChange={e => setFiltro(e.target.value)} aria-label="Filtrar" />
+          <span className="spacer" style={{ flex: 1 }} />
+          <button className="btn ghost" onClick={exportar}>Exportar JSON</button>
+          <label className="btn ghost">Importar<input type="file" accept="application/json" hidden onChange={importar} /></label>
+        </div>
+        {!vis.length && <div className="empty">Sin notas todavía.</div>}
+        {vis.map(n => (
+          <div key={n.id} className="panel">
+            <div className="row small">
+              <span className={'chip ' + (n.verificado ? 'ok' : '')}>{n.verificado ? 'verificado' : 'no verificado'}</span>
+              <b>{n.tipo}</b><span className="muted">{n.fecha}{n.territorio && ' · ' + n.territorio}</span>
+              <span style={{ flex: 1 }} />
+              <button className="btn ghost" onClick={() => toggle(n.id)}>{n.verificado ? 'Marcar no verificado' : 'Marcar verificado'}</button>
+              <button className="btn ghost" onClick={() => del(n.id)}>Eliminar</button>
+            </div>
+            <p style={{ margin: '8px 0' }}>{n.texto}</p>
+            <div className="small muted">Fuente: {n.fuente || 'sin fuente'}{n.actores?.length ? ' · Actores: ' + n.actores.map(nombre).join(', ') : ''}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}

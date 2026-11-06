@@ -1,0 +1,64 @@
+{
+ "eleccion_id": "territoriales2023",
+ "filas": 2319702,
+ "votos": 12837663,
+ "municipios": 125,
+ "filas_sin_municipio": 0,
+ "votos_sin_municipio": 0,
+ "por_corp": [
+  {
+   "corporacion": "alcalde",
+   "circunscripcion": "municipal",
+   "n": 144602,
+   "v": 2933751
+  },
+  {
+   "corporacion": "asamblea",
+   "circunscripcion": "departamental",
+   "n": 811764,
+   "v": 2828183
+  },
+  {
+   "corporacion": "concejo",
+   "circunscripcion": "municipal",
+   "n": 947853,
+   "v": 2896360
+  },
+  {
+   "corporacion": "gobernador",
+   "circunscripcion": "departamental",
+   "n": 162166,
+   "v": 2878448
+  },
+  {
+   "corporacion": "jal",
+   "circunscripcion": "jal",
+   "n": 253317,
+   "v": 1300921
+  }
+ ],
+ "fuente": {
+  "MMV20231106 gobernador": 2878448,
+  "MMV20231106 asamblea": 2828183,
+  "MMV20231106 alcalde": 2933751,
+  "MMV20231106 concejo": 2896360,
+  "MMV20231106 jal": 1300921,
+  "Regionales2023.csv gobernador": 2878448,
+  "Regionales2023.csv asamblea": 2828212,
+  "Regionales2023.csv alcalde": 2933751,
+  "Regionales2023.csv concejo": 2896157,
+  "Regionales2023.csv jal": 1300921
+ },
+ "notas": [
+  "CSV rejects (DuckDB quote-aware parser): 0",
+  "Regionales2023.csv (observatorio, 2024) differs slightly from MMV20231106 in Asamblea (+29) and Concejo (-203): later escrutinio updates."
+ ],
+ "puestos": 1202,
+ "metodo": {
+  "exacto": 511,
+  "codigo": 332,
+  "nuevo": 273,
+  "fuzzy": 86
+ },
+ "match_rate": 0.7729
+}

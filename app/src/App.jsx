@@ -1,0 +1,70 @@
+import { useEffect, useState } from 'react'
+import { parseHash, go } from './lib/data.js'
+import Mapa from './views/Mapa.jsx'
+import Actores from './views/Actores.jsx'
+import Red from './views/Red.jsx'
+import Contratos from './views/Contratos.jsx'
+import Transferencia from './views/Transferencia.jsx'
+import Escenarios from './views/Escenarios.jsx'
+import Bitacora from './views/Bitacora.jsx'
+
+const VIEWS = [
+  ['mapa', 'Mapa', Mapa, '¿Quién tiene fuerza en cada territorio?'],
+  ['actores', 'Actores', Actores, '¿Quién es quién?'],
+  ['red', 'Red', Red, '¿Cómo se conectan?'],
+  ['contratos', 'Contratos', Contratos, '¿Quién contrata con quién?'],
+  ['transferencia', 'Transferencia', Transferencia, '¿A dónde se fueron los votos?'],
+  ['escenarios', 'Escenarios', Escenarios, '¿Qué pasa si…?'],
+  ['bitacora', 'Bitácora', Bitacora, 'Lo que se dice en territorio'],
+]
+
+function useTheme() {
+  const [theme, setTheme] = useState(() => {
+    try { return localStorage.getItem('argo-theme') || 'light' } catch { return 'light' }
+  })
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme
+    try { localStorage.setItem('argo-theme', theme) } catch {}
+  }, [theme])
+  return [theme, setTheme]
+}
+
+export default function App() {
+  const [route, setRoute] = useState(parseHash)
+  const [theme, setTheme] = useTheme()
+  useEffect(() => {
+    const on = () => setRoute(parseHash())
+    addEventListener('hashchange', on)
+    return () => removeEventListener('hashchange', on)
+  }, [])
+
+  const [, , View, question] = VIEWS.find(v => v[0] === route.view) || VIEWS[0]
+
+  return (
+    <div className="shell">
+      <aside className="side">
+        <div className="brand"><div>ARGO<small>INTELIGENCIA 2027</small></div></div>
+        <nav className="nav" aria-label="Vistas">
+          {VIEWS.map(([id, label]) => (
+            <button key={id} aria-current={route.view === id || (!VIEWS.some(v => v[0] === route.view) && id === 'mapa') ? 'page' : undefined}
+              onClick={() => go(id)}>{label}</button>
+          ))}
+        </nav>
+        <div className="side-foot">
+          <p>Uso interno · fuentes públicas citadas</p>
+          <button onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>
+            Tema {theme === 'dark' ? 'claro' : 'oscuro'}
+          </button>
+        </div>
+      </aside>
+      <main className="main">
+        <header className="topbar">
+          <h1>{question}</h1>
+          <span className="spacer" />
+          <span className="small muted">Corte de datos: 6 nov 2026</span>
+        </header>
+        <div className="content"><View params={route.params} /></div>
+      </main>
+    </div>
+  )
+}

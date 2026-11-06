@@ -1,0 +1,232 @@
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import * as d3 from 'd3'
+import { useJSON, go, fmt, pct } from '../lib/data.js'
+import { FAMILIAS, familiaDe } from '../lib/familias.js'
+import { sumar, ranking, indices, validos, eje, colorDe, valorMetrica, DIV, SEQ } from '../lib/electoral.js'
+
+const METRICAS = [
+  ['ganador', 'Candidato ganador (familia)'], ['partido', 'Partido más votado (familia)'],
+  ['eje', 'Balance progresista ↔ conservador'], ['participacion', 'Participación'],
+]
+const titulo = s => s.toLowerCase().replace(/(^|\s)\S/g, m => m.toUpperCase())
+
+function useSize(ref) {
+  const [s, set] = useState({ w: 0, h: 0 })
+  useLayoutEffect(() => {
+    const el = ref.current; if (!el) return
+    const ro = new ResizeObserver(([e]) => set({ w: e.contentRect.width, h: e.contentRect.height }))
+    ro.observe(el); return () => ro.disconnect()
+  }, [])
+  return s
+}
+
+export default function Mapa({ params }) {
+  const geo = useJSON('/geo/antioquia-municipios.json')
+  const comGeo = useJSON('/geo/medellin-comunas.json')
+  const codigos = useJSON('/geo/municipios_codigos.json') || {}
+  const elecciones = useJSON('/data/elecciones.json')
+
+  const eleccion = params.e || elecciones?.at?.(-1)?.id
+  const elec = elecciones?.find?.(x => x.id === eleccion)
+  const corp = params.c || elec?.corps?.[0]?.id
+  const metrica = params.m || 'ganador'
+  const mun = params.mun || ''
+  const set = p => go('mapa', { e: eleccion, c: corp, m: metrica, mun, ...p })
+
+  const base = eleccion && corp ? `/data/elecciones/${eleccion}/${corp}` : null
+  const data = useJSON(base && `${base}/municipios.json`)
+  const pues = useJSON(base && mun ? `${base}/puestos/${mun}.json` : null)
+  const comData = useJSON(base && mun === '05001' ? `${base}/comunas/05001.json` : null)
+  const idx = useMemo(() => indices(data), [data])
+
+  const box = useRef(), svgRef = useRef(), gRef = useRef(), zoomRef = useRef()
+  const { w, h } = useSize(box)
+  const [k, setK] = useState(1)
+  const [tip, setTip] = useState(null)
+
+  const proj = useMemo(() => geo && w > 10 ? d3.geoMercator().fitExtent([[16, 16], [w - 16, h - 16]], geo) : null, [geo, w, h])
+  const path = useMemo(() => proj && d3.geoPath(proj), [proj])
+
+  // Zoom behaviour (wheel/drag) plus programmatic zoom to the selected municipio.
+  useEffect(() => {
+    if (!svgRef.current || !path) return
+    const z = d3.zoom().scaleExtent([1, 60]).on('zoom', e => { d3.select(gRef.current).attr('transform', e.transform); setK(e.transform.k) })
+    d3.select(svgRef.current).call(z).on('dblclick.zoom', null)
+    zoomRef.current = z
+  }, [path])
+  useEffect(() => {
+    if (!path || !zoomRef.current) return
+    const f = geo.features.find(f => f.properties.code === mun)
+    let t = d3.zoomIdentity
+    if (f) {
+      const [[x0, y0], [x1, y1]] = path.bounds(f)
+      const s = Math.min(60, 0.85 / Math.max((x1 - x0) / w, (y1 - y0) / h))
+      t = d3.zoomIdentity.translate(w / 2 - s * (x0 + x1) / 2, h / 2 - s * (y0 + y1) / 2).scale(s)
+    }
+    d3.select(svgRef.current).transition().duration(450).call(zoomRef.current.transform, t)
+  }, [mun, path, geo, w, h])
+
+  const rows = data?.mun || {}
+  const maxSeq = useMemo(() => {
+    if (!data) return 1
+    const vals = Object.values(rows).map(r => valorMetrica(r, metrica))
+    return d3.quantile(vals.sort(d3.ascending), 0.95) || d3.max(vals) || 1
+  }, [data, metrica])
+
+  const comunaActual = params.com && comData?.com?.[params.com]
+  const territorio = comunaActual || (mun ? rows[mun] : sumar(Object.values(rows)))
+  const nombreTerr = comunaActual ? `Comuna ${params.com} · ${titulo(comunaActual.n || '')}` : mun ? titulo(codigos[mun]?.n || mun) : 'Antioquia'
+
+  if (elecciones === undefined || !geo) return <div className="empty">Cargando…</div>
+
+  const showTip = (e, title, r) => setTip({ x: e.clientX + 14, y: e.clientY + 14, title, r })
+  const labelSize = 10 / k
+
+  return (
+    <div className="map-layout">
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 8, minHeight: 0 }}>
+        <div className="row">
+          <select value={eleccion || ''} onChange={e => go('mapa', { e: e.target.value, m: metrica, mun })} aria-label="Elección">
+            {(elecciones || []).map(x => <option key={x.id} value={x.id}>{x.nombre}</option>)}
+          </select>
+          <select value={corp || ''} onChange={e => set({ c: e.target.value })} aria-label="Corporación">
+            {(elec?.corps || []).map(c => <option key={c.id} value={c.id}>{c.n}</option>)}
+          </select>
+          <select value={metrica} onChange={e => set({ m: e.target.value })} aria-label="Métrica">
+            {METRICAS.map(([id, l]) => <option key={id} value={id}>{l}</option>)}
+            <optgroup label="% de un candidato">
+              {(data?.cands || []).slice(0, 40).map(c => <option key={c.k} value={'cand:' + c.k}>{titulo(c.n)}</option>)}
+            </optgroup>
+          </select>
+          <select value={mun} onChange={e => set({ mun: e.target.value, com: '' })} aria-label="Municipio">
+            <option value="">Todo Antioquia</option>
+            {Object.entries(codigos).sort((a, b) => a[1].n.localeCompare(b[1].n)).map(([d, c]) => <option key={d} value={d}>{c.c} · {titulo(c.n)}</option>)}
+          </select>
+        </div>
+        <div ref={box} className="map-box" style={{ flex: 1 }}>
+          {!elecciones?.length && <div className="empty" style={{ position: 'absolute', inset: 40 }}>Los resultados electorales se están procesando (ETL). El mapa base ya está disponible.</div>}
+          <svg ref={svgRef} width={w} height={h} role="img" aria-label={`Mapa de ${nombreTerr}`} onMouseLeave={() => setTip(null)}>
+            <g ref={gRef}>
+              {path && geo.features.map(f => {
+                const d = f.properties.code
+                const sel = d === mun
+                return <path key={d} d={path(f)} fill={colorDe(rows[d], metrica, idx, maxSeq)} fillOpacity={mun && !sel ? 0.35 : 1}
+                  stroke={sel ? 'var(--accent)' : 'var(--surface)'} strokeWidth={sel ? 2 : 0.75} vectorEffect="non-scaling-stroke"
+                  style={{ cursor: 'pointer' }} onClick={() => set({ mun: sel ? '' : d, com: '' })}
+                  onMouseMove={e => showTip(e, `${codigos[d]?.c} · ${titulo(codigos[d]?.n || '')}`, rows[d])} />
+              })}
+              {mun === '05001' && comGeo && path && comGeo.features.map(f => {
+                const c = f.properties.code
+                return <path key={c} d={path(f)} fill={colorDe(comData?.com?.[c], metrica, idx, maxSeq)} stroke="var(--surface)" strokeWidth={0.75}
+                  vectorEffect="non-scaling-stroke" style={{ cursor: 'pointer' }} onClick={() => set({ com: params.com === c ? '' : c })}
+                  onMouseMove={e => showTip(e, `${f.properties.id} · ${f.properties.name}`, comData?.com?.[c])} />
+              })}
+              {path && geo.features.map(f => {
+                const d = f.properties.code
+                if (mun && d !== mun && k > 4) return null
+                const [x, y] = path.centroid(f)
+                return <text key={d} x={x} y={y} className="map-label" fontSize={labelSize} strokeWidth={3 / k} textAnchor="middle" dominantBaseline="middle">
+                  {k >= 6 && d === mun ? '' : codigos[d]?.c}
+                </text>
+              })}
+              {mun && proj && (pues?.pue || []).filter(p => p.lat && p.lng).map(p => {
+                const [x, y] = proj([p.lng, p.lat])
+                return <circle key={p.pid} cx={x} cy={y} r={Math.max(2.5, Math.sqrt(p.vot || 0) / 9) / k} fill={colorDe(p, metrica, idx, maxSeq)}
+                  stroke="var(--text)" strokeWidth={1 / k} style={{ cursor: 'pointer' }}
+                  onMouseMove={e => showTip(e, p.n, p)} />
+              })}
+            </g>
+          </svg>
+          <div className="crumbs">
+            <button onClick={() => set({ mun: '', com: '' })}>Antioquia</button>
+            {mun && <button onClick={() => set({ com: '' })}>{codigos[mun]?.c} · {titulo(codigos[mun]?.n || '')}</button>}
+            {comunaActual && <button>Comuna {params.com}</button>}
+          </div>
+          <Leyenda metrica={metrica} maxSeq={maxSeq} />
+        </div>
+        <p className="src">{data?.meta?.fuente || 'Registraduría Nacional'} · {data?.meta?.tipo || ''} · Clic en un municipio para entrar; rueda para hacer zoom.</p>
+      </div>
+
+      <Panel nombre={nombreTerr} r={territorio} data={data} idx={idx} elec={elec} />
+
+      {tip && (
+        <div className="tooltip" style={{ left: tip.x, top: tip.y }}>
+          <b>{tip.title}</b>
+          {tip.r ? <TipBody r={tip.r} idx={idx} /> : <div className="muted">Sin datos</div>}
+        </div>
+      )}
+    </div>
+  )
+}
+
+function TipBody({ r, idx }) {
+  const val = validos(r)
+  const top = ranking(r.v).slice(0, 3)
+  return (
+    <>
+      {top.map(([k, v]) => <div key={k}>{titulo(idx.C[k]?.n || k)} <b>{pct(v, val)}</b></div>)}
+      <div className="muted">Votos {fmt(r.vot)}{r.pot ? ` · participación ${pct(r.vot, r.pot)}` : ''}</div>
+    </>
+  )
+}
+
+function Leyenda({ metrica, maxSeq }) {
+  if (metrica === 'eje') return (
+    <div className="legend"><span>Progresista</span>{DIV.map(c => <i key={c} style={{ width: 16, height: 10, background: c, border: '1px solid var(--border)' }} />)}<span>Conservador</span></div>
+  )
+  if (metrica === 'participacion' || metrica.startsWith('cand:')) return (
+    <div className="legend"><span>0%</span>{SEQ.map(c => <i key={c} style={{ width: 16, height: 10, background: c }} />)}<span>{(maxSeq * 100).toFixed(0)}%+</span></div>
+  )
+  return (
+    <div className="legend">
+      {Object.entries(FAMILIAS).map(([k, f]) => <span key={k} className="row" style={{ gap: 4 }}><i className="dot" style={{ background: f.hex }} />{f.label}</span>)}
+    </div>
+  )
+}
+
+function Panel({ nombre, r, data, idx, elec }) {
+  if (!data) return <div className="side-panel"><div className="panel"><h3>{nombre}</h3><p className="small muted">Seleccione una elección con datos.</p></div></div>
+  const val = validos(r)
+  const cands = ranking(r?.v).slice(0, 10)
+  const parts = ranking(r?.p).slice(0, 8)
+  const [g1, g2] = cands
+  const e = eje(r, idx)
+  return (
+    <div className="side-panel">
+      <div className="panel">
+        <p className="eyebrow">{elec?.nombre} · {data.meta?.corp}</p>
+        <h2 className="title">{nombre}</h2>
+        <div className="kpis" style={{ gridTemplateColumns: '1fr 1fr' }}>
+          <div className="kpi"><span>Ganador</span><b style={{ fontSize: 15 }}>{g1 ? titulo(idx.C[g1[0]]?.n || '') : '—'}</b><span>{g1 && pct(g1[1], val)}</span></div>
+          <div className="kpi"><span>Margen sobre el 2.º</span><b>{g1 && g2 ? pct(g1[1] - g2[1], val) : '—'}</b></div>
+          <div className="kpi"><span>{r?.pot ? 'Participación' : 'Votos totales'}</span><b>{r?.pot ? pct(r.vot, r.pot) : fmt(r?.vot)}</b></div>
+          <div className="kpi"><span>Blanco + nulo</span><b>{pct((r?.b || 0) + (r?.nu || 0), r?.vot)}</b></div>
+        </div>
+        {e != null && <p className="small" style={{ marginTop: 10 }}>Balance: <b>{e < -0.15 ? 'progresista' : e > 0.15 ? 'conservador' : 'centro'}</b> <span className="muted">({e.toFixed(2)}, de −1 a +1)</span></p>}
+      </div>
+      <div className="panel">
+        <p className="eyebrow">Candidatos</p>
+        {cands.map(([k, v]) => {
+          const c = idx.C[k] || {}
+          return (
+            <div key={k} style={{ marginBottom: 8 }}>
+              <div className="row small" style={{ justifyContent: 'space-between' }}>
+                <span>{titulo(c.n || k)} <span className="muted">· {c.p}</span></span><b>{pct(v, val)}</b>
+              </div>
+              <div className="bar"><i style={{ width: (v / (val || 1)) * 100 + '%', background: FAMILIAS[familiaDe(c.p || '')].hex }} /></div>
+            </div>
+          )
+        })}
+      </div>
+      {parts.length > 0 && (
+        <div className="panel">
+          <p className="eyebrow">Partidos</p>
+          <table><tbody>{parts.map(([k, v]) => (
+            <tr key={k}><td><i className="dot" style={{ background: FAMILIAS[familiaDe(idx.P[k]?.n || '')].hex }} /> {titulo(idx.P[k]?.n || k)}</td><td className="n">{fmt(v)}</td><td className="n">{pct(v, val)}</td></tr>
+          ))}</tbody></table>
+        </div>
+      )}
+      <p className="src">Porcentajes sobre votos válidos (candidatos + blanco).</p>
+    </div>
+  )
+}

@@ -1,0 +1,31 @@
+[
+ {
+  "id": "territoriales2023",
+  "fecha": "2023-10-29",
+  "nombre": "Territoriales 2023",
+  "tipo": "escrutinio",
+  "corps": [
+   {
+    "id": "gobernador",
+    "n": "Gobernación"
+   },
+   {
+    "id": "alcalde",
+    "n": "Alcaldía"
+   },
+   {
+    "id": "asamblea",
+    "n": "Asamblea"
+   },
+   {
+    "id": "concejo",
+    "n": "Concejo"
+   },
+   {
+    "id": "jal",
+    "n": "JAL"
+   }
+  ],
+  "nivel": "mesa"
+ }
+]

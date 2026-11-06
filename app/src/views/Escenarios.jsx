@@ -1,0 +1,121 @@
+import { useMemo, useState } from 'react'
+import { useJSON, go, fmt, pct } from '../lib/data.js'
+import { FAMILIAS, familiaDe } from '../lib/familias.js'
+import { indices } from '../lib/electoral.js'
+import { aplicar, dhondt } from '../lib/modelos.js'
+
+const FAMS = Object.keys(FAMILIAS)
+
+// Votes per family for one territory row, using party totals when present (plurinominal) else candidates.
+function porFamilia(r, idx) {
+  const out = Object.fromEntries(FAMS.map(f => [f, 0]))
+  const src = Object.keys(r?.p || {}).length ? Object.entries(r.p).map(([k, v]) => [idx.P[k]?.n, v]) : Object.entries(r?.v || {}).map(([k, v]) => [idx.C[k]?.p, v])
+  for (const [p, v] of src) out[familiaDe(p || '')] += v
+  return out
+}
+
+export default function Escenarios({ params }) {
+  const elecciones = useJSON('/data/elecciones.json') || []
+  const e = params.e || elecciones.find(x => x.id.startsWith('territoriales'))?.id || elecciones.at(-1)?.id
+  const el = elecciones.find(x => x.id === e)
+  const c = params.c || el?.corps?.[0]?.id
+  const data = useJSON(e && c ? `/data/elecciones/${e}/${c}/municipios.json` : null)
+  const idx = useMemo(() => indices(data), [data])
+  const [swing, setSwing] = useState({})
+  const [alianzas, setAlianzas] = useState([])
+  const [turnout, setTurnout] = useState(0)
+  const [curules, setCurules] = useState(26)
+  const [nueva, setNueva] = useState({ de: 'liberal', a: 'derecha', tasa: 50 })
+
+  const calc = useMemo(() => {
+    if (!data?.mun) return null
+    const sc = { swing, alianzas, turnout }
+    let base = Object.fromEntries(FAMS.map(f => [f, 0])), proy = { ...base }
+    const ganaBase = {}, ganaProy = {}, cambios = []
+    for (const [d, r] of Object.entries(data.mun)) {
+      const f0 = porFamilia(r, idx), f1 = aplicar(f0, sc)
+      for (const f of FAMS) { base[f] += f0[f]; proy[f] += f1[f] }
+      const w0 = top(f0), w1 = top(f1)
+      ganaBase[w0] = (ganaBase[w0] || 0) + 1; ganaProy[w1] = (ganaProy[w1] || 0) + 1
+      if (w0 !== w1) cambios.push([d, w0, w1])
+    }
+    return { base, proy, ganaBase, ganaProy, cambios }
+  }, [data, idx, swing, alianzas, turnout])
+
+  const codigos = useJSON('/geo/municipios_codigos.json') || {}
+  if (!elecciones.length) return <div className="empty">Se necesitan elecciones procesadas.</div>
+  const tb = calc && sum(calc.base), tp = calc && sum(calc.proy)
+  const asientos = calc && dhondt(calc.proy, curules)
+
+  return (
+    <div className="grid" style={{ gridTemplateColumns: 'minmax(0,1fr) minmax(0,2fr)' }}>
+      <div className="panel grid" style={{ alignContent: 'start' }}>
+        <p className="eyebrow">Línea base</p>
+        <select value={e || ''} onChange={x => go('escenarios', { e: x.target.value })} aria-label="Elección base">{elecciones.map(x => <option key={x.id} value={x.id}>{x.nombre}</option>)}</select>
+        <select value={c || ''} onChange={x => go('escenarios', { e, c: x.target.value })} aria-label="Corporación">{(el?.corps || []).map(x => <option key={x.id} value={x.id}>{x.n}</option>)}</select>
+
+        <p className="eyebrow" style={{ marginTop: 8 }}>Variación por familia (puntos)</p>
+        {FAMS.filter(f => calc?.base[f] > 0).map(f => (
+          <label key={f} className="small">
+            <span className="row" style={{ justifyContent: 'space-between' }}><span><i className="dot" style={{ background: FAMILIAS[f].hex }} /> {FAMILIAS[f].label}</span><b>{(swing[f] || 0) > 0 ? '+' : ''}{swing[f] || 0}</b></span>
+            <input type="range" min={-15} max={15} step={0.5} value={swing[f] || 0} onChange={x => setSwing({ ...swing, [f]: +x.target.value })} style={{ width: '100%' }} />
+          </label>
+        ))}
+        <label className="small">Participación {turnout > 0 ? '+' : ''}{turnout}%
+          <input type="range" min={-20} max={20} value={turnout} onChange={x => setTurnout(+x.target.value)} style={{ width: '100%' }} />
+        </label>
+
+        <p className="eyebrow" style={{ marginTop: 8 }}>Alianzas (transferencia de votos)</p>
+        <div className="row small">
+          <select value={nueva.de} onChange={x => setNueva({ ...nueva, de: x.target.value })} aria-label="Familia que transfiere">{FAMS.map(f => <option key={f} value={f}>{FAMILIAS[f].label}</option>)}</select>
+          →
+          <select value={nueva.a} onChange={x => setNueva({ ...nueva, a: x.target.value })} aria-label="Familia que recibe">{FAMS.map(f => <option key={f} value={f}>{FAMILIAS[f].label}</option>)}</select>
+          <input type="number" min={0} max={100} value={nueva.tasa} onChange={x => setNueva({ ...nueva, tasa: +x.target.value })} style={{ width: 64 }} aria-label="Tasa %" />%
+          <button className="btn ghost" onClick={() => nueva.de !== nueva.a && setAlianzas([...alianzas, { ...nueva, tasa: nueva.tasa / 100 }])}>Agregar</button>
+        </div>
+        {alianzas.map((a, i) => (
+          <div key={i} className="small row">{FAMILIAS[a.de].label} → {FAMILIAS[a.a].label} ({a.tasa * 100}%)
+            <button className="btn ghost" onClick={() => setAlianzas(alianzas.filter((_, j) => j !== i))}>Quitar</button></div>
+        ))}
+        <button className="btn ghost" onClick={() => { setSwing({}); setAlianzas([]); setTurnout(0) }}>Reiniciar escenario</button>
+      </div>
+
+      <div className="grid" style={{ alignContent: 'start' }}>
+        {!calc ? <div className="empty">Cargando línea base…</div> : <>
+          <div className="panel">
+            <p className="eyebrow">Resultado proyectado · Antioquia</p>
+            <table>
+              <thead><tr><th>Familia</th><th className="n">Base</th><th className="n">Escenario</th><th className="n">Δ pts</th><th className="n">Municipios (base → esc.)</th></tr></thead>
+              <tbody>{FAMS.filter(f => calc.base[f] || calc.proy[f]).sort((a, b) => calc.proy[b] - calc.proy[a]).map(f => (
+                <tr key={f}>
+                  <td><i className="dot" style={{ background: FAMILIAS[f].hex }} /> {FAMILIAS[f].label}</td>
+                  <td className="n">{pct(calc.base[f], tb)}</td><td className="n"><b>{pct(calc.proy[f], tp)}</b></td>
+                  <td className="n">{((calc.proy[f] / tp - calc.base[f] / tb) * 100).toFixed(1)}</td>
+                  <td className="n">{calc.ganaBase[f] || 0} → {calc.ganaProy[f] || 0}</td>
+                </tr>
+              ))}</tbody>
+            </table>
+            <p className="src">Votos proyectados: {fmt(Math.round(tp))}. Familias de partido según la clasificación editable en <span className="code">lib/familias.js</span>.</p>
+          </div>
+          <div className="panel">
+            <p className="eyebrow">Curules (cifra repartidora)</p>
+            <label className="small row">Curules en juego <input type="number" min={1} max={100} value={curules} onChange={x => setCurules(+x.target.value || 1)} style={{ width: 70 }} /> <span className="muted">(Asamblea de Antioquia: 26 · Concejo de Medellín: 21)</span></label>
+            <div className="row" style={{ marginTop: 8 }}>{Object.entries(asientos).sort((a, b) => b[1] - a[1]).map(([f, n]) => (
+              <span key={f} className="chip" style={{ background: FAMILIAS[f].hex, color: '#fff' }}>{FAMILIAS[f].label}: {n}</span>
+            ))}</div>
+            <p className="src">Aproximación por familia. El cálculo real se hace por lista (partido) con umbral del 50% del cociente.</p>
+          </div>
+          <div className="panel">
+            <p className="eyebrow">Municipios que cambian de familia ganadora ({calc.cambios.length})</p>
+            <div className="row small">{calc.cambios.map(([d, a, b]) => (
+              <span key={d} className="chip" title={codigos[d]?.n}><span className="code">{codigos[d]?.c || d}</span> {FAMILIAS[a].label} → {FAMILIAS[b].label}</span>
+            ))}</div>
+          </div>
+        </>}
+      </div>
+    </div>
+  )
+}
+
+const sum = o => Object.values(o).reduce((a, b) => a + b, 0)
+const top = o => Object.entries(o).sort((a, b) => b[1] - a[1])[0]?.[0]

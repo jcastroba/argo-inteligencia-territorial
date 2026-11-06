@@ -1,0 +1,12 @@
+data/raw/
+*.env
+.env*
+node_modules/
+dist/
+__pycache__/
+app/node_modules/
+app/dist/
+data/canon/*.parquet
+data/out/*.parquet
+data/out/congreso2026_antioquia_municipio_candidato.csv
+app/.env.local
