@@ -232,11 +232,20 @@ def serie(dane, concejo, asamblea):
         if not g: continue
         sh = shares(e, c, dane, 'lado')
         con.append({'f': ELEC[e]['fecha'], 'e': e, 'c': c, 'nom': nombre(e, c), 'g': g['quien'], 'p': corto(g['partido']), 'fam': g['familia'],
-                    'lado': g['lado'], 'pct': round(g['pct'], 3), 'izq': round(sh[0].get('izquierda', (0, 0))[1], 3) if sh else None})
+                    'lado': g['lado'], 'pct': round(g['pct'], 3),
+                    **{k: (round(sh[0].get(lado, (0, 0))[1], 3) if sh else None) for k, lado in (('izq', 'izquierda'), ('cen', 'centro'), ('der', 'derecha'))}})
+    pres = []  # top two of every presidential round, with votes
+    for e in ('presidencia2018_1v', 'presidencia2018_2v', 'presidencia2022_1v', 'presidencia2022_2v', 'presidencia2026_1v', 'presidencia2026_2v'):
+        d = mj(e, 'presidente'); r = d and d['mun'].get(dane)
+        if not r: continue
+        C = {x['k']: x for x in d['cands']}; val = validos(r) or 1
+        top = sorted(((v, k) for k, v in r['v'].items() if k in C), reverse=True)[:2]
+        pres.append({'f': ELEC[e]['fecha'], 'e': e, 'ronda': 2 if e.endswith('_2v') else 1, 'cands': [
+            {'n': C[k]['n'].title(), 'p': corto(C[k]['p']), 'lado': lado(clasif(C[k]['p'], e, 'presidente', dane)[1]), 'v': v, 'pct': round(v / val, 3)} for v, k in top]})
     periodo = {'territoriales2019': (2020, 2023), 'territoriales2023': (2024, 2027)}
     mandato = lambda c: [{'desde': periodo[e][0], 'hasta': periodo[e][1], 'g': g['quien'], 'p': corto(g['partido']), 'fam': g['familia'], 'lado': g['lado'], 'pct': round(g['pct'], 3)}
                          for e in periodo for g in [ganador(e, c, dane)] if g]
-    return {'contiendas': con, 'alcaldes': mandato('alcalde'), 'gobernacion': mandato('gobernador'), 'concejo': concejo.get(dane, []), 'asamblea': asamblea.get(dane, [])}
+    return {'contiendas': con, 'pres': pres, 'alcaldes': mandato('alcalde'), 'gobernacion': mandato('gobernador'), 'concejo': concejo.get(dane, []), 'asamblea': asamblea.get(dane, [])}
 
 
 def electos_lista(e, corp, curules, circ):

@@ -11,8 +11,13 @@ const W = 1100, L = 118, R = 24
 const T0 = Date.UTC(2018, 0, 1), T1 = Date.UTC(2028, 0, 1)
 const x = f => L + ((typeof f === 'number' ? f : Date.parse(f)) - T0) / (T1 - T0) * (W - L - R)
 const anioX = y => x(Date.UTC(y, 0, 1))
-const Y = { notasArriba: 14, pulso0: 92, pulso1: 196, eje: 222, alc: 246, gob: 292, conc: 334, asam: 372, notasAbajo: 404 }
-const H = 528
+const Y = { notasArriba: 14, pulso0: 92, pulso1: 196, eje: 222, pres: 240, alc: 306, gob: 352, conc: 394, asam: 432, notasAbajo: 464 }
+const H = 588
+const CLAVE = { izquierda: 'izq', centro: 'cen', derecha: 'der' }
+const PARTICULAS = new Set(['De', 'La', 'Del', 'Los'])
+// Surname for compact labels: 'Gustavo Francisco Petro Urrego' → Petro, 'Abelardo De La Espriella' → De La Espriella.
+const apellido = n => { const t = String(n || '').split(' '); return t.length >= 4 && PARTICULAS.has(t[1]) ? t.slice(1).join(' ') : t.length >= 4 ? t[2] : t[1] || t[0] }
+const miles = v => Number(v || 0).toLocaleString('es-CO')
 const corto = (s = '', n = 30) => (s.length > n ? s.slice(0, n - 1) + '…' : s)
 const nombreCorto = s => { const t = String(s || '').split(' '); return t.length >= 4 ? `${t[0]} ${t[2]}` : t.length === 3 ? `${t[0]} ${t[1]}` : s }
 const famHex = f => FAMILIAS[f]?.hex || C.nd
@@ -28,7 +33,7 @@ function notas(hitos, contiendas) {
     if (h.tipo === 'giro') {
       const lado = resto.match(/gana la (\w+)/)?.[1]
       const p = punto(h.eleccion)
-      out.push({ h, arriba: true, color: LADO[lado] || C.rojo, l1: `Giro a la ${lado}`, l2: `${corp} ${h.fecha.slice(0, 4)}`, fx: h.fecha, fy: corp === 'Gobernación' ? Y.gob : p?.izq != null ? Y.pulso1 - p.izq * (Y.pulso1 - Y.pulso0) : Y.eje, peso: 3 })
+      out.push({ h, arriba: true, color: LADO[lado] || C.rojo, l1: `Giro a la ${lado}`, l2: `${corp} ${h.fecha.slice(0, 4)}`, fx: h.fecha, fy: corp === 'Gobernación' ? Y.gob : p?.[CLAVE[lado]] != null ? Y.pulso1 - p[CLAVE[lado]] * (Y.pulso1 - Y.pulso0) : Y.eje, peso: 3 })
     } else if ((h.tipo === 'crecimiento' || h.tipo === 'caida') && Math.abs(h.valor || 0) >= 0.15 && !/participación/.test(resto)) {
       out.push({ h, arriba: true, color: h.tipo === 'crecimiento' ? '#1B7F4C' : '#A8661F', l1: corto(resto.replace(/^\w/, m => m.toUpperCase()), 30), l2: `${corp} ${h.fecha.slice(0, 4)}`, fx: h.fecha, fy: Y.eje, peso: Math.abs(h.valor) })
     } else if (h.tipo === 'electo_territorio') {
@@ -110,23 +115,40 @@ export default function LineaTiempo({ dane, nombre, onClose }) {
             ))}
 
             {/* lane labels */}
-            {[['Voto de izquierda', (Y.pulso0 + Y.pulso1) / 2], ['Alcaldía', Y.alc + 16], ['Gobernación', Y.gob + 12], ['(ganó aquí)', Y.gob + 24], ['Concejo', Y.conc + 10], ['Asamblea', Y.asam + 4]].map(([t, y]) => (
+            {[['Espectros', (Y.pulso0 + Y.pulso1) / 2], ['(% de votos)', (Y.pulso0 + Y.pulso1) / 2 + 12], ['Presidencia', Y.pres + 22], ['(2 primeros)', Y.pres + 34], ['Alcaldía', Y.alc + 16], ['Gobernación', Y.gob + 12], ['(ganó aquí)', Y.gob + 24], ['Concejo', Y.conc + 10], ['Asamblea', Y.asam + 4]].map(([t, y]) => (
               <text key={t} x={L - 10} y={y} fontSize={t.startsWith('(') ? 9 : 11} fontWeight={t.startsWith('(') ? 400 : 700} fill={t.startsWith('(') ? C.gris : C.tinta} textAnchor="end">{t}</text>
             ))}
 
-            {/* pulse: % of valid votes to left-side lists/candidates in each main contest */}
+            {/* pulse: one line per side (% of valid votes in each main contest); the winner's point is larger with a ring */}
             <line x1={L} x2={W - R} y1={py(0.5)} y2={py(0.5)} stroke={C.gris} strokeDasharray="4 4" strokeWidth="0.8" />
             <text x={W - R} y={py(0.5) - 4} fontSize="9" fill={C.gris} textAnchor="end">50%</text>
-            <path d={pulso.filter(c => c.izq != null).map((c, i) => `${i ? 'L' : 'M'}${x(c.f)},${py(c.izq)}`).join(' ')} fill="none" stroke={C.izq} strokeWidth="2" opacity="0.55" />
-            {pulso.map(c => c.izq != null && (
-              <g key={c.e + c.c}>
-                <circle cx={x(c.f)} cy={py(c.izq)} r={c.c === 'alcalde' ? 6 : 4.5} fill={LADO[c.lado] || C.nd} stroke={C.papel} strokeWidth="1.5">
-                  <title>{`${c.nom}: gana ${c.g} (${c.p}, ${pctTxt(c.pct)}). Voto de izquierda: ${pctTxt(c.izq)}`}</title>
-                </circle>
-                <text x={x(c.f) + (c.e.endsWith('_1v') ? -4 : c.e.endsWith('_2v') ? 4 : 0)} y={py(c.izq) + (c.izq > 0.85 ? 14 : -8)} fontSize="8.5" fill={C.gris}
-                  textAnchor={c.e.endsWith('_1v') ? 'end' : c.e.endsWith('_2v') ? 'start' : 'middle'}>{pctTxt(c.izq)}</text>
+            {Object.entries(CLAVE).map(([lado, k]) => (
+              <g key={lado}>
+                <path d={pulso.filter(c => c[k] != null).map((c, i) => `${i ? 'L' : 'M'}${x(c.f)},${py(c[k])}`).join(' ')} fill="none" stroke={LADO[lado]} strokeWidth="2" opacity="0.7" />
+                {pulso.map(c => c[k] != null && (
+                  <circle key={c.e + c.c} cx={x(c.f)} cy={py(c[k])} r={c.lado === lado ? 5.5 : 3} fill={LADO[lado]} stroke={c.lado === lado ? C.tinta : C.papel} strokeWidth={c.lado === lado ? 1.4 : 1}>
+                    <title>{`${c.nom}: izquierda ${pctTxt(c.izq)} · centro ${pctTxt(c.cen)} · derecha ${pctTxt(c.der)}. Gana ${c.g} (${c.p}, ${pctTxt(c.pct)})`}</title>
+                  </circle>
+                ))}
               </g>
             ))}
+            {pulso.map(c => c.lado && c[CLAVE[c.lado]] != null && (
+              <text key={c.e + c.c + 't'} x={x(c.f) + (c.e.endsWith('_1v') ? -6 : c.e.endsWith('_2v') ? 6 : 0)} y={py(c[CLAVE[c.lado]]) - 8} fontSize="8.5" fontWeight="700" fill={C.tinta}
+                textAnchor={c.e.endsWith('_1v') ? 'end' : c.e.endsWith('_2v') ? 'start' : 'middle'}>{pctTxt(c[CLAVE[c.lado]])}</text>
+            ))}
+
+            {/* presidency: top two of each round with their votes, a point at the date it happened */}
+            {(s.pres || []).map(r => r.cands.map((cd, i) => {
+              const yy = Y.pres + (r.ronda - 1) * 30 + i * 13 + 6, xx = x(r.f)
+              return (
+                <g key={r.e + i}>
+                  {i === 0 && <text x={xx - 7} y={yy + 3} fontSize="8.5" fill={C.gris} textAnchor="end">{r.ronda}ª</text>}
+                  <circle cx={xx} cy={yy} r="4" fill={LADO[cd.lado] || C.nd} stroke={i === 0 ? C.tinta : C.papel} strokeWidth="1" />
+                  <text x={xx + 7} y={yy + 3.5} fontSize="9.5" fill={C.tinta} fontWeight={i === 0 ? 700 : 400}>{apellido(cd.n)} <tspan fill={C.gris} fontWeight="400">{miles(cd.v)} · {pctTxt(cd.pct)}</tspan></text>
+                  <title>{`${r.ronda}ª vuelta ${r.f.slice(0, 4)}: ${cd.n} (${cd.p}) ${miles(cd.v)} votos, ${pctTxt(cd.pct)}`}</title>
+                </g>
+              )
+            }))}
 
             {/* time axis with election ticks */}
             <line x1={L} x2={W - R} y1={Y.eje} y2={Y.eje} stroke={C.eje} strokeWidth="2.5" />
@@ -184,11 +206,11 @@ export default function LineaTiempo({ dane, nombre, onClose }) {
 
             {/* legend: sides for the points, families for bars and seats */}
             <g transform={`translate(${L}, ${H - 34})`} fontSize="9.5" fill={C.gris}>
-              <text x="0" y="0" fontWeight="700" fill={C.tinta}>Puntos (quién ganó):</text>
+              <text x="0" y="0" fontWeight="700" fill={C.tinta}>Espectro:</text>
               {[['izquierda', C.izq], ['centro', C.centro], ['derecha', C.der], ['sin clasificar', C.nd]].map(([t, c], i) => (
                 <g key={t} transform={`translate(${118 + i * 86}, 0)`}><circle cx="5" cy="-3" r="4.5" fill={c} /><text x="13" y="0">{t}</text></g>
               ))}
-              <text x="476" y="0">Altura del punto: % de voto de izquierda · ◆ elecciones · pase el cursor para el detalle</text>
+              <text x="476" y="0">Líneas: % de votos de cada espectro · punto grande: quién ganó · ◆ elecciones · cursor: detalle</text>
               <text x="0" y="18" fontWeight="700" fill={C.tinta}>Barras y curules:</text>
               {Object.entries(FAMILIAS).map(([k, f], i) => (
                 <g key={k} transform={`translate(${100 + i * 98}, 18)`}><rect x="0" y="-8" width="9" height="9" rx="1.5" fill={f.hex} /><text x="13" y="0">{corto(f.label.split(' /')[0], 15)}</text></g>

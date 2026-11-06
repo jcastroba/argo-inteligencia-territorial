@@ -136,7 +136,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (11 curules): Liberal 2, Conservador 2, Alianza Verde 2, Centro Democrático 1, Cambio Radical 1, Dignidad Y Compromiso 1, Salvación Nacional 1, Alianza Social Independiente 1",
-"detalle": "Frente a 2019: Alianza Social Independiente +1, Salvación Nacional +1, Alianza Verde +1, Dignidad Y Compromiso +1, Centro Democrático -1, Conservador -1, Colombia Renaciente -1, De La U -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Salvación Nacional +1, Alianza Social Independiente +1, Alianza Verde +1, Dignidad Y Compromiso +1, Conservador -1, De La U -1, Colombia Renaciente -1, Centro Democrático -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -214,7 +214,9 @@
 "fam": "conservador",
 "lado": "derecha",
 "pct": 0.467,
-"izq": 0.062
+"izq": 0.062,
+"cen": 0.132,
+"der": 0.767
 },
 {
 "f": "2018-05-27",
@@ -226,7 +228,9 @@
 "fam": "derecha",
 "lado": "derecha",
 "pct": 0.657,
-"izq": 0.268
+"izq": 0.268,
+"cen": 0.017,
+"der": 0.683
 },
 {
 "f": "2018-06-17",
@@ -238,7 +242,9 @@
 "fam": "derecha",
 "lado": "derecha",
 "pct": 0.87,
-"izq": 0.085
+"izq": 0.085,
+"cen": 0,
+"der": 0.87
 },
 {
 "f": "2019-10-27",
@@ -250,7 +256,9 @@
 "fam": "liberal",
 "lado": "centro",
 "pct": 0.41,
-"izq": 0
+"izq": 0,
+"cen": 0.41,
+"der": 0.334
 },
 {
 "f": "2022-03-13",
@@ -262,7 +270,9 @@
 "fam": "conservador",
 "lado": "derecha",
 "pct": 0.291,
-"izq": 0.055
+"izq": 0.055,
+"cen": 0.293,
+"der": 0.589
 },
 {
 "f": "2022-05-29",
@@ -274,7 +284,9 @@
 "fam": "centroderecha",
 "lado": "derecha",
 "pct": 0.481,
-"izq": 0.109
+"izq": 0.109,
+"cen": 0.083,
+"der": 0.78
 },
 {
 "f": "2022-06-19",
@@ -286,7 +298,9 @@
 "fam": "centroderecha",
 "lado": "derecha",
 "pct": 0.788,
-"izq": 0.181
+"izq": 0.181,
+"cen": 0,
+"der": 0.788
 },
 {
 "f": "2023-10-29",
@@ -298,7 +312,9 @@
 "fam": "centro",
 "lado": "centro",
 "pct": 0.641,
-"izq": 0
+"izq": 0,
+"cen": 0.671,
+"der": 0.048
 },
 {
 "f": "2026-03-08",
@@ -310,7 +326,9 @@
 "fam": "conservador",
 "lado": "derecha",
 "pct": 0.246,
-"izq": 0.154
+"izq": 0.154,
+"cen": 0.216,
+"der": 0.583
 },
 {
 "f": "2026-05-31",
@@ -322,7 +340,9 @@
 "fam": "derecha",
 "lado": "derecha",
 "pct": 0.523,
-"izq": 0.174
+"izq": 0.174,
+"cen": 0.051,
+"der": 0.695
 },
 {
 "f": "2026-06-21",
@@ -334,7 +354,9 @@
 "fam": "derecha",
 "lado": "derecha",
 "pct": 0.644,
-"izq": 0.31
+"izq": 0.31,
+"cen": 0,
+"der": 0.644
 },
 {
 "f": "2019-10-27",
@@ -346,7 +368,9 @@
 "fam": "centroderecha",
 "lado": "derecha",
 "pct": 0.586,
-"izq": 0.021
+"izq": 0.021,
+"cen": 0.011,
+"der": 0.882
 },
 {
 "f": "2023-10-29",
@@ -358,7 +382,137 @@
 "fam": "verde",
 "lado": "izquierda",
 "pct": 0.482,
-"izq": 0.533
+"izq": 0.533,
+"cen": 0.051,
+"der": 0.317
+}
+],
+"pres": [
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"ronda": 1,
+"cands": [
+{
+"n": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"lado": "derecha",
+"v": 1841,
+"pct": 0.657
+},
+{
+"n": "Sergio Fajardo Valderrama",
+"p": "Coalicion Colombia",
+"lado": "izquierda",
+"v": 634,
+"pct": 0.226
+}
+]
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"ronda": 2,
+"cands": [
+{
+"n": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"lado": "derecha",
+"v": 2810,
+"pct": 0.87
+},
+{
+"n": "Gustavo Francisco Petro Urrego",
+"p": "Colombia Humana",
+"lado": "izquierda",
+"v": 276,
+"pct": 0.085
+}
+]
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"ronda": 1,
+"cands": [
+{
+"n": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"lado": "derecha",
+"v": 1527,
+"pct": 0.481
+},
+{
+"n": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"lado": "derecha",
+"v": 912,
+"pct": 0.287
+}
+]
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"ronda": 2,
+"cands": [
+{
+"n": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"lado": "derecha",
+"v": 2809,
+"pct": 0.788
+},
+{
+"n": "Gustavo Petro",
+"p": "Pacto Histórico",
+"lado": "izquierda",
+"v": 645,
+"pct": 0.181
+}
+]
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"ronda": 1,
+"cands": [
+{
+"n": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"lado": "derecha",
+"v": 1816,
+"pct": 0.523
+},
+{
+"n": "Paloma Valencia Laserna",
+"p": "Centro Democrático",
+"lado": "derecha",
+"v": 600,
+"pct": 0.173
+}
+]
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"ronda": 2,
+"cands": [
+{
+"n": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"lado": "derecha",
+"v": 3959,
+"pct": 0.644
+},
+{
+"n": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"lado": "izquierda",
+"v": 1907,
+"pct": 0.31
+}
+]
 }
 ],
 "alcaldes": [

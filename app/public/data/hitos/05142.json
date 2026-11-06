@@ -197,7 +197,9 @@
 "fam": "conservador",
 "lado": "derecha",
 "pct": 0.595,
-"izq": 0.03
+"izq": 0.03,
+"cen": 0.149,
+"der": 0.787
 },
 {
 "f": "2018-05-27",
@@ -209,7 +211,9 @@
 "fam": "derecha",
 "lado": "derecha",
 "pct": 0.606,
-"izq": 0.263
+"izq": 0.263,
+"cen": 0.044,
+"der": 0.656
 },
 {
 "f": "2018-06-17",
@@ -221,7 +225,9 @@
 "fam": "derecha",
 "lado": "derecha",
 "pct": 0.792,
-"izq": 0.163
+"izq": 0.163,
+"cen": 0,
+"der": 0.792
 },
 {
 "f": "2019-10-27",
@@ -233,7 +239,9 @@
 "fam": "conservador",
 "lado": "derecha",
 "pct": 0.339,
-"izq": 0
+"izq": 0,
+"cen": 0.083,
+"der": 0.758
 },
 {
 "f": "2022-03-13",
@@ -245,7 +253,9 @@
 "fam": "conservador",
 "lado": "derecha",
 "pct": 0.796,
-"izq": 0.049
+"izq": 0.049,
+"cen": 0.064,
+"der": 0.865
 },
 {
 "f": "2022-05-29",
@@ -257,7 +267,9 @@
 "fam": "centroderecha",
 "lado": "derecha",
 "pct": 0.462,
-"izq": 0.178
+"izq": 0.178,
+"cen": 0.021,
+"der": 0.78
 },
 {
 "f": "2022-06-19",
@@ -269,7 +281,9 @@
 "fam": "centroderecha",
 "lado": "derecha",
 "pct": 0.733,
-"izq": 0.243
+"izq": 0.243,
+"cen": 0,
+"der": 0.733
 },
 {
 "f": "2023-10-29",
@@ -281,7 +295,9 @@
 "fam": "derecha",
 "lado": "derecha",
 "pct": 0.64,
-"izq": 0.001
+"izq": 0.001,
+"cen": 0,
+"der": 0.64
 },
 {
 "f": "2026-03-08",
@@ -293,7 +309,9 @@
 "fam": "conservador",
 "lado": "derecha",
 "pct": 0.373,
-"izq": 0.134
+"izq": 0.134,
+"cen": 0.048,
+"der": 0.799
 },
 {
 "f": "2026-05-31",
@@ -305,7 +323,9 @@
 "fam": "derecha",
 "lado": "derecha",
 "pct": 0.575,
-"izq": 0.235
+"izq": 0.235,
+"cen": 0.021,
+"der": 0.702
 },
 {
 "f": "2026-06-21",
@@ -317,7 +337,9 @@
 "fam": "derecha",
 "lado": "derecha",
 "pct": 0.726,
-"izq": 0.261
+"izq": 0.261,
+"cen": 0,
+"der": 0.726
 },
 {
 "f": "2019-10-27",
@@ -329,7 +351,9 @@
 "fam": "centroderecha",
 "lado": "derecha",
 "pct": 0.469,
-"izq": 0.029
+"izq": 0.029,
+"cen": 0.005,
+"der": 0.845
 },
 {
 "f": "2023-10-29",
@@ -341,7 +365,137 @@
 "fam": "centroderecha",
 "lado": "derecha",
 "pct": 0.302,
-"izq": 0.272
+"izq": 0.272,
+"cen": 0.006,
+"der": 0.639
+}
+],
+"pres": [
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"ronda": 1,
+"cands": [
+{
+"n": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"lado": "derecha",
+"v": 999,
+"pct": 0.606
+},
+{
+"n": "Sergio Fajardo Valderrama",
+"p": "Coalicion Colombia",
+"lado": "izquierda",
+"v": 257,
+"pct": 0.156
+}
+]
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"ronda": 2,
+"cands": [
+{
+"n": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"lado": "derecha",
+"v": 1448,
+"pct": 0.792
+},
+{
+"n": "Gustavo Francisco Petro Urrego",
+"p": "Colombia Humana",
+"lado": "izquierda",
+"v": 298,
+"pct": 0.163
+}
+]
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"ronda": 1,
+"cands": [
+{
+"n": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"lado": "derecha",
+"v": 913,
+"pct": 0.462
+},
+{
+"n": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"lado": "derecha",
+"v": 604,
+"pct": 0.306
+}
+]
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"ronda": 2,
+"cands": [
+{
+"n": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"lado": "derecha",
+"v": 1540,
+"pct": 0.733
+},
+{
+"n": "Gustavo Petro",
+"p": "Pacto Histórico",
+"lado": "izquierda",
+"v": 510,
+"pct": 0.243
+}
+]
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"ronda": 1,
+"cands": [
+{
+"n": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"lado": "derecha",
+"v": 1129,
+"pct": 0.575
+},
+{
+"n": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"lado": "izquierda",
+"v": 445,
+"pct": 0.227
+}
+]
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"ronda": 2,
+"cands": [
+{
+"n": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"lado": "derecha",
+"v": 1658,
+"pct": 0.726
+},
+{
+"n": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"lado": "izquierda",
+"v": 597,
+"pct": 0.261
+}
+]
 }
 ],
 "alcaldes": [
