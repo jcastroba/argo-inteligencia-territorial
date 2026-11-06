@@ -223,8 +223,185 @@
     }
   ],
   "contratos": [],
-  "financiacion": [],
-  "alertas": [],
+  "financiacion": [
+    {
+      "campana": "2019",
+      "donante": "NATALIA MONTOYA DE BEDOUT",
+      "tipo": "persona",
+      "valor": 200000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1037579231",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Alcaldía EL SANTUARIO"
+    },
+    {
+      "campana": "2019",
+      "donante": "NATALIA MONTOYA DE BEDOUT",
+      "tipo": "persona",
+      "valor": 20000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1037579231",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Alcaldía EL SANTUARIO"
+    },
+    {
+      "campana": "2019",
+      "donante": "NATALIA MONTOYA DE BEDOUT",
+      "tipo": "persona",
+      "valor": 10000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1037579231",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Alcaldía EL SANTUARIO"
+    },
+    {
+      "campana": "2019",
+      "donante": "ORESTES DE JESUS ZULUAGA SALAZAR",
+      "tipo": "persona",
+      "valor": 15000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "70030818",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Alcaldía EL SANTUARIO"
+    },
+    {
+      "campana": "2019",
+      "donante": "NATALIA MONTOYA DE BEDOUT",
+      "tipo": "persona",
+      "valor": 15000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1037579231",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Alcaldía EL SANTUARIO"
+    },
+    {
+      "campana": "2019",
+      "donante": "NATALIA MONTOYA DE BEDOUT",
+      "tipo": "persona",
+      "valor": 10000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1037579231",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Alcaldía EL SANTUARIO"
+    },
+    {
+      "campana": "2019",
+      "donante": "ORESTES DE JESUS ZULUAGA SALAZAR",
+      "tipo": "persona",
+      "valor": 5000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "70030818",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Alcaldía EL SANTUARIO"
+    },
+    {
+      "campana": "2019",
+      "donante": "ANDERSON CAMILO GARCIA CEBALLOS",
+      "tipo": "persona",
+      "valor": 200000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1038409112",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Alcaldía EL SANTUARIO"
+    }
+  ],
+  "alertas": [
+    {
+      "patron": "donante_contratista",
+      "descripcion": "NATALIA MONTOYA DE BEDOUT (doc. 1037579231) registró aportes por $55.200.000 a la campaña de JUAN DAVID ZULUAGA ZULUAGA (Alcaldía EL SANTUARIO, 2019; elegido: si). Desde 2020 figura como contratista en 2 contrato(s) por $52.733.333 en total; el mayor: MASORA, CO1.PCCNTR.7974456, $27.733.333, firmado 2025-06-13. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8277313&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6509287&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "ANDERSON CAMILO GARCIA CEBALLOS (doc. 1038409112) registró aportes por $200.000 a la campaña de JUAN DAVID ZULUAGA ZULUAGA (Alcaldía EL SANTUARIO, 2019; elegido: si). Desde 2020 figura como contratista en 2 contrato(s) por $14.966.666 en total; el mayor: ANTIOQUIA - ALCALDÍA MUNICIPIO DE SANTUARIO, 21-12-11687851, $10.800.000, firmado 2021-02-16. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "alta",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=21-12-11687851",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5191950&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_misma_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "ANDERSON CAMILO GARCIA CEBALLOS (doc. 1038409112) registró aportes por $200.000 a la campaña de JUAN DAVID ZULUAGA ZULUAGA (Alcaldía EL SANTUARIO, 2019; elegido: si). Desde 2020 figura como contratista en 6 contrato(s) por $92.725.146 en total; el mayor: MUNICIPIO DE EL SANTUARIO ANTIOQUIA, CO1.PCCNTR.9092376, $29.044.080, firmado 2026-01-23. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9727686&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7405355&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5546733&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8795344&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6824793&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    }
+  ],
   "controversias": [
     {
       "titulo": "Denuncia sobre su hoja de vida (título de maestría) durante la campaña a la Alcaldía de El Santuario; La Silla Vacía confirmó el título",

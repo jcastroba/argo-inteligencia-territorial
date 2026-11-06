@@ -170,8 +170,327 @@
     }
   ],
   "contratos": [],
-  "financiacion": [],
-  "alertas": [],
+  "financiacion": [
+    {
+      "campana": "2019",
+      "donante": "SORAYA MARÍA DASUKY QUICENO",
+      "tipo": "persona",
+      "valor": 3000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "49765335",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "TRONEX S.A.S.",
+      "tipo": "empresa",
+      "valor": 25000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "811025446",
+      "tipo_ingreso": "Donación",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "SORAYA MARÍA DASUKY QUICENO",
+      "tipo": "persona",
+      "valor": 3000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "49765335",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "LUZ ÁNGELA GÓMEZ GIRALDO",
+      "tipo": "persona",
+      "valor": 20000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "32511053",
+      "tipo_ingreso": "Donación",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "FRIO COSTA S.A.",
+      "tipo": "empresa",
+      "valor": 10000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "800187070",
+      "tipo_ingreso": "Donación",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "ARQUITECTURA Y CONSTRUCCIONES S.A.",
+      "tipo": "empresa",
+      "valor": 10000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "890904041",
+      "tipo_ingreso": "Donación",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "PUBLIK TECNOLOGÍAS, INFORMACIÓN, COMUNICACIONES Y MEDIO AMBIENTE S.A.S",
+      "tipo": "empresa",
+      "valor": 15000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "891902435",
+      "tipo_ingreso": "Donación",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "JORGE ALEJANDRO ÁNGEL OSORIO",
+      "tipo": "persona",
+      "valor": 4500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "71314760",
+      "tipo_ingreso": "Donación",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "LUZ ANGELA GÓMEZ GIRALDO",
+      "tipo": "persona",
+      "valor": 4300000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "32511053",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "PAULANDIA S.A.S",
+      "tipo": "empresa",
+      "valor": 4000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "900316481",
+      "tipo_ingreso": "Donación",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "MÓNICA AGUDELO TRUJILLO",
+      "tipo": "persona",
+      "valor": 16000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "43084417",
+      "tipo_ingreso": "Donación",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "SORAYA MARÍA DASUKY QUICENO",
+      "tipo": "persona",
+      "valor": 3000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "49765335",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Concejo MEDELLIN"
+    }
+  ],
+  "alertas": [
+    {
+      "patron": "donante_contratista",
+      "descripcion": "SORAYA MARÍA DASUKY QUICENO (doc. 49765335) registró aportes por $9.000.000 a la campaña de SIMON MOLINA GOMEZ (Concejo MEDELLIN, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 3 contrato(s) por $28.863.100 en total; el mayor: CAMARA DE REPRESENTANTES, CO1.PCCNTR.2931240, $12.500.000, firmado 2021-10-12. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2311741&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1976615&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1541260&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "JORGE ALEJANDRO ÁNGEL OSORIO (doc. 71314760) registró aportes por $4.500.000 a la campaña de SIMON MOLINA GOMEZ (Concejo MEDELLIN, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 6 contrato(s) por $133.320.000 en total; el mayor: CONCEJO MUNICIPAL DE MEDELLIN, CO1.PCCNTR.2558509, $36.120.000, firmado 2021-06-02. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2010249&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-12-10812121",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=21-12-11693416",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2810477&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-12-10409847",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "FRIO COSTA S.A. (doc. 800187070) registró aportes por $10.000.000 a la campaña de SIMON MOLINA GOMEZ (Concejo MEDELLIN, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 8 contrato(s) por $69.480.500 en total; el mayor: CENIT TRANSPORTE Y LOGISTICA DE HIDROCARBUROS S.A.S., 20-4-11438856, $29.970.000, firmado 2020-04-30. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-4-11438856",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-4-11420289",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-13-10735389",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=21-4-11633782",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-4-11404154",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "TRONEX S.A.S. (doc. 811025446) registró aportes por $25.000.000 a la campaña de SIMON MOLINA GOMEZ (Concejo MEDELLIN, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 57 contrato(s) por $1.954.438.297 en total; el mayor: BOGOTÁ - CÁMARA DE COMERCIO DE BOGOTÁ, 22-4-13276571, $695.490.964, firmado 2022-08-17. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=22-4-13276571",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.4999985&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5974532&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9135092&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=21-4-12327638",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "PUBLIK TECNOLOGÍAS, INFORMACIÓN, COMUNICACIONES Y MEDIO AMBIENTE S.A.S (doc. 891902435) registró aportes por $15.000.000 a la campaña de SIMON MOLINA GOMEZ (Concejo MEDELLIN, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 10 contrato(s) por $100.070.016 en total; el mayor: ANTIOQUIA - CÁMARA DE COMERCIO DE MEDELLÍN, 22-4-13433455, $18.564.000, firmado 2022-12-28. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=22-4-13433455",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8170641&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-4-14677573",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=25-4-14328916",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=24-4-14019314",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    }
+  ],
   "controversias": [],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
   "actualizado": "2026-11-06"

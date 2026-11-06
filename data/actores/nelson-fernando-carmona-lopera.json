@@ -113,7 +113,19 @@
     }
   ],
   "contratos": [],
-  "financiacion": [],
+  "financiacion": [
+    {
+      "campana": "2019",
+      "donante": "DIANA LUCELLY CARMONA LOPERA",
+      "tipo": "persona",
+      "valor": 16959512,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "39191569",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Alcaldía LA CEJA"
+    }
+  ],
   "alertas": [
     {
       "patron": "otro",

@@ -7,6 +7,7 @@ Escribe data/out/donantes_2019_antioquia.csv, data/out/donante_contratista_2019.
 import json, re, time, pathlib, urllib.parse, urllib.request, urllib.error, hashlib
 import duckdb, pandas as pd
 from unidecode import unidecode
+from rapidfuzz import fuzz
 
 PC = pathlib.Path(__file__).resolve().parents[1]
 OUT, CACHE = PC / "data/out", PC / "data/raw/_work/donantes"
@@ -173,8 +174,8 @@ GOB = re.compile(r"DEPARTAMENTO DE ANTIOQUIA|GOBERNACION DE ANTIOQUIA|ANTIOQUIA 
                  r"TECNOLOGICO DE ANTIOQUIA|POLITECNICO COLOMBIANO JAIME ISAZA|SAVIA SALUD|INSTITUTO DE CULTURA Y PATRIMONIO DE ANTIOQUIA")
 
 
-def misma(r):
-    if r.elegido != "si":
+def misma(r):  # además exige firma dentro del periodo de gobierno 2020-2023
+    if r.elegido != "si" or not ("2020-01-01" <= r.fecha_firma <= "2023-12-31"):
         return False
     e = norm(r.entidad_contratante)
     if r.cargo == "Gobernación":
@@ -187,12 +188,15 @@ def misma(r):
 
 
 m["patron"] = ["donante_contratista_misma_entidad" if misma(r) else "donante_contratista_otra_entidad" for r in m.itertuples()]
+# control de homónimos / errores de digitación: nombre del donante vs. nombre del proveedor en SECOP
+m["similitud_nombre"] = [round(fuzz.token_set_ratio(norm(a), norm(b))) for a, b in zip(m.donante, m.proveedor)]
+m["n_candidatos_apoyados"] = m.documento.map(ag.groupby("documento").candidato.nunique())
 m["ratio_contrato_aporte"] = (m.valor / m.aporte_cop.where(m.aporte_cop > 0)).round(1)
 m = m.rename(columns={"candidato": "candidato_apoyado", "municipio": "municipio_campana"})
 COLS = ["donante", "documento", "tipo_persona", "aporte_cop", "tipos_ingreso", "candidato_apoyado", "documento_candidato", "cargo",
         "municipio_campana", "partido", "elegido", "entidad_contratante", "nit_entidad", "departamento_entidad", "municipio_entidad",
-        "contrato_id", "objeto", "valor", "fecha_firma", "modalidad", "estado", "proveedor", "fuente_secop", "url", "patron", "ratio_contrato_aporte"]
-m = m[COLS].sort_values(["patron", "valor"], ascending=[False, False])
+        "contrato_id", "objeto", "valor", "fecha_firma", "modalidad", "estado", "proveedor", "fuente_secop", "url", "patron", "ratio_contrato_aporte", "n_candidatos_apoyados", "similitud_nombre"]
+m = m[COLS].sort_values(["patron", "valor"], ascending=[True, False])
 m.to_csv(OUT / "donante_contratista_2019.csv", index=False, encoding="utf-8")
 print("cruces", len(m), "| donantes con contrato", m.documento.nunique(), "|", m.patron.value_counts().to_dict())
 
@@ -211,7 +215,7 @@ for f in sorted((PC / "data/actores").glob("*.json")):
         continue
     ids = set(hit.can_identificacion)
     mine = don[don.documento_candidato.isin(ids) & ~don.es_autoaporte]
-    al = m[m.documento_candidato.isin(ids)]
+    al = m[m.documento_candidato.isin(ids) & (m.similitud_nombre >= 60)]  # sin alertas cuando el nombre no cuadra
     # idempotente: se reemplazan solo las entradas que generó este script
     a["financiacion"] = [x for x in a.get("financiacion", []) if x.get("fuente") != FUENTE_CC] + [
         {"campana": "2019", "donante": r.aportante, "tipo": "empresa" if r.tipo_persona == "Persona Jurídica" else "persona",

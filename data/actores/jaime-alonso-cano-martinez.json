@@ -149,7 +149,85 @@
       "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=14-4-2266224"
     }
   ],
-  "financiacion": [],
+  "financiacion": [
+    {
+      "campana": "2019",
+      "donante": "GUSTAVO ADOLFO CANO MARTINEZ",
+      "tipo": "persona",
+      "valor": 10000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "98647727",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN FERNANDO CANO HOYOS",
+      "tipo": "persona",
+      "valor": 1190000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "8032791",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN FERNANDO CANO HOYOS",
+      "tipo": "persona",
+      "valor": 70000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "8032791",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN FERNANDO CANO HOYOS",
+      "tipo": "persona",
+      "valor": 2380000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "8032791",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "PARTIDO CONSERVADOR COLOMBIANO",
+      "tipo": "empresa",
+      "valor": 38000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "860040485",
+      "tipo_ingreso": "Donación",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "ALEJANDRO URIBE TANGARIFE",
+      "tipo": "persona",
+      "valor": 600000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "8106468",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "BANCO FALABELLA S.A.",
+      "tipo": "empresa",
+      "valor": 66619000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "900047981",
+      "tipo_ingreso": "NO APLICA",
+      "cargo": "Asamblea NO APLICA"
+    }
+  ],
   "alertas": [
     {
       "patron": "otro",
@@ -162,6 +240,69 @@
           "fecha": "2026-08-24"
         }
       ]
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "JUAN FERNANDO CANO HOYOS (doc. 8032791) registró aportes por $3.570.000 a la campaña de JAIME ALONSO CANO MARTINEZ (Asamblea NO APLICA, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 10 contrato(s) por $172.566.665 en total; el mayor: CONGRESO DE LA REPÚBLICA - HONORABLE SENADO DE LA REPÚBLICA, CO1.PCCNTR.5435129, $40.000.000, firmado 2023-10-17. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5028555&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1756955&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.3985513&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2579354&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2286289&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "ALEJANDRO URIBE TANGARIFE (doc. 8106468) registró aportes por $600.000 a la campaña de JAIME ALONSO CANO MARTINEZ (Asamblea NO APLICA, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 2 contrato(s) por $334.894.160 en total; el mayor: Patrimonio Autónomo-Fondo De Seguridad Vial, CO1.PCCNTR.7551285, $216.000.000, firmado 2025-02-26. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7705062&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5797692&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
     }
   ],
   "controversias": [

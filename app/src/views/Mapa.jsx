@@ -3,7 +3,7 @@ import * as d3 from 'd3'
 import { useJSON, go, fmt, pct } from '../lib/data.js'
 import { FAMILIAS, familiaDe } from '../lib/familias.js'
 import Medios from '../components/Medios.jsx'
-import { sumar, ranking, indices, validos, eje, colorDe, valorMetrica, DIV, SEQ } from '../lib/electoral.js'
+import { etiquetaEje, sumar, ranking, indices, validos, eje, colorDe, valorMetrica, DIV, SEQ } from '../lib/electoral.js'
 
 const METRICAS = [
   ['ganador', 'Candidato ganador (familia)'], ['partido', 'Partido más votado (familia)'],
@@ -193,7 +193,9 @@ function Panel({ nombre, r, data, idx, elec, mun }) {
   const val = validos(r)
   const cands = ranking(r?.v).slice(0, 10)
   const parts = ranking(r?.p).slice(0, 8)
-  const [g1, g2] = cands
+  const pluri = parts.length > 0 && ['asamblea', 'concejo', 'jal', 'senado', 'camara', 'citrep'].includes(data.meta?.corp)
+  const [g1, g2] = pluri ? parts : cands
+  const nomG = k => titulo((pluri ? idx.P[k]?.n : idx.C[k]?.n) || '')
   const e = eje(r, idx)
   return (
     <div className="side-panel">
@@ -201,13 +203,13 @@ function Panel({ nombre, r, data, idx, elec, mun }) {
         <p className="eyebrow">{elec?.nombre} · {data.meta?.corp}</p>
         <h2 className="title">{nombre}</h2>
         <div className="kpis" style={{ gridTemplateColumns: '1fr 1fr' }}>
-          <div className="kpi"><span>Ganador</span><b style={{ fontSize: 15 }}>{g1 ? titulo(idx.C[g1[0]]?.n || '') : '—'}</b><span>{g1 && pct(g1[1], val)}</span></div>
+          <div className="kpi"><span>{pluri ? 'Lista más votada' : 'Ganador'}</span><b style={{ fontSize: 15 }}>{g1 ? nomG(g1[0]) : '—'}</b><span>{g1 && pct(g1[1], val)}</span></div>
           <div className="kpi"><span>Margen sobre el 2.º</span><b>{g1 && g2 ? pct(g1[1] - g2[1], val) : '—'}</b></div>
           <div className="kpi"><span>{r?.pot ? 'Participación' : 'Votos totales'}</span><b>{r?.pot ? pct(r.vot, r.pot) : fmt(r?.vot)}</b></div>
           <div className="kpi"><span>Blanco + nulo</span><b>{pct((r?.b || 0) + (r?.nu || 0), r?.vot)}</b></div>
         </div>
         {e == null && <p className="small muted" style={{ marginTop: 10 }}>Balance: sin datos suficientes (la mayoría de votos fue a listas sin posición ideológica clasificada).</p>}
-        {e != null && <p className="small" style={{ marginTop: 10 }}>Balance: <b>{e < -0.15 ? 'progresista' : e > 0.15 ? 'conservador' : 'centro'}</b> <span className="muted">({e.toFixed(2)}, de −1 a +1)</span></p>}
+        {e != null && <p className="small" style={{ marginTop: 10 }}>Balance: <b>{etiquetaEje(e)}</b> <span className="muted">({e.toFixed(2)}, de −1 a +1 · método en research/05)</span></p>}
       </div>
       <div className="panel">
         <p className="eyebrow">Candidatos</p>

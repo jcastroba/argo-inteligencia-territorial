@@ -189,8 +189,115 @@
     }
   ],
   "contratos": [],
-  "financiacion": [],
-  "alertas": [],
+  "financiacion": [
+    {
+      "campana": "2019",
+      "donante": "SONIA DE JESUS CARMONA SOTO",
+      "tipo": "persona",
+      "valor": 5000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "42754128",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Concejo ITAGUI"
+    },
+    {
+      "campana": "2019",
+      "donante": "GUSTAVO DE JESUS RESTREPO MARTÍNEZ",
+      "tipo": "persona",
+      "valor": 2000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "70500200",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Concejo ITAGUI"
+    },
+    {
+      "campana": "2019",
+      "donante": "SONIA DE JESUS CARMONA SOTO",
+      "tipo": "persona",
+      "valor": 6000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "42754128",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Concejo ITAGUI"
+    },
+    {
+      "campana": "2019",
+      "donante": "GUSTAVO DE JESUS RESTREPO MARTINEZ",
+      "tipo": "persona",
+      "valor": 4000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "70500200",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Concejo ITAGUI"
+    },
+    {
+      "campana": "2019",
+      "donante": "LUIS CARLOS CARMONA SOTO",
+      "tipo": "persona",
+      "valor": 3000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "70506826",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Concejo ITAGUI"
+    },
+    {
+      "campana": "2019",
+      "donante": "LUIS CARLOS CARMONA SOTO",
+      "tipo": "persona",
+      "valor": 10000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "70506826",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Concejo ITAGUI"
+    }
+  ],
+  "alertas": [
+    {
+      "patron": "donante_contratista",
+      "descripcion": "LUIS CARLOS CARMONA SOTO (doc. 70506826) registró aportes por $13.000.000 a la campaña de DANIEL RESTREPO CARMONA (Concejo ITAGUI, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 10 contrato(s) por $489.979.010 en total; el mayor: ANTIOQUIA - ALCALDÍA MUNICIPIO DE VALPARAÍSO, 23-12-13486069, $103.008.000, firmado 2023-01-17. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=23-12-13486069",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5861511&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9611755&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7429735&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=22-12-12774832",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    }
+  ],
   "controversias": [
     {
       "titulo": "Mencionado entre los congresistas de la indagación de la Corte Suprema por presunta corrupción en contratos de Invías",

@@ -121,7 +121,63 @@
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6086305&isFromPublicArea=True&isModal=true&asPopupView=true"
     }
   ],
-  "financiacion": [],
+  "financiacion": [
+    {
+      "campana": "2019",
+      "donante": "EDILSA DEL CARMEN MADERA DE OSPINA",
+      "tipo": "persona",
+      "valor": 2250000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "33196110",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Alcaldía NECHI"
+    },
+    {
+      "campana": "2019",
+      "donante": "SANDRA CECILIA ARANGO PASTRANA",
+      "tipo": "persona",
+      "valor": 3500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "43698518",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Alcaldía NECHI"
+    },
+    {
+      "campana": "2019",
+      "donante": "SANDRA PATRICIA MADERA CAMERO",
+      "tipo": "persona",
+      "valor": 1750000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "39276765",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Alcaldía NECHI"
+    },
+    {
+      "campana": "2019",
+      "donante": "JAISON MANUEL MENCO ZAYAS",
+      "tipo": "persona",
+      "valor": 1300000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "9138637",
+      "tipo_ingreso": "Donación",
+      "cargo": "Alcaldía NECHI"
+    },
+    {
+      "campana": "2019",
+      "donante": "LIZARDO FRANCO ARANGO",
+      "tipo": "persona",
+      "valor": 1100000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1038438261",
+      "tipo_ingreso": "Donación",
+      "cargo": "Alcaldía NECHI"
+    }
+  ],
   "alertas": [],
   "controversias": [
     {

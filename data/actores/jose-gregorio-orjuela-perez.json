@@ -200,7 +200,19 @@
     }
   ],
   "contratos": [],
-  "financiacion": [],
+  "financiacion": [
+    {
+      "campana": "2019",
+      "donante": "NORMA CECILIA FRANCO SALAZAR",
+      "tipo": "persona",
+      "valor": 2400000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "39448896",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Asamblea NO APLICA"
+    }
+  ],
   "alertas": [
     {
       "patron": "otro",

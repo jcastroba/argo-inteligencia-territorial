@@ -116,8 +116,231 @@
     }
   ],
   "contratos": [],
-  "financiacion": [],
-  "alertas": [],
+  "financiacion": [
+    {
+      "campana": "2019",
+      "donante": "NUBIA MARIA VALENCIA COSSIO",
+      "tipo": "persona",
+      "valor": 10500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "32461000",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "LUIS RAMIRO VALENCIA COSSIO",
+      "tipo": "persona",
+      "valor": 5000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "17133631",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "JAIME LOPEZ TOBON",
+      "tipo": "persona",
+      "valor": 11000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "8277343",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "SUSANA LOPEZ VALENCIA",
+      "tipo": "persona",
+      "valor": 7000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1017146941",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "SUSANA BETANCURT GOMEZ",
+      "tipo": "persona",
+      "valor": 5000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "39359776",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "SUSANA BETANCURT GOMEZ",
+      "tipo": "persona",
+      "valor": 7000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "39359776",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "RCN RADIO",
+      "tipo": "empresa",
+      "valor": 29926000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "890903910",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN DAVID URREA ARISTIZABAL",
+      "tipo": "persona",
+      "valor": 5500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "98542654",
+      "tipo_ingreso": "Donación",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "SUSANA BETANCOURT GOMEZ",
+      "tipo": "persona",
+      "valor": 250000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "359776",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "PATRICIA MANOR PLACE SAS",
+      "tipo": "empresa",
+      "valor": 3000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "900492308",
+      "tipo_ingreso": "Contribución",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "HERCAS PUBLICIDAD EXTERIOR SAS",
+      "tipo": "empresa",
+      "valor": 5355000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "900394210",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "CEA ESCUELA MODERNA DE CONDUCCION SAS",
+      "tipo": "empresa",
+      "valor": 5000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "900406529",
+      "tipo_ingreso": "Contribución",
+      "cargo": "Concejo MEDELLIN"
+    },
+    {
+      "campana": "2019",
+      "donante": "NO APLICA",
+      "tipo": "persona",
+      "valor": 25000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "",
+      "tipo_ingreso": "NO APLICA",
+      "cargo": "Concejo MEDELLIN"
+    }
+  ],
+  "alertas": [
+    {
+      "patron": "donante_contratista",
+      "descripcion": "RCN RADIO (doc. 890903910) registró aportes por $29.926.000 a la campaña de SEBASTIAN LOPEZ VALENCIA (Concejo MEDELLIN, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 1376 contrato(s) por $33.434.758.858 en total; el mayor: RNEC, CO1.PCCNTR.8668704, $2.800.000.000, firmado 2025-12-03. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9235538&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=21-4-12566535",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10876925&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8207886&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11077002&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "HERCAS PUBLICIDAD EXTERIOR SAS (doc. 900394210) registró aportes por $5.355.000 a la campaña de SEBASTIAN LOPEZ VALENCIA (Concejo MEDELLIN, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 17 contrato(s) por $217.678.867 en total; el mayor: ANTIOQUIA - EMPRESA DE DESARROLLO URBANO EDU - MEDELLIN, 20-4-10842281, $150.606.037, firmado 2020-05-04. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-4-10842281",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-13-10557850",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.3536548&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5056138&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-13-11155370",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    }
+  ],
   "controversias": [
     {
       "titulo": "Petro pidió a la Fiscalía investigarlo por afirmar que el presidente dirigía milicias",

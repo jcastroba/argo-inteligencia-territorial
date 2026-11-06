@@ -3,7 +3,7 @@
 Fecha: 2026-11-06. Sustituye la clasificación provisional de `app/src/lib/familias.js`.
 Script reproducible: `python scripts/ideologia_partidos.py --cobertura`. Sus salidas son `data/out/ideologia_partidos.csv` y `app/src/lib/ideologia.json`.
 
-**Escala.** Va de −1 (lo más progresista o de izquierda) a +1 (lo más conservador o de derecha). Es la dimensión izquierda-derecha *general* que usan las encuestas a expertos. Combina la dimensión económica (Estado/mercado) con la sociocultural (GAL-TAN). En Colombia ambas están muy correlacionadas: en CHES-LA, `lrecon` y `galtan` tienen r ≈ 0,9.
+**Escala.** Va de −1 (lo más progresista o de izquierda) a +1 (lo más conservador o de derecha). Es la dimensión izquierda-derecha *general* que usan las encuestas a expertos. Combina la dimensión económica (Estado/mercado) con la sociocultural (GAL-TAN). En Colombia ambas están muy correlacionadas: en CHES-LA, `lrecon` y `galtan` tienen r = 0,94 entre los partidos colombianos.
 
 ---
 
@@ -97,7 +97,7 @@ I(t,e) = Σ_p v(p,t,e) · s(p) / Σ_p v(p,t,e)     con p ∈ etiquetas que tiene
 cobertura(t,e) = Σ_{p con score} v / votos válidos a candidatos o listas (sin blanco, nulo ni no marcado)
 ```
 
-1. Las etiquetas se asignan con `ideologia.json`. Se normaliza el nombre (mayúsculas, sin tildes: NFD y se quitan las marcas diacríticas) y gana el **primer** patrón que coincide. Por eso los patrones específicos van antes que los genéricos.
+1. Las etiquetas se asignan con `ideologia.json`. Se normaliza el nombre (mayúsculas, sin tildes: NFD y se quitan las marcas diacríticas) y gana el **primer** patrón que coincide. Por eso los patrones específicos van antes que los genéricos. Al patrón solo se le quitan las tildes, nunca se pasa a mayúsculas: `\b` en mayúscula se convierte en `\B` y cambia de significado. En JS: `new RegExp(sinTildes(r.re)).test(sinTildes(nombre.toUpperCase()))`. Las filas con `score: null` se cuentan en el denominador de cobertura y se excluyen del índice.
 2. Los votos por candidato (voto preferente) se suman a su partido. En las consultas se usa la etiqueta de la consulta.
 3. **Índice compuesto recomendado:** la media de *I* sobre las elecciones de base partidista (Senado, Cámara y 1.ª vuelta presidencial de 2022 y 2026), con igual peso por elección. Las territoriales (alcaldía, gobernación, concejo, asamblea y JAL) se reportan aparte como **índice local**, porque en ellas pesan los GSC y los avales cruzados (§6).
 4. Si `cobertura < 0,60`, el territorio se marca como **"sin dato suficiente"** y no se etiqueta.

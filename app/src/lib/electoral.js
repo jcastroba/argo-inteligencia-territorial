@@ -16,7 +16,8 @@ export function sumar(rows) {
   return t
 }
 
-export const ranking = obj => Object.entries(obj || {}).sort((a, b) => b[1] - a[1])
+// c0 = "OTROS" bucket from the ETL: counted in totals, never ranked as a winner.
+export const ranking = obj => Object.entries(obj || {}).filter(([k]) => k !== 'c0').sort((a, b) => b[1] - a[1])
 
 // Index cands/parts by key for O(1) lookups.
 export function indices(data) {
@@ -72,3 +73,6 @@ export function valorMetrica(r, metrica) {
   if (metrica.startsWith('cand:')) return (r.v?.[metrica.slice(5)] || 0) / (validos(r) || 1)
   return 0
 }
+
+// Labels from research/05_metodologia_ideologica.md.
+export const etiquetaEje = e => e <= -0.4 ? 'fuerte progresista' : e < -0.15 ? 'progresista' : e <= 0.15 ? 'centro / mixto' : e < 0.4 ? 'conservador' : 'fuerte conservador'

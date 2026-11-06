@@ -357,7 +357,118 @@
     }
   ],
   "contratos": [],
-  "financiacion": [],
+  "financiacion": [
+    {
+      "campana": "2019",
+      "donante": "ANA MABEL MONSALVE",
+      "tipo": "persona",
+      "valor": 49800000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "21714206",
+      "tipo_ingreso": "Aporte",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "ARMANDO HERNAN PRIETO SOTO",
+      "tipo": "persona",
+      "valor": 4000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "70079394",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "GUSTAVO EUGENIA LOPERA MONSALVE",
+      "tipo": "persona",
+      "valor": 4000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3469531",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "LYS COMUNICACIÓN GRÁFICAS S.A.S.",
+      "tipo": "empresa",
+      "valor": 59436949,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "811023349",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "COMERCIALIZADORA OXYECO SAS",
+      "tipo": "empresa",
+      "valor": 42000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "900597173",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "M.A. AGENCIA BTL S.A.S.",
+      "tipo": "empresa",
+      "valor": 41830000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "900309848",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JHON RENE TIMAGENE LEMUS",
+      "tipo": "persona",
+      "valor": 28020500,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "71939860",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "SERGIO ANDRES RODRIGUEZ PATIÑO",
+      "tipo": "persona",
+      "valor": 4000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "70197086",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "BRAYAN TABARES YARCE",
+      "tipo": "persona",
+      "valor": 4500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1039460326",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Asamblea NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "DIANA CAMILA VARGAS ESPITIA",
+      "tipo": "persona",
+      "valor": 5420000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1152698809",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Asamblea NO APLICA"
+    }
+  ],
   "alertas": [
     {
       "patron": "otro",
@@ -370,6 +481,45 @@
           "fecha": "2026-02-05"
         }
       ]
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "ARMANDO HERNAN PRIETO SOTO (doc. 70079394) registró aportes por $4.000.000 a la campaña de MARIA EUGENIA LOPERA MONSALVE (Asamblea NO APLICA, 2019; elegido: no_determinado). Desde 2020 figura como contratista en 14 contrato(s) por $718.907.736 en total; el mayor: CAMARA DE REPRESENTANTES, CO1.PCCNTR.5195477, $101.500.000, firmado 2023-07-07. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.4701871&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9692090&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2535589&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=21-12-11548451",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-12-10448426",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
     }
   ],
   "controversias": [

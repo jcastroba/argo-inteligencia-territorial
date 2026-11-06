@@ -40,7 +40,7 @@ export function familiaDe(partido = '') {
 // Left (-1) ↔ right (+1) score: academic score if known, else the family's default.
 export function scoreDe(partido = '') {
   const i = ideo(partido)
-  if (i && typeof i.score === 'number') return i.score
+  if (i) return typeof i.score === 'number' ? i.score : null // null = endorsement unknown: excluded, not centred
   const f = familiaDe(partido)
   return f === 'otros' || f === 'independiente' ? null : FAMILIAS[f].eje
 }

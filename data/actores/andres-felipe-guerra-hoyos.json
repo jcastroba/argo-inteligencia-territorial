@@ -171,8 +171,1107 @@
     }
   ],
   "contratos": [],
-  "financiacion": [],
-  "alertas": [],
+  "financiacion": [
+    {
+      "campana": "2019",
+      "donante": "ENMEDIO COMUNICACION DIGITAL S.A.S.",
+      "tipo": "empresa",
+      "valor": 520000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "900071637",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "SIMON TOBON VALENCIA",
+      "tipo": "persona",
+      "valor": 2500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1000408738",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "MILTON ALEJANDRO ROJAS COLORADO",
+      "tipo": "persona",
+      "valor": 70000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "79464988",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "MARIA VANESSA SILVA GIMENEZ",
+      "tipo": "empresa",
+      "valor": 6000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "700125783",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "DIEGO JARAMILLO GUTIERREZ",
+      "tipo": "persona",
+      "valor": 12000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "71750338",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "ERICA YASMIN ZAPATA VASQUEZ",
+      "tipo": "persona",
+      "valor": 4000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1152206828",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JULIAN ANDRES HIGUITA LONDOÑO",
+      "tipo": "persona",
+      "valor": 3500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "71273726",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "MARIZA DEL CARMEN OLARTE PATIÑO",
+      "tipo": "persona",
+      "valor": 4000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "43650080",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "MAURICIO VILLEGAS LONDOÑO",
+      "tipo": "persona",
+      "valor": 9000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "71773494",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 18000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "ARLEX FABIAN CANO COLORADO",
+      "tipo": "persona",
+      "valor": 15000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "71878715",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "BEATRIZ HELENA VALLEJO MARIN",
+      "tipo": "persona",
+      "valor": 4500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "39436796",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "OLGA CELINA ROJAS GRISALES",
+      "tipo": "persona",
+      "valor": 1071000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "42871405",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "MIGUEL ANDRES JARAMILLO LUJAN",
+      "tipo": "persona",
+      "valor": 12000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "71753550",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "MILTON ALEJANDRO ROJAS COLORADO",
+      "tipo": "persona",
+      "valor": 20000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "79464988",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "SIMON TOBON VALENCIA",
+      "tipo": "persona",
+      "valor": 2500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1000408738",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "DANIELA LOPEZ VALENCIA",
+      "tipo": "persona",
+      "valor": 2500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1037640348",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "SABINA LOPEZ GOMEZ",
+      "tipo": "persona",
+      "valor": 9000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "32295356",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "DANIELA LOPEZ VALENCIA",
+      "tipo": "persona",
+      "valor": 2500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1037640348",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "EDWIN DAVID ALEGRE ARGEL",
+      "tipo": "persona",
+      "valor": 4500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1152209230",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SANTIAGO CARDENAS POSADA",
+      "tipo": "persona",
+      "valor": 4500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1152467952",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "EDUIN GIL TOBON",
+      "tipo": "persona",
+      "valor": 3000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "71596767",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JOSE NICOLAS ALFONSO DUQUE OSSA",
+      "tipo": "persona",
+      "valor": 15000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "71593313",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "LEON DARIO VANEGAS HURTADO",
+      "tipo": "persona",
+      "valor": 4500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "71792953",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "DANIELA LOPEZ VALENCIA",
+      "tipo": "persona",
+      "valor": 2500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1037640348",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "ALVARO JOSE RESTREPO CORREA",
+      "tipo": "persona",
+      "valor": 7773820,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "94506377",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "DANIEL EDUARDO MENDOZA ZAPATA",
+      "tipo": "persona",
+      "valor": 5500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1152692600",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "SIMON TOBON VALENCIA",
+      "tipo": "persona",
+      "valor": 2500000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1000408738",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "ELIANA MARCELA GUTIERREZ ACEVEDO",
+      "tipo": "persona",
+      "valor": 28980000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1039450562",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "HECTOR HUMBERTO SALCEDO CAICEDO",
+      "tipo": "persona",
+      "valor": 70000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "79506643",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "RAFAEL JOSE MEZA JIMENEZ",
+      "tipo": "persona",
+      "valor": 2000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "71335419",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "C. HENRIQUEZ E HIJOS & CIA. S. C. A. EN LIQUIDACION",
+      "tipo": "empresa",
+      "valor": 5000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "900205666",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "ANA JOAQUINA ARENAS PATIÑO",
+      "tipo": "persona",
+      "valor": 20000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "43085948",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 1373627,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 10000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "RAFAEL JUAN MEJIA CORREA",
+      "tipo": "persona",
+      "valor": 7000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "8295513",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 12000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 2800000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 21000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 9866716,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 14000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 15684500,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 16000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 12000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 519999,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 793850,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 7000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "EXPOFARO S.A.S",
+      "tipo": "empresa",
+      "valor": 3000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "800080027",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN SEBASTIAN ECHEVERRI FACIOLINCE",
+      "tipo": "persona",
+      "valor": 12000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "3415121",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "CASTELUS ME COLOMBIA S.A.S.",
+      "tipo": "empresa",
+      "valor": 20000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "900713252",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "COMERCIALIZADORA INTERNACIONAL BANACOL DE COLOMBIA S.A. EN REORGANIZACION",
+      "tipo": "empresa",
+      "valor": 30000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "890926766",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "FUNDACION BANCOLOMBIA",
+      "tipo": "empresa",
+      "valor": 40000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "890980724",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JUAN DIEGO OCHOA ARANGO",
+      "tipo": "persona",
+      "valor": 5000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "8259500",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "ELVIA JIMENEZ DE URREA",
+      "tipo": "persona",
+      "valor": 10000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "21323541",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "INVERSIONES Y CONSTRUCCIONES ESTRATEGICAS S.A.S",
+      "tipo": "empresa",
+      "valor": 25000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "900170693",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "INVERSIONES FERBIENES S.A.S",
+      "tipo": "empresa",
+      "valor": 5000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "890924840",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "ASOCIACION DE BANANEROS DE COLOMBIA",
+      "tipo": "empresa",
+      "valor": 10000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "890900746",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "ELIANA MARCELA PINO ZAPATA",
+      "tipo": "persona",
+      "valor": 3330405,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1035853720",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "MARIA ROSA RODRIGUEZ GARCIA",
+      "tipo": "persona",
+      "valor": 2000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1233890203",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "EXPOFARO S.A.S",
+      "tipo": "empresa",
+      "valor": 3000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "800080027",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "CRYSTAL S.A.S",
+      "tipo": "empresa",
+      "valor": 15000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "890901672",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "ANDAMIOS Y ENCOFRADOS S. A.S",
+      "tipo": "empresa",
+      "valor": 5000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "800097956",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "LUZ STELLA RODRIGUEZ DE SIERRA",
+      "tipo": "persona",
+      "valor": 5000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "32403028",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "GRUPO EDS AUTOGAS S.A.S.",
+      "tipo": "empresa",
+      "valor": 10000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "900459737",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "AGROPECUARIA LOS CUNAS S.A.S",
+      "tipo": "empresa",
+      "valor": 10000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "800022051",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "LINGERIE LE SENSUGI SAS",
+      "tipo": "empresa",
+      "valor": 20000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "901014939",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "CRISTHIAN ESTEBAN HURTADO FONSECA",
+      "tipo": "persona",
+      "valor": 2900000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1054681385",
+      "tipo_ingreso": "Donación en especie",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "CONSTRUCTORA EL RECREO S.A.",
+      "tipo": "empresa",
+      "valor": 5000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "811041320",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "SARA GARCES CUESTA",
+      "tipo": "persona",
+      "valor": 6000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "1128265879",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "ASOCIACION DE BANANEROS DE COLOMBIA",
+      "tipo": "empresa",
+      "valor": 20000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "890900746",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "MINEROS ALUVIAL S.A.S.",
+      "tipo": "empresa",
+      "valor": 25000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "901218630",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "JOSE FERNANDO JARAMILLO ESTRADA",
+      "tipo": "persona",
+      "valor": 2000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "70128866",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "\"CENTRO DEMOCRATICO\" \"CD\"",
+      "tipo": "empresa",
+      "valor": 200000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "900754646",
+      "tipo_ingreso": "Crédito",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "ALVARO LONDOÑO WHITE",
+      "tipo": "persona",
+      "valor": 5000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "8213756",
+      "tipo_ingreso": "Donación",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "BANCO DE OCCIDENTE",
+      "tipo": "empresa",
+      "valor": 1500000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "890300279",
+      "tipo_ingreso": "NO APLICA",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "NO APLICA",
+      "tipo": "persona",
+      "valor": 50000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "",
+      "tipo_ingreso": "NO APLICA",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "NO APLICA",
+      "tipo": "persona",
+      "valor": 150000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "",
+      "tipo_ingreso": "NO APLICA",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "NO APLICA",
+      "tipo": "persona",
+      "valor": 29775000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "",
+      "tipo_ingreso": "NO APLICA",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "NO APLICA",
+      "tipo": "persona",
+      "valor": 15000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "",
+      "tipo_ingreso": "NO APLICA",
+      "cargo": "Gobernación NO APLICA"
+    },
+    {
+      "campana": "2019",
+      "donante": "NO APLICA",
+      "tipo": "persona",
+      "valor": 25000000,
+      "fuente": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+      "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+      "documento": "",
+      "tipo_ingreso": "NO APLICA",
+      "cargo": "Gobernación NO APLICA"
+    }
+  ],
+  "alertas": [
+    {
+      "patron": "donante_contratista",
+      "descripcion": "EXPOFARO S.A.S (doc. 800080027) registró aportes por $6.000.000 a la campaña de ANDRES FELIPE GUERRA HOYOS (Gobernación NO APLICA, 2019; elegido: no). Desde 2020 figura como contratista en 1 contrato(s) por $6.604.500 en total; el mayor: ANTIOQUIA - CÁMARA DE COMERCIO DE MEDELLÍN, 21-4-12602624, $6.604.500, firmado 2021-11-22. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=21-4-12602624",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "JUAN DIEGO OCHOA ARANGO (doc. 8259500) registró aportes por $5.000.000 a la campaña de ANDRES FELIPE GUERRA HOYOS (Gobernación NO APLICA, 2019; elegido: no). Desde 2020 figura como contratista en 1 contrato(s) por $20.383.425 en total; el mayor: MINISTERIO DEL TRABAJO DIRECCION TERRITORIAL DE CORDOBA, CO1.PCCNTR.5612718, $20.383.425, firmado 2026-07-29. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5259955&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "ASOCIACION DE BANANEROS DE COLOMBIA (doc. 890900746) registró aportes por $30.000.000 a la campaña de ANDRES FELIPE GUERRA HOYOS (Gobernación NO APLICA, 2019; elegido: no). Desde 2020 figura como contratista en 9 contrato(s) por $24.382.183.930 en total; el mayor: INSTITUTO COLOMBIANO AGROPECUARIO - ICA, CO1.PCCNTR.2370135, $5.785.714.286, firmado 2021-04-12. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1841851&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2601398&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.1313027&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.4299743&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5870988&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "CRYSTAL S.A.S (doc. 890901672) registró aportes por $15.000.000 a la campaña de ANDRES FELIPE GUERRA HOYOS (Gobernación NO APLICA, 2019; elegido: no). Desde 2020 figura como contratista en 1 contrato(s) por $0 en total; el mayor: COLOMBIA COMPRA EFICIENTE, CO1.PCCNTR.7190461, $0, firmado 2025-03-26. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6748438&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "FUNDACION BANCOLOMBIA (doc. 890980724) registró aportes por $40.000.000 a la campaña de ANDRES FELIPE GUERRA HOYOS (Gobernación NO APLICA, 2019; elegido: no). Desde 2020 figura como contratista en 2 contrato(s) por $188.000.000 en total; el mayor: ANTIOQUIA - CÁMARA DE COMERCIO DE MEDELLÍN, 24-4-14048478, $188.000.000, firmado 2023-05-05. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=24-4-14048478",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-4-10634988",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "GRUPO EDS AUTOGAS S.A.S. (doc. 900459737) registró aportes por $10.000.000 a la campaña de ANDRES FELIPE GUERRA HOYOS (Gobernación NO APLICA, 2019; elegido: no). Desde 2020 figura como contratista en 77 contrato(s) por $3.633.965.359 en total; el mayor: ANTIOQUIA - E.S.E. METROSALUD - MEDELLÍN, 21-4-11934044, $270.000.000, firmado 2021-05-01. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=21-4-11934044",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-4-10827192",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=22-4-12946017",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-4-10459629",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8230998&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "MINEROS ALUVIAL S.A.S. (doc. 901218630) registró aportes por $25.000.000 a la campaña de ANDRES FELIPE GUERRA HOYOS (Gobernación NO APLICA, 2019; elegido: no). Desde 2020 figura como contratista en 1 contrato(s) por $0 en total; el mayor: SENA REGIONAL ANTIOQUIA Grupo de Apoyo Administrativo Mixto, CO1.PCCNTR.3130026, $0, firmado 2021-12-28. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2466423&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    },
+    {
+      "patron": "donante_contratista",
+      "descripcion": "ALVARO JOSE RESTREPO CORREA (doc. 94506377) registró aportes por $7.773.820 a la campaña de ANDRES FELIPE GUERRA HOYOS (Gobernación NO APLICA, 2019; elegido: no). Desde 2020 figura como contratista en 7 contrato(s) por $124.148.606 en total; el mayor: INSTITUCIÓN UNIVERSITARIA ITM, CO1.PCCNTR.3251548, $38.176.414, firmado 2022-01-15. Coincidencia por número de documento; alerta para revisar, no implica irregularidad.",
+      "severidad": "media",
+      "fuentes": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2569643&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=21-12-11695684",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=20-12-10790386",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2429105&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2366413&isFromPublicArea=True&isModal=true&asPopupView=true",
+          "medio": "SECOP",
+          "fecha": ""
+        },
+        {
+          "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/Base-ingresos-cuentas-claras-2019/jgra-rz2t",
+          "medio": "Cuentas Claras 2019 (datos.gov.co jgra-rz2t)",
+          "fecha": "2019"
+        }
+      ],
+      "origen": "donantes_contratistas",
+      "subpatron": "donante_contratista_otra_entidad"
+    }
+  ],
   "controversias": [],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
   "actualizado": "2026-11-06"
