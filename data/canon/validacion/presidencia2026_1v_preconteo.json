@@ -1,0 +1,29 @@
+{
+ "eleccion_id": "presidencia2026_1v_preconteo",
+ "filas": 127286,
+ "votos": 3209520,
+ "municipios": 125,
+ "filas_sin_municipio": 0,
+ "votos_sin_municipio": 0,
+ "por_corp": [
+  {
+   "corporacion": "presidente",
+   "circunscripcion": "nacional",
+   "n": 127286,
+   "v": 3209520
+  }
+ ],
+ "fuente": {
+  "Preconteo MMV 1V (dep 01)": 3209520
+ },
+ "notas": [
+  "Fuente: presidencia2026/MMV_Presidente1V_2026.zip :: PRE1v_MMV_9999_PRECONTEO.txt (MD5 verificado con el HASH del zip).",
+  "Carlos Caicedo y Luis Gilberto Murillo tienen 0 votos en el escrutinio (sí suman en el preconteo)."
+ ],
+ "puestos": 1280,
+ "metodo": {
+  "exacto": 1277,
+  "codigo": 3
+ },
+ "match_rate": 1.0
+}

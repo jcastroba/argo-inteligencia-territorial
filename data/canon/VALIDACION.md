@@ -17,8 +17,10 @@ Generado por `etl/report.py`. Totales en votos (incluyen blanco, nulos y no marc
 | consultasph2025 | preconteo | mesa | 88.726 | 432.825 | 432.825 | 0 | 125 | 1267 | 1084 |  | 171 | 12 | 99.1% |
 | congreso2026 | escrutinio | mesa | 1.257.244 | 5.013.447 | 5.013.447 | 0 | 125 | 1282 | 1275 |  | 1 | 6 | 99.5% |
 | consultas2026 | escrutinio | mesa | 171.385 | 1.358.312 | 1.358.312 | 0 | 125 | 1282 | 1281 |  | 1 |  | 100.0% |
-| presidencia2026_1v | preconteo | mesa | 127.286 | 3.209.520 | 3.209.520 | 0 | 125 | 1280 | 1278 |  |  | 2 | 99.8% |
-| presidencia2026_2v | preconteo | mesa | 62.083 | 3.429.094 | 3.429.094 | 0 | 125 | 1280 | 1273 |  | 3 | 4 | 99.7% |
+| presidencia2026_1v | escrutinio | mesa | 126.013 | 3.210.392 | 3.210.392 | 0 | 125 | 1280 | 1273 |  | 3 | 4 | 99.7% |
+| presidencia2026_1v_preconteo | preconteo | mesa | 127.286 | 3.209.520 | 3.209.520 | 0 | 125 | 1280 | 1277 |  | 3 |  | 100.0% |
+| presidencia2026_2v | escrutinio | mesa | 62.124 | 3.429.230 | 3.429.230 | 0 | 125 | 1280 | 1277 |  | 3 |  | 100.0% |
+| presidencia2026_2v_preconteo | preconteo | mesa | 62.083 | 3.429.094 | 3.429.094 | 0 | 125 | 1280 | 1277 |  | 3 |  | 100.0% |
 
 ## Totales por fuente y notas
 
@@ -73,13 +75,24 @@ Generado por `etl/report.py`. Totales en votos (incluyen blanco, nulos y no marc
 - Consultas: corporación 'consulta', partido = nombre de la consulta. Las 3 consultas se votaron en tarjetas separadas.
 - Por corporación: consulta/nacional 1.358.312
 
-**presidencia2026_1v**: MUNICIPIOS_1VA2026 total_votos_urna = 3.209.520; DEPARTAMENTOS_1VA2026 (01) = 3.209.520
-- Encabezados de candidatos del CSV por mesa están desplazados; se reasignaron contra MUNICIPIOS_1VA2026 (coincidencia exacta en los 125 municipios).
-- Claudia López no tiene columna: votos = total_votos_urna - suma del resto (cuadra exacto por municipio).
+**presidencia2026_1v**: Escrutinio MMV 1V (dep 01) = 3.210.392
+- Fuente: presidencia2026/MMV_Presidente1V_2026.zip :: _ficheros_MMV_4_MMV_9999_ESCRUTINIO.csv (MD5 verificado con el HASH del zip).
+- Carlos Caicedo y Luis Gilberto Murillo tienen 0 votos en el escrutinio (sí suman en el preconteo).
+- Por corporación: presidente/nacional 3.210.392
+
+**presidencia2026_1v_preconteo**: Preconteo MMV 1V (dep 01) = 3.209.520
+- Fuente: presidencia2026/MMV_Presidente1V_2026.zip :: PRE1v_MMV_9999_PRECONTEO.txt (MD5 verificado con el HASH del zip).
+- Carlos Caicedo y Luis Gilberto Murillo tienen 0 votos en el escrutinio (sí suman en el preconteo).
 - Por corporación: presidente/nacional 3.209.520
 
-**presidencia2026_2v**: xlsx Pre_* (Antioquia) = 3.429.094
-- Preconteo (columnas Pre_). Nulos (5.080) < no marcados (30.969): revisar si la fuente invierte esas dos columnas.
+**presidencia2026_2v**: Escrutinio MMV 2V (dep 01) = 3.429.230
+- Fuente: presidencia2026/MMV_Presidente2V_2026.zip :: _ficheros_MMV_4_MMV_9999_ESCRUTINIO.csv (MD5 verificado con el HASH del zip).
+- Nulos/no marcados: el escrutinio trae nulos 30.970 y no marcados 4.983; el preconteo oficial PRE2v trae 30.969 / 5.080. La versión anterior (xlsx detalle_nacional_presidencia_mesas, columnas Pre_) los traía invertidos (5.080 / 30.969).
+- Por corporación: presidente/nacional 3.429.230
+
+**presidencia2026_2v_preconteo**: Preconteo MMV 2V (dep 01) = 3.429.094
+- Fuente: presidencia2026/MMV_Presidente2V_2026.zip :: PRE2v_MMV_9999_PRECONTEO.txt (MD5 verificado con el HASH del zip).
+- Nulos/no marcados: el escrutinio trae nulos 30.970 y no marcados 4.983; el preconteo oficial PRE2v trae 30.969 / 5.080. La versión anterior (xlsx detalle_nacional_presidencia_mesas, columnas Pre_) los traía invertidos (5.080 / 30.969).
 - Por corporación: presidente/nacional 3.429.094
 
 ## Mesa vs CEDE (municipio a municipio)
@@ -93,9 +106,76 @@ Generado por `etl/report.py`. Totales en votos (incluyen blanco, nulos y no marc
 | territoriales2019 | concejo       |      2617911 |      2617911 |                125 |                     0 |
 | territoriales2019 | gobernador    |      2612049 |      2612049 |                123 |                     0 |
 
+## Preconteo vs escrutinio 2026 (Presidencia)
+
+Ambos cortes salen de los zips MMV del observatorio (`PRE{1v,2v}_MMV_9999_PRECONTEO.txt` vs `_ficheros_MMV_4_MMV_9999_ESCRUTINIO.csv`) y comparten códigos de candidato. `dif` = escrutinio − preconteo. Los parquets `presidencia2026_{1v,2v}_preconteo` quedan fuera del catálogo del frontend.
+
+### 1V: diferencia por candidato
+
+| candidato                         |   preconteo |   escrutinio |   dif |    dif_% |
+|:----------------------------------|------------:|-------------:|------:|---------:|
+| ABELARDO DE LA ESPRIELLA          |     1723406 |      1725297 |  1891 |    0.11  |
+| IVÁN CEPEDA CASTRO                |      805652 |       806959 |  1307 |    0.162 |
+| PALOMA VALENCIA LASERNA           |      294322 |       294557 |   235 |    0.08  |
+| SERGIO FAJARDO VALDERRAMA         |      225072 |       225181 |   109 |    0.048 |
+| VOTOS EN BLANCO                   |       60539 |        60490 |   -49 |   -0.081 |
+| VOTOS NULOS                       |       31097 |        31045 |   -52 |   -0.167 |
+| RAÚL SANTIAGO BOTERO JARAMILLO    |       30271 |        30107 |  -164 |   -0.542 |
+| CLAUDIA LÓPEZ                     |       13482 |        13065 |  -417 |   -3.093 |
+| VOTOS NO MARCADOS                 |        8187 |         9906 |  1719 |   20.997 |
+| MIGUEL URIBE LONDOÑO              |        4414 |         4355 |   -59 |   -1.337 |
+| ÓSCAR MAURICIO LIZCANO ARANGO     |        4542 |         4271 |  -271 |   -5.967 |
+| SONDRA MACOLLINS GARVIN PINTO     |        2783 |         2711 |   -72 |   -2.587 |
+| ROY LEONARDO BARRERAS MONTEALEGRE |        1948 |         1843 |  -105 |   -5.39  |
+| GUSTAVO MATAMOROS CAMACHO         |         755 |          605 |  -150 |  -19.868 |
+| LUIS GILBERTO MURILLO URRUTIA     |        1768 |            0 | -1768 | -100     |
+| CARLOS EDUARDO CAICEDO OMAR       |        1282 |            0 | -1282 | -100     |
+| TOTAL                             |     3209520 |      3210392 |   872 |    0.027 |
+
+### 1V: top 10 municipios por diferencia absoluta (`abs_dif` = Σ |dif| de cada candidato y voto especial)
+
+|   dane_mun | municipio   |   preconteo |   escrutinio |   dif |   abs_dif |
+|-----------:|:------------|------------:|-------------:|------:|----------:|
+|      05001 | MEDELLIN    |     1241123 |      1240183 |  -940 |      2624 |
+|      05360 | ITAGUI      |      163596 |       164062 |   466 |       866 |
+|      05088 | BELLO       |      228294 |       228165 |  -129 |       863 |
+|      05837 | TURBO       |       44598 |        45292 |   694 |       826 |
+|      05045 | APARTADO    |       54916 |        55301 |   385 |       591 |
+|      05615 | RIONEGRO    |      100692 |       100829 |   137 |       413 |
+|      05380 | LA ESTRELLA |       42562 |        42640 |    78 |       316 |
+|      05697 | SANTUARIO   |       22139 |        22384 |   245 |       301 |
+|      05266 | ENVIGADO    |      164295 |       164309 |    14 |       288 |
+|      05212 | COPACABANA  |       46373 |        46497 |   124 |       264 |
+
+### 2V: diferencia por candidato
+
+| candidato                |   preconteo |   escrutinio |   dif |   dif_% |
+|:-------------------------|------------:|-------------:|------:|--------:|
+| ABELARDO DE LA ESPRIELLA |     2185834 |      2186826 |   992 |   0.045 |
+| IVÁN CEPEDA CASTRO       |     1133681 |      1132893 |  -788 |  -0.07  |
+| VOTOS EN BLANCO          |       73530 |        73558 |    28 |   0.038 |
+| VOTOS NULOS              |       30969 |        30970 |     1 |   0.003 |
+| VOTOS NO MARCADOS        |        5080 |         4983 |   -97 |  -1.909 |
+| TOTAL                    |     3429094 |      3429230 |   136 |   0.004 |
+
+### 2V: top 10 municipios por diferencia absoluta (`abs_dif` = Σ |dif| de cada candidato y voto especial)
+
+|   dane_mun | municipio   |   preconteo |   escrutinio |   dif |   abs_dif |
+|-----------:|:------------|------------:|-------------:|------:|----------:|
+|      05001 | MEDELLIN    |     1283039 |      1283036 |    -3 |      1047 |
+|      05360 | ITAGUI      |      169903 |       170112 |   209 |       237 |
+|      05088 | BELLO       |      239132 |       239123 |    -9 |       203 |
+|      05266 | ENVIGADO    |      166653 |       166675 |    22 |       188 |
+|      05045 | APARTADO    |       63034 |        63002 |   -32 |       168 |
+|      05440 | MARINILLA   |       39781 |        39677 |  -104 |       104 |
+|      05129 | CALDAS      |       49444 |        49546 |   102 |       102 |
+|      05306 | GIRALDO     |        3329 |         3229 |  -100 |       100 |
+|      05212 | COPACABANA  |       48462 |        48462 |     0 |        76 |
+|      05604 | REMEDIOS    |       11415 |        11354 |   -61 |        61 |
+
 ## Registro de puestos (pid)
 
-- 1638 pids: 1280 anclados en Divipole 2026 (con lat/lng) y 358 nuevos (sin coordenadas; puesto que ya no existe en 2026 o no cruzó).
-- Nuevos por elección que los creó: territoriales2023 188, presidencia2022_1v 55, congreso2018 52, territoriales2019 31, consultasph2025 12, congreso2022 8, congreso2026 6, presidencia2026_2v 4, presidencia2026_1v 2
+- 1636 pids: 1280 anclados en Divipole 2026 (con lat/lng) y 356 nuevos (sin coordenadas; puesto que ya no existe en 2026 o no cruzó).
+- Nuevos por elección que los creó: territoriales2023 188, presidencia2022_1v 55, congreso2018 52, territoriales2019 31, consultasph2025 12, congreso2022 8, congreso2026 6, presidencia2026_1v 4
 - Detalle: `puesto_crosswalk.csv`; pendientes de revisión manual: `unmatched_<eleccion>.csv`.
 - Advertencia: el paso 'código' (mismo zona-puesto, similitud ≥ 70) puede unir puestos distintos entre ciclos de Divipole; revisar los de score 70–80 en el crosswalk.

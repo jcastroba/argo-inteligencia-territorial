@@ -40,10 +40,12 @@ ELECCIONES = {
     "consultasph2025": ("2025-10-26", "Consultas Pacto Histórico 2025", "preconteo", "mesa", "Registraduría MMV preconteo consultas 2025"),
     "congreso2026": ("2026-03-08", "Congreso 2026", "escrutinio", "mesa", "Registraduría MMV 2026-03-14"),
     "consultas2026": ("2026-03-08", "Consultas interpartidistas 2026", "escrutinio", "mesa", "Registraduría MMV 2026-03-14"),
-    "presidencia2026_1v": ("2026-05-31", "Presidencia 2026 · 1ª vuelta", "preconteo", "mesa", "Registraduría preconteo mesas 1V 2026"),
-    "presidencia2026_2v": ("2026-06-21", "Presidencia 2026 · 2ª vuelta", "preconteo", "mesa", "Registraduría preconteo mesas 2V 2026"),
+    "presidencia2026_1v": ("2026-05-31", "Presidencia 2026 · 1ª vuelta", "escrutinio", "mesa", "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"),
+    "presidencia2026_2v": ("2026-06-21", "Presidencia 2026 · 2ª vuelta", "escrutinio", "mesa", "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"),
+    "presidencia2026_1v_preconteo": ("2026-05-31", "Presidencia 2026 · 1ª vuelta (preconteo)", "preconteo", "mesa", "Registraduría MMV preconteo Presidente 1V 2026 (observatorio)"),
+    "presidencia2026_2v_preconteo": ("2026-06-21", "Presidencia 2026 · 2ª vuelta (preconteo)", "preconteo", "mesa", "Registraduría MMV preconteo Presidente 2V 2026 (observatorio)"),
 }
-HIDDEN = {"territoriales2019_cede"}  # parquet only (cross-check), not in the frontend catalog
+HIDDEN = {"territoriales2019_cede", "presidencia2026_1v_preconteo", "presidencia2026_2v_preconteo"}  # parquet only (cross-check), not in the frontend catalog
 
 COLS = ["eleccion_id", "fecha", "tipo", "corporacion", "circunscripcion", "dane_mun", "reg_mun", "zona", "puesto_reg",
         "puesto_nombre", "pid", "mesa", "comuna_cod", "comuna_nombre", "partido_cod", "partido_nombre", "partido_norm",
@@ -131,7 +133,7 @@ PARTY_RULES = [
     (r"FUERZA CIUDADANA", "FUERZA CIUDADANA"),
     (r"ESTAMOS LISTAS", "ESTAMOS LISTAS COLOMBIA"),
     (r"GENTE EN MOVIMIENTO", "GENTE EN MOVIMIENTO"),
-    (r"^(PARTIDO )?(POLITICO )?LA FUERZA DE LA PAZ$", "LA FUERZA DE LA PAZ"),
+    (r"^(PARTIDO )?(POLITICO )?LA FUERZA( DE LA PAZ)?$", "LA FUERZA DE LA PAZ"),  # renamed 'PARTIDO POLÍTICO LA FUERZA' in 2026
     (r"INDEPENDIENTES", "INDEPENDIENTES"),
     (r"ALIANZA POR COLOMBIA", "ALIANZA POR COLOMBIA"),
     (r"AHORA COLOMBIA", "AHORA COLOMBIA"),
@@ -445,7 +447,7 @@ def write_catalog():
         if eid in HIDDEN or not p.exists():
             continue
         have = {c.name for c in p.iterdir() if (c / "municipios.json").exists()}
-        cat.append({"id": eid, "fecha": fecha, "nombre": nombre, "tipo": tipo,
+        cat.append({"id": eid, "fecha": fecha, "nombre": nombre, "tipo": tipo, "fuente": fuente,
                     "corps": [{"id": c, "n": n} for c, n in CORP_N.items() if c in have], "nivel": nivel})
     cat.sort(key=lambda e: (e["fecha"], e["id"]))
     with open(APP / "elecciones.json", "w", encoding="utf-8") as f:
@@ -459,5 +461,6 @@ if __name__ == "__main__":  # self-check of the normalizers
     assert partido_norm('PARTIDO DE LA UNIÓN POR LA GENTE "PARTIDO DE LA U"') == "PARTIDO DE LA U"
     assert partido_norm("PARTIDO LIBERAL COLOMBIANO") == "PARTIDO LIBERAL" and partido_norm("COALICIÓN PACTO HISTÓRICO") == "PACTO HISTÓRICO"
     assert partido_norm("CANDIDATOS TOTALES") is None and partido_norm("ASI - MIRA") == "ASI - MIRA"
+    assert partido_norm("PARTIDO POLÍTICO LA FUERZA") == partido_norm("PARTIDO POLÍTICO LA FUERZA DE LA PAZ") == "LA FUERZA DE LA PAZ"
     assert partido_norm("PARTIDO POLÍTICO CREEMOS") == "CREEMOS" and partido_norm("PARTIDO POLÍTICO DIGNIDAD & COMPROMISO") == "DIGNIDAD Y COMPROMISO"
     print("ok")

@@ -1,7 +1,7 @@
 {
  "eleccion_id": "presidencia2026_1v",
- "filas": 127286,
- "votos": 3209520,
+ "filas": 126013,
+ "votos": 3210392,
  "municipios": 125,
  "filas_sin_municipio": 0,
  "votos_sin_municipio": 0,
@@ -9,22 +9,22 @@
   {
    "corporacion": "presidente",
    "circunscripcion": "nacional",
-   "n": 127286,
-   "v": 3209520
+   "n": 126013,
+   "v": 3210392
   }
  ],
  "fuente": {
-  "MUNICIPIOS_1VA2026 total_votos_urna": 3209520,
-  "DEPARTAMENTOS_1VA2026 (01)": 3209520
+  "Escrutinio MMV 1V (dep 01)": 3210392
  },
  "notas": [
-  "Encabezados de candidatos del CSV por mesa están desplazados; se reasignaron contra MUNICIPIOS_1VA2026 (coincidencia exacta en los 125 municipios).",
-  "Claudia López no tiene columna: votos = total_votos_urna - suma del resto (cuadra exacto por municipio)."
+  "Fuente: presidencia2026/MMV_Presidente1V_2026.zip :: _ficheros_MMV_4_MMV_9999_ESCRUTINIO.csv (MD5 verificado con el HASH del zip).",
+  "Carlos Caicedo y Luis Gilberto Murillo tienen 0 votos en el escrutinio (sí suman en el preconteo)."
  ],
  "puestos": 1280,
  "metodo": {
-  "exacto": 1278,
-  "nuevo": 2
+  "exacto": 1273,
+  "nuevo": 4,
+  "codigo": 3
  },
- "match_rate": 0.9984
+ "match_rate": 0.9969
 }

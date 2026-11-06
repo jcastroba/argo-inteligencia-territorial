@@ -14,7 +14,7 @@ python etl/common.py           # autoprueba de los normalizadores
 | Script | eleccion_id | Fuente | Nivel |
 |---|---|---|---|
 | `load_mmv2026.py` | congreso2026, consultas2026 | `EscrutinioPH/Nuevo Reporte/Mmv20260314.csv` (dep 01) | mesa |
-| `load_presidencia2026.py` | presidencia2026_1v, _2v | `PRECONTEO_MESAS_1VA2026.csv` (formato ancho), `detalle_nacional_presidencia_mesas.xlsx` (columnas `Pre_`) | mesa (preconteo) |
+| `load_presidencia2026_escrutinio.py` | presidencia2026_1v, _2v (escrutinio); presidencia2026_1v_preconteo, _2v_preconteo (ocultas) | `data/raw/registraduria/presidencia2026/MMV_Presidente{1V,2V}_2026.zip` (observatorio): `_ficheros_MMV_4_MMV_9999_ESCRUTINIO.csv` y `PRE{1v,2v}_MMV_9999_PRECONTEO.txt`; nombres de `ARCHIVOSBASICOS` (CANDIDATOS, PARTIDOS, DIVIPOL); se extraen a `data/raw/_work/presidencia2026` | mesa |
 | `load_consultas2025.py` | consultasph2025 | `IvanCepedaDatos/Consultas PH 2025/*.xlsx` (dep 1) | mesa (preconteo) |
 | `load_territoriales2023.py` | territoriales2023 | `MMV20231106.csv` (verificado contra `Regionales2023.csv`) | mesa |
 | `load_presidencia2022.py` | presidencia2022_1v, _2v | `MMV_NACIONAL_PRESIDENTE_2022_{1v,2v}.csv` | mesa |

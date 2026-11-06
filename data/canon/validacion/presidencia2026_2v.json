@@ -1,7 +1,7 @@
 {
  "eleccion_id": "presidencia2026_2v",
- "filas": 62083,
- "votos": 3429094,
+ "filas": 62124,
+ "votos": 3429230,
  "municipios": 125,
  "filas_sin_municipio": 0,
  "votos_sin_municipio": 0,
@@ -9,21 +9,21 @@
   {
    "corporacion": "presidente",
    "circunscripcion": "nacional",
-   "n": 62083,
-   "v": 3429094
+   "n": 62124,
+   "v": 3429230
   }
  ],
  "fuente": {
-  "xlsx Pre_* (Antioquia)": 3429094
+  "Escrutinio MMV 2V (dep 01)": 3429230
  },
  "notas": [
-  "Preconteo (columnas Pre_). Nulos (5.080) < no marcados (30.969): revisar si la fuente invierte esas dos columnas."
+  "Fuente: presidencia2026/MMV_Presidente2V_2026.zip :: _ficheros_MMV_4_MMV_9999_ESCRUTINIO.csv (MD5 verificado con el HASH del zip).",
+  "Nulos/no marcados: el escrutinio trae nulos 30.970 y no marcados 4.983; el preconteo oficial PRE2v trae 30.969 / 5.080. La versión anterior (xlsx detalle_nacional_presidencia_mesas, columnas Pre_) los traía invertidos (5.080 / 30.969)."
  ],
  "puestos": 1280,
  "metodo": {
-  "exacto": 1273,
-  "nuevo": 4,
+  "exacto": 1277,
   "codigo": 3
  },
- "match_rate": 0.9969
+ "match_rate": 1.0
 }

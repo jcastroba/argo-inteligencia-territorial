@@ -1,0 +1,29 @@
+{
+ "eleccion_id": "presidencia2026_2v_preconteo",
+ "filas": 62083,
+ "votos": 3429094,
+ "municipios": 125,
+ "filas_sin_municipio": 0,
+ "votos_sin_municipio": 0,
+ "por_corp": [
+  {
+   "corporacion": "presidente",
+   "circunscripcion": "nacional",
+   "n": 62083,
+   "v": 3429094
+  }
+ ],
+ "fuente": {
+  "Preconteo MMV 2V (dep 01)": 3429094
+ },
+ "notas": [
+  "Fuente: presidencia2026/MMV_Presidente2V_2026.zip :: PRE2v_MMV_9999_PRECONTEO.txt (MD5 verificado con el HASH del zip).",
+  "Nulos/no marcados: el escrutinio trae nulos 30.970 y no marcados 4.983; el preconteo oficial PRE2v trae 30.969 / 5.080. La versión anterior (xlsx detalle_nacional_presidencia_mesas, columnas Pre_) los traía invertidos (5.080 / 30.969)."
+ ],
+ "puestos": 1280,
+ "metodo": {
+  "exacto": 1277,
+  "codigo": 3
+ },
+ "match_rate": 1.0
+}

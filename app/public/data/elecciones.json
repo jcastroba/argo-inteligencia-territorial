@@ -4,6 +4,7 @@
   "fecha": "2018-03-11",
   "nombre": "Congreso 2018",
   "tipo": "escrutinio",
+  "fuente": "Registraduría vía datos.gov.co (vkjr-c6fe, 75f2-fe2s)",
   "corps": [
    {
     "id": "senado",
@@ -21,6 +22,7 @@
   "fecha": "2018-05-27",
   "nombre": "Presidencia 2018 · 1ª vuelta",
   "tipo": "escrutinio",
+  "fuente": "CEDE (Registraduría) por municipio",
   "corps": [
    {
     "id": "presidente",
@@ -34,6 +36,7 @@
   "fecha": "2018-06-17",
   "nombre": "Presidencia 2018 · 2ª vuelta",
   "tipo": "escrutinio",
+  "fuente": "CEDE (Registraduría) por municipio",
   "corps": [
    {
     "id": "presidente",
@@ -47,6 +50,7 @@
   "fecha": "2019-10-27",
   "nombre": "Territoriales 2019",
   "tipo": "escrutinio",
+  "fuente": "Registraduría MMV 2019 Antioquia",
   "corps": [
    {
     "id": "gobernador",
@@ -76,6 +80,7 @@
   "fecha": "2022-03-13",
   "nombre": "Congreso 2022",
   "tipo": "escrutinio",
+  "fuente": "Registraduría MMV Congreso 2022",
   "corps": [
    {
     "id": "senado",
@@ -97,6 +102,7 @@
   "fecha": "2022-03-13",
   "nombre": "Consulta Pacto Histórico 2022",
   "tipo": "preconteo",
+  "fuente": "Registraduría preconteo (API) por puesto",
   "corps": [
    {
     "id": "consulta",
@@ -110,6 +116,7 @@
   "fecha": "2022-05-29",
   "nombre": "Presidencia 2022 · 1ª vuelta",
   "tipo": "escrutinio",
+  "fuente": "Registraduría MMV Presidente 2022 1V",
   "corps": [
    {
     "id": "presidente",
@@ -123,6 +130,7 @@
   "fecha": "2022-06-19",
   "nombre": "Presidencia 2022 · 2ª vuelta",
   "tipo": "escrutinio",
+  "fuente": "Registraduría MMV Presidente 2022 2V",
   "corps": [
    {
     "id": "presidente",
@@ -136,6 +144,7 @@
   "fecha": "2023-10-29",
   "nombre": "Territoriales 2023",
   "tipo": "escrutinio",
+  "fuente": "Registraduría MMV 2023-11-06",
   "corps": [
    {
     "id": "gobernador",
@@ -165,6 +174,7 @@
   "fecha": "2025-10-26",
   "nombre": "Consultas Pacto Histórico 2025",
   "tipo": "preconteo",
+  "fuente": "Registraduría MMV preconteo consultas 2025",
   "corps": [
    {
     "id": "senado",
@@ -186,6 +196,7 @@
   "fecha": "2026-03-08",
   "nombre": "Congreso 2026",
   "tipo": "escrutinio",
+  "fuente": "Registraduría MMV 2026-03-14",
   "corps": [
    {
     "id": "senado",
@@ -207,6 +218,7 @@
   "fecha": "2026-03-08",
   "nombre": "Consultas interpartidistas 2026",
   "tipo": "escrutinio",
+  "fuente": "Registraduría MMV 2026-03-14",
   "corps": [
    {
     "id": "consulta",
@@ -219,7 +231,8 @@
   "id": "presidencia2026_1v",
   "fecha": "2026-05-31",
   "nombre": "Presidencia 2026 · 1ª vuelta",
-  "tipo": "preconteo",
+  "tipo": "escrutinio",
+  "fuente": "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)",
   "corps": [
    {
     "id": "presidente",
@@ -232,7 +245,8 @@
   "id": "presidencia2026_2v",
   "fecha": "2026-06-21",
   "nombre": "Presidencia 2026 · 2ª vuelta",
-  "tipo": "preconteo",
+  "tipo": "escrutinio",
+  "fuente": "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)",
   "corps": [
    {
     "id": "presidente",

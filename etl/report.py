@@ -33,6 +33,28 @@ for v in V:
 mc = CANON / "validacion" / "mesa_vs_cede.csv"
 if mc.exists():
     L += ["## Mesa vs CEDE (municipio a municipio)", "", pd.read_csv(mc).to_markdown(index=False), ""]
+if (CANON / "presidencia2026_1v_preconteo.parquet").exists():
+    mn = pd.read_csv(DIVIPOLE, dtype=str).query("cod1 == '01'").assign(d=lambda x: x.cod2.map(REG2DANE)).groupby("d").municipio.first()
+    L += ["## Preconteo vs escrutinio 2026 (Presidencia)", "",
+          "Ambos cortes salen de los zips MMV del observatorio (`PRE{1v,2v}_MMV_9999_PRECONTEO.txt` vs "
+          "`_ficheros_MMV_4_MMV_9999_ESCRUTINIO.csv`) y comparten códigos de candidato. `dif` = escrutinio − preconteo. "
+          "Los parquets `presidencia2026_{1v,2v}_preconteo` quedan fuera del catálogo del frontend.", ""]
+    for v in ("1v", "2v"):
+        q = lambda e: pd.read_parquet(CANON / f"{e}.parquet", columns=["dane_mun", "candidato_nombre", "votos"])
+        e, p = q(f"presidencia2026_{v}"), q(f"presidencia2026_{v}_preconteo")
+        c = pd.concat([p.groupby("candidato_nombre").votos.sum(), e.groupby("candidato_nombre").votos.sum()],
+                      axis=1, keys=["preconteo", "escrutinio"]).fillna(0).astype(int).sort_values("escrutinio", ascending=False)
+        c.loc["TOTAL"] = c.sum()
+        c["dif"] = c.escrutinio - c.preconteo
+        c["dif_%"] = (100 * c.dif / c.preconteo.where(c.preconteo > 0)).round(3)
+        k = ["dane_mun", "candidato_nombre"]
+        m = pd.concat([p.groupby(k).votos.sum(), e.groupby(k).votos.sum()], axis=1, keys=["pre", "esc"]).fillna(0).astype(int)
+        m["d"] = m.esc - m.pre
+        g = m.groupby("dane_mun").agg(preconteo=("pre", "sum"), escrutinio=("esc", "sum"), dif=("d", "sum"), abs_dif=("d", lambda s: s.abs().sum()))
+        g.insert(0, "municipio", g.index.map(mn))
+        L += [f"### {v.upper()}: diferencia por candidato", "", c.rename_axis("candidato").reset_index().to_markdown(index=False), "",
+              f"### {v.upper()}: top 10 municipios por diferencia absoluta (`abs_dif` = Σ |dif| de cada candidato y voto especial)", "",
+              g.sort_values("abs_dif", ascending=False).head(10).reset_index().to_markdown(index=False), ""]
 reg = load_registry()
 L += ["## Registro de puestos (pid)", "",
       f"- {len(reg)} pids: {int((reg.fuente == 'divipole2026').sum())} anclados en Divipole 2026 (con lat/lng) y "
