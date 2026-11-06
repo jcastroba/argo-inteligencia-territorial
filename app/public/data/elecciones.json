@@ -32,5 +32,31 @@
    }
   ],
   "nivel": "mesa"
+ },
+ {
+  "id": "presidencia2026_1v",
+  "fecha": "2026-05-31",
+  "nombre": "Presidencia 2026 · 1ª vuelta",
+  "tipo": "preconteo",
+  "corps": [
+   {
+    "id": "presidente",
+    "n": "Presidencia"
+   }
+  ],
+  "nivel": "mesa"
+ },
+ {
+  "id": "presidencia2026_2v",
+  "fecha": "2026-06-21",
+  "nombre": "Presidencia 2026 · 2ª vuelta",
+  "tipo": "preconteo",
+  "corps": [
+   {
+    "id": "presidente",
+    "n": "Presidencia"
+   }
+  ],
+  "nivel": "mesa"
  }
 ]

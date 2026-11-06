@@ -1,0 +1,29 @@
+{
+ "eleccion_id": "presidencia2026_2v",
+ "filas": 62083,
+ "votos": 3429094,
+ "municipios": 125,
+ "filas_sin_municipio": 0,
+ "votos_sin_municipio": 0,
+ "por_corp": [
+  {
+   "corporacion": "presidente",
+   "circunscripcion": "nacional",
+   "n": 62083,
+   "v": 3429094
+  }
+ ],
+ "fuente": {
+  "xlsx Pre_* (Antioquia)": 3429094
+ },
+ "notas": [
+  "Preconteo (columnas Pre_). Nulos (5.080) < no marcados (30.969): revisar si la fuente invierte esas dos columnas."
+ ],
+ "puestos": 1280,
+ "metodo": {
+  "exacto": 1273,
+  "nuevo": 4,
+  "codigo": 3
+ },
+ "match_rate": 0.9969
+}

@@ -5,6 +5,7 @@ import Timeline from '../components/Timeline.jsx'
 import Fuentes from '../components/Fuentes.jsx'
 import Medios from '../components/Medios.jsx'
 import BaseElectoral from '../components/BaseElectoral.jsx'
+import MatrizPosturas from '../components/MatrizPosturas.jsx'
 import { notasDe } from './Bitacora.jsx'
 
 export default function Actores({ params }) {
@@ -32,7 +33,9 @@ export default function Actores({ params }) {
           {Object.entries(FAMILIAS).map(([k, v]) => <option key={k} value={k}>{v.label}</option>)}
         </select>
         <span className="small muted">{lista.length} actores</span>
+        <button className="btn ghost" onClick={() => go('actores', { vista: params.vista === 'posturas' ? '' : 'posturas' })}>{params.vista === 'posturas' ? 'Ver lista' : 'Matriz de posturas'}</button>
       </div>
+      {params.vista === 'posturas' ? <MatrizPosturas actores={lista} /> :
       <div className="panel">
         <table>
           <thead><tr><th>Actor</th><th>Partido</th><th>Rol actual</th><th className="n">Votos</th><th className="n">Alertas</th></tr></thead>
@@ -48,7 +51,7 @@ export default function Actores({ params }) {
             ))}
           </tbody>
         </table>
-      </div>
+      </div>}
     </div>
   )
 }
