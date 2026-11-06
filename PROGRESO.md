@@ -6,36 +6,54 @@ Estado vivo del trabajo. Una sesión nueva retoma desde aquí.
 ```
 cd app && npm install && npx vite --port 5180      # http://localhost:5180
 python -I scripts/build_actores.py                 # data/actores/*.json → app/public/data/actores.json y red.json
+python etl/run_all.py                              # ETL electoral completo (~6 min) → data/canon + app/public/data/elecciones
+python -I scripts/medios.py                        # monitoreo de medios (~25 min) → app/public/data/medios.json
+python scripts/ideologia_partidos.py --cobertura   # puntajes ideológicos → app/src/lib/ideologia.json
 node app/src/lib/modelos.test.mjs                  # pruebas de D'Hondt, escenarios y flujos
 ```
 
-## Hecho (6 nov, hasta ~07:30)
-- **App** (React + Vite + D3 + Cytoscape, marca Argo). Ocho vistas sin errores en consola:
-  - Mapa: Antioquia → municipio → comuna → puesto, con códigos de 3 letras.
-  - Tablero 2027: 57 aspirantes y padrinos.
-  - Actores: 63 perfiles con línea de tiempo y píldora para reunión.
-  - Red: nodos y camino entre A y B.
-  - Contratos: SECOP II en vivo, con alertas.
-  - Transferencia: Sankey.
-  - Escenarios: familias, alianzas y D'Hondt.
-  - Bitácora: 37 rumores precargados, marcados como no verificados.
-- **Datos en la app:** Territoriales 2023 (5 corporaciones, por mesa), Congreso 2026, Consultas 2026 y Presidencia 2026 1V/2V.
-- **Research:**
-  - `01_benchmark_internacional.md`
-  - `02_fuentes_datos_api.md`: IDs de SECOP, RUES, Ley 2013, Cuentas Claras 2019 y Congreso Visible.
-  - `03_diseno.md`
-  - `04_panorama_2027_antioquia.md`
-- **Commits:** `40ef337`, `1366f21`.
+## Hecho
+**Datos electorales:** 14 elecciones de 2018 a 2026, de Antioquia, en mesa, puesto, comuna y municipio. Cada total cuadra con su fuente (`data/canon/VALIDACION.md`).
+- Congreso: 2018, 2022, 2026.
+- Presidencia: 2018 (por municipio), 2022 y 2026 (1V y 2V).
+- Territoriales: 2019 y 2023, con Gobernación, Asamblea, Alcaldía, Concejo y JAL.
+- Consultas: PH 2022, PH 2025, interpartidistas 2026.
+- ID estable de puesto (`pid`) entre años: 1.283 puestos con coordenadas más 358 históricos. Cruce del 84 al 100% según la elección.
 
-## En curso al cortar (agentes en segundo plano; su salida queda en disco aunque se corte la sesión)
-- **ETL:** Presidencia 2022, Congreso 2022, **Territoriales 2019 por mesa** (ZIP en `data/raw/registraduria/`) y 2018 → `app/public/data/elecciones/`. Verificar `app/public/data/elecciones.json` y `data/canon/VALIDACION.md`.
-- **Ideología académica** (V-Party, CHES, PELA, LAPOP) → `app/src/lib/ideologia.json` y `research/05_metodologia_ideologica.md`. **Pendiente:** conectar ese JSON en `app/src/lib/familias.js` (hoy usa reglas provisionales). Los nombres de coalición locales ("POR ANTIOQUIA FIRME") salen grises hasta conectarlo.
+**App** (React, D3 y Cytoscape, marca Argo, revisada con Impeccable: quedan 2 hallazgos, ambos de marca):
+
+| Vista | Qué responde |
+|---|---|
+| Mapa | Recorrido Antioquia → municipio → comuna → puesto, con códigos de 3 letras. Métricas: ganador, partido, balance ideológico, participación y % de un candidato. Panel de medios por municipio |
+| Tablero 2027 | 57 aspirantes y padrinos (declarada, mencionada o rumor de prensa), con fuente y fecha |
+| Actores | 63 perfiles: línea de tiempo, base electoral (mapa), posturas, contratos, alertas, medios y píldora para reunión. Incluye matriz de posturas actores × temas |
+| Red | Grafo de personas, partidos, empresas y entidades. Camino entre A y B. Vínculos no verificados de la Bitácora, ocultos por defecto |
+| Contratos | SECOP II en vivo, con alertas (posible fraccionamiento, adición alta, donante contratista) |
+| Transferencia | Sankey entre dos elecciones, por municipio o por puesto |
+| Escenarios | Variación por familia, alianzas, participación y curules por cifra repartidora |
+| Bitácora | Notas y rumores (37 precargados, no verificados), con exportar e importar JSON |
+
+**Research** (`research/`):
+- 01 benchmark internacional
+- 02 fuentes y API probadas
+- 03 sistema de diseño
+- 04 panorama 2027
+- 05 metodología ideológica (CHES-LA, PREPPS, V-Party; validada con PELA y LAPOP)
+
+## En curso
+- Cruce de donantes 2019 (Cuentas Claras) con contratos SECOP → `data/out/donante_contratista_2019.csv`, `research/06`, alertas en los perfiles. Al terminar: `python -I scripts/build_actores.py`.
+
+## Problemas conocidos
+- **Presidencia 2026:** es preconteo, no escrutinio. Las etiquetas de partido de la 1V son supuestas: Abelardo aparece como "Defensores de la Patria" y Fajardo como "Dignidad y Compromiso".
+- **Presidencia 2026 2V:** los nulos y los no marcados podrían estar invertidos en la fuente.
+- **Puestos:** las equivalencias entre años con puntaje 70–80 en `puesto_crosswalk.csv` merecen revisión manual.
+- **Medios:** el conteo de nombres comunes (Diego Torres, Juan Espinal) está inflado por homónimos, y las figuras nacionales salen dominadas por noticias de fuera de Antioquia.
+- **Ideología:** las coaliciones locales sin aval verificable quedan sin puntaje y fuera del índice. Si menos del 60% de los votos está clasificado, el territorio queda sin etiqueta.
+- **Bitácora:** vive en el navegador (localStorage). Hay que exportar el JSON como respaldo.
 
 ## Pendiente
-1. Conectar `ideologia.json` en `familias.js` y en el índice territorial.
-2. Cuentas Claras: 2019 (`jgra-rz2t`, revisar la escala ×100) y PDF del anexo 6.2B para 2022/2023/2026 → `financiacion` en los perfiles → alerta donante-contratista.
-3. Cruces masivos con RUES (`c82u-588k`) y Ley 2013 (`83qu-fqy5`) para la red familiar y empresarial.
-4. Congreso Visible: proyectos de ley por congresista.
-5. Monitoreo de medios (Google News RSS y GDELT por municipio) y YouTube cuando haya clave.
-6. Correr `npx impeccable detect app/` antes de la demo.
-7. Llaves de API: `app/.env.local` → `VITE_SOCRATA_APP_TOKEN`; `.env` → `YOUTUBE_API_KEY`, `META_ADS_TOKEN`.
+1. Cuentas Claras 2022/2023/2026 (anexo 6.2B en PDF) → donantes en todos los perfiles.
+2. RUES (`c82u-588k`) y declaraciones de la Ley 2013 (`83qu-fqy5`) → red familiar y empresarial.
+3. Congreso Visible → proyectos de ley por congresista.
+4. Meta Ad Library y YouTube cuando estén las llaves (`.env`).
+5. Llevar la Bitácora a un almacenamiento compartido si la usa más de un analista.
