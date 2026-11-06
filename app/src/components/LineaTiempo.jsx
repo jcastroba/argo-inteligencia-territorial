@@ -203,15 +203,43 @@ export default function LineaTiempo({ dane, nombre, onClose }) {
   )
 }
 
+// Hito types: label and on-screen color (theme token).
+const TIPOS = {
+  resultado: ['Resultado', 'var(--primary)'], giro: ['Giro', 'var(--accent)'], crecimiento: ['Crecimiento', 'var(--ok)'],
+  caida: ['Caída', 'var(--highlight-text)'], electo_territorio: ['Electos del territorio', 'var(--f-independiente)'],
+  concejo: ['Concejo', 'var(--f-centro)'], asamblea: ['Asamblea', 'var(--f-conservador)'], tema: ['Prensa', 'var(--muted)'],
+}
+
+// Full written record under the chart: vertical, grouped by year, filterable by type.
 function Detalle({ hitos }) {
-  const porAnio = Object.entries(hitos.reduce((a, h) => ((a[h.fecha.slice(0, 4)] ||= []).push(h), a), {}))
+  const [off, setOff] = useState({})
+  const vis = hitos.filter(h => !off[h.tipo])
+  const porAnio = Object.entries(vis.reduce((a, h) => ((a[h.fecha.slice(0, 4)] ||= []).push(h), a), {}))
   return (
-    <div className="panel" style={{ marginTop: 10 }}>
+    <div style={{ marginTop: 10, background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 8, padding: '10px 14px' }}>
+      <div className="row small" style={{ gap: 6 }}>
+        {Object.entries(TIPOS).map(([k, [l, c]]) => (
+          <button key={k} className="chip" onClick={() => setOff({ ...off, [k]: !off[k] })} aria-pressed={!off[k]}
+            style={{ cursor: 'pointer', opacity: off[k] ? 0.45 : 1, borderColor: c, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+            <i style={{ width: 8, height: 8, borderRadius: '50%', background: c }} />{l}
+          </button>
+        ))}
+        <span className="muted">{vis.length} hitos</span>
+      </div>
       {porAnio.map(([y, hs]) => (
-        <div key={y} style={{ marginBottom: 8 }}>
-          <b>{y}</b>
-          {hs.map((h, i) => <div key={i} className="small" style={{ marginLeft: 10 }}>• {h.titulo.replace(/^\d{4} · /, '')}{h.detalle && <span className="muted"> — {h.detalle}</span>}</div>)}
-        </div>
+        <section key={y}>
+          <h3 style={{ margin: '14px 0 6px', fontSize: 15 }}>{y}</h3>
+          <ol style={{ listStyle: 'none', margin: 0, padding: 0, borderLeft: '2px solid var(--border)' }}>
+            {hs.map((h, i) => (
+              <li key={i} style={{ position: 'relative', padding: '0 0 10px 16px' }}>
+                <i style={{ position: 'absolute', left: -6, top: 4, width: 10, height: 10, borderRadius: '50%', background: TIPOS[h.tipo]?.[1] || 'var(--muted)' }} />
+                <div style={{ fontSize: 13, fontWeight: 600, textWrap: 'pretty' }}>{h.titulo.replace(/^\d{4} · /, '')}</div>
+                {h.detalle && <div className="small muted" style={{ textWrap: 'pretty' }}>{h.detalle}</div>}
+                <div className="src">{TIPOS[h.tipo]?.[0]} · {h.fecha}</div>
+              </li>
+            ))}
+          </ol>
+        </section>
       ))}
     </div>
   )
