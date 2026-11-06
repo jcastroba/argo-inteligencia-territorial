@@ -110,7 +110,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (7 curules): Conservador 4, Liberal 2, Centro Democrático 1",
-"detalle": "Frente a 2019: Liberal +2, Conservador +2, Centro Democrático -1, Alianza Social Independiente -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Conservador +2, Liberal +2, Centro Democrático -1, Alianza Social Independiente -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -176,5 +176,237 @@
 "valor": 0.4212,
 "fuente": "Registraduría MMV escrutinio 2026-07-17"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "De La U",
+"p": "De La U",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.308,
+"izq": 0.072
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.526,
+"izq": 0.416
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.847,
+"izq": 0.101
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Edison Mauricio Correa Restrepo",
+"p": "Vamos En Serio San Jose De La Montana",
+"fam": "independiente",
+"lado": null,
+"pct": 0.694,
+"izq": 0
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.492,
+"izq": 0.065
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.431,
+"izq": 0.121
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.786,
+"izq": 0.183
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Julian Andres Gonzalez Posada",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.666,
+"izq": 0.034
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.545,
+"izq": 0.108
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.592,
+"izq": 0.131
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.792,
+"izq": 0.179
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.456,
+"izq": 0.046
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.466,
+"izq": 0.498
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Edison Mauricio Correa Restrepo",
+"p": "Vamos En Serio San Jose De La Montana",
+"fam": "independiente",
+"lado": null,
+"pct": 0.694
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Julian Andres Gonzalez Posada",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.666
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.456
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.466
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 7,
+"fam": {
+"verde": 3,
+"conservador": 2,
+"derecha": 2
+}
+},
+{
+"anio": 2023,
+"curules": 7,
+"fam": {
+"conservador": 4,
+"liberal": 2,
+"derecha": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": [
+"Jorge Alonso Correa Betancur (Conservador)"
 ]
+}
+]
+}
 }

@@ -121,7 +121,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (13 curules): Alianza Social Independiente 2, Cambio Radical 2, Liberal 2, Coalicion  Mira  De La U 2, Conservador 1, Nueva Fuerza Democratica 1, Hay Esperanza 1, Creemos 1, Democrata Colombiano 1",
-"detalle": "Frente a 2019: Coalicion  Mira  De La U +2, Alianza Social Independiente +2, Hay Esperanza +1, Nueva Fuerza Democratica +1, Creemos +1, Democrata Colombiano +1, Centro Democrático -1, Mais -1, De La U -1, Alianza Alternativa Por El Carmen -1, Coalicion Alianza Social Independiente -  Mira -1, Aico -1, Liberal -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Alianza Social Independiente +2, Coalicion  Mira  De La U +2, Creemos +1, Hay Esperanza +1, Nueva Fuerza Democratica +1, Democrata Colombiano +1, Mais -1, Centro Democrático -1, Coalicion Alianza Social Independiente -  Mira -1, Alianza Alternativa Por El Carmen -1, Aico -1, De La U -1, Liberal -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -186,5 +186,242 @@
 "detalle": "28 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.24,
+"izq": 0.184
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.507,
+"izq": 0.425
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.723,
+"izq": 0.223
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "John Fredy Quintero Zuluaga",
+"p": "Mas Cerca Mas Oportunidades",
+"fam": "centro",
+"lado": "derecha",
+"pct": 0.468,
+"izq": 0.178
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.17,
+"izq": 0.163
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.372,
+"izq": 0.22
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.673,
+"izq": 0.302
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Hugo Alfonso Jimenez Cuervo",
+"p": "El Carmen Prioridad De Todos",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.238,
+"izq": 0.061
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.325,
+"izq": 0.243
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.562,
+"izq": 0.231
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.679,
+"izq": 0.3
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.478,
+"izq": 0.052
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.302,
+"izq": 0.369
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "John Fredy Quintero Zuluaga",
+"p": "Mas Cerca Mas Oportunidades",
+"fam": "centro",
+"lado": "derecha",
+"pct": 0.468
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Hugo Alfonso Jimenez Cuervo",
+"p": "El Carmen Prioridad De Todos",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.238
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.478
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.302
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 13,
+"fam": {
+"liberal": 4,
+"centroderecha": 3,
+"verde": 1,
+"conservador": 1,
+"derecha": 1,
+"otros": 1,
+"progresista": 1,
+"independiente": 1
+}
+},
+{
+"anio": 2023,
+"curules": 13,
+"fam": {
+"verde": 2,
+"centroderecha": 3,
+"liberal": 2,
+"conservador": 4,
+"otros": 2
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": []
+}
 ]
+}
 }

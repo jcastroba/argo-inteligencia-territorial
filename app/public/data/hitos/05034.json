@@ -111,7 +111,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (13 curules): De La U 4, Centro Democrático 3, Gente En 1, Nueva Fuerza Democratica 1, Salvación Nacional 1, Liberal 1, Cambio Radical 1, Dignidad Y Compromiso 1",
-"detalle": "Frente a 2019: Centro Democrático +1, Nueva Fuerza Democratica +1, Gente En +1, Dignidad Y Compromiso +1, Salvación Nacional +1, Aico -1, Alianza Verde -2, Conservador -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Centro Democrático +1, Gente En +1, Salvación Nacional +1, Nueva Fuerza Democratica +1, Dignidad Y Compromiso +1, Aico -1, Alianza Verde -2, Conservador -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -211,5 +211,243 @@
 "detalle": "5 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "De La U",
+"p": "De La U",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.546,
+"izq": 0.053
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.642,
+"izq": 0.228
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.849,
+"izq": 0.121
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Carlos Alberto Osorio Calderon",
+"p": "Andes-Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.397,
+"izq": 0.1
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "De La U",
+"p": "De La U",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.52,
+"izq": 0.062
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.573,
+"izq": 0.149
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.772,
+"izq": 0.206
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "German Alexander Velez Orozco",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.536,
+"izq": 0.021
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "De La U",
+"p": "De La U",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.344,
+"izq": 0.117
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.579,
+"izq": 0.15
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.792,
+"izq": 0.192
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Andres Guerra",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.428,
+"izq": 0.032
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.438,
+"izq": 0.257
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Carlos Alberto Osorio Calderon",
+"p": "Andes-Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.397
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "German Alexander Velez Orozco",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.536
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Andres Guerra",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.428
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.438
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 13,
+"fam": {
+"centroderecha": 5,
+"conservador": 2,
+"derecha": 2,
+"verde": 2,
+"independiente": 1,
+"liberal": 1
+}
+},
+{
+"anio": 2023,
+"curules": 13,
+"fam": {
+"centroderecha": 5,
+"derecha": 4,
+"independiente": 1,
+"conservador": 1,
+"liberal": 1,
+"centro": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": [
+"Gabriel Jaime Giraldo Bustamante (Centro Democrático)"
 ]
+}
+]
+}
 }

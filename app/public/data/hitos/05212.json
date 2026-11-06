@@ -112,7 +112,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (15 curules): Creemos 3, Alianza Verde 3, Cambio Radical 2, Liberal 2, Centro Democrático 1, De La U 1, Conservador 1, Nuevo Liberalismo 1, Asi - Mira 1",
-"detalle": "Frente a 2019: Alianza Verde +3, Creemos +3, Centro Democrático +1, Asi - Mira +1, Nuevo Liberalismo +1, Copacabana+Social -1, Mais -1, Copacabana 2020, Para La Gente -1, Cambio Radical -1, Liberal -1, Aico -1, Alianza Social Independiente -1, De La U -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Creemos +3, Alianza Verde +3, Centro Democrático +1, Asi - Mira +1, Nuevo Liberalismo +1, Copacabana 2020, Para La Gente -1, Cambio Radical -1, Mais -1, Alianza Social Independiente -1, Copacabana+Social -1, Aico -1, Liberal -1, De La U -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -213,5 +213,242 @@
 "detalle": "1 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.265,
+"izq": 0.157
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.439,
+"izq": 0.461
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.667,
+"izq": 0.264
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Hector Augusto Monsalve Restrepo",
+"p": "Social De La Unidad Nacional -  Cambio Radical -  Alianza Verde",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.296,
+"izq": 0.205
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Coalicion Alianza Verde Y Centro Esperanza",
+"p": "Coalicion Alianza Verde Y Centro Esperanza",
+"fam": "centro",
+"lado": "centro",
+"pct": 0.178,
+"izq": 0.197
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.464,
+"izq": 0.288
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.579,
+"izq": 0.388
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Johnnatan Andres Pineda Agudelo",
+"p": "Creemos",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.343,
+"izq": 0.039
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.254,
+"izq": 0.276
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.508,
+"izq": 0.293
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.599,
+"izq": 0.379
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.388,
+"izq": 0.074
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.323,
+"izq": 0.349
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Hector Augusto Monsalve Restrepo",
+"p": "Social De La Unidad Nacional -  Cambio Radical -  Alianza Verde",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.296
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Johnnatan Andres Pineda Agudelo",
+"p": "Creemos",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.343
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.388
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.323
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 15,
+"fam": {
+"centroderecha": 6,
+"liberal": 3,
+"independiente": 1,
+"conservador": 1,
+"verde": 1,
+"otros": 2,
+"progresista": 1
+}
+},
+{
+"anio": 2023,
+"curules": 15,
+"fam": {
+"centroderecha": 6,
+"verde": 4,
+"liberal": 2,
+"derecha": 1,
+"conservador": 1,
+"centro": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": []
+}
 ]
+}
 }

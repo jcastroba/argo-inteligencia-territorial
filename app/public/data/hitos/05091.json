@@ -93,7 +93,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (11 curules): Aico 3, Liberal 2, Nuevo Liberalismo 2, Centro Democrático 1, Conservador 1, Alianza Verde 1, De La U 1",
-"detalle": "Frente a 2019: Nuevo Liberalismo +2, Alianza Verde -1, Cambio Radical -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Nuevo Liberalismo +2, Cambio Radical -1, Alianza Verde -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -175,5 +175,246 @@
 "detalle": "Santiago Montoya Montoya (Liberal Colombiano, 978 votos aquí).",
 "fuente": "Registraduría MMV escrutinio 2026-07-17"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.398,
+"izq": 0.028
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.741,
+"izq": 0.18
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.899,
+"izq": 0.082
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Carlos Mario Villada Uribe",
+"p": "Alianza Verde",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.447,
+"izq": 0.447
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.678,
+"izq": 0.022
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.591,
+"izq": 0.11
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.819,
+"izq": 0.165
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Diego Arley De Jesus Guerra Gutierrez",
+"p": "Betania Nos Une",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.52,
+"izq": 0
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.545,
+"izq": 0.06
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.654,
+"izq": 0.141
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.816,
+"izq": 0.168
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.606,
+"izq": 0.019
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.448,
+"izq": 0.402
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Carlos Mario Villada Uribe",
+"p": "Alianza Verde",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.447
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Diego Arley De Jesus Guerra Gutierrez",
+"p": "Betania Nos Une",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.52
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.606
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.448
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 11,
+"fam": {
+"independiente": 3,
+"liberal": 2,
+"verde": 2,
+"centroderecha": 2,
+"conservador": 1,
+"derecha": 1
+}
+},
+{
+"anio": 2023,
+"curules": 11,
+"fam": {
+"independiente": 3,
+"liberal": 2,
+"centro": 2,
+"derecha": 1,
+"conservador": 1,
+"verde": 1,
+"centroderecha": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": [
+"Juan Carlos Palacio Fernandez (Liberal)"
 ]
+},
+{
+"anio": 2023,
+"propios": [
+"Juan Carlos Palacio Fernandez (Liberal)"
+]
+}
+]
+}
 }

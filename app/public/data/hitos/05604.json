@@ -157,7 +157,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (11 curules): Liberal 2, Aico 2, Conservador 2, Cambio Radical 2, De La U 1, Alianza Verde 1, Nuevo Liberalismo 1",
-"detalle": "Frente a 2019: Liberal +1, Conservador +1, Nuevo Liberalismo +1, Polo Democrático -1, De La U -1, Remedios Posible -1, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Conservador +1, Nuevo Liberalismo +1, Liberal +1, Polo Democrático -1, Remedios Posible -1, De La U -1, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -294,5 +294,242 @@
 "detalle": "3 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Cambio Radical",
+"p": "Cambio Radical",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.19,
+"izq": 0.194
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Sergio Fajardo Valderrama",
+"p": "Coalicion Colombia",
+"fam": "centro",
+"lado": "izquierda",
+"pct": 0.469,
+"izq": 0.611
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.546,
+"izq": 0.369
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "John Jairo Uribe Castrillon",
+"p": "Cambio Radical",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.346,
+"izq": 0.202
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.149,
+"izq": 0.162
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.377,
+"izq": 0.378
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.485,
+"izq": 0.484
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Albeiro Arenas Molina",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.519,
+"izq": 0.278
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Pacto Histórico",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.285,
+"izq": 0.332
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.454,
+"izq": 0.461
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.568,
+"izq": 0.568
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.615,
+"izq": 0.05
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Esteban Restrepo Taborda",
+"p": "Independientes",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.335,
+"izq": 0.543
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "John Jairo Uribe Castrillon",
+"p": "Cambio Radical",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.346
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Albeiro Arenas Molina",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.519
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.615
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Esteban Restrepo Taborda",
+"p": "Independientes",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.335
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 13,
+"fam": {
+"centroderecha": 6,
+"independiente": 2,
+"verde": 1,
+"conservador": 1,
+"liberal": 1,
+"otros": 1,
+"progresista": 1
+}
+},
+{
+"anio": 2023,
+"curules": 11,
+"fam": {
+"liberal": 2,
+"independiente": 2,
+"conservador": 2,
+"centroderecha": 3,
+"verde": 1,
+"centro": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": []
+}
 ]
+}
 }

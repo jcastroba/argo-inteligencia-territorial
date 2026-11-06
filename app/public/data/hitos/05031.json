@@ -129,7 +129,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (13 curules): De La U 4, Conservador 3, Liberal 3, Alianza Social Independiente 1, Alianza Verde 1, Aico 1",
-"detalle": "Frente a 2019: Liberal +2, Conservador +2, Alianza Verde +1, Aico +1, Cambio Radical -1, Alianza Social Independiente -1, Centro Democrático -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Conservador +2, Liberal +2, Alianza Verde +1, Aico +1, Cambio Radical -1, Alianza Social Independiente -1, Centro Democrático -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -239,5 +239,239 @@
 "detalle": "3 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Cambio Radical",
+"p": "Cambio Radical",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.325,
+"izq": 0.082
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.568,
+"izq": 0.322
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.822,
+"izq": 0.121
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Federico Gil Jaramillo",
+"p": "A Gran Alianza Por Amalfi Junos Hacemos La Diferencia",
+"fam": "centro",
+"lado": "centro",
+"pct": 0.66,
+"izq": 0
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.226,
+"izq": 0.101
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.434,
+"izq": 0.148
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.759,
+"izq": 0.209
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Wilmar Alonso Velez Londoño",
+"p": "El Desarrollo Territorial Nos Junta",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.345,
+"izq": 0.038
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.214,
+"izq": 0.172
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.615,
+"izq": 0.179
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.718,
+"izq": 0.243
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Andres Guerra",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.403,
+"izq": 0.055
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.275,
+"izq": 0.384
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Federico Gil Jaramillo",
+"p": "A Gran Alianza Por Amalfi Junos Hacemos La Diferencia",
+"fam": "centro",
+"lado": "centro",
+"pct": 0.66
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Wilmar Alonso Velez Londoño",
+"p": "El Desarrollo Territorial Nos Junta",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.345
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Andres Guerra",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.403
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.275
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 11,
+"fam": {
+"centroderecha": 5,
+"verde": 2,
+"derecha": 2,
+"liberal": 1,
+"conservador": 1
+}
+},
+{
+"anio": 2023,
+"curules": 13,
+"fam": {
+"centroderecha": 4,
+"conservador": 3,
+"liberal": 3,
+"verde": 2,
+"independiente": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": []
+}
 ]
+}
 }

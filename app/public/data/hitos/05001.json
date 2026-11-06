@@ -136,7 +136,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (21 curules): Creemos 8, Centro Democrático 5, Conservador 2, Liberal 1, Pacto Histórico 1, Alianza Verde 1, Juntos 1, Alianza Social Independiente 1, Independientes 1",
-"detalle": "Frente a 2019: Creemos +8, Alianza Social Independiente +1, Juntos +1, Pacto Histórico +1, Alianza Verde -1, Estamos Listas Colombia -1, De La U -1, Liberal -1, Conservador -1, Todos Juntos -1, Independientes -1, Centro Democrático -2, Coalicion Cambio Radical - Mira -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Creemos +8, Juntos +1, Alianza Social Independiente +1, Pacto Histórico +1, Estamos Listas Colombia -1, Todos Juntos -1, Alianza Verde -1, Conservador -1, De La U -1, Liberal -1, Independientes -1, Centro Democrático -2, Coalicion Cambio Radical - Mira -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -262,5 +262,281 @@
 "detalle": "39 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.427,
+"izq": 0.182
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.536,
+"izq": 0.388
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.724,
+"izq": 0.215
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Daniel Quintero Calle",
+"p": "Independientes",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.388,
+"izq": 0.423
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.267,
+"izq": 0.204
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.536,
+"izq": 0.246
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.627,
+"izq": 0.339
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Federico Andres Gutierrez Zuluaga",
+"p": "Creemos",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.736,
+"izq": 0.128
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.37,
+"izq": 0.259
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.552,
+"izq": 0.249
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.645,
+"izq": 0.332
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Andres Guerra",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.302,
+"izq": 0.071
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.468,
+"izq": 0.24
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Daniel Quintero Calle",
+"p": "Independientes",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.388
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Federico Andres Gutierrez Zuluaga",
+"p": "Creemos",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.736
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Andres Guerra",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.302
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.468
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 21,
+"fam": {
+"derecha": 7,
+"conservador": 3,
+"liberal": 2,
+"progresista": 2,
+"verde": 2,
+"centroderecha": 3,
+"independiente": 2
+}
+},
+{
+"anio": 2023,
+"curules": 21,
+"fam": {
+"centroderecha": 9,
+"derecha": 5,
+"conservador": 2,
+"liberal": 1,
+"progresista": 2,
+"verde": 2
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": [
+"Alvaro Munera Builes (Conservador)",
+"Roque Eugenio Arismendy Jaramillo (Centro Democrático)",
+"Luis Carlos Ochoa Tobon (Liberal)",
+"Veronica Arango Garcia (Centro Democrático)",
+"Juan Esteban Villegas Aristizabal (Conservador)",
+"Jairo Enrique Ruiz Tamayo (De La U)",
+"Luis Gabriel Gomez Grisales (Centro Democrático)",
+"Ruben Dario Callejas Gomez (Liberal)",
+"Rogelio De Jesus Zapata Alzate (Alianza Verde)",
+"Nestor Mauricio Caly Padilla (Coalicion Cambio Radical - Mira)",
+"Jose Luis Noreña Restrepo (Centro Democrático)",
+"Jorge Ivan Restrepo Restrepo (Centro Democrático)",
+"Luis Eduardo Pelaez Jaramillo (Queremos)",
+"Diego Fernando Diaz Patiño (Centro Democrático)",
+"John Alexander Osorio Osorio (Coalicion Cambio Radical - Mira)",
+"Maria Eugenia Lopera Monsalve (Liberal)",
+"Camilo Andres Calle Ochoa (Alianza Verde)",
+"Rodrigo Alberto Mendoza Vega (De La U)"
 ]
+},
+{
+"anio": 2023,
+"propios": [
+"Andres Felipe Bedoya Rendon (Creemos)",
+"Veronica Arango Garcia (Centro Democrático)",
+"Mateo Escobar Valencia (Creemos)",
+"Luis Gabriel Gomez Grisales (Centro Democrático)",
+"Walter Adier Arias Tobon (Conservador)",
+"David Fernando Ruiz Gomez (Creemos)",
+"Julieth Zulema Zapata Cardona (Creemos)",
+"Nestor Mauricio Caly Padilla (Juntos)",
+"Juan Felipe Velez Alvarez (Creemos)",
+"Jose Luis Noreña Restrepo (Centro Democrático)",
+"Luis Eduardo Pelaez Jaramillo (Renace)",
+"Juan Esteban Villegas Aristizabal (Conservador)",
+"Edison Antonio Restrepo Ruiz (Centro Democrático)",
+"Jorge Alonso Correa Betancur (Conservador)",
+"Camilo Andres Calle Ochoa (Alianza Verde)",
+"Hernan Dario Torres Alzate (Liberal)",
+"Walter Manuel Salas Quinto (Independientes)",
+"Rogelio De Jesus Zapata Alzate (Alianza Verde)",
+"Juan David Muñoz Quintero (Alianza Verde)"
+]
+}
+]
+}
 }

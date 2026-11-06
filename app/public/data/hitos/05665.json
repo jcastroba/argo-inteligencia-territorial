@@ -120,7 +120,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (13 curules): Liberal 5, Conservador 2, Democrata Colombiano 1, Cambio Radical 1, De La U 1, Creemos 1, Centro Democrático 1, Mais 1",
-"detalle": "Frente a 2019: Mais +1, Creemos +1, Democrata Colombiano +1, Liberal +1, Conservador +1, Centro Democrático -1, Alianza Verde -1, De La U -1, Cambio Radical -1, Alianza Social Independiente -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Creemos +1, Mais +1, Conservador +1, Liberal +1, Democrata Colombiano +1, Cambio Radical -1, Alianza Social Independiente -1, Centro Democrático -1, Alianza Verde -1, De La U -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -194,5 +194,244 @@
 "detalle": "3 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.405,
+"izq": 0.035
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.601,
+"izq": 0.255
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.767,
+"izq": 0.212
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Leyda Adriana Ortega Almario",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.443,
+"izq": 0.001
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.395,
+"izq": 0.044
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.351,
+"izq": 0.251
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.703,
+"izq": 0.278
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Never Jacinto Carvajal Miranda",
+"p": "San Pedro De Uraba Grande Y Sostenible",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.43,
+"izq": 0.004
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.381,
+"izq": 0.106
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.599,
+"izq": 0.27
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.717,
+"izq": 0.269
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.434,
+"izq": 0.043
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.542,
+"izq": 0.571
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Leyda Adriana Ortega Almario",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.443
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Never Jacinto Carvajal Miranda",
+"p": "San Pedro De Uraba Grande Y Sostenible",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.43
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.434
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.542
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 13,
+"fam": {
+"liberal": 4,
+"centroderecha": 4,
+"derecha": 2,
+"conservador": 1,
+"verde": 2
+}
+},
+{
+"anio": 2023,
+"curules": 13,
+"fam": {
+"liberal": 5,
+"conservador": 2,
+"otros": 1,
+"centroderecha": 3,
+"derecha": 1,
+"progresista": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": [
+"Maria Eugenia Lopera Monsalve (Liberal)"
 ]
+},
+{
+"anio": 2023,
+"propios": [
+"Hernan Dario Torres Alzate (Liberal)"
+]
+}
+]
+}
 }

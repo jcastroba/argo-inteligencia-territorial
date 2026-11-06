@@ -102,7 +102,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (9 curules): Centro Democrático 3, De La U 2, Nuevo Liberalismo 1, Liberal 1, Creemos 1, Alianza Verde 1",
-"detalle": "Frente a 2019: Creemos +1, Nuevo Liberalismo +1, Liberal -1, Conservador -1, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Creemos +1, Nuevo Liberalismo +1, Conservador -1, Liberal -1, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -202,5 +202,243 @@
 "detalle": "9 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.457,
+"izq": 0.09
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.659,
+"izq": 0.266
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.829,
+"izq": 0.124
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Nolber De Jesus Bedoya Puerta",
+"p": "El Cambio Que El Retiro Quiere",
+"fam": "independiente",
+"lado": null,
+"pct": 0.562,
+"izq": 0
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.477,
+"izq": 0.088
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.672,
+"izq": 0.119
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.803,
+"izq": 0.173
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Santiago Montoya Giraldo",
+"p": "El Retiro Entre Todos",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.43,
+"izq": 0
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.603,
+"izq": 0.121
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.645,
+"izq": 0.125
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.814,
+"izq": 0.168
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Andres Guerra",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.351,
+"izq": 0.025
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.419,
+"izq": 0.179
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Nolber De Jesus Bedoya Puerta",
+"p": "El Cambio Que El Retiro Quiere",
+"fam": "independiente",
+"lado": null,
+"pct": 0.562
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Santiago Montoya Giraldo",
+"p": "El Retiro Entre Todos",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.43
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Andres Guerra",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.351
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.419
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 11,
+"fam": {
+"derecha": 3,
+"liberal": 2,
+"centroderecha": 4,
+"conservador": 1,
+"verde": 1
+}
+},
+{
+"anio": 2023,
+"curules": 9,
+"fam": {
+"derecha": 3,
+"centroderecha": 3,
+"centro": 1,
+"liberal": 1,
+"verde": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": [
+"Luis Gabriel Gomez Grisales (Centro Democrático)"
 ]
+},
+{
+"anio": 2023,
+"propios": [
+"Luis Gabriel Gomez Grisales (Centro Democrático)"
+]
+}
+]
+}
 }

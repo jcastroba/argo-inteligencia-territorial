@@ -84,7 +84,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (9 curules): Liberal 2, Alianza Verde 2, Conservador 2, Alianza Democrática Amplia 1, Cambio Radical 1, Alianza Social Independiente 1",
-"detalle": "Frente a 2019: Alianza Democrática Amplia +1, Alianza Social Independiente +1, Centro Democrático -1, Conservador -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Alianza Social Independiente +1, Alianza Democrática Amplia +1, Centro Democrático -1, Conservador -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -183,5 +183,239 @@
 "detalle": "2 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.268,
+"izq": 0.036
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.653,
+"izq": 0.218
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.827,
+"izq": 0.136
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Carlos Alberto Restrepo Gonzalez",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.395,
+"izq": 0.353
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.417,
+"izq": 0.054
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.422,
+"izq": 0.147
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.784,
+"izq": 0.203
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Carolina Andrea Sosa Gomez",
+"p": "Coalicion Maceo Incluyente",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.342,
+"izq": 0
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.386,
+"izq": 0.115
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.575,
+"izq": 0.201
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.742,
+"izq": 0.242
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.485,
+"izq": 0.028
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.314,
+"izq": 0.379
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Carlos Alberto Restrepo Gonzalez",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.395
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Carolina Andrea Sosa Gomez",
+"p": "Coalicion Maceo Incluyente",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.342
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.485
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.314
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 9,
+"fam": {
+"conservador": 3,
+"liberal": 2,
+"verde": 2,
+"centroderecha": 1,
+"derecha": 1
+}
+},
+{
+"anio": 2023,
+"curules": 9,
+"fam": {
+"liberal": 2,
+"verde": 3,
+"conservador": 2,
+"independiente": 1,
+"centroderecha": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": []
+}
 ]
+}
 }

@@ -147,7 +147,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (11 curules): Volvamos A Creer 2, Liberal 2, Alianza Verde 2, Conservador 2, Aico 1, Nuevo Liberalismo 1, Independientes Polo 1",
-"detalle": "Frente a 2019: Volvamos A Creer +2, Alianza Verde +1, Independientes Polo +1, Nuevo Liberalismo +1, Conservador +1, Polo Democrático -1, De La U -1, Liberal -1, Cambio Radical -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Volvamos A Creer +2, Independientes Polo +1, Alianza Verde +1, Conservador +1, Nuevo Liberalismo +1, Polo Democrático -1, De La U -1, Liberal -1, Cambio Radical -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -256,5 +256,244 @@
 "detalle": "2 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Cambio Radical",
+"p": "Cambio Radical",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.422,
+"izq": 0.059
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.332,
+"izq": 0.393
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.625,
+"izq": 0.356
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Jamel De Jesus Mejia Vasquez",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.505,
+"izq": 0.028
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Cambio Radical",
+"p": "Cambio Radical",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.251,
+"izq": 0.087
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.386,
+"izq": 0.387
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.51,
+"izq": 0.476
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Juan Carlos Acevedo Alzate",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.45,
+"izq": 0
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.391,
+"izq": 0.276
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.447,
+"izq": 0.45
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.494,
+"izq": 0.494
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.634,
+"izq": 0.057
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.457,
+"izq": 0.648
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Jamel De Jesus Mejia Vasquez",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.505
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Juan Carlos Acevedo Alzate",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.45
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.634
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.457
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 11,
+"fam": {
+"liberal": 3,
+"centroderecha": 4,
+"progresista": 1,
+"verde": 1,
+"independiente": 1,
+"conservador": 1
+}
+},
+{
+"anio": 2023,
+"curules": 11,
+"fam": {
+"otros": 2,
+"liberal": 2,
+"verde": 2,
+"conservador": 2,
+"independiente": 1,
+"centro": 1,
+"progresista": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": [
+"Luis Carlos Ochoa Tobon (Liberal)"
 ]
+},
+{
+"anio": 2023,
+"propios": []
+}
+]
+}
 }

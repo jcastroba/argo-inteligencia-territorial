@@ -139,7 +139,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (15 curules): Conservador 3, Liberal 2, Nuevo Liberalismo 2, Coalicion Juntos Caucasia 2, De La U 1, Polo Democrático 1, En Marcha 1, Mais 1, Colombia Renaciente 1, Aico 1",
-"detalle": "Frente a 2019: Coalicion Juntos Caucasia +2, Nuevo Liberalismo +2, Conservador +2, Polo Democrático +1, Colombia Renaciente +1, En Marcha +1, De Reivindicacion Etnica\"Pre -1, Liberal -1, Alianza Verde -1, De La U -2, Cambio Radical -2, Alianza Social Independiente -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Conservador +2, Nuevo Liberalismo +2, Coalicion Juntos Caucasia +2, Colombia Renaciente +1, En Marcha +1, Polo Democrático +1, De Reivindicacion Etnica\"Pre -1, Alianza Verde -1, Liberal -1, Alianza Social Independiente -2, Cambio Radical -2, De La U -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -231,5 +231,242 @@
 "detalle": "2 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "De La U",
+"p": "De La U",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.229,
+"izq": 0.102
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.425,
+"izq": 0.452
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.551,
+"izq": 0.412
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Leiderman Ortiz Berrio",
+"p": "De La U",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.413,
+"izq": 0.011
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.204,
+"izq": 0.173
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.399,
+"izq": 0.399
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.516,
+"izq": 0.516
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Jhoan Oderis Montes Cortes",
+"p": "Coalicion Hagamoslo Todos Juntos Por Caucasia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.308,
+"izq": 0.458
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Pacto Histórico",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.294,
+"izq": 0.392
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.512,
+"izq": 0.517
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.58,
+"izq": 0.58
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.484,
+"izq": 0.068
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.432,
+"izq": 0.562
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Leiderman Ortiz Berrio",
+"p": "De La U",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.413
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Jhoan Oderis Montes Cortes",
+"p": "Coalicion Hagamoslo Todos Juntos Por Caucasia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.308
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.484
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.432
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 15,
+"fam": {
+"liberal": 3,
+"centroderecha": 5,
+"verde": 3,
+"progresista": 1,
+"independiente": 2,
+"conservador": 1
+}
+},
+{
+"anio": 2023,
+"curules": 15,
+"fam": {
+"conservador": 3,
+"liberal": 2,
+"centro": 2,
+"independiente": 3,
+"centroderecha": 1,
+"progresista": 2,
+"verde": 2
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": []
+}
 ]
+}
 }

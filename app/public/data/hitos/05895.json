@@ -257,5 +257,239 @@
 "detalle": "1 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.218,
+"izq": 0.088
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.437,
+"izq": 0.452
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.616,
+"izq": 0.349
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Victor Dario Perlaza Hinestroza",
+"p": "Conservador Colombiano - Centro Democratico - Cambio Radical",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.546,
+"izq": 0
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.216,
+"izq": 0.095
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.35,
+"izq": 0.351
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.536,
+"izq": 0.439
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Andres Emilio Lujan Monroy",
+"p": "Coalicion  Liberal Y  De La U",
+"fam": "liberal",
+"lado": "derecha",
+"pct": 0.461,
+"izq": 0.064
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.291,
+"izq": 0.336
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.485,
+"izq": 0.491
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.582,
+"izq": 0.582
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.635,
+"izq": 0.038
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.35,
+"izq": 0.523
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Victor Dario Perlaza Hinestroza",
+"p": "Conservador Colombiano - Centro Democratico - Cambio Radical",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.546
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Andres Emilio Lujan Monroy",
+"p": "Coalicion  Liberal Y  De La U",
+"fam": "liberal",
+"lado": "derecha",
+"pct": 0.461
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.635
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.35
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 13,
+"fam": {
+"liberal": 3,
+"conservador": 3,
+"centroderecha": 3,
+"verde": 3,
+"derecha": 1
+}
+},
+{
+"anio": 2023,
+"curules": 13,
+"fam": {
+"liberal": 5,
+"conservador": 3,
+"verde": 3,
+"progresista": 1,
+"centroderecha": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": []
+}
 ]
+}
 }

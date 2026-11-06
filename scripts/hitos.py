@@ -223,6 +223,22 @@ def cambios(dane):
     return out
 
 
+def serie(dane, concejo, asamblea):
+    """Structured data for the horizontal timeline: main contests with the left-side share, mayors and governors
+    by term, Concejo seats by family and own deputies."""
+    con = []
+    for e, c in SEQ + SEQ_GOB:
+        g = ganador(e, c, dane)
+        if not g: continue
+        sh = shares(e, c, dane, 'lado')
+        con.append({'f': ELEC[e]['fecha'], 'e': e, 'c': c, 'nom': nombre(e, c), 'g': g['quien'], 'p': corto(g['partido']), 'fam': g['familia'],
+                    'lado': g['lado'], 'pct': round(g['pct'], 3), 'izq': round(sh[0].get('izquierda', (0, 0))[1], 3) if sh else None})
+    periodo = {'territoriales2019': (2020, 2023), 'territoriales2023': (2024, 2027)}
+    mandato = lambda c: [{'desde': periodo[e][0], 'hasta': periodo[e][1], 'g': g['quien'], 'p': corto(g['partido']), 'fam': g['familia'], 'lado': g['lado'], 'pct': round(g['pct'], 3)}
+                         for e in periodo for g in [ganador(e, c, dane)] if g]
+    return {'contiendas': con, 'alcaldes': mandato('alcalde'), 'gobernacion': mandato('gobernador'), 'concejo': concejo.get(dane, []), 'asamblea': asamblea.get(dane, [])}
+
+
 def electos_lista(e, corp, curules, circ):
     """Elected candidates of a department-wide list contest: party seats by D'Hondt, then preferential order."""
     f = CANON / f'{e}.parquet'
@@ -261,6 +277,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     codigos = json.loads((ROOT / 'app/public/geo/municipios_codigos.json').read_text(encoding='utf8'))
     hitos = defaultdict(list)
+    concejo_fam, asamblea_propios = defaultdict(list), defaultdict(list)
 
     # Department-wide list contests: who is elected, and from where.
     for e, corp, cur, circ in [('congreso2022', 'camara', 17, 'territorial'), ('congreso2026', 'camara', 17, 'territorial'),
@@ -279,6 +296,7 @@ def main():
                 tit = (f"{anio(e)} · Asamblea: {propios[0]['nombre']} ({corto(propios[0]['partido'])}) con base aquí" if len(propios) == 1 else
                        f"{anio(e)} · Asamblea: {len(propios)} diputados con base aquí" if propios else f"{anio(e)} · Asamblea: sin diputado propio")
                 hitos[dane].append(h(e, 'asamblea', tit, txt, c=corp))
+                asamblea_propios[dane].append({'anio': int(anio(e)), 'propios': [f"{x['nombre']} ({corto(x['partido'])})" for x in propios]})
             elif propios:
                 tit = (f"{anio(e)} · {CORP[corp]}: {propios[0]['nombre']} ({corto(propios[0]['partido'])}) elegido con base aquí" if len(propios) == 1
                        else f"{anio(e)} · {CORP[corp]}: {len(propios)} elegidos con base aquí")
@@ -313,6 +331,9 @@ def main():
         for dane, r in d['mun'].items():
             cur = tamano_concejo(tam.get(dane, 7))
             s = dhondt(r['p'], cur, r.get('b') or 0)
+            fam = defaultdict(int)
+            for k, n in s.items(): fam[clasif(P[k], e, 'concejo', dane)[0]] += n
+            concejo_fam[dane].append({'anio': int(anio(e)), 'curules': cur, 'fam': dict(fam)})
             s = {corto(P[k]): n for k, n in s.items()}
             hitos[dane].append({**h(e, 'concejo', f"{anio(e)} · Concejo ({cur} curules): " + ', '.join(f"{k} {n}" for k, n in sorted(s.items(), key=lambda x: -x[1])),
                                      'Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.', c='concejo'), '_s': s})
@@ -340,7 +361,7 @@ def main():
     for dane in codigos:
         hs = hitos[dane] + resultados(dane) + giros(dane) + cambios(dane)
         hs.sort(key=lambda x: (x['fecha'], x['tipo']))
-        (OUT / f'{dane}.json').write_text(json.dumps({'dane': dane, 'n': codigos[dane]['n'], 'hitos': hs}, ensure_ascii=False, indent=0), encoding='utf8')
+        (OUT / f'{dane}.json').write_text(json.dumps({'dane': dane, 'n': codigos[dane]['n'], 'hitos': hs, 'serie': serie(dane, concejo_fam, asamblea_propios)}, ensure_ascii=False, indent=0), encoding='utf8')
     cuenta = defaultdict(int)
     for dane in codigos:
         for x in json.loads((OUT / f'{dane}.json').read_text(encoding='utf8'))['hitos']: cuenta[x['tipo']] += 1

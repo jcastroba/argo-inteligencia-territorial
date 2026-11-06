@@ -119,7 +119,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (11 curules): Conservador 4, Tamesis Avanza 3, Alianza Social Independiente 2, Consenso Politico 1, De La U 1",
-"detalle": "Frente a 2019: Tamesis Avanza +3, Alianza Social Independiente +2, Consenso Politico +1, Alianza Verde -1, De La U -1, Cambio Radical -1, Conservador -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Tamesis Avanza +3, Alianza Social Independiente +2, Consenso Politico +1, Cambio Radical -1, Alianza Verde -1, De La U -1, Conservador -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -193,5 +193,240 @@
 "detalle": "Jose Gregorio Orjuela Perez (Centro Democrático, 1.233 votos aquí).",
 "fuente": "Registraduría MMV escrutinio 2026-07-17"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.436,
+"izq": 0.076
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.609,
+"izq": 0.322
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.799,
+"izq": 0.157
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Juan Martin Vasquez Hincapie",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.644,
+"izq": 0.308
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.695,
+"izq": 0.068
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.504,
+"izq": 0.192
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.731,
+"izq": 0.248
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Juan Pablo Perez Ramirez",
+"p": "Tamesis Avanza",
+"fam": "independiente",
+"lado": null,
+"pct": 0.538,
+"izq": 0
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.37,
+"izq": 0.162
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.505,
+"izq": 0.24
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.685,
+"izq": 0.297
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.355,
+"izq": 0.026
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Luis Fernando Suarez Velez",
+"p": "Unidos Por Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.252,
+"izq": 0.287
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Juan Martin Vasquez Hincapie",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.644
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Juan Pablo Perez Ramirez",
+"p": "Tamesis Avanza",
+"fam": "independiente",
+"lado": null,
+"pct": 0.538
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.355
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Luis Fernando Suarez Velez",
+"p": "Unidos Por Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.252
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 11,
+"fam": {
+"conservador": 7,
+"centroderecha": 3,
+"verde": 1
+}
+},
+{
+"anio": 2023,
+"curules": 11,
+"fam": {
+"conservador": 4,
+"otros": 4,
+"verde": 2,
+"centroderecha": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": [
+"Jorge Alonso Correa Betancur (Conservador)"
 ]
+},
+{
+"anio": 2023,
+"propios": [
+"Jorge Alonso Correa Betancur (Conservador)"
+]
+}
+]
+}
 }

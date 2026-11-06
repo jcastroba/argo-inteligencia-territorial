@@ -112,7 +112,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (13 curules): Alianza Verde 3, Conservador 3, Centro Democrático 1, Liberal 1, De La U 1, Fuerza Ciudadana 1, Cambio Radical 1, Mais 1, Nuevo Liberalismo 1",
-"detalle": "Frente a 2019: Alianza Verde +2, Conservador +2, Nuevo Liberalismo +1, Fuerza Ciudadana +1, Centro Democrático -1, Polo Democrático -1, De La U -1, Liberal -1, Aico -1, Alianza Social Independiente -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Alianza Verde +2, Conservador +2, Fuerza Ciudadana +1, Nuevo Liberalismo +1, Alianza Social Independiente -1, Centro Democrático -1, Polo Democrático -1, Aico -1, De La U -1, Liberal -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -230,5 +230,243 @@
 "detalle": "4 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.295,
+"izq": 0.082
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.501,
+"izq": 0.426
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.647,
+"izq": 0.315
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Faber Enrique Trespalacio",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.268,
+"izq": 0.302
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.357,
+"izq": 0.12
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.372,
+"izq": 0.372
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.491,
+"izq": 0.491
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Marco Fidel Trespalacio Bulloso",
+"p": "Alianza Verde",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.402,
+"izq": 0.618
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.241,
+"izq": 0.299
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.463,
+"izq": 0.468
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.563,
+"izq": 0.563
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.51,
+"izq": 0.057
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.552,
+"izq": 0.643
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Faber Enrique Trespalacio",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.268
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Marco Fidel Trespalacio Bulloso",
+"p": "Alianza Verde",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.402
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.51
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.552
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 13,
+"fam": {
+"liberal": 2,
+"centroderecha": 3,
+"derecha": 2,
+"verde": 2,
+"progresista": 2,
+"conservador": 1,
+"independiente": 1
+}
+},
+{
+"anio": 2023,
+"curules": 13,
+"fam": {
+"verde": 3,
+"conservador": 3,
+"derecha": 1,
+"liberal": 1,
+"centroderecha": 2,
+"progresista": 2,
+"centro": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": []
+}
 ]
+}
 }

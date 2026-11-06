@@ -94,7 +94,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (11 curules): Liberal 4, Centro Democrático 1, De La U 1, Alianza Social Independiente 1, Coalicion Juntos Sopetran 1, Alianza Verde 1, Equipo Sopetran 1, Conservador 1",
-"detalle": "Frente a 2019: Liberal +2, Equipo Sopetran +1, Coalicion Juntos Sopetran +1, Alianza Social Independiente +1, Centro Democrático -1, Ada -1, De Reivindicacion Etnica\"Pre -1, De La U -1, Cambio Radical -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Liberal +2, Equipo Sopetran +1, Alianza Social Independiente +1, Coalicion Juntos Sopetran +1, Cambio Radical -1, De Reivindicacion Etnica\"Pre -1, Centro Democrático -1, Ada -1, De La U -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -176,5 +176,242 @@
 "detalle": "1 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "De La U",
+"p": "De La U",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.297,
+"izq": 0.054
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.558,
+"izq": 0.31
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.775,
+"izq": 0.177
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Diego Alejandro Villa Valderrama",
+"p": "Todos Por Sopetran",
+"fam": "independiente",
+"lado": null,
+"pct": 0.403,
+"izq": 0
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Coalicion Alianza Verde Y Centro Esperanza",
+"p": "Coalicion Alianza Verde Y Centro Esperanza",
+"fam": "centro",
+"lado": "centro",
+"pct": 0.25,
+"izq": 0.068
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.501,
+"izq": 0.193
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.737,
+"izq": 0.245
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Tatiana Alexandra Carballo Hoyos",
+"p": "Sopetran Es El Momento",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.454,
+"izq": 0.049
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.506,
+"izq": 0.137
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.414,
+"izq": 0.237
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.698,
+"izq": 0.287
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.474,
+"izq": 0.019
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.42,
+"izq": 0.397
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Diego Alejandro Villa Valderrama",
+"p": "Todos Por Sopetran",
+"fam": "independiente",
+"lado": null,
+"pct": 0.403
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Tatiana Alexandra Carballo Hoyos",
+"p": "Sopetran Es El Momento",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.454
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.474
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Andres Julian Rendon Cardona",
+"p": "Por Antioquia Firme",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.42
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 11,
+"fam": {
+"derecha": 2,
+"liberal": 2,
+"centroderecha": 3,
+"verde": 1,
+"independiente": 2,
+"conservador": 1
+}
+},
+{
+"anio": 2023,
+"curules": 11,
+"fam": {
+"liberal": 4,
+"derecha": 1,
+"centroderecha": 1,
+"verde": 2,
+"independiente": 1,
+"otros": 1,
+"conservador": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": []
+}
 ]
+}
 }

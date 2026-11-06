@@ -139,7 +139,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (13 curules): Cambio Radical 2, Liberal 2, De La U 2, Aico 2, Conservador 2, Centro Democratico -  Mira 1, Creemos 1, Nuevo Liberalismo 1",
-"detalle": "Frente a 2019: Centro Democratico -  Mira +1, Creemos +1, Nuevo Liberalismo +1, Aico +1, Centro Democratico-  Mira -1, Conservador -1, De La U -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Creemos +1, Centro Democratico -  Mira +1, Aico +1, Nuevo Liberalismo +1, Centro Democratico-  Mira -1, Conservador -1, De La U -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -248,5 +248,240 @@
 "detalle": "4 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "De La U",
+"p": "De La U",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.312,
+"izq": 0.059
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.503,
+"izq": 0.31
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.642,
+"izq": 0.337
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Jorge Augusto Tobon Castro",
+"p": "De La U",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.57,
+"izq": 0.333
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Coalicion Alianza Verde Y Centro Esperanza",
+"p": "Coalicion Alianza Verde Y Centro Esperanza",
+"fam": "centro",
+"lado": "centro",
+"pct": 0.289,
+"izq": 0.052
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.354,
+"izq": 0.355
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.568,
+"izq": 0.409
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Guillermo Jose Cardona Moreno",
+"p": "Acuerdo De Coalicion Politica Y Programatica",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.466,
+"izq": 0.475
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "De La U",
+"p": "De La U",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.258,
+"izq": 0.21
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.483,
+"izq": 0.397
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.58,
+"izq": 0.405
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.621,
+"izq": 0.041
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.515,
+"izq": 0.592
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Jorge Augusto Tobon Castro",
+"p": "De La U",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.57
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Guillermo Jose Cardona Moreno",
+"p": "Acuerdo De Coalicion Politica Y Programatica",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.466
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.621
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.515
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 13,
+"fam": {
+"centroderecha": 6,
+"conservador": 3,
+"liberal": 2,
+"derecha": 1,
+"independiente": 1
+}
+},
+{
+"anio": 2023,
+"curules": 13,
+"fam": {
+"centroderecha": 5,
+"liberal": 2,
+"independiente": 2,
+"conservador": 2,
+"derecha": 1,
+"centro": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": []
+}
 ]
+}
 }

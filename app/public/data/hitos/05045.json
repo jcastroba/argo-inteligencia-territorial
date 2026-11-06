@@ -103,7 +103,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (17 curules): Liberal 4, Alianza Social Independiente 2, Romerista 2, Conservador 2, Mais 2, Coalicion Juntos Apartado 1, Colombia Renaciente 1, Alianza Verde 1, Polo Democrático 1, De La U 1",
-"detalle": "Frente a 2019: Romerista +2, Polo Democrático +1, Liberal +1, Mais +1, Coalicion Juntos Apartado +1, Conservador +1, Alianza Social Independiente +1, Centro Democratico-  Mira -1, De La U -1, Aico -1, Alianza Verde -1, Trabajadores Bananeros Nueva Alternativa -1, Cambio Radical -1, Civico Canizalistas -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Romerista +2, Mais +1, Alianza Social Independiente +1, Conservador +1, Coalicion Juntos Apartado +1, Polo Democrático +1, Liberal +1, Trabajadores Bananeros Nueva Alternativa -1, Centro Democratico-  Mira -1, Alianza Verde -1, Cambio Radical -1, Aico -1, De La U -1, Civico Canizalistas -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -195,5 +195,243 @@
 "detalle": "6 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Centro Democrático",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.185,
+"izq": 0.141
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Gustavo Francisco Petro Urrego",
+"p": "Colombia Humana",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.393,
+"izq": 0.549
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Gustavo Francisco Petro Urrego",
+"p": "Colombia Humana",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.501,
+"izq": 0.501
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Felipe Benicio Cañizalez Palacios",
+"p": "Avancemos Juntos",
+"fam": "independiente",
+"lado": null,
+"pct": 0.532,
+"izq": 0.079
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.201,
+"izq": 0.178
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.535,
+"izq": 0.535
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.65,
+"izq": 0.65
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Hector Rangel Palacios Rodriguez",
+"p": "Unidos Por La Vida",
+"fam": "verde",
+"lado": "centro",
+"pct": 0.507,
+"izq": 0.013
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Pacto Histórico",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.305,
+"izq": 0.398
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.595,
+"izq": 0.598
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.663,
+"izq": 0.663
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.443,
+"izq": 0.054
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.264,
+"izq": 0.443
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Felipe Benicio Cañizalez Palacios",
+"p": "Avancemos Juntos",
+"fam": "independiente",
+"lado": null,
+"pct": 0.532
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Hector Rangel Palacios Rodriguez",
+"p": "Unidos Por La Vida",
+"fam": "verde",
+"lado": "centro",
+"pct": 0.507
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.443
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.264
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 17,
+"fam": {
+"liberal": 3,
+"verde": 4,
+"centroderecha": 3,
+"independiente": 3,
+"derecha": 1,
+"otros": 1,
+"progresista": 1,
+"conservador": 1
+}
+},
+{
+"anio": 2023,
+"curules": 17,
+"fam": {
+"liberal": 4,
+"verde": 4,
+"independiente": 3,
+"conservador": 2,
+"progresista": 3,
+"centroderecha": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": []
+}
 ]
+}
 }

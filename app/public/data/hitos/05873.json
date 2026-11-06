@@ -165,7 +165,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (9 curules): De La U 2, Conservador 2, Aico 1, Cambio Radical 1, Gente En 1, Mais 1, Ecologista Colombiano 1",
-"detalle": "Frente a 2019: De La U +2, Conservador +2, Gente En +1, Ecologista Colombiano +1, Mais -1, Polo Democrático -1, Cambio Radical -1, Liberal -1, Alianza Verde -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Conservador +2, De La U +2, Ecologista Colombiano +1, Gente En +1, Cambio Radical -1, Mais -1, Polo Democrático -1, Liberal -1, Alianza Verde -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -274,5 +274,239 @@
 "detalle": "1 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Cambio Radical",
+"p": "Cambio Radical",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.553,
+"izq": 0.103
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Sergio Fajardo Valderrama",
+"p": "Coalicion Colombia",
+"fam": "centro",
+"lado": "izquierda",
+"pct": 0.3,
+"izq": 0.589
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Gustavo Francisco Petro Urrego",
+"p": "Colombia Humana",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.619,
+"izq": 0.619
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Felix Neftelio Santos Pestaña",
+"p": "Por Un Vigia Mejor El Cambio Es Ahora",
+"fam": "independiente",
+"lado": null,
+"pct": 0.518,
+"izq": 0
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.363,
+"izq": 0.011
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.707,
+"izq": 0.71
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.848,
+"izq": 0.848
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Jhoselin Lozano Mena",
+"p": "Vigia Merece Mas",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.449,
+"izq": 0.433
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "De La U",
+"p": "De La U",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.501,
+"izq": 0.136
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.763,
+"izq": 0.766
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.824,
+"izq": 0.824
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.77,
+"izq": 0.043
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.626,
+"izq": 0.671
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Felix Neftelio Santos Pestaña",
+"p": "Por Un Vigia Mejor El Cambio Es Ahora",
+"fam": "independiente",
+"lado": null,
+"pct": 0.518
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Jhoselin Lozano Mena",
+"p": "Vigia Merece Mas",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.449
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.77
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Luis Emilio Perez Gutierrez",
+"p": "Piensa En Grande",
+"fam": "verde",
+"lado": "izquierda",
+"pct": 0.626
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 9,
+"fam": {
+"progresista": 3,
+"centroderecha": 2,
+"verde": 2,
+"independiente": 1,
+"liberal": 1
+}
+},
+{
+"anio": 2023,
+"curules": 9,
+"fam": {
+"centroderecha": 3,
+"conservador": 2,
+"independiente": 2,
+"progresista": 1,
+"otros": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": []
+}
 ]
+}
 }

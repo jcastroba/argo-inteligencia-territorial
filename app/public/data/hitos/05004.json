@@ -148,5 +148,239 @@
 "detalle": "Daniel Restrepo Carmona (Conservador Colombiano, 268 votos aquí).",
 "fuente": "Registraduría MMV escrutinio 2026-07-17"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.589,
+"izq": 0.011
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.841,
+"izq": 0.102
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Ivan Duque Marquez",
+"p": "Centro Democrático",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.933,
+"izq": 0.041
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Hector William Urrego Quiros",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.532,
+"izq": 0
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.76,
+"izq": 0.02
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Federico Gutiérrez",
+"p": "Coalicion Equipo Por Colombia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.711,
+"izq": 0.059
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Rodolfo Hernández",
+"p": "Liga De Gobernantes Anticorrupción",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.89,
+"izq": 0.089
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Daniel Alberto Salas Gallego",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.548,
+"izq": 0.443
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.762,
+"izq": 0.06
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.55,
+"izq": 0.101
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Abelardo De La Espriella",
+"p": "Defensores De La Patria",
+"fam": "derecha",
+"lado": "derecha",
+"pct": 0.842,
+"izq": 0.142
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.625,
+"izq": 0.009
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Luis Fernando Suarez Velez",
+"p": "Unidos Por Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.348,
+"izq": 0.359
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Hector William Urrego Quiros",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.532
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Daniel Alberto Salas Gallego",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.548
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.625
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Luis Fernando Suarez Velez",
+"p": "Unidos Por Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.348
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 7,
+"fam": {
+"conservador": 4,
+"centroderecha": 2,
+"derecha": 1
+}
+},
+{
+"anio": 2023,
+"curules": 7,
+"fam": {
+"conservador": 4,
+"verde": 3
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": [
+"Jorge Alonso Correa Betancur (Conservador)"
 ]
+},
+{
+"anio": 2023,
+"propios": [
+"Jorge Alonso Correa Betancur (Conservador)",
+"Juan David Muñoz Quintero (Alianza Verde)"
+]
+}
+]
+}
 }

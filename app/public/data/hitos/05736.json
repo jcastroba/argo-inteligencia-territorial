@@ -139,7 +139,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (13 curules): Conservador 3, Liberal 3, Segovia Somos Uno 2, Cambio Radical 1, Segovia Crece Contigo 1, De La U 1, En Marcha 1, Nuevo Liberalismo 1",
-"detalle": "Frente a 2019: Segovia Somos Uno +2, Segovia Crece Contigo +1, En Marcha +1, Nuevo Liberalismo +1, Polo Democrático -1, Cambio Radical -1, Alianza Social Independiente -1, Alianza Verde -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Segovia Somos Uno +2, Segovia Crece Contigo +1, Nuevo Liberalismo +1, En Marcha +1, Cambio Radical -1, Polo Democrático -1, Alianza Social Independiente -1, Alianza Verde -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -310,5 +310,240 @@
 "detalle": "7 notas clasificadas sobre el municipio.",
 "fuente": "Monitoreo de medios Argo (Google News RSS, GDELT)"
 }
+],
+"serie": {
+"contiendas": [
+{
+"f": "2018-03-11",
+"e": "congreso2018",
+"c": "senado",
+"nom": "Senado 2018",
+"g": "Polo Democrático",
+"p": "Polo Democrático",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.284,
+"izq": 0.317
+},
+{
+"f": "2018-05-27",
+"e": "presidencia2018_1v",
+"c": "presidente",
+"nom": "Presidencia 2018 1ª vuelta",
+"g": "Sergio Fajardo Valderrama",
+"p": "Coalicion Colombia",
+"fam": "centro",
+"lado": "izquierda",
+"pct": 0.428,
+"izq": 0.644
+},
+{
+"f": "2018-06-17",
+"e": "presidencia2018_2v",
+"c": "presidente",
+"nom": "Presidencia 2018 2ª vuelta",
+"g": "Gustavo Francisco Petro Urrego",
+"p": "Colombia Humana",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.541,
+"izq": 0.541
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "alcalde",
+"nom": "Alcaldía 2019",
+"g": "Didier Alexander Osorio Giraldo",
+"p": "Somos Segovia",
+"fam": "independiente",
+"lado": null,
+"pct": 0.444,
+"izq": 0.033
+},
+{
+"f": "2022-03-13",
+"e": "congreso2022",
+"c": "senado",
+"nom": "Senado 2022",
+"g": "Conservador",
+"p": "Conservador",
+"fam": "conservador",
+"lado": "derecha",
+"pct": 0.176,
+"izq": 0.194
+},
+{
+"f": "2022-05-29",
+"e": "presidencia2022_1v",
+"c": "presidente",
+"nom": "Presidencia 2022 1ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.466,
+"izq": 0.467
+},
+{
+"f": "2022-06-19",
+"e": "presidencia2022_2v",
+"c": "presidente",
+"nom": "Presidencia 2022 2ª vuelta",
+"g": "Gustavo Petro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.616,
+"izq": 0.616
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "alcalde",
+"nom": "Alcaldía 2023",
+"g": "Edwin Alexander Castañeda Vahos",
+"p": "Segovia Somos Uno",
+"fam": "independiente",
+"lado": null,
+"pct": 0.305,
+"izq": 0.204
+},
+{
+"f": "2026-03-08",
+"e": "congreso2026",
+"c": "senado",
+"nom": "Senado 2026",
+"g": "Liberal",
+"p": "Liberal",
+"fam": "liberal",
+"lado": "centro",
+"pct": 0.312,
+"izq": 0.349
+},
+{
+"f": "2026-05-31",
+"e": "presidencia2026_1v",
+"c": "presidente",
+"nom": "Presidencia 2026 1ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.541,
+"izq": 0.546
+},
+{
+"f": "2026-06-21",
+"e": "presidencia2026_2v",
+"c": "presidente",
+"nom": "Presidencia 2026 2ª vuelta",
+"g": "Iván Cepeda Castro",
+"p": "Pacto Histórico",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.652,
+"izq": 0.652
+},
+{
+"f": "2019-10-27",
+"e": "territoriales2019",
+"c": "gobernador",
+"nom": "Gobernación 2019",
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.506,
+"izq": 0.085
+},
+{
+"f": "2023-10-29",
+"e": "territoriales2023",
+"c": "gobernador",
+"nom": "Gobernación 2023",
+"g": "Esteban Restrepo Taborda",
+"p": "Independientes",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.465,
+"izq": 0.604
+}
+],
+"alcaldes": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Didier Alexander Osorio Giraldo",
+"p": "Somos Segovia",
+"fam": "independiente",
+"lado": null,
+"pct": 0.444
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Edwin Alexander Castañeda Vahos",
+"p": "Segovia Somos Uno",
+"fam": "independiente",
+"lado": null,
+"pct": 0.305
+}
+],
+"gobernacion": [
+{
+"desde": 2020,
+"hasta": 2023,
+"g": "Anibal Gaviria Correa",
+"p": "Es El Momento De Antioquia",
+"fam": "centroderecha",
+"lado": "derecha",
+"pct": 0.506
+},
+{
+"desde": 2024,
+"hasta": 2027,
+"g": "Esteban Restrepo Taborda",
+"p": "Independientes",
+"fam": "progresista",
+"lado": "izquierda",
+"pct": 0.465
+}
+],
+"concejo": [
+{
+"anio": 2019,
+"curules": 13,
+"fam": {
+"conservador": 3,
+"liberal": 3,
+"centroderecha": 3,
+"verde": 3,
+"progresista": 1
+}
+},
+{
+"anio": 2023,
+"curules": 13,
+"fam": {
+"conservador": 3,
+"liberal": 3,
+"otros": 3,
+"centroderecha": 2,
+"verde": 1,
+"centro": 1
+}
+}
+],
+"asamblea": [
+{
+"anio": 2019,
+"propios": []
+},
+{
+"anio": 2023,
+"propios": []
+}
 ]
+}
 }
