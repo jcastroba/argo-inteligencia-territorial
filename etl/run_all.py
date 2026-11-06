@@ -4,7 +4,7 @@ pids created by newer ones."""
 import shutil, subprocess, sys, pathlib
 from common import CANON, APP
 
-ORDER = ["load_mmv2026", "load_presidencia2026_escrutinio", "load_consultas2025", "load_territoriales2023", "load_presidencia2022",
+ORDER = ["load_congreso2026_escrutinio", "load_mmv2026", "load_presidencia2026_escrutinio", "load_consultas2025", "load_territoriales2023", "load_presidencia2022",
          "load_congreso2022", "load_territoriales2019", "load_congreso2018", "load_cede", "report"]
 for f in [CANON / "puestos.parquet", CANON / "puesto_crosswalk.csv", *CANON.glob("unmatched_*.csv"), *CANON.glob("*.parquet"),
           *(CANON / "validacion").glob("*")]:

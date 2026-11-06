@@ -15,7 +15,8 @@ Generado por `etl/report.py`. Totales en votos (incluyen blanco, nulos y no marc
 | presidencia2022_2v | escrutinio | mesa | 53.525 | 2.901.016 | 2.901.016 | 0 | 125 | 1159 | 676 |  | 483 |  | 100.0% |
 | territoriales2023 | escrutinio | mesa | 2.319.702 | 12.837.663 | 12.837.663 | 0 | 125 | 1202 | 517 | 95 | 402 | 188 | 84.4% |
 | consultasph2025 | preconteo | mesa | 88.726 | 432.825 | 432.825 | 0 | 125 | 1267 | 1084 |  | 171 | 12 | 99.1% |
-| congreso2026 | escrutinio | mesa | 1.257.244 | 5.013.447 | 5.013.447 | 0 | 125 | 1282 | 1275 |  | 1 | 6 | 99.5% |
+| congreso2026 | escrutinio | mesa | 1.257.601 | 5.014.846 | 5.014.846 | 0 | 125 | 1282 | 1281 |  | 1 |  | 100.0% |
+| congreso2026_marzo | escrutinio | mesa | 1.257.244 | 5.013.447 | 5.013.447 | 0 | 125 | 1282 | 1281 |  | 1 |  | 100.0% |
 | consultas2026 | escrutinio | mesa | 171.385 | 1.358.312 | 1.358.312 | 0 | 125 | 1282 | 1281 |  | 1 |  | 100.0% |
 | presidencia2026_1v | escrutinio | mesa | 126.013 | 3.210.392 | 3.210.392 | 0 | 125 | 1280 | 1273 |  | 3 | 4 | 99.7% |
 | presidencia2026_1v_preconteo | preconteo | mesa | 127.286 | 3.209.520 | 3.209.520 | 0 | 125 | 1280 | 1277 |  | 3 |  | 100.0% |
@@ -68,7 +69,13 @@ Generado por `etl/report.py`. Totales en votos (incluyen blanco, nulos y no marc
 - Preconteo. Las tres consultas comparten partido PACTO HISTÓRICO (codpar 51-54 en la fuente).
 - Por corporación: camara/territorial 143.979; consulta/nacional 145.630; senado/nacional 143.216
 
-**congreso2026**: MMV2026 camara = 2.463.389; MMV2026 citrep = 73.824; MMV2026 senado = 2.476.234
+**congreso2026**: Escrutinio MMV 2026-07-17 camara (dep 01) = 2.464.469; Escrutinio MMV 2026-07-17 senado (dep 01) = 2.476.553; MMV 2026-03-14 citrep (dep 01) = 73.824
+- Senado y Cámara: congreso2026/MMV_CONGRESO_2026.zip :: mmvESCRUTINIOCongreso2026.zip/MMV_9999.csv (corte 2026-07-17; MD5 verificado con HASH_MMV_9999.txt). Nombres de ArchivosBasicos (CANDIDATOS, PARTIDOS, DIVIPOL).
+- CITREP no viene en el corte 2026-07-17 (solo Senado y Cámara): sale del MMV 2026-03-14. Las consultas (consultas2026) tampoco.
+- El corte 2026-03-14 de Senado/Cámara queda como congreso2026_marzo (oculto) para comparar.
+- Por corporación: camara/afro 43.918; camara/indigena 6.976; camara/territorial 2.413.575; citrep/citrep 73.824; senado/indigena 10.859; senado/nacional 2.465.694
+
+**congreso2026_marzo**: MMV2026 camara = 2.463.389; MMV2026 citrep = 73.824; MMV2026 senado = 2.476.234
 - Por corporación: camara/afro 43.880; camara/indigena 6.967; camara/territorial 2.412.542; citrep/citrep 73.824; senado/indigena 10.850; senado/nacional 2.465.384
 
 **consultas2026**: MMV2026 consulta = 1.358.312
@@ -172,6 +179,47 @@ Ambos cortes salen de los zips MMV del observatorio (`PRE{1v,2v}_MMV_9999_PRECON
 |      05306 | GIRALDO     |        3329 |         3229 |  -100 |       100 |
 |      05212 | COPACABANA  |       48462 |        48462 |     0 |        76 |
 |      05604 | REMEDIOS    |       11415 |        11354 |   -61 |        61 |
+
+## Congreso 2026: corte 14-mar vs 17-jul
+
+`congreso2026` (Senado y Cámara) sale del escrutinio MMV 2026-07-17 del observatorio; `congreso2026_marzo` (oculto) es el MMV 2026-03-14. Se cruzan por código (corporación, circunscripción, partido, candidato); `dif` = 17-jul − 14-mar. CITREP y las consultas no vienen en el corte 17-jul y siguen en el 14-mar, así que no se comparan.
+
+### Totales por corporación (Antioquia)
+
+| corporacion   | circunscripcion   |   14-mar |   17-jul |   dif |   dif_% |   dif blanco |   dif nulos |   dif no marcados |
+|:--------------|:------------------|---------:|---------:|------:|--------:|-------------:|------------:|------------------:|
+| camara        | afro              |    43880 |    43918 |    38 |   0.087 |            4 |           1 |                 2 |
+| camara        | indigena          |     6967 |     6976 |     9 |   0.129 |            0 |           1 |                 5 |
+| camara        | territorial       |  2412542 |  2413575 |  1033 |   0.043 |           15 |          59 |                51 |
+| senado        | indigena          |    10850 |    10859 |     9 |   0.083 |            0 |           2 |                99 |
+| senado        | nacional          |  2465384 |  2465694 |   310 |   0.013 |           17 |          52 |                45 |
+| TOTAL         |                   |  4939623 |  4941022 |  1399 |   0.028 |           36 |         115 |               202 |
+
+### Top 15 candidatos y listas por cambio absoluto de votos (Antioquia)
+
+| corporacion   | circunscripcion   | candidato                          | partido                |   14-mar |   17-jul |   dif |
+|:--------------|:------------------|:-----------------------------------|:-----------------------|---------:|---------:|------:|
+| senado        | nacional          | LISTA PACTO HISTÓRICO              | PACTO HISTÓRICO        |   394013 |   394174 |   161 |
+| camara        | territorial       | LISTA PACTO HISTÓRICO              | PACTO HISTÓRICO        |   398296 |   398447 |   151 |
+| senado        | nacional          | DANIEL RESTREPO CARMONA            | PARTIDO CONSERVADOR    |    62766 |    62618 |  -148 |
+| camara        | territorial       | YURI MARCELA EUSSE TOBON           | AHORA COLOMBIA         |    25338 |    25458 |   120 |
+| senado        | indigena          | LISTA CABILDO INDIGENA TEVIS       | CABILDO INDIGENA TEVIS |       98 |        0 |   -98 |
+| senado        | nacional          | MANUEL ANTONIO VIRGUEZ PIRAQUIVE   | AHORA COLOMBIA         |    23673 |    23757 |    84 |
+| senado        | nacional          | JUAN FELIPE LEMOS URIBE            | PARTIDO DE LA U        |    35203 |    35279 |    76 |
+| camara        | territorial       | LUIS CARLOS OCHOA TOBON            | PARTIDO LIBERAL        |    32067 |    32141 |    74 |
+| senado        | nacional          | ANA PAOLA GARCIA SOTO              | PARTIDO DE LA U        |    10357 |    10420 |    63 |
+| camara        | territorial       | CAMILO ANDRES GOMEZ MOSQUERA       | PARTIDO LIBERAL        |    73726 |    73786 |    60 |
+| senado        | nacional          | WADITH ALBERTO MANZUR IMBETT       | PARTIDO CONSERVADOR    |     4104 |     4045 |   -59 |
+| senado        | nacional          | LEONARDO DE JESUS GALLEGO ARROYAVE | PARTIDO LIBERAL        |    17375 |    17430 |    55 |
+| camara        | territorial       | JOSE GREGORIO ORJUELA PEREZ        | CENTRO DEMOCRÁTICO     |    94727 |    94782 |    55 |
+| senado        | nacional          | LISTA CENTRO DEMOCRÁTICO           | CENTRO DEMOCRÁTICO     |   750138 |   750184 |    46 |
+| senado        | nacional          | OLGA MILENA FLOREZ SIERRA          | FRENTE AMPLIO UNITARIO |     2558 |     2515 |   -43 |
+
+### Cambios de ganador por municipio
+
+Candidato más votado (voto preferente) y lista más votada (preferente + voto por la lista) en Senado nacional y Cámara territorial.
+
+- Ningún municipio cambia de candidato ni de lista ganadora entre los dos cortes.
 
 ## Registro de puestos (pid)
 

@@ -1,0 +1,58 @@
+{
+ "eleccion_id": "congreso2026_marzo",
+ "filas": 1257244,
+ "votos": 5013447,
+ "municipios": 125,
+ "filas_sin_municipio": 0,
+ "votos_sin_municipio": 0,
+ "por_corp": [
+  {
+   "corporacion": "camara",
+   "circunscripcion": "afro",
+   "n": 24709,
+   "v": 43880
+  },
+  {
+   "corporacion": "camara",
+   "circunscripcion": "indigena",
+   "n": 4706,
+   "v": 6967
+  },
+  {
+   "corporacion": "camara",
+   "circunscripcion": "territorial",
+   "n": 636165,
+   "v": 2412542
+  },
+  {
+   "corporacion": "citrep",
+   "circunscripcion": "citrep",
+   "n": 9180,
+   "v": 73824
+  },
+  {
+   "corporacion": "senado",
+   "circunscripcion": "indigena",
+   "n": 5474,
+   "v": 10850
+  },
+  {
+   "corporacion": "senado",
+   "circunscripcion": "nacional",
+   "n": 577010,
+   "v": 2465384
+  }
+ ],
+ "fuente": {
+  "MMV2026 camara": 2463389,
+  "MMV2026 citrep": 73824,
+  "MMV2026 senado": 2476234
+ },
+ "notas": [],
+ "puestos": 1282,
+ "metodo": {
+  "exacto": 1281,
+  "codigo": 1
+ },
+ "match_rate": 1.0
+}

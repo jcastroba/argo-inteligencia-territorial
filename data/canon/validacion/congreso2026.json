@@ -1,7 +1,7 @@
 {
  "eleccion_id": "congreso2026",
- "filas": 1257244,
- "votos": 5013447,
+ "filas": 1257601,
+ "votos": 5014846,
  "municipios": 125,
  "filas_sin_municipio": 0,
  "votos_sin_municipio": 0,
@@ -9,20 +9,20 @@
   {
    "corporacion": "camara",
    "circunscripcion": "afro",
-   "n": 24709,
-   "v": 43880
+   "n": 24732,
+   "v": 43918
   },
   {
    "corporacion": "camara",
    "circunscripcion": "indigena",
-   "n": 4706,
-   "v": 6967
+   "n": 4712,
+   "v": 6976
   },
   {
    "corporacion": "camara",
    "circunscripcion": "territorial",
-   "n": 636165,
-   "v": 2412542
+   "n": 636459,
+   "v": 2413575
   },
   {
    "corporacion": "citrep",
@@ -33,27 +33,30 @@
   {
    "corporacion": "senado",
    "circunscripcion": "indigena",
-   "n": 5474,
-   "v": 10850
+   "n": 5466,
+   "v": 10859
   },
   {
    "corporacion": "senado",
    "circunscripcion": "nacional",
-   "n": 577010,
-   "v": 2465384
+   "n": 577052,
+   "v": 2465694
   }
  ],
  "fuente": {
-  "MMV2026 camara": 2463389,
-  "MMV2026 citrep": 73824,
-  "MMV2026 senado": 2476234
+  "Escrutinio MMV 2026-07-17 camara (dep 01)": 2464469,
+  "Escrutinio MMV 2026-07-17 senado (dep 01)": 2476553,
+  "MMV 2026-03-14 citrep (dep 01)": 73824
  },
- "notas": [],
+ "notas": [
+  "Senado y Cámara: congreso2026/MMV_CONGRESO_2026.zip :: mmvESCRUTINIOCongreso2026.zip/MMV_9999.csv (corte 2026-07-17; MD5 verificado con HASH_MMV_9999.txt). Nombres de ArchivosBasicos (CANDIDATOS, PARTIDOS, DIVIPOL).",
+  "CITREP no viene en el corte 2026-07-17 (solo Senado y Cámara): sale del MMV 2026-03-14. Las consultas (consultas2026) tampoco.",
+  "El corte 2026-03-14 de Senado/Cámara queda como congreso2026_marzo (oculto) para comparar."
+ ],
  "puestos": 1282,
  "metodo": {
-  "exacto": 1275,
-  "nuevo": 6,
+  "exacto": 1281,
   "codigo": 1
  },
- "match_rate": 0.9953
+ "match_rate": 1.0
 }

@@ -38,14 +38,17 @@ ELECCIONES = {
     "presidencia2022_2v": ("2022-06-19", "Presidencia 2022 · 2ª vuelta", "escrutinio", "mesa", "Registraduría MMV Presidente 2022 2V"),
     "territoriales2023": ("2023-10-29", "Territoriales 2023", "escrutinio", "mesa", "Registraduría MMV 2023-11-06"),
     "consultasph2025": ("2025-10-26", "Consultas Pacto Histórico 2025", "preconteo", "mesa", "Registraduría MMV preconteo consultas 2025"),
-    "congreso2026": ("2026-03-08", "Congreso 2026", "escrutinio", "mesa", "Registraduría MMV 2026-03-14"),
-    "consultas2026": ("2026-03-08", "Consultas interpartidistas 2026", "escrutinio", "mesa", "Registraduría MMV 2026-03-14"),
+    "congreso2026": ("2026-03-08", "Congreso 2026", "escrutinio", "mesa", "Registraduría MMV escrutinio 2026-07-17"),
+    "consultas2026": ("2026-03-08", "Consultas interpartidistas 2026", "escrutinio", "mesa", "Registraduría MMV 2026-03-14"),  # not in the 2026-07-17 cut
+    "congreso2026_marzo": ("2026-03-08", "Congreso 2026 (corte 2026-03-14)", "escrutinio", "mesa", "Registraduría MMV 2026-03-14"),
     "presidencia2026_1v": ("2026-05-31", "Presidencia 2026 · 1ª vuelta", "escrutinio", "mesa", "Registraduría MMV escrutinio Presidente 1V 2026 (observatorio)"),
     "presidencia2026_2v": ("2026-06-21", "Presidencia 2026 · 2ª vuelta", "escrutinio", "mesa", "Registraduría MMV escrutinio Presidente 2V 2026 (observatorio)"),
     "presidencia2026_1v_preconteo": ("2026-05-31", "Presidencia 2026 · 1ª vuelta (preconteo)", "preconteo", "mesa", "Registraduría MMV preconteo Presidente 1V 2026 (observatorio)"),
     "presidencia2026_2v_preconteo": ("2026-06-21", "Presidencia 2026 · 2ª vuelta (preconteo)", "preconteo", "mesa", "Registraduría MMV preconteo Presidente 2V 2026 (observatorio)"),
 }
-HIDDEN = {"territoriales2019_cede", "presidencia2026_1v_preconteo", "presidencia2026_2v_preconteo"}  # parquet only (cross-check), not in the frontend catalog
+# Per-corporation source when it differs from the election's (the 2026-07-17 Congreso cut has only Senado/Cámara).
+FUENTE_CORP = {("congreso2026", "citrep"): "Registraduría MMV 2026-03-14 (CITREP no viene en el corte de escrutinio 2026-07-17)"}
+HIDDEN = {"territoriales2019_cede", "presidencia2026_1v_preconteo", "presidencia2026_2v_preconteo", "congreso2026_marzo"}  # parquet only (cross-check), not in the frontend catalog
 
 COLS = ["eleccion_id", "fecha", "tipo", "corporacion", "circunscripcion", "dane_mun", "reg_mun", "zona", "puesto_reg",
         "puesto_nombre", "pid", "mesa", "comuna_cod", "comuna_nombre", "partido_cod", "partido_nombre", "partido_norm",
@@ -400,7 +403,7 @@ def build_json(con, eid):
             r = row(g)
             r["pot"] = pot.get(m)
             mun[m] = {k: r[k] for k in ("vot", "b", "nu", "nm", "pot", "v", "p")}
-        _dump(out / "municipios.json", {"meta": {"eleccion": eid, "corp": corp, "fuente": fuente, "tipo": tipo},
+        _dump(out / "municipios.json", {"meta": {"eleccion": eid, "corp": corp, "fuente": FUENTE_CORP.get((eid, corp), fuente), "tipo": tipo},
                                         "cands": cands, "parts": parts, "mun": mun})
         if nivel == "municipio":
             continue

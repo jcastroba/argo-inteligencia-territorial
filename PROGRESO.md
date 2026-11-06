@@ -46,12 +46,13 @@ node app/src/lib/modelos.test.mjs                  # pruebas de D'Hondt, escenar
 - Dónde verlo: vista Contratos y alertas en los perfiles. Método en `research/06_donantes_contratistas.md`; script en `scripts/donantes_contratistas.py`.
 - 2023 no fue posible: no hay dataset abierto. Hay que pedirlo al CNE con un derecho de petición.
 
-## En curso
-- Presidencia 2026 1V y 2V: reemplazo del preconteo por el escrutinio oficial del observatorio.
+## Calidad de datos 2026 (prioridad del usuario)
+- Presidencia 2026 1V y 2V: escrutinio oficial, con partidos oficiales. La inversión de nulos y no marcados de la 2V, corregida.
+- Congreso 2026, Senado y Cámara: escrutinio con corte del 17 de julio de 2026. Frente al corte del 14 de marzo, +1.399 votos y ningún ganador municipal cambia. CITREP y las consultas 2026 siguen con el corte de marzo, porque el corte de julio no las incluye.
+- D'Hondt propio del Senado con el corte de julio: La U pasa de 9 a 8 curules y Salvación Nacional de 3 a 4. Ninguno de los perfilados cambia. No es la declaratoria oficial.
 
 ## Problemas conocidos
-- **Presidencia 2026:** es preconteo, no escrutinio. Las etiquetas de partido de la 1V son supuestas: Abelardo aparece como "Defensores de la Patria" y Fajardo como "Dignidad y Compromiso".
-- **Presidencia 2026 2V:** los nulos y los no marcados podrían estar invertidos en la fuente.
+- **Presidencia 2026 1V:** Murillo y Caicedo tienen 0 votos en el escrutinio aunque sumaron votos en el preconteo. Así viene de la fuente.
 - **Puestos:** las equivalencias entre años con puntaje 70–80 en `puesto_crosswalk.csv` merecen revisión manual.
 - **Medios:** el conteo de nombres comunes (Diego Torres, Juan Espinal) está inflado por homónimos, y las figuras nacionales salen dominadas por noticias de fuera de Antioquia.
 - **Ideología:** las coaliciones locales sin aval verificable quedan sin puntaje y fuera del índice. Si menos del 60% de los votos está clasificado, el territorio queda sin etiqueta.

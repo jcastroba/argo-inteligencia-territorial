@@ -13,7 +13,8 @@ python etl/common.py           # autoprueba de los normalizadores
 
 | Script | eleccion_id | Fuente | Nivel |
 |---|---|---|---|
-| `load_mmv2026.py` | congreso2026, consultas2026 | `EscrutinioPH/Nuevo Reporte/Mmv20260314.csv` (dep 01) | mesa |
+| `load_congreso2026_escrutinio.py` | congreso2026 | Senado y Cámara: `data/raw/registraduria/congreso2026/MMV_CONGRESO_2026.zip` (observatorio, escrutinio con corte 2026-07-17). Se lee `mmvESCRUTINIOCongreso2026.zip/MMV_9999.csv` (9,75 GB) en streaming, se verifica el MD5 con `HASH_MMV_9999.txt` y solo se escriben las filas del dep 01 en `data/raw/_work/congreso2026/MMV_9999_dep01.csv`, junto con un agregado nacional (`MMV_9999_nacional_agg.parquet`) para `data/etl_congreso2026.py`. Los nombres salen de `ArchivosBasicos` (CANDIDATOS, PARTIDOS, DIVIPOL). El corte no trae CITREP, así que CITREP sale del MMV 2026-03-14 | mesa |
+| `load_mmv2026.py` | consultas2026; congreso2026_marzo (oculta, para comparar cortes) | `EscrutinioPH/Nuevo Reporte/Mmv20260314.csv` (dep 01). Las consultas no vienen en el corte 2026-07-17 | mesa |
 | `load_presidencia2026_escrutinio.py` | presidencia2026_1v, _2v (escrutinio); presidencia2026_1v_preconteo, _2v_preconteo (ocultas) | `data/raw/registraduria/presidencia2026/MMV_Presidente{1V,2V}_2026.zip` (observatorio): `_ficheros_MMV_4_MMV_9999_ESCRUTINIO.csv` y `PRE{1v,2v}_MMV_9999_PRECONTEO.txt`; nombres de `ARCHIVOSBASICOS` (CANDIDATOS, PARTIDOS, DIVIPOL); se extraen a `data/raw/_work/presidencia2026` | mesa |
 | `load_consultas2025.py` | consultasph2025 | `IvanCepedaDatos/Consultas PH 2025/*.xlsx` (dep 1) | mesa (preconteo) |
 | `load_territoriales2023.py` | territoriales2023 | `MMV20231106.csv` (verificado contra `Regionales2023.csv`) | mesa |

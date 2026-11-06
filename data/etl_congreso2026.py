@@ -1,12 +1,48 @@
-"""Congreso 2026 (MMV escrutinio 2026-03-14) -> data/out. Run: python etl_congreso2026.py"""
+"""Congreso 2026 -> data/out. Senado/Cámara: MMV escrutinio 2026-07-17 (observatorio zip; Antioquia by mesa from the
+dep-01 extract, other departments from the national aggregate, both written by etl/load_congreso2026_escrutinio.py).
+Consultas (006) and CITREP (007) are not in that cut and come from the MMV 2026-03-14, which also supplies the
+code->name lookups so the output format is unchanged. Run: python etl_congreso2026.py (after the etl loader)"""
 import duckdb, heapq, pandas as pd
 SRC = r"D:/Personal/Todo/Proyectos/Proyectos 2026/EscrutinioPH/Nuevo Reporte/Mmv20260314.csv"
+W = r"D:/Personal/Todo/Proyectos/Proyectos 2026/PC/data/raw/_work/congreso2026/"
 OUT = r"D:/Personal/Todo/Proyectos/Proyectos 2026/PC/data/out/"
 c = duckdb.connect()
-c.execute(f"""create table mmv as select * exclude(totalVotos), cast(totalVotos as bigint) votos,
-  case when candidatoCodigo='00996' then 'blanco' when candidatoCodigo='00997' then 'nulo' when candidatoCodigo='00998' then 'no_marcado'
-       when candidatoCodigo='00000' or candidatoCedula is null then 'lista' else 'persona' end tipo
-  from read_csv('{SRC}', delim=';', header=true, all_varchar=true, quote='')""")
+c.execute(f"create table old as select * from read_csv('{SRC}', delim=';', header=true, all_varchar=true, quote='')")
+c.execute(f"create table cand as select * from read_csv('{W}candidatos.csv', all_varchar=true)")
+MMV = ["fx", "dep", "mun", "zona", "puesto", "mesa", "comuna", "corp", "circ", "par", "cand", "votos", "x"]
+cols = ", ".join(f"'{k}': 'VARCHAR'" for k in MMV)
+c.execute(f"""create table jul as
+  select dep, mun, right(zona, 2) zona, puesto, ltrim(mesa, '0') mesa, corp, circ, lpad(par, 5, '0') par, lpad(cand, 5, '0') cand, votos::bigint votos
+  from read_csv('{W}MMV_9999_dep01.csv', delim=';', header=false, quote='', columns={{{cols}}}) where votos::bigint <> 0
+  union all select dep, null, null, null, null, corp, circ, lpad(par, 5, '0'), lpad(cand, 5, '0'), votos
+  from '{W}MMV_9999_nacional_agg.parquet' where dep <> '01' and votos <> 0""")
+c.execute("""create table mmv as
+with cn as (select distinct corporacionCodigo, corporacionNombre, circunscripcionCodigo, circunscripcionNombre from old),
+dn as (select distinct departamentoCodigo, departamentoNombre from old),
+pu as (select distinct departamentoCodigo, municipioCodigo, municipioNombre, zonaCodigo, zonaNombre, puestoCodigo, puestoNombre from old),
+co as (select distinct corporacionCodigo, circunscripcionCodigo, departamentoCodigo, municipioCodigo, zonaCodigo, puestoCodigo, comunaCodigo, comunaNombre from old),
+sp as (select distinct corporacionCodigo, circunscripcionCodigo, candidatoCodigo, partidoCodigo, partidoNombre, candidatoNombre from old
+       where candidatoCodigo in ('00996', '00997', '00998'))
+select j.corp corporacionCodigo, cn.corporacionNombre, j.circ circunscripcionCodigo, cn.circunscripcionNombre, j.dep departamentoCodigo,
+  dn.departamentoNombre, j.mun municipioCodigo, pu.municipioNombre, j.zona zonaCodigo, pu.zonaNombre, j.puesto puestoCodigo, pu.puestoNombre,
+  j.mesa, co.comunaCodigo, co.comunaNombre, coalesce(sp.partidoCodigo, j.par) partidoCodigo, coalesce(sp.partidoNombre, k.partido_nombre) partidoNombre,
+  k.cedula candidatoCedula, coalesce(sp.candidatoNombre, case when j.cand = '00000' then k.partido_nombre else k.nombre end) candidatoNombre,
+  j.cand candidatoCodigo, j.votos
+from jul j join cn on cn.corporacionCodigo = j.corp and cn.circunscripcionCodigo = j.circ join dn on dn.departamentoCodigo = j.dep
+left join pu on pu.departamentoCodigo = j.dep and pu.municipioCodigo = j.mun and pu.zonaCodigo = j.zona and pu.puestoCodigo = j.puesto
+left join co on co.corporacionCodigo = j.corp and co.circunscripcionCodigo = j.circ and co.departamentoCodigo = j.dep and co.municipioCodigo = j.mun
+  and co.zonaCodigo = j.zona and co.puestoCodigo = j.puesto
+left join sp on sp.corporacionCodigo = j.corp and sp.circunscripcionCodigo = j.circ and sp.candidatoCodigo = j.cand
+left join cand k on k.corp = j.corp and k.circ = j.circ and coalesce(k.dkey, '') = case when j.corp = '002' and j.circ = '1' then j.dep else '' end
+  and k.par = j.par and lpad(k.cand, 5, '0') = j.cand""")
+JUL = c.execute("select sum(votos) from jul").fetchone()[0]
+assert c.execute("select sum(votos) from mmv").fetchone()[0] == JUL  # no row lost or duplicated by the lookups
+assert c.execute("""select count(*) from mmv where candidatoNombre is null or partidoNombre is null
+  or (departamentoCodigo = '01' and (puestoNombre is null or comunaCodigo is null))""").fetchone()[0] == 0
+c.execute("""insert into mmv by name select * exclude (id, totalVotos), totalVotos::bigint votos from old where corporacionCodigo in ('006', '007')""")
+c.execute("""alter table mmv add column tipo varchar""")
+c.execute("""update mmv set tipo = case when candidatoCodigo='00996' then 'blanco' when candidatoCodigo='00997' then 'nulo' when candidatoCodigo='00998' then 'no_marcado'
+       when candidatoCodigo='00000' or candidatoCedula is null then 'lista' else 'persona' end""")
 q = lambda s: c.execute(s).df()
 cp = lambda t, f, csv=False: c.execute(f"copy {t} to '{OUT}{f}'" + (" (header)" if csv else ""))
 
@@ -98,7 +134,7 @@ bad = q("""select * from (select municipioCodigo, corporacionCodigo, sum(votos) 
   where a.v is distinct from b.v or b.v is distinct from p.v""")
 assert bad.empty, bad
 assert q("select count(distinct municipioCodigo) n from top_mun").n[0] == 125
-assert q("select count(*) n from mmv").n[0] == 10635076  # = file lines - header
+assert q("select sum(votos) v from mmv").v[0] == JUL + q("select sum(totalVotos::bigint) v from old where corporacionCodigo in ('006','007')").v[0]
 assert pers.cedula.is_unique or pers.duplicated(['cedula', 'corporacion']).sum() == 0
 print(q("""select (select count(*) from mmv) filas_mmv, (select sum(votos) from mmv) votos_mmv, (select sum(votos) from ant_mun) votos_ant,
   (select count(*) from ant_mun) filas_mun, (select count(*) from ant_puesto) filas_puesto,

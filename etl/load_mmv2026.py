@@ -1,5 +1,5 @@
-"""Congreso 2026 (Senado, Cámara, CITREP) + Consultas interpartidistas 2026 from the national MMV escrutinio
-(2026-03-14), filtered to departamentoCodigo='01'. The MMV comuna field is not a real comuna (it repeats the
+"""congreso2026_marzo (hidden comparison cut; congreso2026 itself now comes from load_congreso2026_escrutinio.py, cut
+2026-07-17) and consultas2026 (not in the 2026-07-17 cut) from the national MMV escrutinio (2026-03-14), filtered to departamentoCodigo='01'. The MMV comuna field is not a real comuna (it repeats the
 circunscripción), so comuna comes from Divipole 2026 through the pid."""
 from common import *
 
@@ -18,6 +18,6 @@ con.execute(f"""create table allraw as select corporacionCodigo cc, case corpora
 assert con.execute("select count(*) from allraw where corporacion is null or circunscripcion is null").fetchall()[0][0] == 0
 src = {f"MMV2026 {c}": int(v) for c, v in con.execute("select corporacion, sum(votos::bigint) from allraw group by 1 order by 1").fetchall()}
 note = ["Consultas: corporación 'consulta', partido = nombre de la consulta. Las 3 consultas se votaron en tarjetas separadas."]
-for eid, where in [("congreso2026", "cc <> '006'"), ("consultas2026", "cc = '006'")]:
+for eid, where in [("congreso2026_marzo", "cc <> '006'"), ("consultas2026", "cc = '006'")]:
     con.execute(f"create or replace table raw as select * exclude (cc) from allraw where {where}")
     finish(con, eid, {k: v for k, v in src.items() if ("consulta" in k) == (eid == "consultas2026")}, note if eid == "consultas2026" else [])
