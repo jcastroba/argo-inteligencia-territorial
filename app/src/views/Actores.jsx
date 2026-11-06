@@ -4,6 +4,7 @@ import { FAMILIAS, familiaDe, colorPartido } from '../lib/familias.js'
 import Timeline from '../components/Timeline.jsx'
 import Fuentes from '../components/Fuentes.jsx'
 import Medios from '../components/Medios.jsx'
+import BaseElectoral from '../components/BaseElectoral.jsx'
 import { notasDe } from './Bitacora.jsx'
 
 export default function Actores({ params }) {
@@ -80,6 +81,7 @@ function Perfil({ a }) {
           </details>
         </div>
 
+        <BaseElectoral nombre={a.nombre} />
         <Seccion titulo="Resultados electorales" rows={a.electoral} cols={[['eleccion', 'Elección'], ['corporacion', 'Corporación'], ['votos', 'Votos', fmt], ['elegido', 'Electo', v => (v ? 'Sí' : 'No')]]} />
         <Seccion titulo="Actividad legislativa" rows={a.legislativo} cols={[['periodo', 'Periodo'], ['proyecto', 'Proyecto'], ['rol', 'Rol'], ['estado', 'Estado'], ['tema', 'Tema']]} />
         <Seccion titulo="Posturas en temas clave" rows={a.posturas} cols={[['tema', 'Tema'], ['postura', 'Postura'], ['evidencia', 'Evidencia']]} />
@@ -137,6 +139,8 @@ function Perfil({ a }) {
 
 // One-screen brief before a meeting: who they are, where their votes are, what they care about, who they move with.
 function Pildora({ a, notas }) {
+  const codigos = useJSON('/geo/municipios_codigos.json') || {}
+  const terr = (a.territorio_base || []).map(d => codigos[d] ? `${codigos[d].c} ${codigos[d].n}` : d === '05' ? 'todo Antioquia' : d)
   const ult = (a.electoral || []).slice().sort((x, y) => String(y.eleccion).localeCompare(String(x.eleccion)))[0]
   const aliados = (a.relaciones || []).filter(r => /aliado|padrino/.test(r.relacion)).map(r => r.con).slice(0, 4)
   const rivales = (a.relaciones || []).filter(r => r.relacion === 'rival').map(r => r.con).slice(0, 3)
@@ -144,7 +148,7 @@ function Pildora({ a, notas }) {
   const texto = [
     `${a.nombre}: ${a.rol_actual || ''} (${a.partido || 'sin partido'}).`,
     ult && `Última elección: ${ult.eleccion}, ${fmt(ult.votos)} votos${ult.elegido ? ', electo' : ''}.`,
-    a.territorio_base?.length && `Territorio base: ${a.territorio_base.join(', ')}.`,
+    terr.length && `Territorio base: ${terr.slice(0, 8).join(', ')}${terr.length > 8 ? ` y ${terr.length - 8} más` : ''}.`,
     a.posturas?.length && `Posturas: ${a.posturas.slice(0, 4).map(p => `${p.tema}: ${p.postura}`).join('; ')}.`,
     aliados.length && `Se mueve con: ${aliados.join(', ')}.`,
     rivales.length && `Rivales: ${rivales.join(', ')}.`,

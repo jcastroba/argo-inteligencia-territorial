@@ -44,7 +44,7 @@ export default function Timeline({ items = [], width = 760 }) {
           <g key={i}>
             <title>{`${r.cargo} · ${r.entidad || ''} (${r.desde}–${r.hasta || 'hoy'})`}</title>
             <rect x={x0} y={y} width={x1 - x0} height={11} rx={2} fill={LANE_COLOR[r.tipo] || 'var(--muted)'} opacity=".85" />
-            {x1 - x0 > 60 && <text x={x0 + 4} y={y + 9} fontSize="9" fill="#fff">{r.cargo.slice(0, Math.floor((x1 - x0) / 5.5))}</text>}
+            {x1 - x0 > 60 && <text x={x0 + 4} y={y + 9} fontSize="9" style={{ fill: '#fff' }}>{r.cargo.slice(0, Math.floor((x1 - x0) / 5.5))}</text>}
           </g>
         )
       })}

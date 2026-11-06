@@ -82,9 +82,9 @@ for c in ("nombre_persona", "nombre_candidato", "org_nombre", "mun_nombre"):
 
 # ganadores uninominales 2019 (MMV Registraduría, data/canon); corporaciones: no determinado (cifra repartidora)
 mun = pd.read_csv(PC / "data/out/codigos_municipios_antioquia.csv", dtype=str)
-MUN2DANE = {norm(m): d for m, d in zip(mun.municipio, mun.dane)}
+MUN2DANE = {norm(m.replace("-", " ")): d for m, d in zip(mun.municipio, mun.dane)}
 MUN2DANE.update({norm(m): d for m, d in zip(mun.nombre_dane, mun.dane)})
-DANE2MUN = dict(zip(mun.dane, mun.municipio))
+DANE2MUN = dict(zip(mun.dane, mun.nombre_dane))
 cc["dane_mun"] = cc.mun_nombre.map(lambda m: MUN2DANE.get(norm(m), ""))
 q = "select corporacion, {g} k, candidato_nombre, sum(votos) v from '{p}' where es_persona and corporacion='{c}' group by all"
 p = (PC / "data/canon/territoriales2019.parquet").as_posix()

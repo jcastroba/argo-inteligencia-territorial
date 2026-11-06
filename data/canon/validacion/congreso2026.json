@@ -51,9 +51,9 @@
  "notas": [],
  "puestos": 1282,
  "metodo": {
-  "exacto": 1277,
-  "nuevo": 4,
+  "exacto": 1275,
+  "nuevo": 6,
   "codigo": 1
  },
- "match_rate": 0.9969
+ "match_rate": 0.9953
 }
