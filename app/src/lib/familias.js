@@ -24,9 +24,25 @@ const REGLAS = [
   [/GRUPO SIGNIFICATIVO|FIRMAS|MOVIMIENTO/i, 'independiente'],
 ]
 
+// Academic scores (research/05_metodologia_ideologica.md) win when present; the rules above are the fallback.
+const IDEO = (Object.values(import.meta.glob('./ideologia.json', { eager: true, import: 'default' }))[0] || [])
+  .map(x => ({ ...x, rx: new RegExp(x.re, 'i') }))
+const sinTildes = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '')
+const ideo = p => { const q = sinTildes(p); return IDEO.find(x => x.rx.test(q) || x.rx.test(p)) }
+
 export function familiaDe(partido = '') {
+  const i = ideo(partido)
+  if (i && FAMILIAS[i.familia]) return i.familia
   for (const [re, f] of REGLAS) if (re.test(partido)) return f
   return 'otros'
+}
+
+// Left (-1) ↔ right (+1) score: academic score if known, else the family's default.
+export function scoreDe(partido = '') {
+  const i = ideo(partido)
+  if (i && typeof i.score === 'number') return i.score
+  const f = familiaDe(partido)
+  return f === 'otros' || f === 'independiente' ? null : FAMILIAS[f].eje
 }
 
 export const colorPartido = p => FAMILIAS[familiaDe(p)].color

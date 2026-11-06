@@ -1,5 +1,48 @@
 [
  {
+  "id": "congreso2018",
+  "fecha": "2018-03-11",
+  "nombre": "Congreso 2018",
+  "tipo": "escrutinio",
+  "corps": [
+   {
+    "id": "senado",
+    "n": "Senado"
+   },
+   {
+    "id": "camara",
+    "n": "Cámara"
+   }
+  ],
+  "nivel": "mesa"
+ },
+ {
+  "id": "presidencia2018_1v",
+  "fecha": "2018-05-27",
+  "nombre": "Presidencia 2018 · 1ª vuelta",
+  "tipo": "escrutinio",
+  "corps": [
+   {
+    "id": "presidente",
+    "n": "Presidencia"
+   }
+  ],
+  "nivel": "municipio"
+ },
+ {
+  "id": "presidencia2018_2v",
+  "fecha": "2018-06-17",
+  "nombre": "Presidencia 2018 · 2ª vuelta",
+  "tipo": "escrutinio",
+  "corps": [
+   {
+    "id": "presidente",
+    "n": "Presidencia"
+   }
+  ],
+  "nivel": "municipio"
+ },
+ {
   "id": "territoriales2019",
   "fecha": "2019-10-27",
   "nombre": "Territoriales 2019",

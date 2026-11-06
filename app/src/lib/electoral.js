@@ -1,5 +1,5 @@
 import * as d3 from 'd3'
-import { FAMILIAS, familiaDe } from './familias.js'
+import { FAMILIAS, familiaDe, scoreDe } from './familias.js'
 
 // Aggregate a list of territory rows {vot,b,nu,nm,pot,v,p} into one.
 export function sumar(rows) {
@@ -33,9 +33,9 @@ export function eje(r, { C, P }) {
   let s = 0, n = 0
   const src = Object.keys(r?.p || {}).length ? Object.entries(r.p).map(([k, v]) => [P[k]?.n, v]) : Object.entries(r?.v || {}).map(([k, v]) => [C[k]?.p, v])
   for (const [partido, v] of src) {
-    const f = familiaDe(partido || '')
-    if (f === 'otros' || f === 'independiente') continue
-    s += FAMILIAS[f].eje * v; n += v
+    const sc = scoreDe(partido || '')
+    if (sc == null) continue
+    s += sc * v; n += v
   }
   return n ? s / n : null
 }

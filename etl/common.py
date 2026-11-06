@@ -29,7 +29,7 @@ CORP_N = {"presidente": "Presidencia", "senado": "Senado", "camara": "Cámara", 
 ELECCIONES = {
     "presidencia2018_1v": ("2018-05-27", "Presidencia 2018 · 1ª vuelta", "escrutinio", "municipio", "CEDE (Registraduría) por municipio"),
     "presidencia2018_2v": ("2018-06-17", "Presidencia 2018 · 2ª vuelta", "escrutinio", "municipio", "CEDE (Registraduría) por municipio"),
-    "congreso2018": ("2018-03-11", "Congreso 2018", "escrutinio", "municipio", "CEDE (Registraduría) por municipio"),
+    "congreso2018": ("2018-03-11", "Congreso 2018", "escrutinio", "mesa", "Registraduría vía datos.gov.co (vkjr-c6fe, 75f2-fe2s)"),
     "territoriales2019": ("2019-10-27", "Territoriales 2019", "escrutinio", "mesa", "Registraduría MMV 2019 Antioquia"),
     "territoriales2019_cede": ("2019-10-27", "Territoriales 2019 (CEDE)", "escrutinio", "municipio", "CEDE (Registraduría) por municipio"),
     "congreso2022": ("2022-03-13", "Congreso 2022", "escrutinio", "mesa", "Registraduría MMV Congreso 2022"),
@@ -121,8 +121,8 @@ PARTY_RULES = [
     (r"^(PARTIDO |MOVIMIENTO )?CREEMOS$|^CREEMOS\b", "CREEMOS"),
     (r"SALVACION NACIONAL", "SALVACIÓN NACIONAL"),
     (r"LIGA DE GOBERNANTES ANTICORRUPCION", "LIGA DE GOBERNANTES ANTICORRUPCIÓN"),
-    (r"^(PARTIDO )?DIGNIDAD( Y COMPROMISO)?$", "DIGNIDAD Y COMPROMISO"),
-    (r"^(PARTIDO )?EN MARCHA$", "EN MARCHA"),
+    (r"^DIGNIDAD( Y)?( COMPROMISO)?$", "DIGNIDAD Y COMPROMISO"),
+    (r"^EN MARCHA$", "EN MARCHA"),
     (r"ALIANZA DEMOCRATICA AMPLIA", "ALIANZA DEMOCRÁTICA AMPLIA"),
     (r"ALIANZA SOCIAL INDEPENDIENTE", "ALIANZA SOCIAL INDEPENDIENTE (ASI)"),
     (r"AUTORIDADES INDIGENAS DE COLOMBIA|\bAICO\b", "AICO"),
@@ -146,10 +146,11 @@ def partido_norm(raw):
         return None
     k = re.sub(r"[^A-Z0-9 ]", " ", s)
     k = re.sub(r"\s+", " ", k).strip()
-    for pat, name in PARTY_RULES:
-        if re.search(pat, k):
-            return name
-    return re.sub(r'\s*"\s*', '"', s).replace('""', '"').strip()
+    k = re.sub(r"^(PARTIDO POLITICO|PARTIDO|MOVIMIENTO POLITICO|MOVIMIENTO|AGRUPACION POLITICA|GSC|G S C) ", "", k)
+    hits = {name for pat, name in PARTY_RULES if re.search(pat, k)}
+    if len(hits) == 1:  # 2+ hits = multi-party coalition ("ASI - MIRA"): keep its own name
+        return hits.pop()
+    return re.sub(r'\s*"\s*', '"', s).replace('""', '"').strip(' "')
 
 
 # ---------------------------------------------------------------- puestos registry / crosswalk
@@ -448,5 +449,6 @@ if __name__ == "__main__":  # self-check of the normalizers
     assert clean_comuna("01COMUNA 1 POPULAR") == "POPULAR" and clean_comuna("18CORR.  SAN ANTONIO DE PRADO") == "CORREGIMIENTO SAN ANTONIO DE PRADO"
     assert partido_norm('PARTIDO DE LA UNIÓN POR LA GENTE "PARTIDO DE LA U"') == "PARTIDO DE LA U"
     assert partido_norm("PARTIDO LIBERAL COLOMBIANO") == "PARTIDO LIBERAL" and partido_norm("COALICIÓN PACTO HISTÓRICO") == "PACTO HISTÓRICO"
-    assert partido_norm("CANDIDATOS TOTALES") is None
+    assert partido_norm("CANDIDATOS TOTALES") is None and partido_norm("ASI - MIRA") == "ASI - MIRA"
+    assert partido_norm("PARTIDO POLÍTICO CREEMOS") == "CREEMOS" and partido_norm("PARTIDO POLÍTICO DIGNIDAD & COMPROMISO") == "DIGNIDAD Y COMPROMISO"
     print("ok")

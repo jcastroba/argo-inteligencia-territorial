@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import * as d3 from 'd3'
 import { useJSON, go, fmt, pct } from '../lib/data.js'
 import { FAMILIAS, familiaDe } from '../lib/familias.js'
+import Medios from '../components/Medios.jsx'
 import { sumar, ranking, indices, validos, eje, colorDe, valorMetrica, DIV, SEQ } from '../lib/electoral.js'
 
 const METRICAS = [
@@ -46,7 +47,7 @@ export default function Mapa({ params }) {
   const [k, setK] = useState(1)
   const [tip, setTip] = useState(null)
 
-  const proj = useMemo(() => geo && w > 10 ? d3.geoMercator().fitExtent([[16, 16], [w - 16, h - 16]], geo) : null, [geo, w, h])
+  const proj = useMemo(() => geo && w > 10 ? d3.geoMercator().fitExtent([[16, 48], [w - 16, h - 96]], geo) /* room for crumbs and legend */ : null, [geo, w, h])
   const path = useMemo(() => proj && d3.geoPath(proj), [proj])
 
   // Zoom behaviour (wheel/drag) plus programmatic zoom to the selected municipio.
@@ -150,7 +151,7 @@ export default function Mapa({ params }) {
         <p className="src">{data?.meta?.fuente || 'Registraduría Nacional'} · {data?.meta?.tipo || ''} · Clic en un municipio para entrar; rueda para hacer zoom.</p>
       </div>
 
-      <Panel nombre={nombreTerr} r={territorio} data={data} idx={idx} elec={elec} />
+      <Panel nombre={nombreTerr} r={territorio} data={data} idx={idx} elec={elec} mun={mun} />
 
       {tip && (
         <div className="tooltip" style={{ left: tip.x, top: tip.y }}>
@@ -187,7 +188,7 @@ function Leyenda({ metrica, maxSeq }) {
   )
 }
 
-function Panel({ nombre, r, data, idx, elec }) {
+function Panel({ nombre, r, data, idx, elec, mun }) {
   if (!data) return <div className="side-panel"><div className="panel"><h3>{nombre}</h3><p className="small muted">Seleccione una elección con datos.</p></div></div>
   const val = validos(r)
   const cands = ranking(r?.v).slice(0, 10)
@@ -230,6 +231,7 @@ function Panel({ nombre, r, data, idx, elec }) {
         </div>
       )}
       <p className="src">Porcentajes sobre votos válidos (candidatos + blanco).</p>
+      {mun && <Medios mun={mun} max={6} />}
     </div>
   )
 }

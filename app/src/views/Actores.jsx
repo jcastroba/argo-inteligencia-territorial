@@ -3,6 +3,7 @@ import { useJSON, go, fmt } from '../lib/data.js'
 import { FAMILIAS, familiaDe, colorPartido } from '../lib/familias.js'
 import Timeline from '../components/Timeline.jsx'
 import Fuentes from '../components/Fuentes.jsx'
+import Medios from '../components/Medios.jsx'
 import { notasDe } from './Bitacora.jsx'
 
 export default function Actores({ params }) {
@@ -109,6 +110,7 @@ function Perfil({ a }) {
           ))}
           {!a.relaciones?.length && <p className="small muted">Sin relaciones documentadas.</p>}
         </div>
+        <Medios actor={a.id} />
         <div className="panel">
           <p className="eyebrow">Controversias</p>
           {(a.controversias || []).map((c, i) => (

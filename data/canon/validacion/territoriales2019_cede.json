@@ -1,0 +1,43 @@
+{
+ "eleccion_id": "territoriales2019_cede",
+ "filas": 35307,
+ "votos": 10443790,
+ "municipios": 125,
+ "filas_sin_municipio": 0,
+ "votos_sin_municipio": 0,
+ "por_corp": [
+  {
+   "corporacion": "alcalde",
+   "circunscripcion": "municipal",
+   "n": 950,
+   "v": 2645642
+  },
+  {
+   "corporacion": "asamblea",
+   "circunscripcion": "departamental",
+   "n": 20793,
+   "v": 2568188
+  },
+  {
+   "corporacion": "concejo",
+   "circunscripcion": "municipal",
+   "n": 12190,
+   "v": 2617911
+  },
+  {
+   "corporacion": "gobernador",
+   "circunscripcion": "departamental",
+   "n": 1374,
+   "v": 2612049
+  }
+ ],
+ "fuente": {
+  "CEDE gobernador": 2612049,
+  "CEDE asamblea": 2568188,
+  "CEDE alcalde": 2645642,
+  "CEDE concejo": 2617911
+ },
+ "notas": [
+  "Nivel municipio (CEDE). Lista con codigo_lista=0 -> voto por la lista."
+ ]
+}
