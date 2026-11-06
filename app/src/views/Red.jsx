@@ -5,6 +5,7 @@ import { useJSON, go, fmt } from '../lib/data.js'
 import { hexPartido, FAMILIAS } from '../lib/familias.js'
 import { useNotas } from './Bitacora.jsx'
 import Fuentes from '../components/Fuentes.jsx'
+import Avatar from '../components/Avatar.jsx'
 
 cytoscape.use(fcose)
 
@@ -33,6 +34,10 @@ function style() {
     { selector: 'node[?electo]', style: { 'border-width': 3, 'border-color': css('--accent') } },
     { selector: 'node[tipo="empresa"]', style: { 'background-color': surface, 'border-color': css('--highlight-text'), 'border-width': 1.5 } },
     { selector: 'node[tipo="entidad"]', style: { 'background-color': css('--surface-2'), 'border-color': css('--primary'), 'border-width': 2 } },
+    // Photos fill people; logos and coats of arms sit on white inside their shape. The border keeps the party color.
+    { selector: 'node[foto]', style: { 'background-image': 'data(foto)', 'background-fit': 'cover', 'background-clip': 'node', 'border-width': 2.5, 'border-color': n => n.data('fill') } },
+    { selector: 'node[foto][tipo!="persona"]', style: { 'background-fit': 'contain', 'background-color': '#fff', 'background-width': '78%', 'background-height': '78%' } },
+    { selector: 'node[foto][?electo]', style: { 'border-width': 3.5, 'border-color': css('--accent') } },
     { selector: 'edge', style: {
       width: e => e.data('w'), 'line-color': e => e.data('color'), 'line-style': e => e.data('ls'), 'curve-style': 'bezier', opacity: 0.28,
       'target-arrow-shape': e => (['contrato', 'financiacion', 'empleador', 'vinculo_contrato'].includes(e.data('rel')) ? 'triangle' : 'none'),
@@ -48,6 +53,7 @@ function style() {
 export default function Red({ params }) {
   const red = useJSON('/data/red.json')
   const notas = useNotas()
+  const fotos = useJSON('/data/fotos.json')
   const box = useRef(), cyRef = useRef()
   const [tipos, setTipos] = useState({ persona: true, partido: true, empresa: true, entidad: true, medio: true, organizacion: true })
   const [verNoVerif, setVerNoVerif] = useState(false)
@@ -57,7 +63,7 @@ export default function Red({ params }) {
   const [msg, setMsg] = useState('')
 
   const elements = useMemo(() => {
-    if (!red) return []
+    if (!red || fotos === undefined) return [] // wait for photos so the layout runs once
     const nodes = red.nodes.filter(n => tipos[n.tipo] ?? true)
     const ids = new Set(nodes.map(n => n.id))
     const deg = {}
@@ -72,7 +78,7 @@ export default function Red({ params }) {
     if (nucleo) { const v = new Set(vis.map(n => n.id)); es = es.filter(e => v.has(e.source) && v.has(e.target)) }
     const hubs = new Set([...vis].sort((x, y) => (deg[y.id] || 0) - (deg[x.id] || 0)).slice(0, 30).map(n => n.id))
     return [
-      ...vis.map(n => ({ classes: hubs.has(n.id) || n.tipo === 'partido' ? 'hub' : '', data: { ...n, deg: deg[n.id] || 0, short: n.label.length > 26 ? n.label.slice(0, 24) + '…' : n.label,
+      ...vis.map(n => ({ classes: hubs.has(n.id) || n.tipo === 'partido' ? 'hub' : '', data: { ...n, deg: deg[n.id] || 0, ...(fotos?.[n.id] && { foto: fotos[n.id].src }), short: n.label.length > 26 ? n.label.slice(0, 24) + '…' : n.label,
         fill: n.tipo === 'persona' || n.tipo === 'partido' ? (n.partido ? hexPartido(n.partido) : FAMILIAS.otros.hex) : '#ccc',
         size: n.tipo === 'partido' ? 30 + Math.min(30, Math.sqrt(deg[n.id] || 0) * 3) : n.tipo === 'persona' ? 14 + Math.min(34, Math.sqrt(n.votos || 0) / 14 + Math.sqrt(deg[n.id] || 0) * 4) : 12 + Math.min(20, Math.sqrt(deg[n.id] || 0) * 5) } })),
       ...es.map(e => {
@@ -80,7 +86,7 @@ export default function Red({ params }) {
         return { data: { ...e, ls, color: c ? css(c) : '#999', w: e.valor ? Math.min(8, 1 + Math.log10(e.valor + 1) / 2) : e.rel === 'aliado' ? 3 : 1.5 } }
       }),
     ]
-  }, [red, tipos, verNoVerif, notas, nucleo])
+  }, [red, tipos, verNoVerif, notas, nucleo, fotos])
 
   useEffect(() => {
     if (!box.current || !elements.length) return
@@ -157,8 +163,10 @@ export default function Red({ params }) {
         </div>
         {sel ? (
           <div className="panel">
-            <p className="eyebrow">{sel.node.tipo}</p>
-            <h3>{sel.node.label}</h3>
+            <div className="row" style={{ flexWrap: 'nowrap', alignItems: 'flex-start' }}>
+              <Avatar id={sel.node.id} nombre={sel.node.label} size={64} color={sel.node.fill === '#ccc' ? 'var(--primary)' : sel.node.fill} logo={sel.node.tipo !== 'persona'} credito />
+              <div><p className="eyebrow">{sel.node.tipo}</p><h3>{sel.node.label}</h3></div>
+            </div>
             {sel.node.partido && <p className="small muted">{sel.node.partido}</p>}
             {sel.node.tipo === 'persona' && <button className="btn ghost" onClick={() => go('actores', { id: sel.node.id })}>Abrir perfil</button>}
             <p className="small" style={{ marginTop: 12 }}><b>{sel.edges.length}</b> conexiones</p>

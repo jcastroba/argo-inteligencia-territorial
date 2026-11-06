@@ -7,6 +7,7 @@ import Medios from '../components/Medios.jsx'
 import BaseElectoral from '../components/BaseElectoral.jsx'
 import MatrizPosturas from '../components/MatrizPosturas.jsx'
 import { notasDe } from './Bitacora.jsx'
+import Avatar from '../components/Avatar.jsx'
 
 export default function Actores({ params }) {
   const actores = useJSON('/data/actores.json')
@@ -42,7 +43,7 @@ export default function Actores({ params }) {
           <tbody>
             {lista.map(a => (
               <tr key={a.id} className="click" onClick={() => go('actores', { id: a.id })}>
-                <td><b>{a.nombre}</b></td>
+                <td><span className="row" style={{ flexWrap: 'nowrap' }}><Avatar id={a.id} nombre={a.nombre} color={colorPartido(a.partido)} /><b>{a.nombre}</b></span></td>
                 <td><span className="dot" style={{ background: colorPartido(a.partido) }} /> {a.partido}</td>
                 <td className="small">{a.rol_actual}</td>
                 <td className="n">{fmt(maxVotos(a))}</td>
@@ -67,9 +68,14 @@ function Perfil({ a }) {
         <div className="panel">
           <button className="btn ghost" onClick={() => go('actores')}>← Todos</button>{' '}
           <button className="btn ghost" onClick={() => go('red', { foco: a.id })}>Ver en la red</button>
-          <p className="eyebrow" style={{ marginTop: 12 }}>{a.rol_actual}</p>
-          <h2 className="title">{a.nombre}</h2>
-          <p className="row small"><span className="dot" style={{ background: fam.color }} /> {a.partido} · <span className="muted">{fam.label}</span></p>
+          <div className="row" style={{ marginTop: 12, alignItems: 'flex-start', flexWrap: 'nowrap', gap: 16 }}>
+            <Avatar id={a.id} nombre={a.nombre} size={96} color={colorPartido(a.partido)} credito />
+            <div>
+              <p className="eyebrow">{a.rol_actual}</p>
+              <h2 className="title">{a.nombre}</h2>
+              <p className="row small"><span className="dot" style={{ background: fam.color }} /> {a.partido} · <span className="muted">{fam.label}</span></p>
+            </div>
+          </div>
           <p>{a.resumen}</p>
           <Redes r={a.redes} />
         </div>

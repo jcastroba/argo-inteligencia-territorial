@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import * as d3 from 'd3'
 import { useJSON, go } from '../lib/data.js'
 import { FAMILIAS } from '../lib/familias.js'
+import Avatar from '../components/Avatar.jsx'
 
 const ESTADO = { declarada: ['Declarada', 'ok'], mencionada: ['Mencionada', ''], rumor_prensa: ['Rumor de prensa', ''], no_aplica: ['Padrino / actor', ''] }
 const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
@@ -45,7 +46,7 @@ export default function Tablero2027() {
               const f = famKey(a.familia_politica), id = slug(a.nombre)
               return (
                 <tr key={a.nombre} className={ids.has(id) ? 'click' : ''} onClick={() => ids.has(id) && go('actores', { id })}>
-                  <td><i className="dot" style={{ background: FAMILIAS[f].hex }} /> <b>{a.nombre}</b>{ids.has(id) && <div className="small" style={{ color: 'var(--primary)' }}>ver perfil →</div>}</td>
+                  <td><span className="row" style={{ flexWrap: 'nowrap' }}><Avatar id={id} nombre={a.nombre} color={FAMILIAS[f].hex} /><span><b>{a.nombre}</b>{ids.has(id) && <div className="small" style={{ color: 'var(--primary)' }}>ver perfil →</div>}</span></span></td>
                   <td className="small">{a.partido_movimiento}<div className="muted">{a.familia_politica}</div></td>
                   <td className="small">{a.cargo_actual_o_ultimo}</td>
                   <td className="small">{a.padrino_o_aliado}</td>
