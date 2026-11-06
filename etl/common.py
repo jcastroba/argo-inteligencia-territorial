@@ -124,7 +124,7 @@ PARTY_RULES = [
     (r"^DIGNIDAD( Y)?( COMPROMISO)?$", "DIGNIDAD Y COMPROMISO"),
     (r"^EN MARCHA$", "EN MARCHA"),
     (r"ALIANZA DEMOCRATICA AMPLIA", "ALIANZA DEMOCRÁTICA AMPLIA"),
-    (r"ALIANZA SOCIAL INDEPENDIENTE", "ALIANZA SOCIAL INDEPENDIENTE (ASI)"),
+    (r"ALIANZA SOCIAL INDEPENDIENTE|^ASI\b|\bASI$", "ALIANZA SOCIAL INDEPENDIENTE (ASI)"),
     (r"AUTORIDADES INDIGENAS DE COLOMBIA|\bAICO\b", "AICO"),
     (r"MOVIMIENTO ALTERNATIVO INDIGENA|\bMAIS\b", "MAIS"),
     (r"CENTRO ESPERANZA", "COALICIÓN CENTRO ESPERANZA"),
@@ -140,6 +140,12 @@ PARTY_RULES = [
 ]
 
 
+# Unanchored probes, only to detect multi-party coalitions ("COALICION CAMBIO RADICAL - MIRA").
+LOOSE = [(r"CAMBIO RADICAL", "CAMBIO RADICAL"), (r"CONSERVADOR", "PARTIDO CONSERVADOR"), (r"(?<!NUEVO )LIBERAL(?!ISMO)", "PARTIDO LIBERAL"),
+         (r"\bVERDE\b", "ALIANZA VERDE"), (r"\bPOLO\b", "POLO DEMOCRÁTICO"), (r"\bLA U\b", "PARTIDO DE LA U"), (r"CREEMOS", "CREEMOS"),
+         (r"EN MARCHA", "EN MARCHA"), (r"\bASI\b", "ALIANZA SOCIAL INDEPENDIENTE (ASI)")]
+
+
 def partido_norm(raw):
     s = norm(raw)
     if not s or s in ("N/A", "CANDIDATOS TOTALES", "NAN", "NONE"):
@@ -148,6 +154,9 @@ def partido_norm(raw):
     k = re.sub(r"\s+", " ", k).strip()
     k = re.sub(r"^(PARTIDO POLITICO|PARTIDO|MOVIMIENTO POLITICO|MOVIMIENTO|AGRUPACION POLITICA|GSC|G S C) ", "", k)
     hits = {name for pat, name in PARTY_RULES if re.search(pat, k)}
+    loose = hits | {name for pat, name in LOOSE if re.search(pat, k)}
+    if len(loose) > 1:
+        hits = loose
     if len(hits) == 1:  # 2+ hits = multi-party coalition ("ASI - MIRA"): keep its own name
         return hits.pop()
     return re.sub(r'\s*"\s*', '"', s).replace('""', '"').strip(' "')

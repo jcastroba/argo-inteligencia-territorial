@@ -50,10 +50,10 @@ export default function Transferencia({ params }) {
     return { nodes, links, comunes }
   }, [ua, ub])
 
-  const W = 900, H = 520
+  const W = 1000, H = 540
   const graph = useMemo(() => {
     if (!res?.links.length) return null
-    return sankey().nodeWidth(14).nodePadding(14).nodeAlign(sankeyJustify).extent([[150, 10], [W - 150, H - 10]])({
+    return sankey().nodeWidth(14).nodePadding(14).nodeAlign(sankeyJustify).extent([[230, 10], [W - 230, H - 10]])({
       nodes: res.nodes.map(d => ({ ...d })), links: res.links.map(d => ({ ...d })),
     })
   }, [res])
@@ -96,7 +96,8 @@ export default function Transferencia({ params }) {
               <g key={i}>
                 <rect x={n.x0} y={n.y0} width={n.x1 - n.x0} height={Math.max(1, n.y1 - n.y0)} fill={FAMILIAS[n.f].hex} stroke="var(--text)" strokeWidth={0.5} />
                 <text x={n.x0 < W / 2 ? n.x0 - 6 : n.x1 + 6} y={(n.y0 + n.y1) / 2} dy="0.35em" textAnchor={n.x0 < W / 2 ? 'end' : 'start'} fontSize="11" fill="var(--text)">
-                  {n.label} · {fmt(Math.round(n.value))}
+                  {n.label.length > 24 ? n.label.slice(0, 23) + '…' : n.label} · {fmt(Math.round(n.value))}
+                  <title>{n.label}</title>
                 </text>
               </g>
             ))}

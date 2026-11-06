@@ -19,7 +19,7 @@
 
 * { box-sizing: border-box; }
 html, body, #root { height: 100%; margin: 0; }
-body { text-wrap: pretty; background: var(--bg); color: var(--text); font: 400 15px/1.5 Montserrat, system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+body { accent-color: var(--primary); text-wrap: pretty; background: var(--bg); color: var(--text); font: 400 15px/1.5 Montserrat, system-ui, sans-serif; font-variant-numeric: tabular-nums; }
 button, input, select, textarea { font: inherit; color: inherit; }
 a { color: var(--primary); }
 .code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 600; font-size: 12px; letter-spacing: .02em; }

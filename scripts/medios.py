@@ -53,22 +53,22 @@ def slug(s):
 TEMAS = {  # regex stems, matched at word start on norm(title)
     "seguridad": ["homicid", "asesin", "sicari", "extorsi", "hurto", "robo", "captur", "policia", "masacre",
                   "crimen", "criminal", "violencia", "secuestr", "banda", "combo", "seguridad", "muert"],
-    "orden público": [r"eln", "clan del golfo", "disidencia", "farc", "grupo armado", "armad", "desplazamiento",
+    "orden público": [r"eln\b", "clan del golfo", "disidencia", "farc", "grupo armado", "armad", "desplazamiento",
                       "confinamiento", "paro armado", "hostigamiento", "explosivo", "dron", "ejercito", "combate",
                       "orden publico", "minas antipersonal"],
-    "salud": ["salud", "hospital", r"eps", "clinica", "medic", "vacun", "dengue", "pacient", "savia salud"],
-    "vías/infraestructura": [r"vias?", "vial", "carretera", "tunel", "toyo", "puente", "4g", "pavimen", "obra",
+    "salud": ["salud", "hospital", r"eps\b", "clinica", "medic", "vacun", "dengue", "pacient", "savia salud"],
+    "vías/infraestructura": [r"vias?\b", "vial", "carretera", "tunel", "toyo", "puente", "4g", "pavimen", "obra",
                              "infraestructura", "metro", "aeropuerto", "derrumbe", "valorizacion", "movilidad",
                              "transito", "autopista", "puerto antioquia"],
-    "educación": ["educacion", "colegio", "escuela", "universidad", "estudiant", "docente", "maestr", r"pae",
+    "educación": ["educacion", "colegio", "escuela", "universidad", "estudiant", "docente", "maestr", r"pae\b",
                   "icfes", "becas"],
     "corrupción/contratos": ["corrupci", "contrat", "licitaci", "contralori", "procuradur", "fiscalia",
                              "investigaci", "sobrecost", "peculado", "detrimento", "irregularidad", "sancion",
                              "destituc", "suspendid", "imputa"],
-    "medio ambiente/minería": ["miner", r"oro", "mercurio", "ambiental", "ambiente", "deforest", "rio cauca",
+    "medio ambiente/minería": ["miner", r"oro\b", "mercurio", "ambiental", "ambiente", "deforest", "rio cauca",
                                "hidroituango", "corantioquia", "cornare", "inundaci", "lluvia", "emergencia",
                                "clima", "fauna", "bosque"],
-    "servicios públicos": ["epm", "agua", "acueducto", "energia", "electric", r"gas", "alcantarillado",
+    "servicios públicos": ["epm", "agua", "acueducto", "energia", "electric", r"gas\b", "alcantarillado",
                            "tarifa", "apagon", "racionamiento", "servicios publicos", "basura", "residuos"],
     "elecciones 2027": ["eleccion", "electoral", "candidat", "precandidat", "campana", "2027", "registraduria",
                         "aval", "consulta", "votacion", "votos", "coalicion", "partido", "aspira"],
@@ -78,8 +78,8 @@ TEMAS = {  # regex stems, matched at word start on norm(title)
 NEG = ["asesin", "homicid", "masacre", "muert", "crisis", "denunci", "corrupci", "captur", "investig",
        "escandal", "polemic", "critic", "amenaz", "ataque", "violencia", "alerta", "emergencia", "tragedia",
        "fraude", "irregular", "sancion", "destitu", "renuncia", "retras", "incumpl", "rechaz", "protesta",
-       r"paro", "extorsi", "victima", "derrumbe", "falla", "colapso", "pelea", "choque", "acusa"]
-POS = ["inaugur", "entreg", "logro", "avanza", "avance", "beneficia", "mejora", "record", "exito", r"gana",
+       r"paro\b", "extorsi", "victima", "derrumbe", "falla", "colapso", "pelea", "choque", "acusa"]
+POS = ["inaugur", "entreg", "logro", "avanza", "avance", "beneficia", "mejora", "record", "exito", r"gana\b",
        "celebra", "premio", "reconocimiento", "apoyo", "respaldo", "inversion", "crece",
        "aprueba", "acuerdo", "recupera", "lidera", "impulsa", "fortalece", "oportunidad"]
 
@@ -255,7 +255,8 @@ def main():
 def _check():
     assert clasificar_tema(norm("Capturan a sicario por homicidio en Bello")) == "seguridad"
     assert clasificar_tema(norm("Contraloría revisa contrato de la Alcaldía")) == "corrupción/contratos"
-    assert clasificar_tema(norm("Hoy es jueves")) == "otros"
+    assert clasificar_tema(norm("Hoy es jueves")) == "otros" == clasificar_tema("viaje a la playa")
+    assert clasificar_tema(norm("Cierre de la vía al mar")) == "vías/infraestructura"
     assert tono(norm("Masacre en Segovia")) == "negativo" and tono(norm("Inauguran colegio")) == "positivo"
     assert limpia_nombre("Andrés Felipe Rodríguez 'El Gury'") == "Andrés Felipe Rodríguez"
 
