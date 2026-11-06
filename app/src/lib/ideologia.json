@@ -1,0 +1,434 @@
+[
+ {
+  "re": "CONSEJO COMUNITARIO|YO SOY URAB|CITREP",
+  "partido": "Circunscripciones especiales (afro/CITREP)",
+  "score": null,
+  "familia": "otros",
+  "fuente": "n/a",
+  "metodo": "imputado"
+ },
+ {
+  "re": "NUEVO LIBERALISMO",
+  "partido": "Nuevo Liberalismo",
+  "score": 0.134,
+  "familia": "centro",
+  "fuente": "V-Party v2 (1986) + coaliciones",
+  "metodo": "imputado"
+ },
+ {
+  "re": "CENTRO DEMOCR",
+  "partido": "Centro Democrático",
+  "score": 0.802,
+  "familia": "derecha",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "metodo": "observado"
+ },
+ {
+  "re": "CENTRO ESPERANZA",
+  "partido": "Coalición Centro Esperanza (2022)",
+  "score": -0.044,
+  "familia": "centro",
+  "fuente": "LAPOP 2018 (calibrado) + CHES/PREPPS/V-Party (AV)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "PACTO HIST",
+  "partido": "Pacto Histórico",
+  "score": -0.567,
+  "familia": "progresista",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "metodo": "imputado"
+ },
+ {
+  "re": "INDEPENDIENTES POLO|POLO DEMOCR",
+  "partido": "Polo Democrático Alternativo",
+  "score": -0.61,
+  "familia": "progresista",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "metodo": "observado"
+ },
+ {
+  "re": "COLOMBIA HUMANA|LISTA DE LA DECENCIA",
+  "partido": "Colombia Humana",
+  "score": -0.524,
+  "familia": "progresista",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19",
+  "metodo": "observado"
+ },
+ {
+  "re": "UNI[OÓ]N PATRI",
+  "partido": "Unión Patriótica",
+  "score": -0.524,
+  "familia": "progresista",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19",
+  "metodo": "imputado"
+ },
+ {
+  "re": "\\bMAIS\\b|MOVIMIENTO ALTERNATIVO IND",
+  "partido": "MAIS",
+  "score": -0.524,
+  "familia": "progresista",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19",
+  "metodo": "imputado"
+ },
+ {
+  "re": "\\bCOMUNES\\b|FUERZA ALTERNATIVA REVOLUCIONARIA",
+  "partido": "Comunes (ex-FARC)",
+  "score": -0.889,
+  "familia": "progresista",
+  "fuente": "PREPPS 2018-19",
+  "metodo": "observado"
+ },
+ {
+  "re": "FUERZA DE LA PAZ",
+  "partido": "La Fuerza de la Paz",
+  "score": -0.567,
+  "familia": "progresista",
+  "fuente": "Pacto Histórico (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "FRENTE AMPLIO",
+  "partido": "Frente Amplio Unitario (2026)",
+  "score": -0.567,
+  "familia": "progresista",
+  "fuente": "Pacto Histórico (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "FRENTE POR LA VIDA",
+  "partido": "Consulta Frente por la Vida (2026)",
+  "score": -0.567,
+  "familia": "progresista",
+  "fuente": "Pacto Histórico (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "FUERZA CIUDADANA",
+  "partido": "Fuerza Ciudadana",
+  "score": -0.567,
+  "familia": "progresista",
+  "fuente": "Pacto Histórico (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^(PARTIDO |MOVIMIENTO )?INDEPENDIENTES$",
+  "partido": "Independientes (D. Quintero)",
+  "score": -0.567,
+  "familia": "progresista",
+  "fuente": "Pacto Histórico (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "CONSULTA DE LAS SOLUCIONES|CLAUDIA L[OÓ]PEZ",
+  "partido": "Claudia López (2026)",
+  "score": -0.224,
+  "familia": "verde",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "metodo": "imputado"
+ },
+ {
+  "re": "ALIANZA VERDE, EN MARCHA",
+  "partido": "Coalición AV-En Marcha-ASI (2026)",
+  "score": -0.224,
+  "familia": "verde",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "metodo": "imputado"
+ },
+ {
+  "re": "ALIANZA POR COLOMBIA",
+  "partido": "Alianza por Colombia (2026)",
+  "score": -0.224,
+  "familia": "verde",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "metodo": "imputado"
+ },
+ {
+  "re": "ALIANZA VERDE|PARTIDO VERDE",
+  "partido": "Alianza Verde",
+  "score": -0.224,
+  "familia": "verde",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "metodo": "observado"
+ },
+ {
+  "re": "EN MARCHA",
+  "partido": "En Marcha",
+  "score": -0.224,
+  "familia": "verde",
+  "fuente": "Alianza Verde (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "ECOLOGISTA",
+  "partido": "Partido Ecologista Colombiano",
+  "score": -0.224,
+  "familia": "verde",
+  "fuente": "Alianza Verde (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "COLOMBIA RENACIENTE",
+  "partido": "Colombia Renaciente",
+  "score": -0.224,
+  "familia": "verde",
+  "fuente": "Alianza Verde (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "DEM[OÓ]CRATA COLOMBIANO",
+  "partido": "Partido Demócrata Colombiano",
+  "score": -0.395,
+  "familia": "verde",
+  "fuente": "coaliciones 2026",
+  "metodo": "imputado"
+ },
+ {
+  "re": "PIENSA EN GRANDE",
+  "partido": "Piensa en Grande (L. Pérez, 2023)",
+  "score": -0.395,
+  "familia": "verde",
+  "fuente": "Partido Demócrata (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "DIGNIDAD|COMPROMISO CIUDADANO|\\bRENACE\\b",
+  "partido": "Dignidad & Compromiso / Compromiso Ciudadano / Renace",
+  "score": -0.044,
+  "familia": "centro",
+  "fuente": "LAPOP 2018 (calibrado) + Alianza Verde",
+  "metodo": "imputado"
+ },
+ {
+  "re": "AHORA COLOMBIA",
+  "partido": "Ahora Colombia (2026)",
+  "score": 0.345,
+  "familia": "centroderecha",
+  "fuente": "coalición",
+  "metodo": "imputado"
+ },
+ {
+  "re": "ES EL MOMENTO DE ANTIOQUIA",
+  "partido": "Es el Momento de Antioquia (A. Gaviria, 2019)",
+  "score": 0.163,
+  "familia": "centroderecha",
+  "fuente": "avales",
+  "metodo": "imputado"
+ },
+ {
+  "re": "UNIDOS POR ANTIOQUIA",
+  "partido": "Unidos por Antioquia (L. F. Suárez, 2023)",
+  "score": 0.291,
+  "familia": "centroderecha",
+  "fuente": "avales",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^LIBERAL|PARTIDO LIBERAL",
+  "partido": "Partido Liberal",
+  "score": 0.074,
+  "familia": "liberal",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "metodo": "observado"
+ },
+ {
+  "re": "CR-LAU",
+  "partido": "Coalición CR-La U-MSN-Oxígeno (Cámara Antioquia 2026)",
+  "score": 0.4,
+  "familia": "centroderecha",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "metodo": "imputado"
+ },
+ {
+  "re": "CAMBIO RADICAL.{0,5}ALMA|\bALMA\b",
+  "partido": "Cambio Radical-ALMA (2026)",
+  "score": 0.509,
+  "familia": "centroderecha",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^JUNTOS$",
+  "partido": "Juntos (Medellín 2023)",
+  "score": 0.512,
+  "familia": "centroderecha",
+  "fuente": "coalición",
+  "metodo": "imputado"
+ },
+ {
+  "re": "CAMBIO RADICAL",
+  "partido": "Cambio Radical",
+  "score": 0.509,
+  "familia": "centroderecha",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "metodo": "observado"
+ },
+ {
+  "re": "PARTIDO DE LA U\\b|UNI[OÓ]N POR LA GENTE|UNIDAD NACIONAL",
+  "partido": "Partido de la U",
+  "score": 0.291,
+  "familia": "centroderecha",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "metodo": "observado"
+ },
+ {
+  "re": "LIGA DE GOBERNANTES",
+  "partido": "Liga de Gobernantes Anticorrupción (R. Hernández)",
+  "score": 0.574,
+  "familia": "centroderecha",
+  "fuente": "coalición 2.ª vuelta 2022",
+  "metodo": "imputado"
+ },
+ {
+  "re": "EQUIPO POR COLOMBIA",
+  "partido": "Equipo por Colombia (F. Gutiérrez, 2022)",
+  "score": 0.574,
+  "familia": "centroderecha",
+  "fuente": "coalición",
+  "metodo": "imputado"
+ },
+ {
+  "re": "^(PARTIDO POL[IÍ]TICO )?CREEMOS$",
+  "partido": "Creemos",
+  "score": 0.574,
+  "familia": "centroderecha",
+  "fuente": "coalición",
+  "metodo": "imputado"
+ },
+ {
+  "re": "GRAN CONSULTA",
+  "partido": "La Gran Consulta por Colombia (2026)",
+  "score": 0.688,
+  "familia": "derecha",
+  "fuente": "coalición",
+  "metodo": "imputado"
+ },
+ {
+  "re": "POR ANTIOQUIA FIRME",
+  "partido": "Por Antioquia Firme (A. J. Rendón, 2023)",
+  "score": 0.438,
+  "familia": "centroderecha",
+  "fuente": "avales",
+  "metodo": "imputado"
+ },
+ {
+  "re": "DEFENSORES DE LA PATRIA",
+  "partido": "Defensores de la Patria",
+  "score": 0.802,
+  "familia": "derecha",
+  "fuente": "Centro Democrático (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "SALVACI[OÓ]N NACIONAL",
+  "partido": "Salvación Nacional",
+  "score": 0.713,
+  "familia": "derecha",
+  "fuente": "V-Party v2 (1991) + alianzas",
+  "metodo": "imputado"
+ },
+ {
+  "re": "ITAGUI SOMOS TODOS - PARTIDO CONSERVADOR|PARTIDO CONSERVADOR|CONSERVADOR COLOMBIANO",
+  "partido": "Partido Conservador",
+  "score": 0.695,
+  "familia": "conservador",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19 + V-Party v2",
+  "metodo": "observado"
+ },
+ {
+  "re": "NUEVA FUERZA DEMOCR",
+  "partido": "Nueva Fuerza Democrática",
+  "score": 0.695,
+  "familia": "conservador",
+  "fuente": "Partido Conservador (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "COLOMBIA JUSTA LIBRES",
+  "partido": "Colombia Justa Libres",
+  "score": 0.84,
+  "familia": "conservador",
+  "fuente": "CHES-LA 2020",
+  "metodo": "observado"
+ },
+ {
+  "re": "\\bMIRA\\b|RENOVACI[OÓ]N ABSOLUTA",
+  "partido": "MIRA",
+  "score": 0.735,
+  "familia": "conservador",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19",
+  "metodo": "observado"
+ },
+ {
+  "re": "OPCI[OÓ]N CIUDADANA",
+  "partido": "Opción Ciudadana",
+  "score": 0.695,
+  "familia": "centroderecha",
+  "fuente": "CHES-LA 2020 + PREPPS 2018-19",
+  "metodo": "observado"
+ },
+ {
+  "re": "ALIANZA SOCIAL INDEPENDIENTE|\\(ASI\\)|\\bASI\\b",
+  "partido": "Alianza Social Independiente (ASI)",
+  "score": -0.224,
+  "familia": "centro",
+  "fuente": "Alianza Verde (imputado)",
+  "metodo": "imputado"
+ },
+ {
+  "re": "\\bAICO\\b|AUTORIDADES IND",
+  "partido": "AICO",
+  "score": null,
+  "familia": "independiente",
+  "fuente": "n/a",
+  "metodo": "imputado"
+ },
+ {
+  "re": "PARTIDO ADA|ALIANZA DEMOCR[AÁ]TICA AMPLIA|AFROCOLOMBIANA|REIVINDICACI[OÓ]N [EÉ]TNICA",
+  "partido": "ADA / PRE",
+  "score": null,
+  "familia": "independiente",
+  "fuente": "n/a",
+  "metodo": "imputado"
+ },
+ {
+  "re": "GENTE EN MOVIMIENTO",
+  "partido": "Gente en Movimiento",
+  "score": null,
+  "familia": "independiente",
+  "fuente": "n/a",
+  "metodo": "imputado"
+ },
+ {
+  "re": "ESTAMOS LISTAS",
+  "partido": "Estamos Listas",
+  "score": null,
+  "familia": "independiente",
+  "fuente": "n/a",
+  "metodo": "imputado"
+ },
+ {
+  "re": "TU PUEDES|EL PARCHE",
+  "partido": "Mauricio Tobón (2019, 2023)",
+  "score": null,
+  "familia": "independiente",
+  "fuente": "n/a",
+  "metodo": "imputado"
+ },
+ {
+  "re": "SEGUIMOS CONTANDO CON VOS|^QUEREMOS$|^TODOS JUNTOS$",
+  "partido": "GSC Medellín 2019",
+  "score": null,
+  "familia": "independiente",
+  "fuente": "n/a",
+  "metodo": "imputado"
+ },
+ {
+  "re": "GRUPO SIGNIFICATIVO|COALICI[OÓ]N|NOS UNE|BELLO EN SERIO|ENVIGADO|RIONEGRO|ITAGUI|TOLA PRIMERO|AQUI SUMAMOS|^UNIDOS POR|ALCALDE$",
+  "partido": "GSC y coaliciones locales",
+  "score": null,
+  "familia": "independiente",
+  "fuente": "n/a",
+  "metodo": "imputado"
+ }
+]

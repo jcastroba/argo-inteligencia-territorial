@@ -1,0 +1,62 @@
+{
+ "eleccion_id": "congreso2022",
+ "filas": 1346671,
+ "votos": 4552625,
+ "municipios": 125,
+ "filas_sin_municipio": 0,
+ "votos_sin_municipio": 0,
+ "por_corp": [
+  {
+   "corporacion": "camara",
+   "circunscripcion": "afro",
+   "n": 28493,
+   "v": 58798
+  },
+  {
+   "corporacion": "camara",
+   "circunscripcion": "indigena",
+   "n": 11055,
+   "v": 17842
+  },
+  {
+   "corporacion": "camara",
+   "circunscripcion": "territorial",
+   "n": 597433,
+   "v": 2164761
+  },
+  {
+   "corporacion": "citrep",
+   "circunscripcion": "citrep",
+   "n": 10210,
+   "v": 55514
+  },
+  {
+   "corporacion": "senado",
+   "circunscripcion": "indigena",
+   "n": 12117,
+   "v": 23502
+  },
+  {
+   "corporacion": "senado",
+   "circunscripcion": "nacional",
+   "n": 687363,
+   "v": 2232208
+  }
+ ],
+ "fuente": {
+  "MMV_2022_01 camara": 2241401,
+  "MMV_2022_01 citrep": 55514,
+  "MMV_2022_01 senado": 2255710
+ },
+ "notas": [
+  "CSV rejects: 0"
+ ],
+ "puestos": 1141,
+ "metodo": {
+  "exacto": 632,
+  "codigo": 416,
+  "fuzzy": 85,
+  "nuevo": 8
+ },
+ "match_rate": 0.993
+}

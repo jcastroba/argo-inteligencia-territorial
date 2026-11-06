@@ -1,0 +1,55 @@
+patron_regex,partido,score,familia,fuente_principal,n_fuentes,metodo,nota
+CONSEJO COMUNITARIO|YO SOY URAB|CITREP,Circunscripciones especiales (afro/CITREP),,otros,n/a,0,imputado,"Sin medición ideológica; excluir del índice. Va antes de MIRA para no capturar ""ALTO MIRA""."
+NUEVO LIBERALISMO,Nuevo Liberalismo,0.134,centro,V-Party v2 (1986) + coaliciones,1,imputado,"R1/R2: media de V-Party 1986 (-0.24), Coalición Centro Esperanza 2022 y Gran Consulta 2026 (J. M. Galán)."
+CENTRO DEMOCR,Centro Democrático,0.802,derecha,CHES-LA 2020 + PREPPS 2018-19 + V-Party v2,3,observado,
+CENTRO ESPERANZA,Coalición Centro Esperanza (2022),-0.044,centro,LAPOP 2018 (calibrado) + CHES/PREPPS/V-Party (AV),2,imputado,R1+R3: media de Fajardo según ciudadanos LAPOP calibrado (0.135) y Alianza Verde.
+PACTO HIST,Pacto Histórico,-0.567,progresista,CHES-LA 2020 + PREPPS 2018-19 + V-Party v2,3,imputado,"R1: media de Lista de la Decencia 2018 (Colombia Humana-UP-MAIS) y Polo Democrático, sus miembros observados."
+INDEPENDIENTES POLO|POLO DEMOCR,Polo Democrático Alternativo,-0.610,progresista,CHES-LA 2020 + PREPPS 2018-19 + V-Party v2,3,observado,V-Party: dato de 2010.
+COLOMBIA HUMANA|LISTA DE LA DECENCIA,Colombia Humana,-0.524,progresista,CHES-LA 2020 + PREPPS 2018-19,2,observado,Medido como Lista de la Decencia 2018 (Colombia Humana-UP-MAIS).
+UNI[OÓ]N PATRI,Unión Patriótica,-0.524,progresista,CHES-LA 2020 + PREPPS 2018-19,2,imputado,R1: miembro de Lista de la Decencia 2018 y del Pacto.
+\bMAIS\b|MOVIMIENTO ALTERNATIVO IND,MAIS,-0.524,progresista,CHES-LA 2020 + PREPPS 2018-19,2,imputado,R1: miembro de Lista de la Decencia 2018; Frente Amplio 2026.
+\bCOMUNES\b|FUERZA ALTERNATIVA REVOLUCIONARIA,Comunes (ex-FARC),-0.889,progresista,PREPPS 2018-19,1,observado,Solo PREPPS.
+FUERZA DE LA PAZ,La Fuerza de la Paz,-0.567,progresista,Pacto Histórico (imputado),0,imputado,R1: aliado del Pacto (2022-23) y del Frente Amplio 2026 (R. Barreras).
+FRENTE AMPLIO,Frente Amplio Unitario (2026),-0.567,progresista,Pacto Histórico (imputado),0,imputado,"R1: coalición de La Fuerza, MAIS, Demócrata y Agenda Progresista que respaldó a I. Cepeda (Cambio, 2025)."
+FRENTE POR LA VIDA,Consulta Frente por la Vida (2026),-0.567,progresista,Pacto Histórico (imputado),0,imputado,"R1: consulta de D. Quintero y R. Barreras, alineada con el Pacto."
+FUERZA CIUDADANA,Fuerza Ciudadana,-0.567,progresista,Pacto Histórico (imputado),0,imputado,R1: integró el Pacto en 2022 (C. Caicedo). Confianza media.
+^(PARTIDO |MOVIMIENTO )?INDEPENDIENTES$,Independientes (D. Quintero),-0.567,progresista,Pacto Histórico (imputado),0,imputado,R1: el Pacto y la UP adhirieron a Upegui (Independientes) en 2023 (Noticias Caracol; comunicado UP ago-2023). En 2019 fue GSC de Quintero sin aval de partido: aplicar con cautela a 2019.
+CONSULTA DE LAS SOLUCIONES|CLAUDIA L[OÓ]PEZ,Claudia López (2026),-0.224,verde,CHES-LA 2020 + PREPPS 2018-19 + V-Party v2,3,imputado,R2: trayectoria en Alianza Verde.
+"ALIANZA VERDE, EN MARCHA",Coalición AV-En Marcha-ASI (2026),-0.224,verde,CHES-LA 2020 + PREPPS 2018-19 + V-Party v2,3,imputado,R1: único miembro observado = Alianza Verde.
+ALIANZA POR COLOMBIA,Alianza por Colombia (2026),-0.224,verde,CHES-LA 2020 + PREPPS 2018-19 + V-Party v2,3,imputado,"R1: AV, En Marcha, Demócrata, Colombia Renaciente y ASÍ (Valora Analitik); único observado = AV."
+ALIANZA VERDE|PARTIDO VERDE,Alianza Verde,-0.224,verde,CHES-LA 2020 + PREPPS 2018-19 + V-Party v2,3,observado,
+EN MARCHA,En Marcha,-0.224,verde,Alianza Verde (imputado),0,imputado,R1: Centro Esperanza 2022 y Alianza por Colombia 2026.
+ECOLOGISTA,Partido Ecologista Colombiano,-0.224,verde,Alianza Verde (imputado),0,imputado,R3: plataforma ambientalista; confianza baja.
+COLOMBIA RENACIENTE,Colombia Renaciente,-0.224,verde,Alianza Verde (imputado),0,imputado,R1: Alianza por Colombia 2026; confianza baja.
+DEM[OÓ]CRATA COLOMBIANO,Partido Demócrata Colombiano,-0.395,verde,coaliciones 2026,0,imputado,"R1: las fuentes lo sitúan en el Frente Amplio (Cambio) o en Alianza por Colombia (Valora, Bloomberg Línea); se promedian."
+PIENSA EN GRANDE,"Piensa en Grande (L. Pérez, 2023)",-0.395,verde,Partido Demócrata (imputado),0,imputado,R4: GSC de Luis Pérez aliado con J. Bedoya (Partido Demócrata). Cadena de imputación: confianza baja.
+DIGNIDAD|COMPROMISO CIUDADANO|\bRENACE\b,Dignidad & Compromiso / Compromiso Ciudadano / Renace,-0.044,centro,LAPOP 2018 (calibrado) + Alianza Verde,0,imputado,R1+R3: partido de S. Fajardo y J. Robledo (Centro Esperanza 2022). Renace = lista Fajardo-Robledo al Concejo de Medellín 2023.
+AHORA COLOMBIA,Ahora Colombia (2026),0.345,centroderecha,coalición,0,imputado,R1: Dignidad & Compromiso + MIRA. Coalición heterogénea: confianza baja.
+ES EL MOMENTO DE ANTIOQUIA,"Es el Momento de Antioquia (A. Gaviria, 2019)",0.163,centroderecha,avales,0,imputado,"R4: avales Liberal, Cambio Radical, Alianza Verde y La U (El Colombiano 2019)."
+UNIDOS POR ANTIOQUIA,"Unidos por Antioquia (L. F. Suárez, 2023)",0.291,centroderecha,avales,0,imputado,R4: respaldo de Partido Liberal y Cambio Radical.
+^LIBERAL|PARTIDO LIBERAL,Partido Liberal,0.074,liberal,CHES-LA 2020 + PREPPS 2018-19 + V-Party v2,3,observado,
+CR-LAU,Coalición CR-La U-MSN-Oxígeno (Cámara Antioquia 2026),0.400,centroderecha,CHES-LA 2020 + PREPPS 2018-19 + V-Party v2,3,imputado,R1: miembros observados CR y La U (Salvación y Verde Oxígeno sin medición).
+"CAMBIO RADICAL.{0,5}ALMA|ALMA",Cambio Radical-ALMA (2026),0.509,centroderecha,CHES-LA 2020 + PREPPS 2018-19 + V-Party v2,3,imputado,R1: único miembro observado = Cambio Radical; ALMA sin medición.
+^JUNTOS$,Juntos (Medellín 2023),0.512,centroderecha,coalición,0,imputado,R1: coalición Cambio Radical + MIRA + La U (Telemedellín 2023).
+CAMBIO RADICAL,Cambio Radical,0.509,centroderecha,CHES-LA 2020 + PREPPS 2018-19 + V-Party v2,3,observado,
+PARTIDO DE LA U\b|UNI[OÓ]N POR LA GENTE|UNIDAD NACIONAL,Partido de la U,0.291,centroderecha,CHES-LA 2020 + PREPPS 2018-19 + V-Party v2,3,observado,
+LIGA DE GOBERNANTES,Liga de Gobernantes Anticorrupción (R. Hernández),0.574,centroderecha,coalición 2.ª vuelta 2022,0,imputado,"R1: en la 2.ª vuelta de 2022 lo respaldaron CD, PCC, CR y La U."
+EQUIPO POR COLOMBIA,"Equipo por Colombia (F. Gutiérrez, 2022)",0.574,centroderecha,coalición,0,imputado,"R1: PCC, CR y La U + adhesión del CD."
+^(PARTIDO POL[IÍ]TICO )?CREEMOS$,Creemos,0.574,centroderecha,coalición,0,imputado,R1: partido de F. Gutiérrez; coalición que respaldó su candidatura presidencial de 2022.
+GRAN CONSULTA,La Gran Consulta por Colombia (2026),0.688,derecha,coalición,0,imputado,"R1: CD (Paloma Valencia, 67 % en Antioquia) + resto de centroderecha (Equipo por Colombia)."
+POR ANTIOQUIA FIRME,"Por Antioquia Firme (A. J. Rendón, 2023)",0.438,centroderecha,avales,0,imputado,R4: GSC con respaldo del CD y coaval del Partido Liberal (Cambio; El Tiempo 2023). El candidato es militante del CD.
+DEFENSORES DE LA PATRIA,Defensores de la Patria,0.802,derecha,Centro Democrático (imputado),0,imputado,R1: partido de A. de la Espriella; fusión pedida con Salvación Nacional y alianza con CD (research/04).
+SALVACI[OÓ]N NACIONAL,Salvación Nacional,0.713,derecha,V-Party v2 (1991) + alianzas,1,imputado,R2: media de V-Party MSN 1991 (0.62) y CD (aliado 2022-2026).
+ITAGUI SOMOS TODOS - PARTIDO CONSERVADOR|PARTIDO CONSERVADOR|CONSERVADOR COLOMBIANO,Partido Conservador,0.695,conservador,CHES-LA 2020 + PREPPS 2018-19 + V-Party v2,3,observado,"También cubre coaliciones con ""PARTIDO CONSERVADOR"" en el nombre."
+NUEVA FUERZA DEMOCR,Nueva Fuerza Democrática,0.695,conservador,Partido Conservador (imputado),0,imputado,"R2: partido de A. Pastrana, escisión conservadora."
+COLOMBIA JUSTA LIBRES,Colombia Justa Libres,0.840,conservador,CHES-LA 2020,1,observado,Solo CHES-LA.
+\bMIRA\b|RENOVACI[OÓ]N ABSOLUTA,MIRA,0.735,conservador,CHES-LA 2020 + PREPPS 2018-19,2,observado,
+OPCI[OÓ]N CIUDADANA,Opción Ciudadana,0.695,centroderecha,CHES-LA 2020 + PREPPS 2018-19,2,observado,
+ALIANZA SOCIAL INDEPENDIENTE|\(ASI\)|\bASI\b,Alianza Social Independiente (ASI),-0.224,centro,Alianza Verde (imputado),0,imputado,R1: Alianza por Colombia 2026 y coalición AV-En Marcha-ASI. Avales locales muy heterogéneos.
+\bAICO\b|AUTORIDADES IND,AICO,,independiente,n/a,0,imputado,Sin puntuar; excluir del índice. Movimiento étnico con avales pragmáticos.
+PARTIDO ADA|ALIANZA DEMOCR[AÁ]TICA AMPLIA|AFROCOLOMBIANA|REIVINDICACI[OÓ]N [EÉ]TNICA,ADA / PRE,,independiente,n/a,0,imputado,Sin puntuar; excluir del índice. Partidos pequeños (PRE étnico; ADA sin plataforma verificada) sin medición.
+GENTE EN MOVIMIENTO,Gente en Movimiento,,independiente,n/a,0,imputado,Sin puntuar; excluir del índice. Partido regional sin medición.
+ESTAMOS LISTAS,Estamos Listas,,independiente,n/a,0,imputado,"Sin puntuar; excluir del índice. Movimiento feminista con listas propias, sin medición ni coalición."
+TU PUEDES|EL PARCHE,"Mauricio Tobón (2019, 2023)",,independiente,n/a,0,imputado,Sin puntuar; excluir del índice. GSC sin aval de partido.
+SEGUIMOS CONTANDO CON VOS|^QUEREMOS$|^TODOS JUNTOS$,GSC Medellín 2019,,independiente,n/a,0,imputado,Sin puntuar; excluir del índice. GSC sin aval verificado.
+GRUPO SIGNIFICATIVO|COALICI[OÓ]N|NOS UNE|BELLO EN SERIO|ENVIGADO|RIONEGRO|ITAGUI|TOLA PRIMERO|AQUI SUMAMOS|^UNIDOS POR|ALCALDE$,GSC y coaliciones locales,,independiente,n/a,0,imputado,Sin puntuar; excluir del índice. Genérico: sin aval verificable. Revisar caso a caso (punto 5 de la metodología).
