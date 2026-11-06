@@ -206,6 +206,7 @@ function Panel({ nombre, r, data, idx, elec, mun }) {
           <div className="kpi"><span>{r?.pot ? 'Participación' : 'Votos totales'}</span><b>{r?.pot ? pct(r.vot, r.pot) : fmt(r?.vot)}</b></div>
           <div className="kpi"><span>Blanco + nulo</span><b>{pct((r?.b || 0) + (r?.nu || 0), r?.vot)}</b></div>
         </div>
+        {e == null && <p className="small muted" style={{ marginTop: 10 }}>Balance: sin datos suficientes (la mayoría de votos fue a listas sin posición ideológica clasificada).</p>}
         {e != null && <p className="small" style={{ marginTop: 10 }}>Balance: <b>{e < -0.15 ? 'progresista' : e > 0.15 ? 'conservador' : 'centro'}</b> <span className="muted">({e.toFixed(2)}, de −1 a +1)</span></p>}
       </div>
       <div className="panel">

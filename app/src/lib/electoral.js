@@ -32,12 +32,15 @@ export const validos = r => (r ? Object.values(r.v || {}).reduce((a, b) => a + b
 export function eje(r, { C, P }) {
   let s = 0, n = 0
   const src = Object.keys(r?.p || {}).length ? Object.entries(r.p).map(([k, v]) => [P[k]?.n, v]) : Object.entries(r?.v || {}).map(([k, v]) => [C[k]?.p, v])
+  let tot = 0
   for (const [partido, v] of src) {
+    tot += v
     const sc = scoreDe(partido || '')
     if (sc == null) continue
     s += sc * v; n += v
   }
-  return n ? s / n : null
+  // Only report a balance when most votes went to parties with a known position.
+  return n && n >= 0.6 * tot ? s / n : null
 }
 
 const DIV = ['#B2182B', '#EF8A62', '#FDDBC7', '#F7F7F7', '#D1E5F0', '#67A9CF', '#2166AC']

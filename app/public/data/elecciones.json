@@ -1,5 +1,34 @@
 [
  {
+  "id": "territoriales2019",
+  "fecha": "2019-10-27",
+  "nombre": "Territoriales 2019",
+  "tipo": "escrutinio",
+  "corps": [
+   {
+    "id": "gobernador",
+    "n": "Gobernación"
+   },
+   {
+    "id": "alcalde",
+    "n": "Alcaldía"
+   },
+   {
+    "id": "asamblea",
+    "n": "Asamblea"
+   },
+   {
+    "id": "concejo",
+    "n": "Concejo"
+   },
+   {
+    "id": "jal",
+    "n": "JAL"
+   }
+  ],
+  "nivel": "mesa"
+ },
+ {
   "id": "congreso2022",
   "fecha": "2022-03-13",
   "nombre": "Congreso 2022",
