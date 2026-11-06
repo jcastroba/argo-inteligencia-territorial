@@ -118,6 +118,27 @@
   "nivel": "mesa"
  },
  {
+  "id": "consultasph2025",
+  "fecha": "2025-10-26",
+  "nombre": "Consultas Pacto Histórico 2025",
+  "tipo": "preconteo",
+  "corps": [
+   {
+    "id": "senado",
+    "n": "Senado"
+   },
+   {
+    "id": "camara",
+    "n": "Cámara"
+   },
+   {
+    "id": "consulta",
+    "n": "Consulta"
+   }
+  ],
+  "nivel": "mesa"
+ },
+ {
   "id": "congreso2026",
   "fecha": "2026-03-08",
   "nombre": "Congreso 2026",

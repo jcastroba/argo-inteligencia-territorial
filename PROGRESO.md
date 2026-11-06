@@ -1,30 +1,41 @@
 # Progreso: Argo, inteligencia política 2027
 
-Estado vivo del trabajo. Cualquier sesión nueva retoma desde aquí.
+Estado vivo del trabajo. Una sesión nueva retoma desde aquí.
 
-## Objetivo
-Tablero de inteligencia política para las regionales 2027, empezando por Antioquia, en tres capas:
-- **Territorio:** resultados históricos 2019–2026 y fuerza progresista/conservadora.
-- **Actores:** perfil, línea de tiempo, red, contratos SECOP y financiación de campaña (Cuentas Claras).
-- **Escenarios:** transferencia de votos, simulador y bitácora de inteligencia.
+## Cómo correr
+```
+cd app && npm install && npx vite --port 5180      # http://localhost:5180
+python -I scripts/build_actores.py                 # data/actores/*.json → app/public/data/actores.json y red.json
+node app/src/lib/modelos.test.mjs                  # pruebas de D'Hondt, escenarios y flujos
+```
 
-Auditoría del usuario: **6 nov 2026, 12:00**.
+## Hecho (6 nov, hasta ~07:30)
+- **App** (React + Vite + D3 + Cytoscape, marca Argo). Ocho vistas sin errores en consola:
+  - Mapa: Antioquia → municipio → comuna → puesto, con códigos de 3 letras.
+  - Tablero 2027: 57 aspirantes y padrinos.
+  - Actores: 63 perfiles con línea de tiempo y píldora para reunión.
+  - Red: nodos y camino entre A y B.
+  - Contratos: SECOP II en vivo, con alertas.
+  - Transferencia: Sankey.
+  - Escenarios: familias, alianzas y D'Hondt.
+  - Bitácora: 37 rumores precargados, marcados como no verificados.
+- **Datos en la app:** Territoriales 2023 (5 corporaciones, por mesa), Congreso 2026, Consultas 2026 y Presidencia 2026 1V/2V.
+- **Research:**
+  - `01_benchmark_internacional.md`
+  - `02_fuentes_datos_api.md`: IDs de SECOP, RUES, Ley 2013, Cuentas Claras 2019 y Congreso Visible.
+  - `03_diseno.md`
+  - `04_panorama_2027_antioquia.md`
+- **Commits:** `40ef337`, `1366f21`.
 
-## Reglas de datos (no negociables)
-- Se perfila **solo a figuras públicas** (electos, candidatos, aspirantes, funcionarios) con **fuentes públicas citadas**.
-- Los familiares y terceros entran **solo si aparecen en registros públicos** vinculados a la figura (SECOP, Cuentas Claras, RUES, declaraciones de la Ley 2013).
-- Rumores y datos extraoficiales van a la **Bitácora**, siempre con la etiqueta `no verificado`, su fuente y la fecha. Nunca se muestran como hechos ni se publican.
-- Los "patrones extraños" son **alertas para revisar**, no acusaciones.
-- Fuera del sistema: InfoVotantes, bases de simpatizantes y contactos (Ley 1581).
-- La app es interna y local (no se publica).
+## En curso al cortar (agentes en segundo plano; su salida queda en disco aunque se corte la sesión)
+- **ETL:** Presidencia 2022, Congreso 2022, **Territoriales 2019 por mesa** (ZIP en `data/raw/registraduria/`) y 2018 → `app/public/data/elecciones/`. Verificar `app/public/data/elecciones.json` y `data/canon/VALIDACION.md`.
+- **Ideología académica** (V-Party, CHES, PELA, LAPOP) → `app/src/lib/ideologia.json` y `research/05_metodologia_ideologica.md`. **Pendiente:** conectar ese JSON en `app/src/lib/familias.js` (hoy usa reglas provisionales). Los nombres de coalición locales ("POR ANTIOQUIA FIRME") salen grises hasta conectarlo.
 
-## Agentes lanzados (6 nov, 03:40)
-- [ ] Benchmark internacional → `research/01_benchmark_internacional.md`
-- [ ] Fuentes y API (SECOP, Cuentas Claras, observatorio 2019, Congreso) → `research/02_fuentes_datos_api.md`
-- [ ] Top congresistas 2026 por municipio y nacional → `data/out/personajes_prototipo.csv`
-- [ ] Diseño, marca Argo y códigos de municipios → `research/03_diseno.md`, `data/out/codigos_municipios_antioquia.csv`
-
-## Siguiente
-1. ETL electoral 2019 (todas las corporaciones), 2022, 2023, 2025 y 2026 → esquema canónico (ver CONTEXTO.md §3–4).
-2. App: fork de DashboardAnAGain (React + Vite + D3) más el grafo de nodos.
-3. Perfiles de actores con SECOP y Cuentas Claras.
+## Pendiente
+1. Conectar `ideologia.json` en `familias.js` y en el índice territorial.
+2. Cuentas Claras: 2019 (`jgra-rz2t`, revisar la escala ×100) y PDF del anexo 6.2B para 2022/2023/2026 → `financiacion` en los perfiles → alerta donante-contratista.
+3. Cruces masivos con RUES (`c82u-588k`) y Ley 2013 (`83qu-fqy5`) para la red familiar y empresarial.
+4. Congreso Visible: proyectos de ley por congresista.
+5. Monitoreo de medios (Google News RSS y GDELT por municipio) y YouTube cuando haya clave.
+6. Correr `npx impeccable detect app/` antes de la demo.
+7. Llaves de API: `app/.env.local` → `VITE_SOCRATA_APP_TOKEN`; `.env` → `YOUTUBE_API_KEY`, `META_ADS_TOKEN`.
