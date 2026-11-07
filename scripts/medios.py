@@ -8,10 +8,13 @@ Queries (Google News RSS, hl=es-419&gl=CO&ceid=CO:es-419, when:30d):
 Order: all actors, then municipios by potencial_2026 desc; stops when the time budget runs out.
 Raw XML cached in data/raw/_medios_cache/ (reused if younger than --max-age-h). ~1 req/s.
 
-Classification (transparent rules, all on accent-free lowercase title):
+Classification (transparent rules, all on accent-free lowercase title). Google News returns loose
+matches for a query, so which query returned an item is NOT used; the title must name the target:
   tema    = TEMAS key with most keyword hits (ties: dict order); none -> "otros".
-  actores = actor whose query returned the item, plus any actor whose full name appears in the title.
-  mun     = municipio whose query returned the item; else first unambiguous municipio name in the title.
+  actores = every actor whose full name or strict form (first name + first surname, see formas())
+            appears in the title as whole words; HOMONIMOS also need local political context.
+  mun     = first municipio (potencial order) named in the title; names in AMBIGUO also need
+            "Antioquia"/"antioqueño" in the title. Items with no actor and no municipio are dropped.
   medio   = domain of the <source url> element.
   tono    = HEURISTIC: (#POS words - #NEG words) > 0 positivo, < 0 negativo, else neutral.
 Summaries (resumen_mun, resumen_actor) use every deduped item; `items` keeps the 40 newest
@@ -83,13 +86,23 @@ POS = ["inaugur", "entreg", "logro", "avanza", "avance", "beneficia", "mejora", 
        "celebra", "premio", "reconocimiento", "apoyo", "respaldo", "inversion", "crece",
        "aprueba", "acuerdo", "recupera", "lidera", "impulsa", "fortalece", "oportunidad"]
 
-# Municipio names that are also common words/places elsewhere; never inferred from free text.
+# Municipio names that are also common words/places elsewhere; need Antioquia context in the title.
 AMBIGUO = {"antioquia", "armenia", "barbosa", "betania", "bolivar", "caldas", "granada", "argelia", "concordia",
            "guadalupe", "andes", "toledo", "narino", "venecia", "san luis", "san carlos", "san rafael",
            "san francisco", "san andres", "san pedro", "san vicente", "la union", "santa barbara",
            "santo domingo", "carolina", "concepcion", "salgar", "olaya", "giraldo", "caicedo", "betulia",
            "hispania", "jardin", "campamento", "maceo", "montebello", "sabanalarga", "valparaiso",
-           "la estrella", "retiro", "el retiro", "remedios", "cisneros", "frontino", "yali", "tarso", "peque"}
+           "la estrella", "retiro", "el retiro", "remedios", "cisneros", "frontino", "yali", "tarso", "peque",
+           "bello", "turbo", "segovia", "zaragoza", "caceres", "jerico", "amalfi", "copacabana", "alejandria",
+           "valdivia", "tamesis", "angostura", "briceno", "belmira", "la ceja", "sabaneta", "fredonia",
+           "canasgordas"}
+ANTIOQUIA_RX = re.compile(r"\bantioque|\bantioquia\b")
+# Actors sharing their name with someone famous elsewhere (singer, psychiatrist, CEO...): the title also
+# needs local political context. ponytail: hand-kept list, extend when a new homonym shows up in medios.json.
+HOMONIMOS = {"diego-torres", "jose-luis-marin", "ricardo-jaramillo", "daniel-carvalho"}
+CONTEXTO_RX = re.compile(r"\b(?:antioqu|medellin|itagui|alcald|concejal|concejo|gobernac|gobernador"
+                         r"|secretari|senador|representante|camara|congres|candidat|precandidat|partido)")
+PARTICULAS = {"de", "del", "la", "las", "los"}
 NOMBRE_FIX = {"05150": "Carolina del Príncipe", "05107": "Briceño", "05138": "Cañasgordas", "05483": "Nariño",
               "05541": "El Peñol", "05658": "San José de la Montaña", "05607": "El Retiro", "05237": "Donmatías"}
 
@@ -115,6 +128,29 @@ def tono(t):
 
 def limpia_nombre(n):
     return re.sub(r"\s+", " ", re.sub(r"\(.*?\)|'[^']*'|\"[^\"]*\"", "", n)).strip()
+
+
+def formas(nombre, nombres_pila):
+    """Full name plus strict forms: first name + first surname (and first + second name + surname).
+    nombres_pila: tokens known to be given names, to tell 'Daniel Quintero Calle' from 'José Luis Marín'."""
+    full = norm(nombre)
+    t = [w for w in full.split() if w not in PARTICULAS]
+    f = {full}
+    if len(t) >= 4:
+        f |= {f"{t[0]} {t[2]}", f"{t[0]} {t[1]} {t[2]}"}
+    elif len(t) == 3:
+        f.add(f"{t[0]} {t[2]}" if t[1] in nombres_pila else f"{t[0]} {t[1]}")
+    return f
+
+
+def actor_rx(actores):
+    toks = [[w for w in norm(n).split() if w not in PARTICULAS] for n in actores.values()]
+    pila = {t[0] for t in toks} | {t[1] for t in toks if len(t) >= 4}
+    return {s: re.compile(r"\b(?:" + "|".join(map(re.escape, formas(n, pila))) + r")\b") for s, n in actores.items()}
+
+
+def mun_de(t, mun_rx):
+    return next((d for d, rx, amb in mun_rx if rx.search(t) and (not amb or ANTIOQUIA_RX.search(t))), None)
 
 
 def cargar_actores():
@@ -185,9 +221,8 @@ def main():
     t0, desde = time.time(), datetime.now(timezone.utc) - timedelta(days=DAYS)
 
     actores, municipios = cargar_actores(), cargar_municipios()
-    act_rx = {s: re.compile(r"\b" + re.escape(norm(n)) + r"\b") for s, n in actores.items()}
-    mun_rx = [(d, re.compile(r"\b" + re.escape(norm(n)) + r"\b")) for d, n in municipios
-              if norm(n) not in AMBIGUO]
+    act_rx = actor_rx(actores)
+    mun_rx = [(d, re.compile(r"\b" + re.escape(norm(n)) + r"\b"), norm(n) in AMBIGUO) for d, n in municipios]
     tareas = [("actor", s, f'"{n}"') for s, n in actores.items()] + [
         ("mun", d, f'"{n}" Antioquia (alcalde OR concejo OR gobernación OR elecciones OR contrato)')
         for d, n in municipios]
@@ -207,21 +242,18 @@ def main():
             print(f"  ! XML {q!r}: {e}", file=sys.stderr)
             continue
         for x in nuevos:
-            it = items.setdefault(x["u"], {**x, "mun": None, "actores": set()})
-            if tipo == "actor":
-                it["actores"].add(key)
-            elif it["mun"] is None:
-                it["mun"] = key
+            items.setdefault(x["u"], x)
         if i % 20 == 0:
             print(f"[{i}/{len(tareas)}] {time.time() - t0:.0f}s, {len(items)} items", file=sys.stderr)
 
     for it in items.values():
         t = norm(it["t"])
         it["tema"], it["tono"] = clasificar_tema(t), tono(t)
-        it["actores"] |= {s for s, rx in act_rx.items() if rx.search(t)}
-        if it["mun"] is None:
-            it["mun"] = next((d for d, rx in mun_rx if rx.search(t)), None)
-        it["actores"] = sorted(it["actores"])
+        t = re.sub(r" \| [^|]*$", "", t)  # drop trailing " | Medio" (e.g. "| Q'HUBO Medellín") before matching
+        it["actores"] = sorted(s for s, rx in act_rx.items()
+                               if rx.search(t) and (s not in HOMONIMOS or CONTEXTO_RX.search(t)))
+        it["mun"] = mun_de(t, mun_rx)
+    items = {u: it for u, it in items.items() if it["mun"] or it["actores"]}
 
     todos = sorted(items.values(), key=lambda x: x["f"], reverse=True)
     rm, ra = defaultdict(list), defaultdict(list)
@@ -259,6 +291,13 @@ def _check():
     assert clasificar_tema(norm("Cierre de la vía al mar")) == "vías/infraestructura"
     assert tono(norm("Masacre en Segovia")) == "negativo" and tono(norm("Inauguran colegio")) == "positivo"
     assert limpia_nombre("Andrés Felipe Rodríguez 'El Gury'") == "Andrés Felipe Rodríguez"
+    rx = actor_rx({"t": "David Alejandro Toro Ramírez", "q": "Daniel Quintero Calle", "m": "José Luis Marín", "l": "Luis Pérez Gutiérrez"})
+    hit = lambda s: sorted(k for k, r in rx.items() if r.search(norm(s)))
+    assert hit("Siria: explosión en Idlib; Toro herido") == [] == hit("Alejandro Toro habla") == hit("José Luis dijo")
+    assert hit("David Toro, senador") == ["t"] and hit("Daniel Quintero y José Marín") == ["m", "q"]
+    mrx = [("g", re.compile(r"\bgranada\b"), True), ("e", re.compile(r"\benvigado\b"), False)]
+    assert mun_de(norm("Alcalde de Granada, Meta"), mrx) is None and mun_de("granada, antioquia", mrx) == "g"
+    assert mun_de(norm("Obras en Envigado"), mrx) == "e"
 
 
 if __name__ == "__main__":

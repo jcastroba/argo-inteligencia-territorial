@@ -193,6 +193,7 @@ m["similitud_nombre"] = [round(fuzz.token_set_ratio(norm(a), norm(b))) for a, b 
 m["n_candidatos_apoyados"] = m.documento.map(ag.groupby("documento").candidato.nunique())
 m["ratio_contrato_aporte"] = (m.valor / m.aporte_cop.where(m.aporte_cop > 0)).round(1)
 m = m.rename(columns={"candidato": "candidato_apoyado", "municipio": "municipio_campana"})
+m["municipio_campana"] = m.municipio_campana.replace("NO APLICA", "Antioquia")  # campañas departamentales
 COLS = ["donante", "documento", "tipo_persona", "aporte_cop", "tipos_ingreso", "candidato_apoyado", "documento_candidato", "cargo",
         "municipio_campana", "partido", "elegido", "entidad_contratante", "nit_entidad", "departamento_entidad", "municipio_entidad",
         "contrato_id", "objeto", "valor", "fecha_firma", "modalidad", "estado", "proveedor", "fuente_secop", "url", "patron", "ratio_contrato_aporte", "n_candidatos_apoyados", "similitud_nombre"]

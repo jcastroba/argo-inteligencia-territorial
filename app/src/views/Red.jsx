@@ -209,21 +209,33 @@ export default function Red({ params }) {
     const m = modo.current
     const limpiar = () => c.batch(() => c.elements().removeClass('dim focus'))
     const enfocar = n => c.batch(() => { c.elements().removeClass('focus').addClass('dim'); n.closedNeighborhood().removeClass('dim').addClass('focus') })
-    c.on('mouseover', 'node', e => { if (!m.fijo && !m.ruta) { enfocar(e.target); etiquetar(c, base) } })
-    c.on('mouseout', 'node', () => { if (!m.fijo && !m.ruta) { limpiar(); etiquetar(c, base) } })
+    // Hover intent: sweeping across nodes must not dim and undim the whole graph on every crossing.
+    // Highlight after a short dwell; on leaving, wait so a gap between nodes does not flash the graph back.
+    let hov = 0, visto = null
+    const hover = n => {
+      clearTimeout(hov)
+      hov = setTimeout(() => {
+        if (m.fijo || m.ruta) { visto = null; return }
+        if (n === visto) return
+        visto = n; n ? enfocar(n) : limpiar(); etiquetar(c, base)
+      }, n ? 120 : 250)
+    }
+    c.on('mouseover', 'node', e => hover(e.target))
+    c.on('mouseout', 'node', () => hover(null))
     c.on('tap', 'node', e => {
+      clearTimeout(hov); visto = null
       const n = m.fijo = e.target
       if (!m.ruta) { limpiar(); enfocar(n) }
       setSel({ node: n.data(), edges: n.connectedEdges(':visible').map(x => ({ ...x.data(), otro: (x.source().id() === n.id() ? x.target() : x.source()).data('label') })) })
       etiquetar(c, base)
     })
-    c.on('tap', e => { if (e.target === c) { m.fijo = null; if (!m.ruta) limpiar(); setSel(null); etiquetar(c, base) } })
+    c.on('tap', e => { if (e.target === c) { clearTimeout(hov); visto = null; m.fijo = null; if (!m.ruta) limpiar(); setSel(null); etiquetar(c, base) } })
     // Theme switch: restyle in place, no rebuild.
     const obs = new MutationObserver(() => c.style(style()))
     obs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] })
     etiquetar(c, base)
     setCy(c)
-    return () => { clearTimeout(tmr); obs.disconnect(); c.destroy(); setCy(null) }
+    return () => { clearTimeout(tmr); clearTimeout(hov); obs.disconnect(); c.destroy(); setCy(null) }
   }, [elements])
 
   // Filters hide and show; positions stay put.
