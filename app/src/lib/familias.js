@@ -46,5 +46,9 @@ export function scoreDe(partido = '') {
   return f === 'otros' || f === 'independiente' ? null : FAMILIAS[f].eje
 }
 
+// Ink or white text, whichever contrasts more with a hex background (WCAG relative luminance).
+const lum = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(c => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)).reduce((s, c, i) => s + c * [0.2126, 0.7152, 0.0722][i], 0)
+export const textoSobre = h => (!/^#[0-9a-f]{6}$/i.test(h) || 1.05 / (lum(h) + 0.05) >= (lum(h) + 0.05) / 0.0556 ? '#fff' : '#111')
+
 export const colorPartido = p => FAMILIAS[familiaDe(p)].color
 export const hexPartido = p => FAMILIAS[familiaDe(p)].hex

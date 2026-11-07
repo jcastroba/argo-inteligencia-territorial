@@ -1,6 +1,6 @@
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useJSON } from '../lib/data.js'
-import { FAMILIAS } from '../lib/familias.js'
+import { FAMILIAS, textoSobre } from '../lib/familias.js'
 
 // Horizontal timeline: one glance at a territory's political past. Pulse of the left vote on top, the time axis in
 // the middle with arrow callouts on turning points, and below it the mayors / governors by term, Concejo seats and
@@ -56,6 +56,25 @@ function notas(hitos, contiendas) {
   return [...top(true), ...top(false)].filter(n => n.fila < 2) // two rows fit above the pulse and below the lanes
 }
 
+// Winner's % next to each pulse point: above if free, else below, else further out; dropped if all collide (the
+// point's tooltip still has it). Rounds of the same year sit a few px apart, so a fixed offset made them overlap.
+function rotulosPulso(pulso) {
+  const usados = [], py = v => Y.pulso1 - v * (Y.pulso1 - Y.pulso0)
+  return pulso.flatMap(c => {
+    const v = c.lado && c[CLAVE[c.lado]]
+    if (v == null || v === false) return []
+    const anchor = c.e.endsWith('_1v') ? 'end' : c.e.endsWith('_2v') ? 'start' : 'middle'
+    const tx = x(c.f) + (anchor === 'end' ? -6 : anchor === 'start' ? 6 : 0), x0 = anchor === 'end' ? tx - 20 : anchor === 'start' ? tx : tx - 10
+    for (const dy of [-8, 15, -19, 26]) {
+      const y = py(v) + dy
+      if (usados.some(u => Math.abs(u.x0 - x0) < 21 && Math.abs(u.y - y) < 11)) continue
+      usados.push({ x0, y })
+      return [{ k: c.e + c.c, x: tx, y, anchor, t: pctTxt(v) }]
+    }
+    return []
+  })
+}
+
 export function BotonLineaTiempo({ dane, nombre }) {
   const [abierta, setAbierta] = useState(false)
   if (!dane) return null
@@ -74,25 +93,36 @@ export default function LineaTiempo({ dane, nombre, onClose }) {
   const s = data?.serie
   const pulso = useMemo(() => (s?.contiendas || []).filter(c => c.c !== 'gobernador'), [s])
   const ns = useMemo(() => s ? notas(data.hitos, s.contiendas) : [], [data, s])
+  const rotulos = useMemo(() => rotulosPulso(pulso), [pulso])
 
-  const onDown = e => { drag.current = { dx: e.clientX - pos.x, dy: e.clientY - pos.y }; e.currentTarget.setPointerCapture(e.pointerId) }
-  const onMove = e => drag.current && setPos({ x: Math.max(0, e.clientX - drag.current.dx), y: Math.max(0, e.clientY - drag.current.dy) })
+  const movil = innerWidth < 600 // full-screen sheet, no drag/resize; the chart scrolls sideways inside
+  const caja = useRef(null), cerrar = useRef(onClose)
+  cerrar.current = onClose
+  useEffect(() => {
+    caja.current?.focus()
+    const esc = e => e.key === 'Escape' && cerrar.current()
+    addEventListener('keydown', esc); return () => removeEventListener('keydown', esc)
+  }, [])
+  const onDown = e => { if (movil) return; drag.current = { dx: e.clientX - pos.x, dy: e.clientY - pos.y }; e.currentTarget.setPointerCapture(e.pointerId) }
+  // The whole window stays on screen.
+  const onMove = e => drag.current && setPos({ x: Math.max(0, Math.min(innerWidth - caja.current.offsetWidth, e.clientX - drag.current.dx)), y: Math.max(0, Math.min(innerHeight - caja.current.offsetHeight, e.clientY - drag.current.dy)) })
   const py = v => Y.pulso1 - v * (Y.pulso1 - Y.pulso0)
 
   return (
-    <div role="dialog" aria-label={titulo} style={{ position: 'fixed', left: pos.x, top: pos.y, zIndex: 50, width: Math.min(1140, innerWidth - 16), height: 'min(640px, 86vh)',
-      minWidth: 480, minHeight: 320, resize: 'both', overflow: 'hidden', display: 'flex', flexDirection: 'column', background: 'var(--surface)', color: 'var(--text)',
-      border: '1px solid var(--border)', borderRadius: 10, boxShadow: '0 12px 32px rgba(15,26,46,.28)' }}>
+    <div ref={caja} tabIndex={-1} role="dialog" aria-label={titulo} style={{ position: 'fixed', zIndex: 50, display: 'flex', flexDirection: 'column', overflow: 'hidden', outline: 'none',
+      background: 'var(--surface)', color: 'var(--text)', border: '1px solid var(--border)', boxShadow: '0 12px 32px rgba(15,26,46,.28)',
+      ...(movil ? { inset: 0, borderRadius: 0 } : { left: pos.x, top: pos.y, width: Math.min(1140, innerWidth - 16), height: 'min(640px, 86vh)',
+        minWidth: Math.min(480, innerWidth - 16), minHeight: 320, resize: 'both', borderRadius: 10 }) }}>
       <div onPointerDown={onDown} onPointerMove={onMove} onPointerUp={() => (drag.current = null)}
-        style={{ cursor: 'move', padding: '8px 14px', background: 'var(--primary)', color: 'var(--on-primary)', display: 'flex', alignItems: 'center', gap: 8, userSelect: 'none' }}>
-        <b style={{ flex: 1, fontSize: 14 }}>{titulo}</b>
-        <span onPointerDown={e => e.stopPropagation()} className="row" style={{ gap: 4 }}>
+        style={{ cursor: movil ? 'default' : 'move', padding: '8px 14px', background: 'var(--primary)', color: 'var(--on-primary)', display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8, userSelect: 'none' }}>
+        <b style={{ flex: '1 1 200px', fontSize: 14 }}>{titulo}</b>
+        <span onPointerDown={e => e.stopPropagation()} className="row" style={{ gap: 4, order: 1 }}>
           {[['PNG', () => png(svgRef.current, titulo)], ['CSV', () => csv(dane, data.hitos)], ['Copiar texto', () => navigator.clipboard?.writeText(texto(titulo, data.hitos))],
             ['Imprimir', () => imprimir(svgRef.current, titulo, data.hitos)], [detalle ? 'Ocultar detalle' : 'Ver detalle', () => setDetalle(!detalle)]].map(([l, f]) => (
-            <button key={l} onClick={f} disabled={!s} style={{ background: 'transparent', color: 'inherit', border: '1px solid rgba(255,255,255,.45)', borderRadius: 6, padding: '3px 8px', fontSize: 12, cursor: 'pointer' }}>{l}</button>
+            <button key={l} onClick={f} disabled={!s} style={{ background: 'transparent', color: 'inherit', border: '1px solid currentColor', borderRadius: 6, padding: '3px 8px', fontSize: 12, cursor: 'pointer' }}>{l}</button>
           ))}
-          <button onClick={onClose} aria-label="Cerrar" style={{ background: 'none', border: 0, color: 'inherit', fontSize: 18, cursor: 'pointer', marginLeft: 4 }}>×</button>
         </span>
+        <button onPointerDown={e => e.stopPropagation()} onClick={onClose} aria-label="Cerrar" style={{ order: movil ? 0 : 2, background: 'none', border: 0, color: 'inherit', fontSize: 18, cursor: 'pointer', marginLeft: 4 }}>×</button>
       </div>
       <div style={{ overflow: 'auto', flex: 1, padding: 10, background: 'var(--surface-2)' }}>
         {data === undefined && <p className="small muted">Cargando…</p>}
@@ -100,7 +130,7 @@ export default function LineaTiempo({ dane, nombre, onClose }) {
         {data && !s && <p className="small muted">Regenere los hitos (<span className="code">python -I scripts/hitos.py</span>) para ver la línea horizontal.</p>}
         {s && (
           <svg ref={svgRef} viewBox={`0 0 ${W} ${H}`} width="100%" role="img" aria-label={titulo} xmlns="http://www.w3.org/2000/svg"
-            style={{ display: 'block', borderRadius: 8, background: C.papel }} fontFamily="Montserrat, Arial, sans-serif">
+            style={{ display: 'block', borderRadius: 8, background: C.papel, minWidth: 900 }} fontFamily="Montserrat, Arial, sans-serif">
             <rect width={W} height={H} fill={C.papel} />
             <defs>
               <marker id="flecha" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill={C.gris} /></marker>
@@ -132,10 +162,7 @@ export default function LineaTiempo({ dane, nombre, onClose }) {
                 ))}
               </g>
             ))}
-            {pulso.map(c => c.lado && c[CLAVE[c.lado]] != null && (
-              <text key={c.e + c.c + 't'} x={x(c.f) + (c.e.endsWith('_1v') ? -6 : c.e.endsWith('_2v') ? 6 : 0)} y={py(c[CLAVE[c.lado]]) - 8} fontSize="8.5" fontWeight="700" fill={C.tinta}
-                textAnchor={c.e.endsWith('_1v') ? 'end' : c.e.endsWith('_2v') ? 'start' : 'middle'}>{pctTxt(c[CLAVE[c.lado]])}</text>
-            ))}
+            {rotulos.map(t => <text key={t.k} x={t.x} y={t.y} textAnchor={t.anchor} fontSize="8.5" fontWeight="700" fill={C.tinta}>{t.t}</text>)}
 
             {/* presidency: top two of each round with their votes, a point at the date it happened */}
             {(s.pres || []).map(r => r.cands.map((cd, i) => {
@@ -156,13 +183,13 @@ export default function LineaTiempo({ dane, nombre, onClose }) {
 
             {/* mayors and governors by term */}
             {[['alcaldes', Y.alc, 36, 12], ['gobernacion', Y.gob, 28, 10.5]].map(([k, y, h, fs]) => s[k].map(m => {
-              const x0 = anioX(m.desde) + 2, x1 = anioX(m.hasta + 1) - 2, ancho = x1 - x0
+              const x0 = anioX(m.desde) + 2, x1 = anioX(m.hasta + 1) - 2, ancho = x1 - x0, tx = textoSobre(famHex(m.fam))
               return (
                 <g key={k + m.desde}>
-                  <rect x={x0} y={y} width={ancho} height={h} rx="5" fill={famHex(m.fam)} opacity="0.92"><title>{`${m.g} (${m.p}) · ${FAMILIAS[m.fam]?.label || 'sin clasificar'} · ${pctTxt(m.pct)}`}</title></rect>
-                  <text x={x0 + 8} y={y + h / 2 - (k === 'alcaldes' ? 2 : 0)} fontSize={fs} fontWeight="700" fill="#fff" dominantBaseline="middle">{corto(nombreCorto(m.g), Math.floor(ancho / (fs * 0.62)))}</text>
-                  {k === 'alcaldes' && <text x={x0 + 8} y={y + h - 7} fontSize="9.5" fill="#fff" opacity="0.92">{corto(`${m.p} · ${FAMILIAS[m.fam]?.label || 'sin clasificar'} · ${pctTxt(m.pct)}`, Math.floor(ancho / 5.6))}</text>}
-                  {k === 'gobernacion' && <text x={x1 - 8} y={y + h / 2} fontSize="9.5" fill="#fff" textAnchor="end" dominantBaseline="middle">{pctTxt(m.pct)}</text>}
+                  <rect x={x0} y={y} width={ancho} height={h} rx="5" fill={famHex(m.fam)}><title>{`${m.g} (${m.p}) · ${FAMILIAS[m.fam]?.label || 'sin clasificar'} · ${pctTxt(m.pct)}`}</title></rect>
+                  <text x={x0 + 8} y={k === 'alcaldes' ? y + 12 : y + h / 2} fontSize={fs} fontWeight="700" fill={tx} dominantBaseline="middle">{corto(nombreCorto(m.g), Math.floor(ancho / (fs * 0.62)))}</text>
+                  {k === 'alcaldes' && <text x={x0 + 8} y={y + h - 6} fontSize="9" fill={tx}>{corto(`${m.p} · ${FAMILIAS[m.fam]?.label || 'sin clasificar'} · ${pctTxt(m.pct)}`, Math.floor(ancho / 5.6))}</text>}
+                  {k === 'gobernacion' && <text x={x1 - 8} y={y + h / 2} fontSize="9.5" fill={tx} textAnchor="end" dominantBaseline="middle">{pctTxt(m.pct)}</text>}
                 </g>
               )
             }))}
@@ -194,7 +221,7 @@ export default function LineaTiempo({ dane, nombre, onClose }) {
               const ax = x(n.fx), ay = n.arriba ? by + 28 : by
               return (
                 <g key={i}>
-                  <line x1={ax} y1={ay} x2={ax} y2={n.arriba ? n.fy - 7 : Y.eje + 7} stroke={C.gris} strokeWidth="1" markerEnd="url(#flecha)" />
+                  <line x1={ax} y1={ay} x2={ax} y2={n.arriba ? n.fy - (n.fy < Y.eje ? 19 : 7) /* above a pulse point's % label */ : Y.eje + 7} stroke={C.gris} strokeWidth="1" markerEnd="url(#flecha)" />
                   <rect x={n.bx} y={by} width={n.w} height="28" rx="5" fill={C.papel} stroke={n.color} strokeWidth="1.4" />
                   <rect x={n.bx} y={by} width="4" height="28" rx="2" fill={n.color} />
                   <text x={n.bx + 9} y={by + 12} fontSize="10.5" fontWeight="700" fill={C.tinta}>{n.l1}</text>

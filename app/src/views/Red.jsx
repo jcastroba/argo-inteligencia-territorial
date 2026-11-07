@@ -10,7 +10,7 @@ import './Red.css'
 
 cytoscape.use(fcose)
 
-const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim()
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim() || '#999' // CSS not loaded yet: never an empty color
 const SHAPE = { persona: 'ellipse', partido: 'round-hexagon', empresa: 'round-rectangle', entidad: 'diamond', medio: 'round-triangle', organizacion: 'round-octagon' }
 const GLIFO = { persona: '●', partido: '⬢', empresa: '▢', entidad: '◆', medio: '▲', organizacion: '⯃' }
 // rel: [line style, color token, label]. Money and contracts carry an arrow (source → target).

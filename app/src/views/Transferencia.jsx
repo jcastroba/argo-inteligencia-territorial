@@ -65,31 +65,19 @@ export default function Transferencia({ params }) {
     })
   }, [res])
 
-  const Sel = ({ s, ek, ck }) => {
-    const el = elecciones.find(x => x.id === s.e)
-    return (
-      <span className="row">
-        <select value={s.e || ''} onChange={e => set({ [ek]: e.target.value, [ck]: elecciones.find(x => x.id === e.target.value)?.corps?.[0]?.id })} aria-label="Elección">
-          {elecciones.map(x => <option key={x.id} value={x.id}>{x.nombre}</option>)}
-        </select>
-        <select value={s.c || ''} onChange={e => set({ [ck]: e.target.value })} aria-label="Corporación">
-          {(el?.corps || []).map(c => <option key={c.id} value={c.id}>{c.n}</option>)}
-        </select>
-      </span>
-    )
-  }
-
   if (!elecciones.length) return <div className="empty">Se necesitan al menos dos elecciones procesadas.</div>
 
   return (
     <div className="grid">
       <div className="row">
-        <b className="small">De</b><Sel s={A} ek="ea" ck="ca" /><b className="small">a</b><Sel s={B} ek="eb" ck="cb" />
+        <b className="small">De</b><Sel s={A} ek="ea" ck="ca" lado="origen" elecciones={elecciones} set={set} /><b className="small">a</b><Sel s={B} ek="eb" ck="cb" lado="destino" elecciones={elecciones} set={set} />
         <select value={mun} onChange={e => set({ mun: e.target.value })} aria-label="Territorio">
           <option value="">Toda Antioquia</option>
           {Object.entries(codigos).sort((a, b) => a[1].n.localeCompare(b[1].n)).map(([d, c]) => <option key={d} value={d}>{c.c} · {titulo(c.n)}</option>)}
         </select>
       </div>
+      {A.e === B.e && A.c === B.c && <p className="small muted" role="status">Origen y destino son la misma elección: el flujo sale en diagonal (sirve como control).</p>}
+      {(elecciones.find(x => x.id === B.e)?.fecha || '') < (elecciones.find(x => x.id === A.e)?.fecha || '') && <p className="small" role="status" style={{ color: 'var(--warn)' }}>El destino es anterior al origen: el diagrama se lee hacia atrás en el tiempo.</p>}
       <div className="panel">
         <p className="eyebrow">Flujo estimado de votos</p>
         {!graph ? <div className="empty">{ua?.units === null || ub?.units === null ? 'Sin datos por puesto para este territorio.' : 'Cargando…'}</div> : (
@@ -119,6 +107,20 @@ export default function Transferencia({ params }) {
       </div>
       {graph && <TablaFlujos links={graph.links} />}
     </div>
+  )
+}
+
+function Sel({ s, ek, ck, lado, elecciones, set }) {
+  const el = elecciones.find(x => x.id === s.e)
+  return (
+    <span className="row">
+      <select value={s.e || ''} onChange={e => set({ [ek]: e.target.value, [ck]: elecciones.find(x => x.id === e.target.value)?.corps?.[0]?.id })} aria-label={`Elección de ${lado}`}>
+        {elecciones.map(x => <option key={x.id} value={x.id}>{x.nombre}</option>)}
+      </select>
+      <select value={s.c || ''} onChange={e => set({ [ck]: e.target.value })} aria-label={`Corporación de ${lado}`}>
+        {(el?.corps || []).map(c => <option key={c.id} value={c.id}>{c.n}</option>)}
+      </select>
+    </span>
   )
 }
 

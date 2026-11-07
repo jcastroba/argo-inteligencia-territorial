@@ -30,11 +30,11 @@ export default function MatrizPosturas({ actores }) {
       <table>
         <thead><tr><th>Actor</th>{cols.map(c => <th key={c} style={{ textAlign: 'center' }}>{c}</th>)}</tr></thead>
         <tbody>{rows.map(({ a, m }) => (
-          <tr key={a.id} className="click" onClick={() => go('actores', { id: a.id })}>
+          <tr key={a.id} className="click" tabIndex={0} onClick={() => go('actores', { id: a.id })} onKeyDown={e => e.key === 'Enter' && go('actores', { id: a.id })}>
             <td style={{ minWidth: 240 }}><b>{a.nombre}</b><div className="small muted">{a.partido}</div></td>
             {cols.map(c => (
               <td key={c} style={{ textAlign: 'center' }} title={m[c] ? `${m[c].postura}: ${m[c].evidencia || ''}` : ''}>
-                {m[c] ? <span className="chip" style={{ background: COLOR[m[c].cat], color: '#fff' }}>{m[c].cat}</span> : <span className="muted">·</span>}
+                {m[c] ? <span className="chip" style={{ background: COLOR[m[c].cat], color: 'var(--surface)' }}>{m[c].cat}</span> : <span className="muted">·</span>}
               </td>
             ))}
           </tr>

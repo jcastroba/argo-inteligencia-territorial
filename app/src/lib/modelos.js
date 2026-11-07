@@ -5,7 +5,8 @@
 // give or take the opposite in proportion to their share, so the sliders mean what they say.
 export function aplicar(fam, { swing = {}, alianzas = [], turnout = 0 } = {}) {
   const v = { ...fam }
-  for (const { de, a, tasa } of alianzas) { const m = (v[de] || 0) * tasa; v[de] -= m; v[a] = (v[a] || 0) + m }
+  // Rates are shares of the family's own base votes, so several alliances from one family can never give away more than it had.
+  for (const { de, a, tasa } of alianzas) { const m = Math.min(v[de] || 0, (fam[de] || 0) * Math.min(1, Math.max(0, tasa))); v[de] -= m; v[a] = (v[a] || 0) + m }
   const tot = Object.values(v).reduce((s, x) => s + x, 0)
   if (!tot) return v
   const sh = Object.fromEntries(Object.entries(v).map(([f, x]) => [f, x / tot]))
@@ -92,9 +93,10 @@ export function inferenciaEcologica(unitsA, unitsB, topA, topB, { iter = 300 } =
   let err = 0
   for (const { a, b, n } of U) {
     let t = a.map((ax, x) => beta[x].map(bxy => ax * (bxy + 1e-3))) // small floor: a β of 0 must not make the margins unreachable
-    for (let k = 0; k < 100; k++) { // IPF to both margins of the unit
-      t = t.map((row, x) => { const s = row.reduce((p, q) => p + q, 0); return row.map(v => (s ? v * (a[x] / s) : 0)) })
+    for (let k = 0, dev = 1; k < 2000 && dev > 1e-7 * n; k++) { // IPF to both margins of the unit, until rows match too
       for (let y = 0; y < C; y++) { const s = t.reduce((p, row) => p + row[y], 0); for (let x = 0; x < R; x++) t[x][y] *= s ? b[y] / s : 0 }
+      dev = 0
+      t = t.map((row, x) => { const s = row.reduce((p, q) => p + q, 0); dev += Math.abs(s - a[x]); return row.map(v => (s ? v * (a[x] / s) : 0)) })
     }
     for (let y = 0; y < C; y++) err += Math.abs(a.reduce((s, ax, x) => s + ax * beta[x][y], 0) - b[y])
     for (let x = 0; x < R; x++) for (let y = 0; y < C; y++) {

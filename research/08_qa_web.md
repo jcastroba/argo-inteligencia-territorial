@@ -67,3 +67,38 @@ Ninguna vista pasó de 2 s salvo la Red durante la edición. No hubo peticiones 
 - **Bitácora:** "Guardar" con el texto vacío no crea la nota; añadir, filtrar, exportar (38 notas, `bitacora-argo-2026-11-07.json`), persistir tras recargar, importar sin duplicar y eliminar con confirmación funcionan.
 - **Escenarios:** el deslizador recalcula la tabla al momento y D'Hondt con 26 curules reparte 16/10.
 - **Accesibilidad básica:** ningún botón queda sin nombre accesible, ningún `input`/`select` queda sin etiqueta y hay estilos `:focus-visible`.
+
+## Estado tras correcciones (2026-11-07)
+
+Verificado con Playwright a 1440×900 y 390×844, en tema claro y oscuro (`scratchpad\fix\verify.py`, capturas en `scratchpad\fix\shots\`). La consola queda limpia en las cuatro pasadas; el único error es el `ERR_FAILED` que provoca adrede la prueba de SECOP sin red. `node app/src/lib/modelos.test.mjs` y `npx vite build` pasan.
+
+| # | Estado | Qué se hizo |
+|---|---|---|
+| 1 | resuelto | En pantallas de menos de 600 px la Línea de tiempo se abre a pantalla completa, sin arrastre ni redimensionado. La cabecera se reparte en varias líneas, con × junto al título, y el SVG tiene un ancho mínimo de 900 px con scroll horizontal dentro de la ventana. En escritorio, `minWidth` vale `min(480, innerWidth − 16)`. "Ver detalle" ya se puede pulsar en móvil. |
+| 2 | resuelto | La vista usa `className="grid cols-1-2"`: en 390 px es una sola columna de 366 px, sin scroll horizontal. |
+| 3 | resuelto | La rejilla de `BaseElectoral` es `repeat(auto-fit, minmax(min(100%, 320px), 1fr))` y el SVG ocupa el 100 % con un máximo de 320 px. En 390 px, `scrollWidth` es 390. |
+| 4 | resuelto | En las elecciones sin `pot` (territoriales), la opción "Participación" aparece deshabilitada con el motivo. Si llega por URL, el mapa se pinta con el ganador y la leyenda avisa de que no hay potencial electoral. No se usa el `pot` 2026 de `municipios_codigos.json` para no mezclar años. |
+| 5 | resuelto | En cada cuadro de zoom solo se mueve el `<g>` y se fija `--k`; las etiquetas se escalan con CSS (`calc(10px / var(--k))`). React vuelve a dibujar una sola vez, en `zoom.on('end')`, y las rutas, áreas y centroides se calculan una vez por proyección. **Antes: 28–30 fps de media, p95 67 ms y 15–28 cuadros de más de 50 ms (rueda sintética); 38 fps con rueda real. Después: 60 fps, p95 16,8 ms y 0 cuadros de más de 50 ms, en escritorio y en móvil.** |
+| 6 | resuelto | La tasa se limita a 0–100. Repetir el mismo par de→a reemplaza la alianza en lugar de duplicarla, y si la suma cedida por una familia pasa de 100 % aparece un aviso en la página. En `aplicar()` las tasas se aplican sobre los votos base de la familia y la transferencia total nunca supera lo que tenía; hay pruebas nuevas en `modelos.test.mjs`. |
+| 7 | resuelto | El campo de curules guarda el texto que se escribe y solo aplica valores enteros entre 1 y 100; al salir del campo vuelve al último valor válido. Vaciarlo ya no pone "1", y escribir 500 vuelve a 21. |
+| 8 | resuelto | En el tema oscuro, `--on-primary` pasa a `#0F1A2E`: los botones primarios y la cabecera de la Línea de tiempo quedan en 7,36:1. Los bordes de los botones de la cabecera usan `currentColor`. |
+| 9 | resuelto | En el tema oscuro, `--ok` es `#4CC38A` (7,06:1 sobre `--surface`) y `--warn` es `#EBAA66`. En el tema claro, `--highlight-text` y `--warn` pasan a `#8F5617`, que da 5,42:1 sobre el fondo (antes 4,15). |
+| 10 | resuelto (en parte ya estaba) | `Avatar` ya elegía el color del texto según la luminancia, pero Actores le pasaba `var(--f-…)`, que la función no sabía leer. Ahora existe `textoSobre(hex)` en `lib/familias.js`, que elige el texto de mayor contraste, y la usan Avatar, los chips de curules de Escenarios y las barras de la Línea de tiempo; Actores pasa el color hex. Los chips de la matriz usan `var(--surface)`, con 5,0–7,8:1 en los dos temas. |
+| 11 | resuelto | Por debajo de 1100 px hay un botón "Oscuro"/"Claro" en la barra superior (`.theme-top`), y funciona. |
+| 12 | resuelto | Había dos causas. (a) El IPF hacía siempre 100 pasadas y terminaba ajustando las columnas, así que los totales de origen se desviaban hasta ±10 votos (1.725.307 frente a 1.725.297). Ahora itera hasta que también cuadran las filas, con tolerancia de 1e-7 × n. (b) `getJSON` guardaba en caché como `null` cualquier fallo de red, de modo que un archivo de puestos que fallaba una vez se perdía en toda la sesión: esa es la causa probable del 1.725.284. Ahora reintenta una vez y no guarda los fallos. Resultado: el flujo 1ª→1ª reproduce exactamente todos los totales (1.725.297 = 1.725.297, 806.959 = 806.959…), con el mismo origen en cuatro sesiones nuevas. Hay prueba nueva en `modelos.test.mjs`. |
+| 13 | resuelto | `Sel` está fuera del componente y tiene etiquetas "Elección/Corporación de origen/destino". Hay avisos cuando el origen es igual al destino y cuando el destino es anterior al origen. |
+| 14 | resuelto | Escape cierra la ventana, que recibe el foco al abrirse. Al arrastrarla queda siempre entera en pantalla: arrastrada hasta (3000, 3000), se queda en x=300, y=260. |
+| 15 | resuelto | Los rótulos de % del pulso se colocan evitando choques: primero arriba, después abajo y después más lejos (`rotulosPulso`). Las flechas de las notas terminan encima del rótulo. En las barras de Alcaldía, el nombre sube a y+12 y el subtítulo baja a 9 px, sin pisarse. |
+| 16 | resuelto | Sin resultados aparece "SECOP II no devolvió contratos con esos filtros…". Sin red aparece "No se pudo consultar SECOP II: revise la conexión…". Los resultados se muestran justo debajo del formulario, antes de Donantes, y la página se desplaza hasta ellos. |
+| 17 | resuelto | Hay `.empty` para un id inexistente ("No hay un actor con el identificador…") y para una búsqueda sin coincidencias. |
+| 18 | resuelto | Las filas de la matriz tienen `tabIndex=0` y se abren con Enter. "Importar" es un `<button>` que abre el `input` oculto y recibe el foco. |
+| 19 | resuelto | Ya no hay `alert()`: un estado en la página informa en español cuántas notas se importaron o que el archivo no es una exportación válida. El input se vacía para poder elegir otra vez el mismo archivo. |
+| 20 | resuelto | Por debajo de 600 px se oculta el subtítulo del logo, el borde derecho de la navegación tiene un degradado que indica que hay más opciones y se añade relleno para que la última no quede bajo el degradado. |
+| 21 | ya resuelto | No se repitió. Como defensa, `css()` en `Red.jsx` devuelve `#999` si el CSS aún no ha cargado. |
+| 22 | ya resuelto | La casilla "evitar pasar por partidos" ya está en la misma línea que su texto (la etiqueta mide 19,5 px de alto). En la captura móvil el grafo no recorta etiquetas. |
+
+Pendiente:
+
+- La participación real de las territoriales necesita el potencial electoral por municipio de 2019 y 2023 en el ETL. Mientras no exista, la métrica sigue deshabilitada.
+- En móvil, el botón de tema baja a una segunda línea de la barra superior. Es solo estético.
+- `vite build` sigue avisando de que el bundle pesa más de 500 kB, por Cytoscape y D3. Para resolverlo habría que cargar la Red de forma diferida.

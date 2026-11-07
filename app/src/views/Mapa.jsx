@@ -51,11 +51,16 @@ export default function Mapa({ params }) {
 
   const proj = useMemo(() => geo && w > 10 ? d3.geoMercator().fitExtent([[16, 48], [w - 16, h - 96]], geo) /* room for crumbs and legend */ : null, [geo, w, h])
   const path = useMemo(() => proj && d3.geoPath(proj), [proj])
+  // Path strings, areas and centroids once per projection, not on every render.
+  const forma = useMemo(() => path && Object.fromEntries(geo.features.map(f => [f.properties.code, { d: path(f), a: path.area(f), c: path.centroid(f) }])), [path, geo])
 
-  // Zoom behaviour (wheel/drag) plus programmatic zoom to the selected municipio.
+  // Zoom behaviour (wheel/drag) plus programmatic zoom to the selected municipio. Each frame only moves the <g> and sets
+  // --k for the label sizes (no React render); React re-renders once at the end of the gesture to re-cull labels.
   useEffect(() => {
     if (!svgRef.current || !path) return
-    const z = d3.zoom().scaleExtent([1, 60]).on('zoom', e => { d3.select(gRef.current).attr('transform', e.transform); setK(e.transform.k) })
+    const z = d3.zoom().scaleExtent([1, 60])
+      .on('zoom', e => { gRef.current.setAttribute('transform', e.transform); gRef.current.style.setProperty('--k', e.transform.k) })
+      .on('end', e => setK(e.transform.k))
     d3.select(svgRef.current).call(z).on('dblclick.zoom', null)
     zoomRef.current = z
   }, [path])
@@ -72,11 +77,15 @@ export default function Mapa({ params }) {
   }, [mun, path, geo, w, h])
 
   const rows = data?.mun || {}
+  // Territoriales 2019/2023 come without potencial electoral: no turnout map rather than an all-grey one.
+  const hayPot = useMemo(() => Object.values(rows).some(r => r.pot), [data])
+  const sinPot = metrica === 'participacion' && data && !hayPot
+  const pinta = sinPot ? 'ganador' : metrica // what the map is actually colored by
   const maxSeq = useMemo(() => {
     if (!data) return 1
-    const vals = Object.values(rows).map(r => valorMetrica(r, metrica))
+    const vals = Object.values(rows).map(r => valorMetrica(r, pinta))
     return d3.quantile(vals.sort(d3.ascending), 0.95) || d3.max(vals) || 1
-  }, [data, metrica])
+  }, [data, pinta])
 
   const comunaActual = params.com && comData?.com?.[params.com]
   const territorio = comunaActual || (mun ? rows[mun] : sumar(Object.values(rows)))
@@ -86,7 +95,6 @@ export default function Mapa({ params }) {
 
   // Keep the tooltip inside the viewport: flip to the left/top near the edges.
   const showTip = (e, title, r) => setTip({ x: e.clientX + (e.clientX > innerWidth - 300 ? -294 : 14), y: Math.min(e.clientY + 14, innerHeight - 150), title, r })
-  const labelSize = 10 / k
 
   return (
     <div className="map-layout">
@@ -99,7 +107,9 @@ export default function Mapa({ params }) {
             {(elec?.corps || []).map(c => <option key={c.id} value={c.id}>{c.n}</option>)}
           </select>
           <select value={metrica} onChange={e => set({ m: e.target.value })} aria-label="Métrica">
-            {METRICAS.map(([id, l]) => <option key={id} value={id}>{l}</option>)}
+            {METRICAS.map(([id, l]) => id === 'participacion' && data && !hayPot
+              ? <option key={id} value={id} disabled>{l} (sin potencial electoral en esta elección)</option>
+              : <option key={id} value={id}>{l}</option>)}
             <optgroup label="% de un candidato">
               {(data?.cands || []).slice(0, 40).map(c => <option key={c.k} value={'cand:' + c.k}>{titulo(c.n)}</option>)}
             </optgroup>
@@ -113,32 +123,32 @@ export default function Mapa({ params }) {
           {!elecciones?.length && <div className="empty" style={{ position: 'absolute', inset: 40 }}>Los resultados electorales se están procesando (ETL). El mapa base ya está disponible.</div>}
           <svg ref={svgRef} width={w} height={h} role="img" aria-label={`Mapa de ${nombreTerr}`} onMouseLeave={() => setTip(null)}>
             <g ref={gRef}>
-              {path && geo.features.map(f => {
+              {forma && geo.features.map(f => {
                 const d = f.properties.code
                 const sel = d === mun
-                return <path key={d} d={path(f)} fill={colorDe(rows[d], metrica, idx, maxSeq)} fillOpacity={mun && !sel ? 0.35 : 1}
+                return <path key={d} d={forma[d].d} fill={colorDe(rows[d], pinta, idx, maxSeq)} fillOpacity={mun && !sel ? 0.35 : 1}
                   stroke={sel ? 'var(--accent)' : 'var(--surface)'} strokeWidth={sel ? 2 : 0.75} vectorEffect="non-scaling-stroke"
                   style={{ cursor: 'pointer' }} onClick={() => set({ mun: sel ? '' : d, com: '' })}
                   onMouseMove={e => showTip(e, `${codigos[d]?.c} · ${titulo(codigos[d]?.n || '')}`, rows[d])} />
               })}
               {mun === '05001' && comGeo && path && comGeo.features.map(f => {
                 const c = f.properties.code
-                return <path key={c} d={path(f)} fill={colorDe(comData?.com?.[c], metrica, idx, maxSeq)} stroke="var(--surface)" strokeWidth={0.75}
+                return <path key={c} d={path(f)} fill={colorDe(comData?.com?.[c], pinta, idx, maxSeq)} stroke="var(--surface)" strokeWidth={0.75}
                   vectorEffect="non-scaling-stroke" style={{ cursor: 'pointer' }} onClick={() => set({ com: params.com === c ? '' : c })}
                   onMouseMove={e => showTip(e, `${f.properties.id} · ${f.properties.name}`, comData?.com?.[c])} />
               })}
-              {path && geo.features.map(f => {
+              {forma && geo.features.map(f => {
                 const d = f.properties.code
                 if (mun && d !== mun && k > 4) return null
-                if (path.area(f) * k * k < 700) return null // too small on screen for a label at this zoom
-                const [x, y] = path.centroid(f)
-                return <text key={d} x={x} y={y} className="map-label" fontSize={labelSize} strokeWidth={3 / k} textAnchor="middle" dominantBaseline="middle">
+                if (forma[d].a * k * k < 700) return null // too small on screen for a label at this zoom
+                const [x, y] = forma[d].c
+                return <text key={d} x={x} y={y} className="map-label" textAnchor="middle" dominantBaseline="middle">
                   {k >= 6 && d === mun ? '' : codigos[d]?.c}
                 </text>
               })}
               {mun && proj && (pues?.pue || []).filter(p => p.lat && p.lng).map(p => {
                 const [x, y] = proj([p.lng, p.lat])
-                return <circle key={p.pid} cx={x} cy={y} r={Math.max(2.5, Math.sqrt(p.vot || 0) / 9) / k} fill={colorDe(p, metrica, idx, maxSeq)}
+                return <circle key={p.pid} cx={x} cy={y} r={Math.max(2.5, Math.sqrt(p.vot || 0) / 9) / k} fill={colorDe(p, pinta, idx, maxSeq)}
                   stroke="var(--text)" strokeWidth={1 / k} style={{ cursor: 'pointer' }}
                   onMouseMove={e => showTip(e, p.n, p)} />
               })}
@@ -149,7 +159,8 @@ export default function Mapa({ params }) {
             {mun && <button onClick={() => set({ com: '' })}>{codigos[mun]?.c} · {titulo(codigos[mun]?.n || '')}</button>}
             {comunaActual && <button>Comuna {params.com}</button>}
           </div>
-          <Leyenda metrica={metrica} maxSeq={maxSeq} rows={rows} idx={idx} />
+          <Leyenda metrica={pinta} maxSeq={maxSeq} rows={rows} idx={idx}
+            nota={sinPot && 'Participación no disponible: esta elección no trae el potencial electoral (censo) por municipio. Se muestra el ganador.'} />
         </div>
         <p className="src">{data?.meta?.fuente || 'Registraduría Nacional'} · {data?.meta?.tipo || ''} · Clic en un municipio para entrar; rueda para hacer zoom.</p>
       </div>
@@ -177,7 +188,7 @@ function TipBody({ r, idx }) {
   )
 }
 
-function Leyenda({ metrica, maxSeq, rows, idx }) {
+function Leyenda({ metrica, maxSeq, rows, idx, nota }) {
   if (metrica === 'eje') return (
     <div className="legend"><b>Balance de la votación</b><span>Progresista</span><span className="ramp">{DIV.map(c => <i key={c} style={{ background: c }} />)}</span><span>Conservador</span></div>
   )
@@ -190,6 +201,7 @@ function Leyenda({ metrica, maxSeq, rows, idx }) {
   return (
     <div className="legend">
       <b>{metrica === 'partido' ? 'Partido más votado' : 'Ganador'} · municipios</b>
+      {nota && <span role="status" style={{ flexBasis: '100%', color: 'var(--warn)' }}>{nota}</span>}
       {(fams.length ? fams : Object.entries(FAMILIAS)).map(([k, f]) => <span key={k} className="row" style={{ gap: 4 }}><i className="dot" style={{ background: f.hex }} />{f.label}{n.get(f.hex) ? <b>{n.get(f.hex)}</b> : null}</span>)}
     </div>
   )

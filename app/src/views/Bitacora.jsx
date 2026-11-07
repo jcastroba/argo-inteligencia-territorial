@@ -1,4 +1,4 @@
-import { useState, useSyncExternalStore } from 'react'
+import { useRef, useState, useSyncExternalStore } from 'react'
 import { useJSON } from '../lib/data.js'
 
 // ponytail: notes live in this browser's localStorage, with JSON export/import as backup.
@@ -41,6 +41,8 @@ export default function Bitacora({ params }) {
   const actores = useJSON('/data/actores.json') || []
   const [f, setF] = useState({ tipo: 'rumor', texto: '', fuente: '', territorio: '', actores: params.actor ? [params.actor] : [], verificado: false })
   const [filtro, setFiltro] = useState('')
+  const [msg, setMsg] = useState('')
+  const archivo = useRef(null)
 
   const add = e => {
     e.preventDefault()
@@ -58,11 +60,14 @@ export default function Bitacora({ params }) {
   }
   const importar = async e => {
     const file = e.target.files?.[0]; if (!file) return
+    e.target.value = '' // the same file can be picked again
     try {
       const nuevas = JSON.parse(await file.text())
-      const ids = new Set(notas.map(n => n.id))
-      write([...nuevas.filter(n => n.id && !ids.has(n.id)), ...notas])
-    } catch (err) { alert('Archivo inválido: ' + err.message) }
+      if (!Array.isArray(nuevas)) throw new Error()
+      const ids = new Set(notas.map(n => n.id)), sumar = nuevas.filter(n => n?.id && !ids.has(n.id))
+      write([...sumar, ...notas])
+      setMsg(`Se importaron ${sumar.length} notas nuevas (${nuevas.length - sumar.length} ya estaban).`)
+    } catch { setMsg(`«${file.name}» no es una exportación válida de la Bitácora (se espera el JSON que genera «Exportar JSON»).`) }
   }
 
   const nombre = id => actores.find(a => a.id === id)?.nombre || id
@@ -91,8 +96,10 @@ export default function Bitacora({ params }) {
           <input placeholder="Filtrar notas…" value={filtro} onChange={e => setFiltro(e.target.value)} aria-label="Filtrar" />
           <span className="spacer" style={{ flex: 1 }} />
           <button className="btn ghost" onClick={exportar}>Exportar JSON</button>
-          <label className="btn ghost">Importar<input type="file" accept="application/json" hidden onChange={importar} /></label>
+          <button className="btn ghost" onClick={() => archivo.current.click()}>Importar</button>
+          <input ref={archivo} type="file" accept="application/json" hidden onChange={importar} />
         </div>
+        {msg && <p className="small" role="status" style={{ margin: 0 }}>{msg}</p>}
         {!vis.length && <div className="empty">Sin notas todavía.</div>}
         {vis.map(n => (
           <div key={n.id} className="panel">

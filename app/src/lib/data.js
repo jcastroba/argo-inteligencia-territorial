@@ -1,9 +1,11 @@
-// Fetch JSON once per URL; failures resolve to null so views can show "sin datos".
+// Fetch JSON once per URL; a missing file resolves to null so views can show "sin datos". A network error is retried
+// once and never cached: a transient failure must not silently drop a file for the whole session.
 const cache = new Map()
+const pedir = url => fetch(url).then(r => (r.ok ? r.json() : null))
 
 export function getJSON(url) {
   if (!cache.has(url)) {
-    cache.set(url, fetch(url).then(r => (r.ok ? r.json() : null)).catch(() => null))
+    cache.set(url, pedir(url).catch(() => pedir(url)).catch(() => { cache.delete(url); return null }))
   }
   return cache.get(url)
 }

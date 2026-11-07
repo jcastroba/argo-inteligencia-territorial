@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import * as d3 from 'd3'
 import { useJSON, go, fmt, pct } from '../lib/data.js'
 import DonantesContratistas from '../components/DonantesContratistas.jsx'
@@ -11,6 +11,7 @@ export default function Contratos({ params }) {
   const [f, setF] = useState({ texto: params.q || '', ciudad: '', desde: '2020-01-01', valorMin: 0 })
   const [res, setRes] = useState(null)
   const [estado, setEstado] = useState('')
+  const resultados = useRef(null)
 
   const donantes = useMemo(() => actores.flatMap(a => (a.financiacion || []).map(d => ({ ...d, actor: a.nombre }))), [actores])
 
@@ -19,9 +20,13 @@ export default function Contratos({ params }) {
     setEstado('Consultando SECOP II…')
     try {
       const r = await buscarContratos(f)
-      setRes(r); setEstado(r.length === 500 ? 'Se muestran los 500 contratos de mayor valor; afine la búsqueda.' : '')
+      setRes(r); setEstado(!r.length ? 'SECOP II no devolvió contratos con esos filtros. Pruebe otro nombre, otra ciudad o una fecha anterior.'
+        : r.length === 500 ? 'Se muestran los 500 contratos de mayor valor; afine la búsqueda.' : `${fmt(r.length)} contratos encontrados.`)
       go('contratos', { q: f.texto })
-    } catch (err) { setEstado(err.message); setRes(null) }
+      requestAnimationFrame(() => resultados.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }))
+    } catch (err) {
+      setEstado(err instanceof TypeError ? 'No se pudo consultar SECOP II: revise la conexión a internet e intente de nuevo.' : err.message); setRes(null)
+    }
   }
 
   const resumen = useMemo(() => {
@@ -45,13 +50,11 @@ export default function Contratos({ params }) {
         <label className="small row">Desde <input type="date" value={f.desde} onChange={e => setF({ ...f, desde: e.target.value })} /></label>
         <label className="small row">Valor mínimo <input type="number" step={10000000} value={f.valorMin} onChange={e => setF({ ...f, valorMin: +e.target.value })} style={{ width: 140 }} /></label>
         <button className="btn">Buscar en SECOP II</button>
-        {estado && <span className="small muted">{estado}</span>}
+        {estado && <span className="small muted" role="status">{estado}</span>}
       </form>
 
-      <DonantesContratistas />
-
       {resumen && <>
-        <div className="kpis">
+        <div className="kpis" ref={resultados} style={{ scrollMarginTop: 8 }}>
           <div className="kpi"><span>Contratos</span><b>{fmt(res.length)}</b></div>
           <div className="kpi"><span>Valor total</span><b>{money(resumen.total)}</b></div>
           <div className="kpi"><span>Contratación directa</span><b>{pct(resumen.directa, resumen.total)}</b><span>del valor</span></div>
@@ -80,6 +83,8 @@ export default function Contratos({ params }) {
           <p className="src">Fuente: SECOP II, Contratos Electrónicos (datos.gov.co, jbjy-vk9h), consulta en vivo.</p>
         </div>
       </>}
+
+      <DonantesContratistas />
 
       <div className="panel">
         <p className="eyebrow">Contratos ya vinculados a actores perfilados ({vinculados.length})</p>

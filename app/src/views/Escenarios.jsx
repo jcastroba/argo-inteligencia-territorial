@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { useJSON, useElecciones, go, fmt, pct } from '../lib/data.js'
-import { FAMILIAS } from '../lib/familias.js'
+import { FAMILIAS, textoSobre } from '../lib/familias.js'
 import { indices, porFamilia } from '../lib/electoral.js'
 import { aplicar, dhondt, backtestSwing } from '../lib/modelos.js'
 
@@ -27,7 +27,20 @@ export default function Escenarios({ params }) {
   const [alianzas, setAlianzas] = useState([])
   const [turnout, setTurnout] = useState(0)
   const [curules, setCurules] = useState(26)
+  const [curTxt, setCurTxt] = useState('26') // raw text while typing; clamped on blur
   const [nueva, setNueva] = useState({ de: 'liberal', a: 'derecha', tasa: 50 })
+
+  const [aviso, setAviso] = useState('')
+  // One alliance per pair (re-adding replaces it); a family cannot give away more than 100% of its votes in total.
+  const agregar = () => {
+    const t = Math.min(100, Math.max(0, +nueva.tasa || 0))
+    if (nueva.de === nueva.a) return setAviso('Elija dos familias distintas.')
+    const resto = alianzas.filter(x => !(x.de === nueva.de && x.a === nueva.a))
+    const ya = resto.filter(x => x.de === nueva.de).reduce((s, x) => s + x.tasa * 100, 0)
+    if (ya + t > 100) return setAviso(ya >= 100 ? `${FAMILIAS[nueva.de].label} ya cede el 100% de sus votos.` : `${FAMILIAS[nueva.de].label} ya cede el ${ya}%: como mucho puede ceder otro ${100 - ya}%.`)
+    setAviso(''); setNueva({ ...nueva, tasa: t })
+    setAlianzas([...resto, { de: nueva.de, a: nueva.a, tasa: t / 100 }])
+  }
 
   const calc = useMemo(() => {
     if (!data?.mun) return null
@@ -50,7 +63,7 @@ export default function Escenarios({ params }) {
   const asientos = calc && dhondt(calc.proy, curules)
 
   return (
-    <div className="grid" style={{ gridTemplateColumns: 'minmax(0,1fr) minmax(0,2fr)' }}>
+    <div className="grid cols-1-2">
       <div className="panel grid" style={{ alignContent: 'start' }}>
         <p className="eyebrow">Línea base</p>
         <select value={e || ''} onChange={x => go('escenarios', { e: x.target.value })} aria-label="Elección base">{elecciones.map(x => <option key={x.id} value={x.id}>{x.nombre}</option>)}</select>
@@ -72,14 +85,15 @@ export default function Escenarios({ params }) {
           <select value={nueva.de} onChange={x => setNueva({ ...nueva, de: x.target.value })} aria-label="Familia que transfiere">{FAMS.map(f => <option key={f} value={f}>{FAMILIAS[f].label}</option>)}</select>
           →
           <select value={nueva.a} onChange={x => setNueva({ ...nueva, a: x.target.value })} aria-label="Familia que recibe">{FAMS.map(f => <option key={f} value={f}>{FAMILIAS[f].label}</option>)}</select>
-          <input type="number" min={0} max={100} value={nueva.tasa} onChange={x => setNueva({ ...nueva, tasa: +x.target.value })} style={{ width: 64 }} aria-label="Tasa %" />%
-          <button className="btn ghost" onClick={() => nueva.de !== nueva.a && setAlianzas([...alianzas, { ...nueva, tasa: nueva.tasa / 100 }])}>Agregar</button>
+          <input type="number" min={0} max={100} value={nueva.tasa} onChange={x => setNueva({ ...nueva, tasa: x.target.value })} style={{ width: 64 }} aria-label="Tasa %" />%
+          <button className="btn ghost" onClick={agregar}>Agregar</button>
         </div>
+        {aviso && <p className="small" role="status" style={{ margin: 0, color: 'var(--warn)' }}>{aviso}</p>}
         {alianzas.map((a, i) => (
           <div key={i} className="small row">{FAMILIAS[a.de].label} → {FAMILIAS[a.a].label} ({a.tasa * 100}%)
             <button className="btn ghost" onClick={() => setAlianzas(alianzas.filter((_, j) => j !== i))}>Quitar</button></div>
         ))}
-        <button className="btn ghost" onClick={() => { setSwing({}); setAlianzas([]); setTurnout(0) }}>Reiniciar escenario</button>
+        <button className="btn ghost" onClick={() => { setSwing({}); setAlianzas([]); setTurnout(0); setAviso('') }}>Reiniciar escenario</button>
       </div>
 
       <div className="grid" style={{ alignContent: 'start' }}>
@@ -101,9 +115,10 @@ export default function Escenarios({ params }) {
           </div>
           <div className="panel">
             <p className="eyebrow">Curules (cifra repartidora)</p>
-            <label className="small row">Curules en juego <input type="number" min={1} max={100} value={curules} onChange={x => setCurules(+x.target.value || 1)} style={{ width: 70 }} /> <span className="muted">(Asamblea de Antioquia: 26 · Concejo de Medellín: 21)</span></label>
+            <label className="small row">Curules en juego <input type="number" min={1} max={100} value={curTxt} onChange={x => { setCurTxt(x.target.value); if (+x.target.value >= 1 && +x.target.value <= 100) setCurules(Math.round(+x.target.value)) }}
+              onBlur={() => setCurTxt(String(curules))} style={{ width: 70 }} /> <span className="muted">(Asamblea de Antioquia: 26 · Concejo de Medellín: 21)</span></label>
             <div className="row" style={{ marginTop: 8 }}>{Object.entries(asientos).sort((a, b) => b[1] - a[1]).map(([f, n]) => (
-              <span key={f} className="chip" style={{ background: FAMILIAS[f].hex, color: '#fff' }}>{FAMILIAS[f].label}: {n}</span>
+              <span key={f} className="chip" style={{ background: FAMILIAS[f].hex, color: textoSobre(FAMILIAS[f].hex) }}>{FAMILIAS[f].label}: {n}</span>
             ))}</div>
             <p className="src">Aproximación por familia: el cálculo real se hace por lista (partido) con umbral del 50% del cociente. En concejos y asamblea, una de las curules es del segundo a la alcaldía o gobernación (Estatuto de la Oposición) si la acepta.</p>
           </div>

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { useJSON, go, fmt } from '../lib/data.js'
-import { FAMILIAS, familiaDe, colorPartido } from '../lib/familias.js'
+import { FAMILIAS, familiaDe, colorPartido, hexPartido } from '../lib/familias.js'
 import Timeline from '../components/Timeline.jsx'
 import Fuentes from '../components/Fuentes.jsx'
 import Medios from '../components/Medios.jsx'
@@ -36,14 +36,16 @@ export default function Actores({ params }) {
         <span className="small muted">{lista.length} actores</span>
         <button className="btn ghost" onClick={() => go('actores', { vista: params.vista === 'posturas' ? '' : 'posturas' })}>{params.vista === 'posturas' ? 'Ver lista' : 'Matriz de posturas'}</button>
       </div>
-      {params.vista === 'posturas' ? <MatrizPosturas actores={lista} /> :
+      {params.id && <div className="empty" role="status">No hay un actor con el identificador «{params.id}». Elija uno de la lista.</div>}
+      {!lista.length ? <div className="empty">Sin coincidencias{q && ` para «${q}»`}{fam && ` en ${FAMILIAS[fam].label}`}. Pruebe otro nombre o quite el filtro de familia.</div>
+        : params.vista === 'posturas' ? <MatrizPosturas actores={lista} /> :
       <div className="panel">
         <table>
           <thead><tr><th>Actor</th><th>Partido</th><th>Rol actual</th><th className="n">Votos</th><th className="n">Alertas</th></tr></thead>
           <tbody>
             {lista.map(a => (
               <tr key={a.id} className="click" tabIndex={0} onClick={() => go('actores', { id: a.id })} onKeyDown={e => e.key === 'Enter' && go('actores', { id: a.id })}>
-                <td><span className="row" style={{ flexWrap: 'nowrap' }}><Avatar id={a.id} nombre={a.nombre} color={colorPartido(a.partido)} /><b>{a.nombre}</b></span></td>
+                <td><span className="row" style={{ flexWrap: 'nowrap' }}><Avatar id={a.id} nombre={a.nombre} color={hexPartido(a.partido)} /><b>{a.nombre}</b></span></td>
                 <td><span className="dot" style={{ background: colorPartido(a.partido) }} /> {a.partido}</td>
                 <td className="small">{a.rol_actual}</td>
                 <td className="n">{fmt(maxVotos(a))}</td>
@@ -71,7 +73,7 @@ function Perfil({ a }) {
             <button className="btn ghost" onClick={() => go('red', { foco: a.id })}>Ver en la red</button>
           </div>
           <div className="row" style={{ marginTop: 16, alignItems: 'flex-start', gap: 16 }}>
-            <Avatar id={a.id} nombre={a.nombre} size={96} color={colorPartido(a.partido)} credito />
+            <Avatar id={a.id} nombre={a.nombre} size={96} color={hexPartido(a.partido)} credito />
             <div style={{ flex: '1 1 220px', minWidth: 0 }}>
               <p className="eyebrow">{a.rol_actual}</p>
               <h2 className="title">{a.nombre}</h2>

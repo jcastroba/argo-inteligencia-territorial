@@ -64,6 +64,8 @@ export default function App() {
           <h1>{question}</h1>
           <span className="spacer" />
           <span className="small muted">Corte de datos: 6 nov 2026</span>
+          <button className="btn ghost theme-top" aria-label={`Cambiar a tema ${theme === 'dark' ? 'claro' : 'oscuro'}`}
+            onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>{theme === 'dark' ? 'Claro' : 'Oscuro'}</button>
         </header>
         <div className="content"><View params={route.params} /></div>
       </main>

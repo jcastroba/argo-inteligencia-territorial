@@ -47,8 +47,8 @@ export default function BaseElectoral({ nombre }) {
         {hits.map((x, i) => <option key={i} value={i}>{x.e.nombre} · {x.c.n}</option>)}
       </select>
       <p className="small">{fmt(total)} votos en Antioquia, en {filas.length} municipios. Los 5 principales concentran <b>{pct(top5, total)}</b>.</p>
-      <div style={{ display: 'grid', gridTemplateColumns: `${W}px 1fr`, gap: 16, alignItems: 'start' }}>
-        <svg viewBox={`0 0 ${W} ${H}`} width={W} role="img" aria-label="Mapa de votos por municipio">
+      <div style={{ display: 'grid', gridTemplateColumns: `repeat(auto-fit, minmax(min(100%, ${W}px), 1fr))`, gap: 16, alignItems: 'start' }}>
+        <svg viewBox={`0 0 ${W} ${H}`} width="100%" style={{ maxWidth: W }} role="img" aria-label="Mapa de votos por municipio">
           {path && geo.features.map(f => {
             const r = byMun[f.properties.code]
             return <path key={f.properties.code} d={path(f)} fill={r ? color(r.s) : 'var(--surface-2)'} stroke="var(--surface)" strokeWidth={0.5}
