@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (17 curules): Conservador 6, Alianza Social Independiente 3, Aico 2, Itagui Somos Todos 2, Liberal 1, Cambio Radical 1, Centro Democratico-  Mira 1, Mais 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (17 curules): Conservador 6, Alianza Social Independiente 3, Aico 2, Itagui Somos Todos 1, Liberal 1, Cambio Radical 1, Centro Democratico-  Mira 1, Mais 1, Centro Democrático 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Rosa Maria Acevedo Jaramillo, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -110,8 +110,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (17 curules): Conservador 6, Mais - Aico 3, Itagui Somos Todos 3, Alianza Social Independiente 2, Centro Democrático 1, Gente En 1, Liberal 1",
-"detalle": "Frente a 2019: Mais - Aico +3, Gente En +1, Itagui Somos Todos +1, Centro Democrático +1, Centro Democratico-  Mira -1, Alianza Social Independiente -1, Mais -1, Cambio Radical -1, Aico -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (17 curules): Conservador 6, Mais - Aico 3, Alianza Social Independiente 3, Itagui Somos Todos 2, Centro Democrático 1, Gente En 1, Liberal 1",
+"detalle": "Frente a 2019: Mais - Aico +3, Itagui Somos Todos +1, Gente En +1, Centro Democratico-  Mira -1, Cambio Radical -1, Mais -1, Aico -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Leon Mario Bedoya Lopez, Alianza Social Independiente), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -551,12 +551,12 @@
 "anio": 2019,
 "curules": 17,
 "fam": {
-"conservador": 8,
+"conservador": 7,
 "verde": 3,
 "independiente": 2,
 "liberal": 1,
 "centroderecha": 1,
-"derecha": 1,
+"derecha": 2,
 "progresista": 1
 }
 },
@@ -564,9 +564,9 @@
 "anio": 2023,
 "curules": 17,
 "fam": {
-"conservador": 9,
+"conservador": 8,
 "progresista": 3,
-"verde": 2,
+"verde": 3,
 "derecha": 1,
 "independiente": 1,
 "liberal": 1

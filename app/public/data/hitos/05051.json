@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): De La U 4, Cambio Radical 3, Liberal 2, Conservador 1, Centro Democrático 1, Mais 1, Alianza Verde 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): De La U 3, Cambio Radical 3, Liberal 2, Conservador 1, Centro Democrático 1, Mais 1, Alianza Verde 1, Arboletes Asunto De Todos 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Alvaro Gonzalez Avila, Arboletes Asunto De Todos), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -146,7 +146,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (13 curules): Liberal 3, De La U 3, Alianza Social Independiente 2, Cambio Radical 2, Centro Democrático 1, Alianza Verde 1, Mais 1",
-"detalle": "Frente a 2019: Alianza Social Independiente +2, Liberal +1, Conservador -1, De La U -1, Cambio Radical -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Alianza Social Independiente +2, Liberal +1, Arboletes Asunto De Todos -1, Cambio Radical -1, Conservador -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Jafet Londoño Monzon, De La U), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -604,12 +604,13 @@
 "anio": 2019,
 "curules": 13,
 "fam": {
-"centroderecha": 7,
+"centroderecha": 6,
 "liberal": 2,
 "conservador": 1,
 "derecha": 1,
 "progresista": 1,
-"verde": 1
+"verde": 1,
+"otros": 1
 }
 },
 {

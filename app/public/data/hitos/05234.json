@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): De La U 3, Liberal 2, Cambio Radical 2, Conservador 2, Alianza Social Independiente 2, Polo Democrático 1, Comunes 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): De La U 3, Liberal 3, Cambio Radical 2, Conservador 2, Alianza Social Independiente 1, Polo Democrático 1, Comunes 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Daniel Higuita Herrera, Liberal), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -92,8 +92,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): Liberal 5, Alianza Social Independiente 2, En Marcha 2, Nueva Fuerza Democratica 1, Nuevo Liberalismo 1, Cambio Radical 1, Conservador 1",
-"detalle": "Frente a 2019: Liberal +3, En Marcha +2, Nueva Fuerza Democratica +1, Nuevo Liberalismo +1, Conservador -1, Comunes -1, Polo Democrático -1, Cambio Radical -1, De La U -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Liberal 4, Alianza Social Independiente 2, En Marcha 2, Nueva Fuerza Democratica 1, Nuevo Liberalismo 1, Cambio Radical 1, Conservador 1, Coalicion Dabeiba Unidos 1",
+"detalle": "Frente a 2019: En Marcha +2, Liberal +1, Coalicion Dabeiba Unidos +1, Nuevo Liberalismo +1, Nueva Fuerza Democratica +1, Alianza Social Independiente +1, Polo Democrático -1, Comunes -1, Cambio Radical -1, Conservador -1, De La U -3. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Miguel Ignacio Restrepo, Coalicion Dabeiba Unidos), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -561,9 +561,9 @@
 "curules": 13,
 "fam": {
 "centroderecha": 5,
-"liberal": 2,
+"liberal": 3,
 "conservador": 2,
-"verde": 2,
+"verde": 1,
 "progresista": 2
 }
 },
@@ -571,11 +571,12 @@
 "anio": 2023,
 "curules": 13,
 "fam": {
-"liberal": 5,
+"liberal": 4,
 "verde": 4,
 "conservador": 2,
 "centro": 1,
-"centroderecha": 1
+"centroderecha": 1,
+"independiente": 1
 }
 }
 ],

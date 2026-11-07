@@ -32,8 +32,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): Cambio Radical 4, Aico 2, De La U 2, Alianza Verde 1, Conservador 1, Liberal 1, Remedios Posible 1, Polo Democrático 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): Cambio Radical 3, Aico 3, De La U 2, Alianza Verde 1, Conservador 1, Liberal 1, Remedios Posible 1, Polo Democrático 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Albeiro Arenas Molina, Aico), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -156,8 +156,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (11 curules): Liberal 2, Aico 2, Conservador 2, Cambio Radical 2, De La U 1, Alianza Verde 1, Nuevo Liberalismo 1",
-"detalle": "Frente a 2019: Conservador +1, Liberal +1, Nuevo Liberalismo +1, Polo Democrático -1, De La U -1, Remedios Posible -1, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Liberal 2, Aico 2, Conservador 2, Cambio Radical 2, De La U 2, Alianza Verde 1, Nuevo Liberalismo 1, Colombia Humana 1",
+"detalle": "Frente a 2019: Liberal +1, Colombia Humana +1, Nuevo Liberalismo +1, Conservador +1, Aico -1, Remedios Posible -1, Polo Democrático -1, Cambio Radical -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Lucia Del Socorro Carvajal De Silvera, Colombia Humana), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -653,8 +653,8 @@
 "anio": 2019,
 "curules": 13,
 "fam": {
-"centroderecha": 6,
-"independiente": 2,
+"centroderecha": 5,
+"independiente": 3,
 "verde": 1,
 "conservador": 1,
 "liberal": 1,
@@ -664,14 +664,15 @@
 },
 {
 "anio": 2023,
-"curules": 11,
+"curules": 13,
 "fam": {
 "liberal": 2,
 "independiente": 2,
 "conservador": 2,
-"centroderecha": 3,
+"centroderecha": 4,
 "verde": 1,
-"centro": 1
+"centro": 1,
+"progresista": 1
 }
 }
 ],

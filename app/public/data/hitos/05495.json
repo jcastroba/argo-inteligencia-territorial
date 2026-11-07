@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): Alianza Verde 2, De La U 2, Liberal 2, Conservador 2, Cambio Radical 2, Colombia Renaciente 1, Centro Democrático 1, Colombia Justa Libres 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): Alianza Verde 2, De La U 2, Liberal 2, Conservador 2, Cambio Radical 1, Colombia Renaciente 1, Centro Democrático 1, Colombia Justa Libres 1, Nechi Amor Por Lo Nuestro 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Jose Camilo Echeverri Diaz, Nechi Amor Por Lo Nuestro), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -129,8 +129,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): Liberal 3, Conservador 2, Alianza Social Independiente 2, Cambio Radical 1, Dignidad Y Compromiso 1, Alianza Verde 1, De La U 1, Mais 1, Centro Democrático 1",
-"detalle": "Frente a 2019: Alianza Social Independiente +2, Liberal +1, Mais +1, Dignidad Y Compromiso +1, De La U -1, Colombia Justa Libres -1, Colombia Renaciente -1, Alianza Verde -1, Cambio Radical -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Liberal 2, Conservador 2, Alianza Social Independiente 2, Cambio Radical 1, Dignidad Y Compromiso 1, Alianza Verde 1, De La U 1, Mais 1, Centro Democrático 1, Unidos Por Ti, Unidos Por Nechi 1",
+"detalle": "Frente a 2019: Alianza Social Independiente +2, Mais +1, Dignidad Y Compromiso +1, Unidos Por Ti, Unidos Por Nechi +1, Colombia Renaciente -1, Nechi Amor Por Lo Nuestro -1, De La U -1, Alianza Verde -1, Colombia Justa Libres -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Jose Camilo Echeverri Diaz, Unidos Por Ti, Unidos Por Nechi), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -573,23 +573,25 @@
 "curules": 13,
 "fam": {
 "verde": 3,
-"centroderecha": 4,
+"centroderecha": 3,
 "liberal": 2,
 "conservador": 3,
-"derecha": 1
+"derecha": 1,
+"otros": 1
 }
 },
 {
 "anio": 2023,
 "curules": 13,
 "fam": {
-"liberal": 3,
+"liberal": 2,
 "conservador": 2,
 "verde": 3,
 "centroderecha": 2,
 "centro": 1,
 "progresista": 1,
-"derecha": 1
+"derecha": 1,
+"independiente": 1
 }
 }
 ],

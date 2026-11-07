@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (15 curules): Liberal 3, De La U 3, Cambio Radical 2, Alianza Social Independiente 2, Mais 1, Aico 1, Conservador 1, De Reivindicacion Etnica\"Pre 1, Alianza Verde 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (15 curules): Liberal 3, De La U 2, Cambio Radical 2, Alianza Social Independiente 2, Mais 1, Aico 1, Conservador 1, De Reivindicacion Etnica\"Pre 1, Alianza Verde 1, Unidos Por Caucasia 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Jose Nadin Arabia Abisaad, Unidos Por Caucasia), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -138,8 +138,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (15 curules): Conservador 3, Liberal 2, Nuevo Liberalismo 2, Coalicion Juntos Caucasia 2, De La U 1, Polo Democrático 1, En Marcha 1, Mais 1, Colombia Renaciente 1, Aico 1",
-"detalle": "Frente a 2019: Conservador +2, Coalicion Juntos Caucasia +2, Nuevo Liberalismo +2, Colombia Renaciente +1, Polo Democrático +1, En Marcha +1, De Reivindicacion Etnica\"Pre -1, Alianza Verde -1, Liberal -1, Alianza Social Independiente -2, De La U -2, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (15 curules): Conservador 3, Liberal 2, Nuevo Liberalismo 2, En Marcha 2, Coalicion Juntos Caucasia 1, De La U 1, Polo Democrático 1, Mais 1, Colombia Renaciente 1, Aico 1",
+"detalle": "Frente a 2019: En Marcha +2, Nuevo Liberalismo +2, Conservador +2, Coalicion Juntos Caucasia +1, Colombia Renaciente +1, Polo Democrático +1, Unidos Por Caucasia -1, De La U -1, Alianza Verde -1, Liberal -1, De Reivindicacion Etnica\"Pre -1, Alianza Social Independiente -2, Cambio Radical -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Surany Arboleda Arias, En Marcha), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -591,10 +591,10 @@
 "curules": 15,
 "fam": {
 "liberal": 3,
-"centroderecha": 5,
+"centroderecha": 4,
 "verde": 3,
 "progresista": 1,
-"independiente": 2,
+"independiente": 3,
 "conservador": 1
 }
 },
@@ -605,10 +605,10 @@
 "conservador": 3,
 "liberal": 2,
 "centro": 2,
-"independiente": 3,
+"independiente": 2,
 "centroderecha": 1,
 "progresista": 2,
-"verde": 2
+"verde": 3
 }
 }
 ],

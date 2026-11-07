@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): Alianza Verde 3, Liberal 2, De La U 2, Centro Democrático 2, Conservador 1, Ada 1, Mais 1, De Reivindicacion Etnica\"Pre 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): Alianza Verde 3, De La U 3, Liberal 2, Centro Democrático 1, Conservador 1, Ada 1, Mais 1, De Reivindicacion Etnica\"Pre 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Alvaro Salazar Herrera, De La U), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -138,8 +138,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): Liberal 3, Gente En 2, Alianza Verde 1, Conservador 1, Creemos 1, Mais 1, Alianza Social Independiente 1, Centro Democrático 1, Nueva Fuerza Democratica 1, Nuevo Liberalismo 1",
-"detalle": "Frente a 2019: Gente En +2, Liberal +1, Nueva Fuerza Democratica +1, Alianza Social Independiente +1, Creemos +1, Nuevo Liberalismo +1, De Reivindicacion Etnica\"Pre -1, Ada -1, Centro Democrático -1, De La U -2, Alianza Verde -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Liberal 3, Gente En 2, Alianza Verde 1, Conservador 1, Creemos 1, Mais 1, Alianza Social Independiente 1, Centro Democrático 1, Nueva Fuerza Democratica 1, Somos Urrao 1",
+"detalle": "Frente a 2019: Gente En +2, Creemos +1, Liberal +1, Somos Urrao +1, Nueva Fuerza Democratica +1, Alianza Social Independiente +1, De Reivindicacion Etnica\"Pre -1, Ada -1, Alianza Verde -2, De La U -3. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Jaime Eduardo Urrego Londoño, Somos Urrao), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -574,8 +574,8 @@
 "fam": {
 "verde": 3,
 "liberal": 2,
-"centroderecha": 2,
-"derecha": 2,
+"centroderecha": 3,
+"derecha": 1,
 "conservador": 1,
 "independiente": 2,
 "progresista": 1
@@ -592,7 +592,7 @@
 "centroderecha": 1,
 "progresista": 1,
 "derecha": 1,
-"centro": 1
+"otros": 1
 }
 }
 ],

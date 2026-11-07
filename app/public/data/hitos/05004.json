@@ -6,16 +6,16 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "asamblea",
-"titulo": "2019 · Asamblea: Jorge Alonso Correa Betancur (Conservador) con base aquí",
-"detalle": "Con base aquí: Jorge Alonso Correa Betancur (Conservador, 497 votos aquí). Diputado electo más votado aquí: Jorge Alonso Correa Betancur (Conservador, 497 votos).",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jorge Ivan Restrepo Restrepo (Centro Democrático, 127 votos).",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (7 curules): Conservador 4, Cambio Radical 2, Centro Democrático 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (7 curules): Conservador 4, Centro Democrático 2, Cambio Radical 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Carlos Andres Duque Correa, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -74,8 +74,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (7 curules): Conservador 4, Alianza Verde 3",
-"detalle": "Frente a 2019: Alianza Verde +3, Centro Democrático -1, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (7 curules): Alianza Verde 4, Conservador 3",
+"detalle": "Frente a 2019: Alianza Verde +4, Cambio Radical -1, Conservador -1, Centro Democrático -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Ramon Elias Alvarez Herrera, Alianza Verde), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -508,25 +508,23 @@
 "curules": 7,
 "fam": {
 "conservador": 4,
-"centroderecha": 2,
-"derecha": 1
+"centroderecha": 1,
+"derecha": 2
 }
 },
 {
 "anio": 2023,
 "curules": 7,
 "fam": {
-"conservador": 4,
-"verde": 3
+"conservador": 3,
+"verde": 4
 }
 }
 ],
 "asamblea": [
 {
 "anio": 2019,
-"propios": [
-"Jorge Alonso Correa Betancur (Conservador)"
-]
+"propios": []
 },
 {
 "anio": 2023,

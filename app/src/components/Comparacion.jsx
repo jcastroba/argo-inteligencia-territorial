@@ -79,7 +79,7 @@ function FrenteA({ prev, antes, actual }) {
   return (
     <div className="panel">
       <p className="eyebrow">Frente a {prev.nombre}</p>
-      <div className="kpis" style={{ gridTemplateColumns: '1fr 1fr' }}>
+      <div className="kpis cols-2">
         <div className="kpi"><span>Votos totales</span><b>{fmt(a.r.vot)}</b><span><Delta v={dVot} sufijo="%" /> vs {fmt(b.r.vot)}</span></div>
         <div className="kpi"><span>Participación</span><b>{a.r.pot ? pct(a.r.vot, a.r.pot) : '—'}</b>
           <span>{a.r.pot && b.r.pot ? <Delta v={(a.r.vot / a.r.pot - b.r.vot / b.r.pot) * 100} /> : 'sin potencial'}</span></div>

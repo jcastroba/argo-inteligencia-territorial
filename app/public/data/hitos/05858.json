@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (11 curules): Liberal 5, Centro Democrático 2, Conservador 2, Alianza Verde 1, Cambio Radical 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (11 curules): Liberal 4, Centro Democrático 2, Conservador 2, Alianza Verde 1, Cambio Radical 1, Una Propuesta Clara Un Gobierno Para Todos 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Olman De Jesus Rios Vasquez, Una Propuesta Clara Un Gobierno Para Todos), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -111,8 +111,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (9 curules): Liberal 4, Conservador 2, Cambio Radical 1, Alianza Verde 1, De La U 1",
-"detalle": "Frente a 2019: De La U +1, Liberal -1, Centro Democrático -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (11 curules): Liberal 5, Conservador 2, Cambio Radical 1, Alianza Verde 1, De La U 1, Vegachi !Cambia! 1",
+"detalle": "Frente a 2019: Liberal +1, Vegachi !Cambia! +1, De La U +1, Una Propuesta Clara Un Gobierno Para Todos -1, Centro Democrático -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Sebastian Velez Sierra, Vegachi !Cambia!), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -544,21 +544,23 @@
 "anio": 2019,
 "curules": 11,
 "fam": {
-"liberal": 5,
+"liberal": 4,
 "derecha": 2,
 "conservador": 2,
 "verde": 1,
-"centroderecha": 1
+"centroderecha": 1,
+"otros": 1
 }
 },
 {
 "anio": 2023,
-"curules": 9,
+"curules": 11,
 "fam": {
-"liberal": 4,
+"liberal": 5,
 "conservador": 2,
 "centroderecha": 2,
-"verde": 1
+"verde": 1,
+"otros": 1
 }
 }
 ],

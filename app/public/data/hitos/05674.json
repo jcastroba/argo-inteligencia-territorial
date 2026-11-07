@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (11 curules): Conservador 3, Alianza Verde 2, De La U 2, Centro Democrático 2, Liberal 1, Aico 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (11 curules): Conservador 2, Alianza Verde 2, De La U 2, Centro Democrático 2, Liberal 1, Aico 1, Coalicion  Conservador -  De La U - Aico 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Nelson De Jesus Henao Zapata, Coalicion  Conservador -  De La U - Aico), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -84,8 +84,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (11 curules): Liberal 2, Centro Democrático 2, Conservador 2, Alianza Verde 1, Creemos 1, De La U 1, Cambio Radical 1, Aico 1",
-"detalle": "Frente a 2019: Liberal +1, Creemos +1, Cambio Radical +1, Conservador -1, De La U -1, Alianza Verde -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (11 curules): Liberal 2, Centro Democrático 2, Conservador 1, Alianza Verde 1, Creemos 1, De La U 1, Cambio Radical 1, Aico 1, San Vicente Somos Todos 1",
+"detalle": "Frente a 2019: Creemos +1, San Vicente Somos Todos +1, Liberal +1, Cambio Radical +1, De La U -1, Coalicion  Conservador -  De La U - Aico -1, Alianza Verde -1, Conservador -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Rolando Albeiro Castaño Vergara, San Vicente Somos Todos), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -558,10 +558,11 @@
 "fam": {
 "liberal": 2,
 "derecha": 2,
-"conservador": 2,
+"conservador": 1,
 "verde": 1,
 "centroderecha": 3,
-"independiente": 1
+"independiente": 1,
+"otros": 1
 }
 }
 ],

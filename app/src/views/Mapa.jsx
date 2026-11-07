@@ -82,15 +82,16 @@ export default function Mapa({ params }) {
   const territorio = comunaActual || (mun ? rows[mun] : sumar(Object.values(rows)))
   const nombreTerr = comunaActual ? `Comuna ${params.com} · ${titulo(comunaActual.n || '')}` : mun ? titulo(codigos[mun]?.n || mun) : 'Antioquia'
 
-  if (elecciones === undefined || !geo) return <div className="empty">Cargando…</div>
+  if (elecciones === undefined || !geo) return <div className="skeleton" role="status">Cargando mapa y resultados…</div>
 
-  const showTip = (e, title, r) => setTip({ x: e.clientX + 14, y: e.clientY + 14, title, r })
+  // Keep the tooltip inside the viewport: flip to the left/top near the edges.
+  const showTip = (e, title, r) => setTip({ x: e.clientX + (e.clientX > innerWidth - 300 ? -294 : 14), y: Math.min(e.clientY + 14, innerHeight - 150), title, r })
   const labelSize = 10 / k
 
   return (
     <div className="map-layout">
       <div style={{ display: 'flex', flexDirection: 'column', gap: 8, minHeight: 0 }}>
-        <div className="row">
+        <div className="row map-tools">
           <select value={eleccion || ''} onChange={e => go('mapa', { e: e.target.value, m: metrica, mun })} aria-label="Elección">
             {(elecciones || []).map(x => <option key={x.id} value={x.id}>{x.nombre}</option>)}
           </select>
@@ -148,7 +149,7 @@ export default function Mapa({ params }) {
             {mun && <button onClick={() => set({ com: '' })}>{codigos[mun]?.c} · {titulo(codigos[mun]?.n || '')}</button>}
             {comunaActual && <button>Comuna {params.com}</button>}
           </div>
-          <Leyenda metrica={metrica} maxSeq={maxSeq} />
+          <Leyenda metrica={metrica} maxSeq={maxSeq} rows={rows} idx={idx} />
         </div>
         <p className="src">{data?.meta?.fuente || 'Registraduría Nacional'} · {data?.meta?.tipo || ''} · Clic en un municipio para entrar; rueda para hacer zoom.</p>
       </div>
@@ -157,7 +158,7 @@ export default function Mapa({ params }) {
 
       {tip && (
         <div className="tooltip" style={{ left: tip.x, top: tip.y }}>
-          <b>{tip.title}</b>
+          <b className="t">{tip.title}</b>
           {tip.r ? <TipBody r={tip.r} idx={idx} /> : <div className="muted">Sin datos</div>}
         </div>
       )}
@@ -170,22 +171,26 @@ function TipBody({ r, idx }) {
   const top = ranking(r.v).slice(0, 3)
   return (
     <>
-      {top.map(([k, v]) => <div key={k}>{titulo(idx.C[k]?.n || k)} <b>{pct(v, val)}</b></div>)}
-      <div className="muted">Votos {fmt(r.vot)}{r.pot ? ` · participación ${pct(r.vot, r.pot)}` : ''}</div>
+      {top.map(([k, v]) => <div key={k} className="tip-row"><i style={{ background: FAMILIAS[famEntrada(idx.C[k] || {})].hex }} /><span>{titulo(idx.C[k]?.n || k)}</span><b>{pct(v, val)}</b></div>)}
+      <div className="muted">{fmt(r.vot)} votos{r.pot ? ` · participación ${pct(r.vot, r.pot)}` : ''}</div>
     </>
   )
 }
 
-function Leyenda({ metrica, maxSeq }) {
+function Leyenda({ metrica, maxSeq, rows, idx }) {
   if (metrica === 'eje') return (
-    <div className="legend"><span>Progresista</span>{DIV.map(c => <i key={c} style={{ width: 16, height: 10, background: c, border: '1px solid var(--border)' }} />)}<span>Conservador</span></div>
+    <div className="legend"><b>Balance de la votación</b><span>Progresista</span><span className="ramp">{DIV.map(c => <i key={c} style={{ background: c }} />)}</span><span>Conservador</span></div>
   )
   if (metrica === 'participacion' || metrica.startsWith('cand:')) return (
-    <div className="legend"><span>0%</span>{SEQ.map(c => <i key={c} style={{ width: 16, height: 10, background: c }} />)}<span>{(maxSeq * 100).toFixed(0)}%+</span></div>
+    <div className="legend"><b>{metrica === 'participacion' ? 'Participación' : '% de votos válidos'}</b><span>0%</span><span className="ramp">{SEQ.map(c => <i key={c} style={{ background: c }} />)}</span><span>{(maxSeq * 100).toFixed(0)}%+</span></div>
   )
+  // Only the families that actually color a municipio, with how many each takes (as election-night maps do).
+  const n = d3.rollup(Object.values(rows), v => v.length, r => colorDe(r, metrica, idx, 1))
+  const fams = Object.entries(FAMILIAS).filter(([, f]) => n.get(f.hex))
   return (
     <div className="legend">
-      {Object.entries(FAMILIAS).map(([k, f]) => <span key={k} className="row" style={{ gap: 4 }}><i className="dot" style={{ background: f.hex }} />{f.label}</span>)}
+      <b>{metrica === 'partido' ? 'Partido más votado' : 'Ganador'} · municipios</b>
+      {(fams.length ? fams : Object.entries(FAMILIAS)).map(([k, f]) => <span key={k} className="row" style={{ gap: 4 }}><i className="dot" style={{ background: f.hex }} />{f.label}{n.get(f.hex) ? <b>{n.get(f.hex)}</b> : null}</span>)}
     </div>
   )
 }
@@ -205,23 +210,24 @@ function Panel({ nombre, r, data, idx, elec, mun, corp, com }) {
         <p className="eyebrow">{elec?.nombre} · {data.meta?.corp}</p>
         <h2 className="title">{nombre}</h2>
         <BotonLineaTiempo dane={mun} nombre={nombre} />
-        <div className="kpis" style={{ gridTemplateColumns: '1fr 1fr' }}>
-          <div className="kpi"><span>{pluri ? 'Lista más votada' : 'Ganador'}</span><b style={{ fontSize: 15 }}>{g1 ? nomG(g1[0]) : '—'}</b><span>{g1 && `${pct(g1[1], val)} · ${fmt(g1[1])} votos`}</span></div>
+        <div className="kpis cols-2" style={{ marginTop: 12 }}>
+          <div className="kpi"><span>{pluri ? 'Lista más votada' : 'Ganador'}</span><b className="name">{g1 ? nomG(g1[0]) : '—'}</b><span>{g1 && `${pct(g1[1], val)} · ${fmt(g1[1])} votos`}</span></div>
           <div className="kpi"><span>Margen sobre el 2.º</span><b>{g1 && g2 ? pct(g1[1] - g2[1], val) : '—'}</b></div>
           <div className="kpi"><span>{r?.pot ? 'Participación' : 'Votos totales'}</span><b>{r?.pot ? pct(r.vot, r.pot) : fmt(r?.vot)}</b></div>
           <div className="kpi"><span>Blanco + nulo</span><b>{pct((r?.b || 0) + (r?.nu || 0), r?.vot)}</b></div>
         </div>
         {e == null && <p className="small muted" style={{ marginTop: 10 }}>Balance: sin datos suficientes (la mayoría de votos fue a listas sin posición ideológica clasificada).</p>}
-        {e != null && <p className="small" style={{ marginTop: 10 }}>Balance: <b>{etiquetaEje(e)}</b> <span className="muted">({e.toFixed(2)}, de −1 a +1 · método en research/05)</span></p>}
+        {e != null && <p className="small" style={{ marginTop: 10 }}>Balance: <b>{etiquetaEje(e)}</b> <span className="muted">({e.toLocaleString('es-CO', { maximumFractionDigits: 2 })}, de −1 a +1 · método en research/05)</span></p>}
       </div>
       <div className="panel">
         <p className="eyebrow">Candidatos</p>
         {cands.map(([k, v]) => {
           const c = idx.C[k] || {}
           return (
-            <div key={k} style={{ marginBottom: 8 }}>
-              <div className="row small" style={{ justifyContent: 'space-between' }}>
-                <span>{titulo(c.n || k)} <span className="muted">· {c.p}</span></span><span style={{ whiteSpace: 'nowrap' }}><span className="muted">{fmt(v)}</span> <b>{pct(v, val)}</b></span>
+            <div key={k} className="cand">
+              <div className="cand-h">
+                <b>{titulo(c.n || k)}</b><b>{pct(v, val)}</b>
+                <span className="muted">{titulo(c.p || '')}</span><span className="muted">{fmt(v)}</span>
               </div>
               <div className="bar"><i style={{ width: (v / (val || 1)) * 100 + '%', background: FAMILIAS[famEntrada(c)].hex }} /></div>
             </div>

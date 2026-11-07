@@ -37,7 +37,10 @@ MISMA_CORP = [[('congreso2018', 'senado'), ('congreso2022', 'senado'), ('congres
               [('congreso2018', 'camara'), ('congreso2022', 'camara'), ('congreso2026', 'camara')],
               [('presidencia2018_1v', 'presidente'), ('presidencia2022_1v', 'presidente'), ('presidencia2026_1v', 'presidente')],
               [('presidencia2018_2v', 'presidente'), ('presidencia2022_2v', 'presidente'), ('presidencia2026_2v', 'presidente')]] +              [[('territoriales2019', c), ('territoriales2023', c)] for c in ('alcalde', 'gobernador', 'asamblea', 'concejo')]
-CONCEJO_TAMANOS = (7, 9, 11, 13, 15, 17, 19, 21)
+CONCEJO_TAMANOS = (7, 9, 11, 13, 15, 17, 19, 21)  # Ley 136 de 1994 art. 22, por población
+# Estatuto de la Oposición (Art. 112 C.P., Ley 1909 de 2018 art. 25): quien queda segundo a alcaldía/gobernación ocupa
+# una de las curules del Concejo/Asamblea (no se suma: la cifra repartidora reparte N-1). Casos en que la rechazó:
+RECHAZAN_SEGUNDO = {('territoriales2023', 'asamblea', '')}  # Luis Pérez, Gobernación 2023 (Valora Analitik, nov. 2023)
 
 sin_tildes = lambda s: ''.join(c for c in unicodedata.normalize('NFD', s or '') if unicodedata.category(c) != 'Mn')
 norm = lambda s: re.sub(r'\s+', ' ', sin_tildes(s).upper()).strip()
@@ -84,16 +87,21 @@ def corto(p):  # "PARTIDO POLÍTICO CREEMOS" → "Creemos"
 
 
 def dhondt(votos, curules, blancos=0, umbral_frac=0.5):
-    """Cifra repartidora with threshold = umbral_frac × quota; quota = (party votes + blank) / seats."""
+    """Cifra repartidora (Art. 263 C.P.) with threshold = umbral_frac × quota; quota = valid votes (lists + blank) / seats.
+    If no list passes the threshold, all lists take part."""
+    if curules <= 0: return {}
     umbral = (sum(votos.values()) + blancos) / curules * umbral_frac
-    q = sorted(((v / d, k) for k, v in votos.items() if v >= umbral for d in range(1, curules + 1)), reverse=True)
+    pasan = {k: v for k, v in votos.items() if v >= umbral} or votos
+    q = sorted(((v / d, k) for k, v in pasan.items() for d in range(1, curules + 1)), reverse=True)
     out = defaultdict(int)
     for _, k in q[:curules]: out[k] += 1
     return dict(out)
 
 
 def tamano_concejo(max_lista):
-    return max([t for t in CONCEJO_TAMANOS if t <= max_lista] or [7])
+    """Lists can't exceed the seats (Ley 1475 de 2011 art. 28), so the size is the smallest legal size >= the longest list.
+    ponytail: misses councils where no party filled its list; DANE population (Ley 136 art. 22) is the upgrade path."""
+    return next((t for t in CONCEJO_TAMANOS if t >= max_lista), CONCEJO_TAMANOS[-1])
 
 
 # ---------- data ----------
@@ -121,6 +129,22 @@ def nombre(e, c):
 
 
 def validos(r): return sum(r.get('v', {}).values()) + (r.get('b') or 0)
+
+
+def segundo(e, c, dane=None):
+    """Runner-up (name, party) of an executive race, in one municipio or the whole department; None if declined/absent."""
+    corp = {'alcalde': 'concejo', 'gobernador': 'asamblea'}[c]
+    if (e, corp, dane or '') in RECHAZAN_SEGUNDO: return None
+    d = mj(e, c)
+    if not d: return None
+    tot = defaultdict(int)
+    for r in (d['mun'].values() if dane is None else [d['mun'].get(dane) or {}]):
+        for ck, v in (r.get('v') or {}).items():
+            if ck != 'c0': tot[ck] += v
+    top = sorted(tot.items(), key=lambda x: -x[1])
+    if len(top) < 2: return None
+    C = {x['k']: x for x in d['cands']}
+    return C[top[1][0]]['n'].title(), C[top[1][0]]['p']
 
 
 def ganador(e, c, dane):
@@ -248,13 +272,14 @@ def serie(dane, concejo, asamblea):
     return {'contiendas': con, 'pres': pres, 'alcaldes': mandato('alcalde'), 'gobernacion': mandato('gobernador'), 'concejo': concejo.get(dane, []), 'asamblea': asamblea.get(dane, [])}
 
 
-def electos_lista(e, corp, curules, circ):
-    """Elected candidates of a department-wide list contest: party seats by D'Hondt, then preferential order."""
+def electos_lista(e, corp, curules, circ, opos=None):
+    """Elected candidates of a department-wide list contest: party seats by D'Hondt, then preferential order.
+    opos = (name, party) of the governor runner-up, who takes one of the seats (Estatuto de la Oposición)."""
     f = CANON / f'{e}.parquet'
     base = f"from '{f.as_posix()}' where corporacion='{corp}' and circunscripcion='{circ}'"
     partidos = duckdb.sql(f"select partido_cod, any_value(partido_norm), sum(votos) {base} and partido_cod is not null group by 1").fetchall()
     blancos = duckdb.sql(f"select coalesce(sum(votos),0) {base} and candidato_nombre='VOTOS EN BLANCO'").fetchall()[0][0]
-    sillas = dhondt({p: v for p, _, v in partidos}, curules, blancos)
+    sillas = dhondt({p: v for p, _, v in partidos}, curules - bool(opos), blancos)
     nom = {p: n for p, n, _ in partidos}
     cands = duckdb.sql(f"select partido_cod, candidato_cod, any_value(candidato_nombre), sum(votos) v {base} and es_persona group by 1,2").fetchall()
     por = defaultdict(list)
@@ -267,6 +292,9 @@ def electos_lista(e, corp, curules, circ):
     vm = defaultdict(dict)
     for p, cc, d, v in mun: vm[(p, cc)][d] = v
     for x in electos: x['mun'] = vm[(x['pcod'], x['ccod'])]
+    if opos:  # no list votes of their own: never "con base" in a municipio
+        electos.append({'partido': opos[1], 'pcod': opos[1], 'ccod': '', 'nombre': opos[0] + ' (segundo a la Gobernación)', 'votos': 0, 'mun': {}})
+        sillas[opos[1]] = sillas.get(opos[1], 0) + 1
     return electos, sillas
 
 
@@ -291,7 +319,7 @@ def main():
     # Department-wide list contests: who is elected, and from where.
     for e, corp, cur, circ in [('congreso2022', 'camara', 17, 'territorial'), ('congreso2026', 'camara', 17, 'territorial'),
                                ('territoriales2019', 'asamblea', 26, 'departamental'), ('territoriales2023', 'asamblea', 26, 'departamental')]:
-        electos, sillas = electos_lista(e, corp, cur, circ)
+        electos, sillas = electos_lista(e, corp, cur, circ, segundo(e, 'gobernador') if corp == 'asamblea' else None)
         val = val_por_mun(e, corp)
         print(e, corp, 'curules', sum(sillas.values()), 'electos con nombre', len(electos), flush=True)
         for dane in codigos:
@@ -332,20 +360,27 @@ def main():
         tit = (f"{anio(e)} · Senado: {xs[0][1]} ({xs[0][2]}) elegido con base aquí" if len(xs) == 1 else f"{anio(e)} · Senado: {len(xs)} elegidos con base aquí")
         hitos[dane].append(h(e, 'electo_territorio', tit, ('; '.join(f"{n} ({p}, {miles(v)} votos aquí)" for v, n, p in xs) + '.'), c='senado'))
 
-    # Concejo seats per party (size inferred from the longest list).
+    # Concejo seats per party: size = smallest legal size >= longest list of 2019 or 2023; the mayor runner-up takes one seat.
+    tam = defaultdict(int)
     for e in ('territoriales2019', 'territoriales2023'):
-        tam = dict(duckdb.sql(f"""with c as (select dane_mun, partido_cod, count(distinct candidato_cod) n from '{(CANON / f'{e}.parquet').as_posix()}'
-                                   where corporacion='concejo' and es_persona group by 1,2) select dane_mun, max(n) from c group by 1""").fetchall())
+        for dane, n in duckdb.sql(f"""with c as (select dane_mun, partido_cod, count(distinct candidato_cod) n from '{(CANON / f'{e}.parquet').as_posix()}'
+                                   where corporacion='concejo' and es_persona group by 1,2) select dane_mun, max(n) from c group by 1""").fetchall():
+            tam[dane] = max(tam[dane], n)
+    for e in ('territoriales2019', 'territoriales2023'):
         d = mj(e, 'concejo'); P = {p['k']: p['n'] for p in d['parts']}
         for dane, r in d['mun'].items():
             cur = tamano_concejo(tam.get(dane, 7))
-            s = dhondt(r['p'], cur, r.get('b') or 0)
+            op = segundo(e, 'alcalde', dane)
+            s = {P[k]: n for k, n in dhondt(r['p'], cur - bool(op), r.get('b') or 0).items()}
+            if op: s[op[1]] = s.get(op[1], 0) + 1
             fam = defaultdict(int)
-            for k, n in s.items(): fam[clasif(P[k], e, 'concejo', dane)[0]] += n
+            for k, n in s.items(): fam[clasif(k, e, 'concejo', dane)[0]] += n
             concejo_fam[dane].append({'anio': int(anio(e)), 'curules': cur, 'fam': dict(fam)})
-            s = {corto(P[k]): n for k, n in s.items()}
+            s = {corto(k): n for k, n in s.items()}
             hitos[dane].append({**h(e, 'concejo', f"{anio(e)} · Concejo ({cur} curules): " + ', '.join(f"{k} {n}" for k, n in sorted(s.items(), key=lambda x: -x[1])),
-                                     'Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.', c='concejo'), '_s': s})
+                                     'Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía'
+                                     + (f" ({op[0]}, {corto(op[1])})" if op else '') + ', por el Estatuto de la Oposición. Curules inferidas de la lista '
+                                     'más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.', c='concejo'), '_s': s})
     for dane, hs in hitos.items():  # change in seats 2019 → 2023
         cj = [x for x in hs if x['tipo'] == 'concejo']
         if len(cj) == 2:
@@ -382,7 +417,8 @@ def test():
     assert dhondt({'A': 100, 'B': 80, 'C': 30}, 3) == {'A': 2, 'B': 1}
     assert dhondt({'A': 100, 'B': 80, 'C': 21}, 3, blancos=0) == {'A': 2, 'B': 1}  # C 21 < umbral 33.5
     assert dhondt({'A': 50, 'B': 49}, 2, blancos=100) == {'A': 2}                     # blank votes raise the quota: umbral 49.75 leaves B out
-    assert tamano_concejo(21) == 21 and tamano_concejo(10) == 9 and tamano_concejo(3) == 7
+    assert dhondt({'A': 10, 'B': 9}, 2, blancos=100) == {'A': 1, 'B': 1}            # nobody passes the threshold: all lists compete
+    assert tamano_concejo(21) == 21 and tamano_concejo(12) == 13 and tamano_concejo(10) == 11 and tamano_concejo(3) == 7
     assert lado(-0.5) == 'izquierda' and lado(0.8) == 'derecha' and lado(0) == 'centro' and lado(None) is None
     print('hitos OK')
 

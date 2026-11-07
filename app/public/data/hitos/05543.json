@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (9 curules): Alianza Verde 4, Liberal 4, Cambio Radical 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (9 curules): Alianza Verde 5, Liberal 3, Cambio Radical 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Ermilson De Jesus Hernandez Hernandez, Alianza Verde), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -110,8 +110,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (9 curules): Alianza Verde 5, Liberal 2, Vamos Peque 1, Nuevo Liberalismo 1",
-"detalle": "Frente a 2019: Vamos Peque +1, Alianza Verde +1, Nuevo Liberalismo +1, Cambio Radical -1, Liberal -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (9 curules): Alianza Verde 5, Liberal 3, Vamos Peque 1",
+"detalle": "Frente a 2019: Vamos Peque +1, Cambio Radical -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Hilber Jilton Valle Valle, Liberal), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -588,8 +588,8 @@
 "anio": 2019,
 "curules": 9,
 "fam": {
-"verde": 4,
-"liberal": 4,
+"verde": 5,
+"liberal": 3,
 "centroderecha": 1
 }
 },
@@ -598,9 +598,8 @@
 "curules": 9,
 "fam": {
 "verde": 5,
-"liberal": 2,
-"otros": 1,
-"centro": 1
+"liberal": 3,
+"otros": 1
 }
 }
 ],

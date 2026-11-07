@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { useJSON, useElecciones, go, fmt, pct } from '../lib/data.js'
 import { FAMILIAS } from '../lib/familias.js'
 import { indices, porFamilia } from '../lib/electoral.js'
-import { aplicar, dhondt } from '../lib/modelos.js'
+import { aplicar, dhondt, backtestSwing } from '../lib/modelos.js'
 
 const FAMS = Object.keys(FAMILIAS)
 
@@ -14,6 +14,15 @@ export default function Escenarios({ params }) {
   const c = params.c || el?.corps?.[0]?.id
   const data = useJSON(e && c ? `/data/elecciones/${e}/${c}/municipios.json` : null)
   const idx = useMemo(() => indices(data), [data])
+  // Backtest: the previous election of the same kind, projected onto this one with the real overall swing.
+  const stem = id => id?.replace(/\d{4}/, '')
+  const prev = elecciones.filter(x => stem(x.id) === stem(e) && x.fecha < el?.fecha && x.corps?.some(k => k.id === c)).sort((a, b) => (a.fecha < b.fecha ? 1 : -1))[0]
+  const dataPrev = useJSON(prev ? `/data/elecciones/${prev.id}/${c}/municipios.json` : null)
+  const bt = useMemo(() => {
+    if (!data?.mun || !dataPrev?.mun) return null
+    const ip = indices(dataPrev), fam = (d, ix) => Object.fromEntries(Object.entries(d.mun).map(([k, r]) => [k, porFamilia(r, ix)]))
+    return backtestSwing(fam(dataPrev, ip), fam(data, idx))
+  }, [data, dataPrev, idx])
   const [swing, setSwing] = useState({})
   const [alianzas, setAlianzas] = useState([])
   const [turnout, setTurnout] = useState(0)
@@ -96,7 +105,16 @@ export default function Escenarios({ params }) {
             <div className="row" style={{ marginTop: 8 }}>{Object.entries(asientos).sort((a, b) => b[1] - a[1]).map(([f, n]) => (
               <span key={f} className="chip" style={{ background: FAMILIAS[f].hex, color: '#fff' }}>{FAMILIAS[f].label}: {n}</span>
             ))}</div>
-            <p className="src">Aproximación por familia. El cálculo real se hace por lista (partido) con umbral del 50% del cociente.</p>
+            <p className="src">Aproximación por familia: el cálculo real se hace por lista (partido) con umbral del 50% del cociente. En concejos y asamblea, una de las curules es del segundo a la alcaldía o gobernación (Estatuto de la Oposición) si la acepta.</p>
+          </div>
+          <div className="panel">
+            <p className="eyebrow">¿Cuánto fiarse? Prueba hacia atrás</p>
+            {bt ? <p className="small">Si se hubiera proyectado esta elección desde {prev.nombre} aplicando a cada municipio la variación departamental real
+              (variación uniforme), el error medio habría sido de <b>±{bt.mae.toFixed(1)} puntos</b> por familia y municipio
+              (sin aplicar variación: ±{bt.maeSinSwing.toFixed(1)}), y la familia ganadora habría acertado en el <b>{Math.round(bt.aciertoGanador * 100)}%</b> de {bt.unidades} municipios.
+              Lea los resultados municipales del escenario con ese margen; las cifras departamentales no tienen ese error porque el escenario las fija.</p>
+              : <p className="small muted">{prev ? 'Calculando…' : 'No hay una elección anterior del mismo tipo para la prueba.'}</p>}
+            <p className="src">Método y resultados para todas las corporaciones en research/09.</p>
           </div>
           <div className="panel">
             <p className="eyebrow">Municipios que cambian de familia ganadora ({calc.cambios.length})</p>

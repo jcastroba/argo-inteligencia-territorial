@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (11 curules): Centro Democrático 2, Liberal 2, De La U 2, Alianza Verde 1, Cambio Radical 1, Ada 1, Conservador 1, De Reivindicacion Etnica\"Pre 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (11 curules): Centro Democrático 2, Liberal 2, De La U 2, Alianza Verde 1, Cambio Radical 1, Ada 1, Conservador 1, Unidos Por El Progreso De Sopetram 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Norberto Gallego Zapata, Unidos Por El Progreso De Sopetram), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -93,8 +93,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (11 curules): Liberal 4, Centro Democrático 1, De La U 1, Alianza Social Independiente 1, Coalicion Juntos Sopetran 1, Alianza Verde 1, Equipo Sopetran 1, Conservador 1",
-"detalle": "Frente a 2019: Liberal +2, Coalicion Juntos Sopetran +1, Alianza Social Independiente +1, Equipo Sopetran +1, De La U -1, De Reivindicacion Etnica\"Pre -1, Ada -1, Centro Democrático -1, Cambio Radical -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (11 curules): Liberal 4, Centro Democrático 1, De La U 1, Alianza Social Independiente 1, Coalicion Juntos Sopetran 1, Alianza Verde 1, Equipo Sopetran 1, Equipo Sopetran = Mas Oportunidades Para Todos 1",
+"detalle": "Frente a 2019: Liberal +2, Equipo Sopetran +1, Equipo Sopetran = Mas Oportunidades Para Todos +1, Alianza Social Independiente +1, Coalicion Juntos Sopetran +1, Centro Democrático -1, Cambio Radical -1, Conservador -1, De La U -1, Unidos Por El Progreso De Sopetram -1, Ada -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Yeison Estiven Paniagua Gutierrez, Equipo Sopetran = Mas Oportunidades Para Todos), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -552,8 +552,7 @@
 "centroderecha": 1,
 "verde": 2,
 "independiente": 1,
-"otros": 1,
-"conservador": 1
+"otros": 2
 }
 }
 ],

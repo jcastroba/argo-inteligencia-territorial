@@ -6,16 +6,16 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "asamblea",
-"titulo": "2019 · Asamblea: 2 diputados con base aquí",
-"detalle": "Con base aquí: Juan Carlos Palacio Fernandez (Liberal, 12.949 votos aquí); Jorge Alonso Correa Betancur (Conservador, 5.226 votos aquí). Diputado electo más votado aquí: Juan Carlos Palacio Fernandez (Liberal, 12.949 votos).",
+"titulo": "2019 · Asamblea: Juan Carlos Palacio Fernandez (Liberal) con base aquí",
+"detalle": "Con base aquí: Juan Carlos Palacio Fernandez (Liberal, 12.949 votos aquí). Diputado electo más votado aquí: Juan Carlos Palacio Fernandez (Liberal, 12.949 votos).",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (17 curules): Liberal 6, Centro Democrático 4, Conservador 3, Somos Envigado 2, Coalicion Cambio Radical - Mira 1, Alianza Verde 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (17 curules): Liberal 5, Centro Democrático 5, Conservador 3, Somos Envigado 2, Coalicion Cambio Radical - Mira 1, Alianza Verde 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Carlos Manuel Uribe Mesa, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -83,8 +83,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (17 curules): Liberal 6, Centro Democrático 5, Conservador 2, Creemos 1, Todos Somos Envigado 1, Siempre Adelante 1, Cambio Radical 1",
-"detalle": "Frente a 2019: Siempre Adelante +1, Todos Somos Envigado +1, Creemos +1, Centro Democrático +1, Cambio Radical +1, Conservador -1, Coalicion Cambio Radical - Mira -1, Alianza Verde -1, Somos Envigado -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (17 curules): Liberal 6, Centro Democrático 6, Conservador 2, Creemos 1, Todos Somos Envigado 1, Siempre Adelante 1",
+"detalle": "Frente a 2019: Centro Democrático +1, Creemos +1, Liberal +1, Siempre Adelante +1, Todos Somos Envigado +1, Coalicion Cambio Radical - Mira -1, Conservador -1, Alianza Verde -1, Somos Envigado -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Jhony Oswaldo Velez Quintero, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -551,8 +551,8 @@
 "anio": 2019,
 "curules": 17,
 "fam": {
-"liberal": 6,
-"derecha": 4,
+"liberal": 5,
+"derecha": 5,
 "conservador": 3,
 "independiente": 2,
 "centroderecha": 1,
@@ -564,9 +564,9 @@
 "curules": 17,
 "fam": {
 "liberal": 6,
-"derecha": 5,
+"derecha": 6,
 "conservador": 2,
-"centroderecha": 2,
+"centroderecha": 1,
 "independiente": 2
 }
 }
@@ -575,8 +575,7 @@
 {
 "anio": 2019,
 "propios": [
-"Juan Carlos Palacio Fernandez (Liberal)",
-"Jorge Alonso Correa Betancur (Conservador)"
+"Juan Carlos Palacio Fernandez (Liberal)"
 ]
 },
 {

@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (17 curules): Centro Democrático 4, Alianza Social Independiente 2, Liberal 2, Aico 2, De La U 2, Mais 2, Conservador 1, Coalicion Por La Esperanza 1, Cambio Radical 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (17 curules): Centro Democrático 4, Alianza Social Independiente 2, Liberal 2, Aico 2, De La U 2, Mais 1, Conservador 1, Coalicion Por La Esperanza 1, Cambio Radical 1, Rionegro Primero La Gente 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Fernando Andres Valencia Vallejo, Rionegro Primero La Gente), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -102,8 +102,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (17 curules): Centro Democrático 3, Primero La Gente 3, Creemos 2, Alianza Verde 2, Coalicion Juntos Rionegro 1, De La U 1, Salvación Nacional 1, Nuevo Liberalismo 1, Alianza Social Independiente 1, Aico 1, Conservador 1",
-"detalle": "Frente a 2019: Primero La Gente +3, Alianza Verde +2, Creemos +2, Coalicion Juntos Rionegro +1, Salvación Nacional +1, Nuevo Liberalismo +1, Alianza Social Independiente -1, Aico -1, Coalicion Por La Esperanza -1, De La U -1, Centro Democrático -1, Cambio Radical -1, Liberal -2, Mais -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (17 curules): Centro Democrático 3, Primero La Gente 3, Creemos 2, Alianza Verde 2, Coalicion Juntos Rionegro 1, De La U 1, Salvación Nacional 1, Nuevo Liberalismo 1, Alianza Social Independiente 1, Aico 1, Tola Primero La Gente 1",
+"detalle": "Frente a 2019: Primero La Gente +3, Creemos +2, Alianza Verde +2, Nuevo Liberalismo +1, Tola Primero La Gente +1, Salvación Nacional +1, Coalicion Juntos Rionegro +1, Centro Democrático -1, Aico -1, Alianza Social Independiente -1, Mais -1, De La U -1, Cambio Radical -1, Conservador -1, Rionegro Primero La Gente -1, Coalicion Por La Esperanza -1, Liberal -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Fernando Andres Valencia Vallejo, Tola Primero La Gente), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -565,9 +565,9 @@
 "derecha": 4,
 "verde": 2,
 "liberal": 2,
-"independiente": 3,
+"independiente": 4,
 "centroderecha": 3,
-"progresista": 2,
+"progresista": 1,
 "conservador": 1
 }
 },
@@ -576,11 +576,10 @@
 "curules": 17,
 "fam": {
 "derecha": 4,
-"independiente": 5,
+"independiente": 6,
 "centroderecha": 3,
 "verde": 3,
-"centro": 1,
-"conservador": 1
+"centro": 1
 }
 }
 ],

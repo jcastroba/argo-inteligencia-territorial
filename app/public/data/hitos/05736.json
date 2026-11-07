@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): Conservador 3, Liberal 3, Cambio Radical 2, Alianza Verde 2, De La U 1, Alianza Social Independiente 1, Polo Democrático 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): Conservador 4, Liberal 3, Cambio Radical 2, Alianza Verde 1, De La U 1, Alianza Social Independiente 1, Polo Democrático 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Gonzalo De Jesus Atehortua Ospina, Conservador), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -138,8 +138,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): Conservador 3, Liberal 3, Segovia Somos Uno 2, Cambio Radical 1, Segovia Crece Contigo 1, De La U 1, En Marcha 1, Nuevo Liberalismo 1",
-"detalle": "Frente a 2019: Segovia Somos Uno +2, Segovia Crece Contigo +1, Nuevo Liberalismo +1, En Marcha +1, Alianza Social Independiente -1, Polo Democrático -1, Cambio Radical -1, Alianza Verde -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Conservador 3, Liberal 3, Segovia Somos Uno 2, Cambio Radical 1, Segovia Crece Contigo 1, De La U 1, En Marcha 1, Coalicion  Conservador- De La U 1",
+"detalle": "Frente a 2019: Segovia Somos Uno +2, En Marcha +1, Segovia Crece Contigo +1, Coalicion  Conservador- De La U +1, Polo Democrático -1, Cambio Radical -1, Alianza Social Independiente -1, Conservador -1, Alianza Verde -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Gonzalo De Jesus Atehortua Ospina, Coalicion  Conservador- De La U), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -669,10 +669,10 @@
 "anio": 2019,
 "curules": 13,
 "fam": {
-"conservador": 3,
+"conservador": 4,
 "liberal": 3,
 "centroderecha": 3,
-"verde": 3,
+"verde": 2,
 "progresista": 1
 }
 },
@@ -680,12 +680,11 @@
 "anio": 2023,
 "curules": 13,
 "fam": {
-"conservador": 3,
+"conservador": 4,
 "liberal": 3,
 "otros": 3,
 "centroderecha": 2,
-"verde": 1,
-"centro": 1
+"verde": 1
 }
 }
 ],

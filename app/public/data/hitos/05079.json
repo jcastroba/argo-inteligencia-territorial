@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): Colombia Renaciente 3, Alianza Verde 2, Liberal 2, De La U 2, Conservador 2, Cambio Radical 1, Transformando El Territorio 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): Colombia Renaciente 3, Conservador 3, Alianza Verde 2, Liberal 2, De La U 2, Cambio Radical 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Juan David Rojas Agudelo, Conservador), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -120,8 +120,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): Conservador 3, Liberal 3, Gente En 2, De La U 1, Centro Democrático 1, Alianza Verde 1, Aico 1, Alianza Social Independiente 1",
-"detalle": "Frente a 2019: Gente En +2, Conservador +1, Liberal +1, Alianza Social Independiente +1, Aico +1, Centro Democrático +1, De La U -1, Transformando El Territorio -1, Alianza Verde -1, Cambio Radical -1, Colombia Renaciente -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Conservador 3, Liberal 2, Gente En 2, De La U 1, Centro Democrático 1, Alianza Verde 1, Aico 1, Alianza Social Independiente 1, Cambio Radical 1",
+"detalle": "Frente a 2019: Gente En +2, Centro Democrático +1, Aico +1, Alianza Social Independiente +1, De La U -1, Alianza Verde -1, Colombia Renaciente -3. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Victor Antonio Graciano Ramirez, Cambio Radical), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -573,8 +573,7 @@
 "verde": 5,
 "liberal": 2,
 "centroderecha": 3,
-"conservador": 2,
-"otros": 1
+"conservador": 3
 }
 },
 {
@@ -582,9 +581,9 @@
 "curules": 13,
 "fam": {
 "conservador": 3,
-"liberal": 3,
+"liberal": 2,
 "independiente": 3,
-"centroderecha": 1,
+"centroderecha": 2,
 "derecha": 1,
 "verde": 2
 }

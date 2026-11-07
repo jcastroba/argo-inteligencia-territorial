@@ -34,7 +34,7 @@ export function go(view, params = {}) {
 }
 
 export const fmt = n => (n == null ? '—' : Number(n).toLocaleString('es-CO'))
-export const pct = (a, b) => (b ? ((a / b) * 100).toFixed(1) + '%' : '—')
+export const pct = (a, b) => (b ? ((a / b) * 100).toLocaleString('es-CO', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '%' : '—')
 
 // Election catalog, newest first: 2026 matters most, 2018 least (user priority).
 export function useElecciones() {

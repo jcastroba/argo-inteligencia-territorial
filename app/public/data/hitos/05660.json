@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (11 curules): Centro Democrático 3, Conservador 3, Cambio Radical 2, Alianza Verde 1, Alianza Social Independiente 1, Liberal 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (11 curules): Centro Democrático 4, Conservador 2, Cambio Radical 2, Alianza Verde 1, Alianza Social Independiente 1, Liberal 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Cesar Abad Buitrago Arias, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -111,8 +111,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (11 curules): Es El Momento 3, Centro Democrático 2, Alianza Social Independiente 1, Salvación Nacional 1, Alianza Verde 1, Nuevo Liberalismo 1, Aico 1, Conservador 1",
-"detalle": "Frente a 2019: Es El Momento +3, Salvación Nacional +1, Aico +1, Nuevo Liberalismo +1, Liberal -1, Centro Democrático -1, Conservador -2, Cambio Radical -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (11 curules): Es El Momento 3, Centro Democrático 2, Alianza Social Independiente 2, Salvación Nacional 1, Alianza Verde 1, Nuevo Liberalismo 1, Aico 1",
+"detalle": "Frente a 2019: Es El Momento +3, Aico +1, Salvación Nacional +1, Nuevo Liberalismo +1, Alianza Social Independiente +1, Liberal -1, Centro Democrático -2, Cambio Radical -2, Conservador -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Fredy Alexander Guzman Ramirez, Alianza Social Independiente), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -527,8 +527,8 @@
 "anio": 2019,
 "curules": 11,
 "fam": {
-"derecha": 3,
-"conservador": 3,
+"derecha": 4,
+"conservador": 2,
 "centroderecha": 2,
 "verde": 2,
 "liberal": 1
@@ -540,10 +540,9 @@
 "fam": {
 "otros": 3,
 "derecha": 3,
-"verde": 2,
+"verde": 3,
 "centro": 1,
-"independiente": 1,
-"conservador": 1
+"independiente": 1
 }
 }
 ],

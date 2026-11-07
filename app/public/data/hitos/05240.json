@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (11 curules): Centro Democrático 5, Liberal 3, Conservador 1, De La U 1, Colombia Renaciente 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (11 curules): Centro Democrático 5, Liberal 3, Conservador 1, De La U 1, Retomando El Rumbo 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Manuel Salvador Zapata Cuadros, Retomando El Rumbo), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -92,8 +92,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (11 curules): Liberal 4, Centro Democrático 3, Alianza Social Independiente 2, Colombia Renaciente 1, Conservador 1",
-"detalle": "Frente a 2019: Alianza Social Independiente +2, Liberal +1, De La U -1, Centro Democrático -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (11 curules): Liberal 4, Centro Democrático 3, Alianza Social Independiente 2, Colombia Renaciente 1, Sigamos Construyendo Progreso 1",
+"detalle": "Frente a 2019: Alianza Social Independiente +2, Liberal +1, Colombia Renaciente +1, Sigamos Construyendo Progreso +1, Conservador -1, De La U -1, Retomando El Rumbo -1, Centro Democrático -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Juan David Betancur Bedoya, Sigamos Construyendo Progreso), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -502,7 +502,7 @@
 "liberal": 3,
 "conservador": 1,
 "centroderecha": 1,
-"verde": 1
+"otros": 1
 }
 },
 {
@@ -512,7 +512,7 @@
 "liberal": 4,
 "derecha": 3,
 "verde": 3,
-"conservador": 1
+"otros": 1
 }
 }
 ],

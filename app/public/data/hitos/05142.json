@@ -22,8 +22,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (7 curules): Conservador 3, De La U 2, Liberal 1, Centro Democrático 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (7 curules): Conservador 2, De La U 2, Centro Democrático 2, Liberal 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Rodrigo Alveiro Cadavid Herrera, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -117,8 +117,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (7 curules): Conservador 2, Nueva Fuerza Democratica 2, Creemos 1, De La U 1, Centro Democrático 1",
-"detalle": "Frente a 2019: Nueva Fuerza Democratica +2, Creemos +1, Conservador -1, De La U -1, Liberal -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (7 curules): Conservador 2, Nueva Fuerza Democratica 1, Creemos 1, De La U 1, Centro Democrático 1, Con Futuro Para Todos 1",
+"detalle": "Frente a 2019: Creemos +1, Con Futuro Para Todos +1, Nueva Fuerza Democratica +1, Centro Democrático -1, Liberal -1, De La U -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Luis Emilio Giraldo Velasquez, Con Futuro Para Todos), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -543,19 +543,20 @@
 "anio": 2019,
 "curules": 7,
 "fam": {
-"conservador": 3,
+"conservador": 2,
 "centroderecha": 2,
 "liberal": 1,
-"derecha": 1
+"derecha": 2
 }
 },
 {
 "anio": 2023,
 "curules": 7,
 "fam": {
-"conservador": 4,
+"conservador": 3,
 "centroderecha": 2,
-"derecha": 1
+"derecha": 1,
+"otros": 1
 }
 }
 ],

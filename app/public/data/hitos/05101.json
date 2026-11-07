@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): Centro Democrático 7, Liberal 2, Cambio Radical 1, De La U 1, Conservador 1, Queremos 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): Centro Democrático 7, Liberal 2, Cambio Radical 1, De La U 1, Conservador 1, Conservador Colombiano - Cambio Radical- Alianza Verde- Mais 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Julio Cesar Higuita Lopez, Conservador Colombiano - Cambio Radical- Alianza Verde- Mais), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -65,8 +65,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): Centro Democrático 6, Conservador 3, Liberal 3, Cambio Radical 1",
-"detalle": "Frente a 2019: Conservador +2, Liberal +1, Queremos -1, De La U -1, Centro Democrático -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Centro Democrático 5, Liberal 4, Conservador 3, Cambio Radical 1",
+"detalle": "Frente a 2019: Liberal +2, Conservador +2, De La U -1, Conservador Colombiano - Cambio Radical- Alianza Verde- Mais -1, Centro Democrático -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Jairo Alonso Londoño Correa, Liberal), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -492,17 +492,16 @@
 "derecha": 7,
 "liberal": 2,
 "centroderecha": 2,
-"conservador": 1,
-"independiente": 1
+"conservador": 2
 }
 },
 {
 "anio": 2023,
 "curules": 13,
 "fam": {
-"derecha": 6,
+"derecha": 5,
 "conservador": 3,
-"liberal": 3,
+"liberal": 4,
 "centroderecha": 1
 }
 }

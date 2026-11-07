@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (19 curules): Centro Democrático 4, Conservador 3, Liberal 3, Alianza Verde 2, Coalicion Cambio Radical - Mira 2, Ada 2, Aico 1, De La U 1, Unidad Por Bello 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (19 curules): Centro Democrático 4, Conservador 3, Liberal 3, Alianza Verde 2, Coalicion Cambio Radical - Mira 2, Ada 1, Aico 1, De La U 1, Unidad Por Bello 1, Unidos Por Bello 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Juan Felipe Restrepo Tamayo, Unidos Por Bello), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -128,8 +128,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (19 curules): Centro Democrático 5, Liberal 3, Alianza Social Independiente 2, Juntos Bello 2, Unidos Por Bello 2, Alianza Verde 1, Coalicion Concejo Unidos 1, Independientes 1, La Fuerza De La Paz 1, Pacto Histórico 1",
-"detalle": "Frente a 2019: Juntos Bello +2, Alianza Social Independiente +2, Unidos Por Bello +2, Pacto Histórico +1, La Fuerza De La Paz +1, Coalicion Concejo Unidos +1, Independientes +1, Centro Democrático +1, Unidad Por Bello -1, Aico -1, Alianza Verde -1, De La U -1, Coalicion Cambio Radical - Mira -2, Ada -2, Conservador -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (19 curules): Centro Democrático 5, Liberal 3, Alianza Social Independiente 2, Juntos Bello 2, Unidos Por Bello 1, Alianza Verde 1, Coalicion Concejo Unidos 1, Independientes 1, La Fuerza De La Paz 1, Pacto Histórico 1, Bello En Serio 1",
+"detalle": "Frente a 2019: Alianza Social Independiente +2, Juntos Bello +2, Centro Democrático +1, Pacto Histórico +1, Independientes +1, La Fuerza De La Paz +1, Bello En Serio +1, Coalicion Concejo Unidos +1, Aico -1, De La U -1, Alianza Verde -1, Unidad Por Bello -1, Ada -1, Coalicion Cambio Radical - Mira -2, Conservador -3. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Nestor David Restrepo Bonnett, Bello En Serio), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {

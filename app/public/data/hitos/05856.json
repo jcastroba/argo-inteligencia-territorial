@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (9 curules): Conservador 5, Liberal 1, Centro Democrático 1, Polo Democrático 1, De La U 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (9 curules): Conservador 5, Liberal 1, Centro Democrático 1, Polo Democrático 1, Compromiso Y Gestion Por Valparaiso 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Dalgy Bibiana Rico Angel, Compromiso Y Gestion Por Valparaiso), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -101,8 +101,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (9 curules): Conservador 3, Nuestra Gente Valparaisena 2, Centro Democrático 2, Alianza Social Independiente 1, Liberal 1",
-"detalle": "Frente a 2019: Nuestra Gente Valparaisena +2, Alianza Social Independiente +1, Centro Democrático +1, De La U -1, Polo Democrático -1, Conservador -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (9 curules): Conservador 3, Nuestra Gente Valparaisena 2, Centro Democrático 1, Alianza Social Independiente 1, Liberal 1, Valparaiso Un Hogar De Oportunidades 1",
+"detalle": "Frente a 2019: Nuestra Gente Valparaisena +2, Valparaiso Un Hogar De Oportunidades +1, Alianza Social Independiente +1, Polo Democrático -1, Compromiso Y Gestion Por Valparaiso -1, Conservador -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Sergio Andres Ceballos Lopez, Valparaiso Un Hogar De Oportunidades), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -547,7 +547,7 @@
 "liberal": 1,
 "derecha": 1,
 "progresista": 1,
-"centroderecha": 1
+"otros": 1
 }
 },
 {
@@ -555,8 +555,8 @@
 "curules": 9,
 "fam": {
 "conservador": 3,
-"otros": 2,
-"derecha": 2,
+"otros": 3,
+"derecha": 1,
 "verde": 1,
 "liberal": 1
 }

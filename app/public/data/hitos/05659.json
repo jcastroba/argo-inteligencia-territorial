@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): De La U 3, Centro Democrático 2, Alianza Social Independiente 2, Alianza Verde 2, Liberal 1, Cambio Radical 1, Conservador 1, Aico 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): De La U 3, Centro Democrático 2, Alianza Social Independiente 2, Alianza Verde 1, Liberal 1, Cambio Radical 1, Conservador 1, Aico 1, San Juan Bien Pensado Ahora Si 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Luis Fernando Ruiz Diaz, San Juan Bien Pensado Ahora Si), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -137,8 +137,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): En Marcha 3, Independientes 2, Centro Democrático 1, Alianza Social Independiente 1, Conservador 1, Liberal 1, La Fuerza De La Paz 1, Aico-Mais 1, Alianza Verde 1, Cambio Radical 1",
-"detalle": "Frente a 2019: En Marcha +3, Independientes +2, Aico-Mais +1, La Fuerza De La Paz +1, Alianza Social Independiente -1, Aico -1, Alianza Verde -1, Centro Democrático -1, De La U -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): En Marcha 3, Independientes 2, Centro Democrático 1, Alianza Social Independiente 1, Conservador 1, Liberal 1, La Fuerza De La Paz 1, Aico-Mais 1, Alianza Verde 1, El Profe !Va Pa Esa!, San Juan Nos Une 1",
+"detalle": "Frente a 2019: En Marcha +3, Independientes +2, Aico-Mais +1, El Profe !Va Pa Esa!, San Juan Nos Une +1, La Fuerza De La Paz +1, Centro Democrático -1, Aico -1, Alianza Social Independiente -1, San Juan Bien Pensado Ahora Si -1, Cambio Radical -1, De La U -3. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Luis Fernando Ruiz Diaz, El Profe !Va Pa Esa!, San Juan Nos Une), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -572,10 +572,11 @@
 "fam": {
 "centroderecha": 4,
 "derecha": 2,
-"verde": 4,
+"verde": 3,
 "liberal": 1,
 "conservador": 1,
-"independiente": 1
+"independiente": 1,
+"otros": 1
 }
 },
 {
@@ -587,7 +588,7 @@
 "derecha": 1,
 "conservador": 1,
 "liberal": 1,
-"centroderecha": 1
+"independiente": 1
 }
 }
 ],

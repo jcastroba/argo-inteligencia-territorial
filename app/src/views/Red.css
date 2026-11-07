@@ -1,0 +1,5 @@
+/* Red: stack graph over panel on narrow screens (same pattern as .map-layout). */
+@media (max-width: 1100px) {
+  .graph-layout.red { height: auto; }
+  .graph-layout.red .cy { min-height: 0; height: min(70vh, 560px); flex: none !important; }
+}

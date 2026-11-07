@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): Liberal 4, Cambio Radical 2, Coalicion Alianza Social Independiente -  Mira 1, Conservador 1, De La U 1, Centro Democrático 1, Alianza Alternativa Por El Carmen 1, Mais 1, Aico 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): Liberal 4, Cambio Radical 3, Coalicion Alianza Social Independiente -  Mira 1, Conservador 1, De La U 1, Centro Democrático 1, Alianza Alternativa Por El Carmen 1, Mais 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Hugo Alfonso Jimenez Cuervo, Cambio Radical), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -120,8 +120,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): Alianza Social Independiente 2, Cambio Radical 2, Liberal 2, Coalicion  Mira  De La U 2, Conservador 1, Nueva Fuerza Democratica 1, Hay Esperanza 1, Creemos 1, Democrata Colombiano 1",
-"detalle": "Frente a 2019: Alianza Social Independiente +2, Coalicion  Mira  De La U +2, Democrata Colombiano +1, Nueva Fuerza Democratica +1, Hay Esperanza +1, Creemos +1, De La U -1, Mais -1, Coalicion Alianza Social Independiente -  Mira -1, Aico -1, Centro Democrático -1, Alianza Alternativa Por El Carmen -1, Liberal -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Alianza Social Independiente 2, Cambio Radical 2, Liberal 2, Coalicion  Mira  De La U 2, Conservador 1, Nueva Fuerza Democratica 1, Hay Esperanza 1, Creemos 1, Coalicion Programatica Y Politica Pa' Delante Por El Carmen 1",
+"detalle": "Frente a 2019: Coalicion  Mira  De La U +2, Alianza Social Independiente +2, Creemos +1, Coalicion Programatica Y Politica Pa' Delante Por El Carmen +1, Nueva Fuerza Democratica +1, Hay Esperanza +1, Centro Democrático -1, Alianza Alternativa Por El Carmen -1, Cambio Radical -1, Mais -1, Coalicion Alianza Social Independiente -  Mira -1, De La U -1, Liberal -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Didier Yesid Rave Zuluaga, Coalicion Programatica Y Politica Pa' Delante Por El Carmen), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -546,13 +546,12 @@
 "curules": 13,
 "fam": {
 "liberal": 4,
-"centroderecha": 3,
+"centroderecha": 4,
 "verde": 1,
 "conservador": 1,
 "derecha": 1,
 "otros": 1,
-"progresista": 1,
-"independiente": 1
+"progresista": 1
 }
 },
 {
@@ -563,7 +562,8 @@
 "centroderecha": 3,
 "liberal": 2,
 "conservador": 4,
-"otros": 2
+"otros": 1,
+"independiente": 1
 }
 }
 ],

@@ -22,8 +22,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): Conservador 5, De La U 3, Centro Democrático 2, Liberal 1, Alianza Verde 1, Cambio Radical 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): Conservador 4, De La U 3, Centro Democrático 2, Liberal 1, Alianza Verde 1, Cambio Radical 1, El Santuario Rumbo Claro 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Carlos Andres Zuluaga Rivillas, El Santuario Rumbo Claro), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -117,8 +117,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): Conservador 3, Centro Democrático 3, De La U 2, Creemos 2, Cambio Radical 1, Liberal 1, Nueva Fuerza Democratica 1",
-"detalle": "Frente a 2019: Creemos +2, Nueva Fuerza Democratica +1, Centro Democrático +1, De La U -1, Alianza Verde -1, Conservador -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Conservador 3, Centro Democrático 3, De La U 2, Nueva Fuerza Democratica 2, Creemos 1, Cambio Radical 1, Liberal 1",
+"detalle": "Frente a 2019: Nueva Fuerza Democratica +2, Centro Democrático +1, Creemos +1, Conservador -1, De La U -1, El Santuario Rumbo Claro -1, Alianza Verde -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Hector Alonso Duque Aristizabal, Nueva Fuerza Democratica), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -550,20 +550,21 @@
 "anio": 2019,
 "curules": 13,
 "fam": {
-"conservador": 5,
+"conservador": 4,
 "centroderecha": 4,
 "derecha": 2,
 "liberal": 1,
-"verde": 1
+"verde": 1,
+"otros": 1
 }
 },
 {
 "anio": 2023,
 "curules": 13,
 "fam": {
-"conservador": 4,
+"conservador": 5,
 "derecha": 3,
-"centroderecha": 5,
+"centroderecha": 4,
 "liberal": 1
 }
 }

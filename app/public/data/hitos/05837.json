@@ -23,8 +23,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (17 curules): Politico Llenos De Fe 3, Conservador 2, Willista 2, Cambio Radical 2, Turbo Tierra De Todos 2, Centro Democratico-  Mira 2, De La U 1, Liberal 1, Civico Tu Eres Turbo 1, Colombia Renaciente 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (17 curules): Politico Llenos De Fe 3, Conservador 2, Willista 2, Cambio Radical 2, Turbo Tierra De Todos 2, Centro Democratico-  Mira 1, De La U 1, Liberal 1, Civico Tu Eres Turbo 1, Colombia Renaciente 1, 3T 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Edgar Enrique Morales Romaña, 3T), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -130,7 +130,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (17 curules): Liberal 5, Conservador 2, Coalicion Valiente 2, Alianza Social Independiente 2, Colombia Renaciente 1, De La U 1, Democrata Colombiano 1, Independientes 1, Coalicion Juntos Turbo 1, Nuevo Liberalismo 1",
-"detalle": "Frente a 2019: Liberal +4, Alianza Social Independiente +2, Coalicion Valiente +2, Coalicion Juntos Turbo +1, Democrata Colombiano +1, Independientes +1, Nuevo Liberalismo +1, Civico Tu Eres Turbo -1, Centro Democratico-  Mira -2, Turbo Tierra De Todos -2, Willista -2, Cambio Radical -2, Politico Llenos De Fe -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Liberal +4, Alianza Social Independiente +2, Coalicion Valiente +2, Independientes +1, Nuevo Liberalismo +1, Democrata Colombiano +1, Coalicion Juntos Turbo +1, Centro Democratico-  Mira -1, Civico Tu Eres Turbo -1, 3T -1, Willista -2, Cambio Radical -2, Turbo Tierra De Todos -2, Politico Llenos De Fe -3. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Farid Ospina Banguera, Alianza Social Independiente), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -610,9 +610,10 @@
 "independiente": 8,
 "conservador": 2,
 "centroderecha": 3,
-"derecha": 2,
+"derecha": 1,
 "liberal": 1,
-"verde": 1
+"verde": 1,
+"otros": 1
 }
 },
 {

@@ -6,16 +6,16 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "asamblea",
-"titulo": "2019 · Asamblea: Jorge Alonso Correa Betancur (Conservador) con base aquí",
-"detalle": "Con base aquí: Jorge Alonso Correa Betancur (Conservador, 1.215 votos aquí). Diputado electo más votado aquí: Jorge Alonso Correa Betancur (Conservador, 1.215 votos).",
+"titulo": "2019 · Asamblea: sin diputado propio",
+"detalle": "Ningún diputado electo tiene su base en el municipio. Diputado electo más votado aquí: Jairo Enrique Ruiz Tamayo (De La U, 490 votos).",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (11 curules): Conservador 7, De La U 2, Cambio Radical 1, Alianza Verde 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (11 curules): Conservador 6, De La U 2, Cambio Radical 1, Alianza Verde 1, Alianza Social Independiente 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Gustavo Adolfo Marin Taborda, Alianza Social Independiente), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -118,8 +118,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (11 curules): Conservador 4, Tamesis Avanza 3, Alianza Social Independiente 2, Consenso Politico 1, De La U 1",
-"detalle": "Frente a 2019: Tamesis Avanza +3, Alianza Social Independiente +2, Consenso Politico +1, De La U -1, Alianza Verde -1, Cambio Radical -1, Conservador -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (11 curules): Conservador 4, Tamesis Avanza 2, Alianza Social Independiente 2, Consenso Politico 1, De La U 1, Tamesis Unidos Defendemos El Territorio 1",
+"detalle": "Frente a 2019: Tamesis Avanza +2, Tamesis Unidos Defendemos El Territorio +1, Alianza Social Independiente +1, Consenso Politico +1, Cambio Radical -1, De La U -1, Alianza Verde -1, Conservador -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Sergio Stiven Ruiz Ossa, Tamesis Unidos Defendemos El Territorio), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -552,9 +552,9 @@
 "anio": 2019,
 "curules": 11,
 "fam": {
-"conservador": 7,
+"conservador": 6,
 "centroderecha": 3,
-"verde": 1
+"verde": 2
 }
 },
 {
@@ -571,9 +571,7 @@
 "asamblea": [
 {
 "anio": 2019,
-"propios": [
-"Jorge Alonso Correa Betancur (Conservador)"
-]
+"propios": []
 },
 {
 "anio": 2023,

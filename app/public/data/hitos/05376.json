@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): Centro Democrático 3, Alianza Social Independiente 3, Liberal 2, Conservador 2, De La U 2, Alianza Verde 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): Centro Democrático 3, Alianza Social Independiente 3, Liberal 2, Conservador 2, De La U 2, La Ceja Nos Une 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Jesus Alexander Tobon Echeverri, La Ceja Nos Une), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -110,8 +110,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): Alianza Verde 3, Centro Democrático 2, Creemos 1, De La U 1, Mais 1, Dignidad Y Compromiso 1, Alianza Social Independiente 1, Gente En 1, Liberal 1, Coalicion Juntos La Ceja 1",
-"detalle": "Frente a 2019: Alianza Verde +2, Gente En +1, Coalicion Juntos La Ceja +1, Mais +1, Creemos +1, Dignidad Y Compromiso +1, De La U -1, Liberal -1, Centro Democrático -1, Alianza Social Independiente -2, Conservador -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Alianza Verde 3, Centro Democrático 2, Creemos 1, De La U 1, Mais 1, Dignidad Y Compromiso 1, Alianza Social Independiente 1, Gente En 1, Liberal 1, Contigo Adelante 1",
+"detalle": "Frente a 2019: Alianza Verde +3, Creemos +1, Contigo Adelante +1, Mais +1, Gente En +1, Dignidad Y Compromiso +1, Centro Democrático -1, La Ceja Nos Une -1, De La U -1, Liberal -1, Alianza Social Independiente -2, Conservador -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Carlos Mario Mejia Restrepo, Contigo Adelante), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -554,10 +554,11 @@
 "curules": 13,
 "fam": {
 "derecha": 3,
-"verde": 4,
+"verde": 3,
 "liberal": 2,
 "conservador": 2,
-"centroderecha": 2
+"centroderecha": 2,
+"independiente": 1
 }
 },
 {
@@ -569,8 +570,9 @@
 "centroderecha": 2,
 "progresista": 1,
 "centro": 1,
-"independiente": 2,
-"liberal": 1
+"independiente": 1,
+"liberal": 1,
+"otros": 1
 }
 }
 ],

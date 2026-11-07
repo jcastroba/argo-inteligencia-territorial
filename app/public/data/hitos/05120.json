@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): Liberal 4, Alianza Verde 2, Conservador 2, Centro Democrático 1, Aico 1, Cambio Radical 1, Alianza Social Independiente 1, De La U 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): Liberal 3, Alianza Verde 2, Conservador 2, Aico 2, Centro Democrático 1, Cambio Radical 1, Alianza Social Independiente 1, De La U 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Damiana Maria Monterrosa Perez, Aico), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -101,8 +101,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): Alianza Social Independiente 4, Liberal 3, De La U 2, Alianza Verde 2, Conservador 1, Aico 1",
-"detalle": "Frente a 2019: Alianza Social Independiente +3, De La U +1, Conservador -1, Liberal -1, Centro Democrático -1, Cambio Radical -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Alianza Social Independiente 3, Liberal 3, De La U 2, Alianza Verde 2, Conservador 1, Aico 1, Unidos Podemos Caceres 1",
+"detalle": "Frente a 2019: Alianza Social Independiente +2, De La U +1, Unidos Podemos Caceres +1, Centro Democrático -1, Aico -1, Cambio Radical -1, Conservador -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Juan Alejandro Mira Ortega, Unidos Podemos Caceres), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -570,11 +570,11 @@
 "anio": 2019,
 "curules": 13,
 "fam": {
-"liberal": 4,
+"liberal": 3,
 "verde": 3,
 "conservador": 2,
 "derecha": 1,
-"independiente": 1,
+"independiente": 2,
 "centroderecha": 2
 }
 },
@@ -582,11 +582,12 @@
 "anio": 2023,
 "curules": 13,
 "fam": {
-"verde": 6,
+"verde": 5,
 "liberal": 3,
 "centroderecha": 2,
 "conservador": 1,
-"independiente": 1
+"independiente": 1,
+"otros": 1
 }
 }
 ],

@@ -23,7 +23,7 @@
 "eleccion": "territoriales2019",
 "tipo": "concejo",
 "titulo": "2019 · Concejo (11 curules): Conservador 4, Alianza Social Independiente 3, Liberal 2, Aico 1, Centro Democrático 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Juan Guillermo Gomez Aguirre, Conservador), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -90,8 +90,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (9 curules): Conservador 3, Liberal 2, Alianza Social Independiente 1, Salvación Nacional 1, Centro Democrático 1, Cambio Radical 1",
-"detalle": "Frente a 2019: Salvación Nacional +1, Cambio Radical +1, Conservador -1, Aico -1, Alianza Social Independiente -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (11 curules): Conservador 3, Liberal 2, Alianza Social Independiente 2, Salvación Nacional 2, Centro Democrático 1, Cambio Radical 1",
+"detalle": "Frente a 2019: Salvación Nacional +2, Cambio Radical +1, Aico -1, Alianza Social Independiente -1, Conservador -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Diana Yanneth Castaño Gomez, Salvación Nacional), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -507,12 +507,12 @@
 },
 {
 "anio": 2023,
-"curules": 9,
+"curules": 11,
 "fam": {
 "conservador": 3,
 "liberal": 2,
-"verde": 1,
-"derecha": 2,
+"verde": 2,
+"derecha": 3,
 "centroderecha": 1
 }
 }

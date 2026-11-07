@@ -15,7 +15,7 @@
 "eleccion": "territoriales2019",
 "tipo": "concejo",
 "titulo": "2019 · Concejo (9 curules): Conservador 3, Liberal 3, Cambio Radical 1, De La U 1, Colombia Renaciente 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Maria Elpidia Monsalve Graciano, Liberal), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -93,7 +93,7 @@
 "eleccion": "territoriales2023",
 "tipo": "concejo",
 "titulo": "2023 · Concejo (9 curules): Conservador 4, Cambio Radical 2, Liberal 2, Democrata Colombiano 1",
-"detalle": "Frente a 2019: Conservador +1, Democrata Colombiano +1, Cambio Radical +1, De La U -1, Liberal -1, Colombia Renaciente -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Frente a 2019: Democrata Colombiano +1, Cambio Radical +1, Conservador +1, Liberal -1, Colombia Renaciente -1, De La U -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Erasmo De Jesus Sepulveda Torres, Conservador), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {

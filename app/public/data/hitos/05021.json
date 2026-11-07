@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (7 curules): Unidos Por Alejandria 2, Conservador 2, Liberal 1, Cambio Radical 1, Centro Democrático 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (7 curules): Conservador 3, Unidos Por Alejandria 2, Liberal 1, Cambio Radical 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Gloria Cecilia Naranjo Osorio, Conservador), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -83,8 +83,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (7 curules): Alianza Verde 3, Conservador 2, Nuevo Liberalismo 1, Cambio Radical 1",
-"detalle": "Frente a 2019: Alianza Verde +3, Nuevo Liberalismo +1, Liberal -1, Centro Democrático -1, Unidos Por Alejandria -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (7 curules): Alianza Verde 3, Nuevo Liberalismo 2, Conservador 1, Cambio Radical 1",
+"detalle": "Frente a 2019: Alianza Verde +3, Nuevo Liberalismo +2, Liberal -1, Unidos Por Alejandria -2, Conservador -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Duban Esteban Marquez Lopez, Nuevo Liberalismo), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -552,10 +552,9 @@
 "curules": 7,
 "fam": {
 "independiente": 2,
-"conservador": 2,
+"conservador": 3,
 "liberal": 1,
-"centroderecha": 1,
-"derecha": 1
+"centroderecha": 1
 }
 },
 {
@@ -563,8 +562,8 @@
 "curules": 7,
 "fam": {
 "verde": 3,
-"conservador": 2,
-"centro": 1,
+"conservador": 1,
+"centro": 2,
 "centroderecha": 1
 }
 }

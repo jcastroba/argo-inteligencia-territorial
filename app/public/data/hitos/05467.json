@@ -15,7 +15,7 @@
 "eleccion": "territoriales2019",
 "tipo": "concejo",
 "titulo": "2019 · Concejo (9 curules): Liberal 4, Centro Democrático 4, Conservador 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Oscar Ernesto Cuervo Villada, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -92,8 +92,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (9 curules): Centro Democrático 3, Nuevo Liberalismo 2, Alianza Verde 2, Liberal 2",
-"detalle": "Frente a 2019: Alianza Verde +2, Nuevo Liberalismo +2, Conservador -1, Centro Democrático -1, Liberal -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (9 curules): Nuevo Liberalismo 3, Centro Democrático 2, Alianza Verde 2, Liberal 2",
+"detalle": "Frente a 2019: Nuevo Liberalismo +3, Alianza Verde +2, Conservador -1, Centro Democrático -2, Liberal -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Viviana Marcela Mesa Lopez, Nuevo Liberalismo), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -509,8 +509,8 @@
 "anio": 2023,
 "curules": 9,
 "fam": {
-"derecha": 3,
-"centro": 2,
+"derecha": 2,
+"centro": 3,
 "verde": 2,
 "liberal": 2
 }

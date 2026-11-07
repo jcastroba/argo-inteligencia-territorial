@@ -22,8 +22,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (9 curules): Liberal 3, Cambio Radical 3, Conservador 2, Alianza Verde 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (9 curules): Liberal 3, Conservador 3, Cambio Radical 2, Alianza Verde 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Francisco Luis Duque Toro, Conservador), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -126,8 +126,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (9 curules): Conservador 3, Cambio Radical 2, Alianza Verde 2, Liberal 2",
-"detalle": "Frente a 2019: Conservador +1, Alianza Verde +1, Liberal -1, Cambio Radical -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (9 curules): Conservador 3, Cambio Radical 2, Alianza Verde 2, Liberal 1, Por Un San Francisco Con Hechos 1",
+"detalle": "Frente a 2019: Por Un San Francisco Con Hechos +1, Alianza Verde +1, Liberal -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Luis Emigdio Escobar Villegas, Por Un San Francisco Con Hechos), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -551,8 +551,8 @@
 "curules": 9,
 "fam": {
 "liberal": 3,
-"centroderecha": 3,
-"conservador": 2,
+"centroderecha": 2,
+"conservador": 3,
 "verde": 1
 }
 },
@@ -563,7 +563,8 @@
 "conservador": 3,
 "centroderecha": 2,
 "verde": 2,
-"liberal": 2
+"liberal": 1,
+"otros": 1
 }
 }
 ],

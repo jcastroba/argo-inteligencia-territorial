@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): Liberal 6, Unidos Por El Cambio 5, De La U 1, Cambio Radical 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): Liberal 6, Unidos Por El Cambio 5, De La U 1, Construyamos El Futuro 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Jorge Mario Quintana Cañaveral, Construyamos El Futuro), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -119,8 +119,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): Liberal 6, Creemos 4, De La U 1, Cambio Radical 1, Todo Es Posible 1",
-"detalle": "Frente a 2019: Creemos +4, Todo Es Posible +1, Unidos Por El Cambio -5. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Liberal 5, Creemos 5, De La U 1, Cambio Radical 1, Todo Es Posible 1",
+"detalle": "Frente a 2019: Creemos +5, Todo Es Posible +1, Cambio Radical +1, Construyamos El Futuro -1, Liberal -1, Unidos Por El Cambio -5. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Julio Cesar Ospina Lopez, Creemos), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -598,15 +598,16 @@
 "fam": {
 "liberal": 6,
 "independiente": 5,
-"centroderecha": 2
+"centroderecha": 1,
+"otros": 1
 }
 },
 {
 "anio": 2023,
 "curules": 13,
 "fam": {
-"liberal": 6,
-"centroderecha": 6,
+"liberal": 5,
+"centroderecha": 7,
 "otros": 1
 }
 }

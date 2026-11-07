@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (7 curules): De La U 4, Conservador 1, Centro Democrático 1, Cambio Radical 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (7 curules): De La U 3, Centro Democrático 2, Conservador 1, Cambio Radical 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Daniel Escudero Quiceno, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -92,8 +92,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (7 curules): De La U 3, Conservador 2, Cambio Radical 2",
-"detalle": "Frente a 2019: Conservador +1, Cambio Radical +1, De La U -1, Centro Democrático -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (7 curules): De La U 3, Conservador 2, Cambio Radical 1, Centro Democrático 1",
+"detalle": "Frente a 2019: Conservador +1, Centro Democrático -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Daniel Escudero Quiceno, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -534,17 +534,18 @@
 "anio": 2019,
 "curules": 7,
 "fam": {
-"centroderecha": 5,
+"centroderecha": 4,
 "conservador": 1,
-"derecha": 1
+"derecha": 2
 }
 },
 {
 "anio": 2023,
 "curules": 7,
 "fam": {
-"centroderecha": 5,
-"conservador": 2
+"centroderecha": 4,
+"conservador": 2,
+"derecha": 1
 }
 }
 ],

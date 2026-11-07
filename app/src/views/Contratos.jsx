@@ -57,7 +57,7 @@ export default function Contratos({ params }) {
           <div className="kpi"><span>Contratación directa</span><b>{pct(resumen.directa, resumen.total)}</b><span>del valor</span></div>
           <div className="kpi"><span>Duración mediana</span><b>{resumen.dur ? `${Math.round(resumen.dur)} días` : '—'}</b></div>
         </div>
-        <div className="grid" style={{ gridTemplateColumns: '1fr 1fr' }}>
+        <div className="grid cols-2">
           <Ranking titulo="Entidades que más contratan" rows={resumen.ent} total={resumen.total} onPick={t => setF({ ...f, texto: t })} />
           <Ranking titulo="Contratistas con más valor" rows={resumen.con} total={resumen.total} onPick={t => setF({ ...f, texto: t })} />
         </div>
@@ -87,7 +87,7 @@ export default function Contratos({ params }) {
           <table>
             <thead><tr><th>Actor</th><th>Entidad</th><th>Contratista</th><th>Vínculo</th><th className="n">Valor</th><th /></tr></thead>
             <tbody>{vinculados.map((c, i) => (
-              <tr key={i} className="click" onClick={() => go('actores', { id: c.actorId })}><td>{c.actor}</td><td className="small">{c.entidad}</td><td className="small">{c.contratista}</td><td className="small">{c.vinculo}</td><td className="n">{money(c.valor || 0)}</td>
+              <tr key={i} className="click" tabIndex={0} onClick={() => go('actores', { id: c.actorId })} onKeyDown={e => e.key === 'Enter' && go('actores', { id: c.actorId })}><td>{c.actor}</td><td className="small">{c.entidad}</td><td className="small">{c.contratista}</td><td className="small">{c.vinculo}</td><td className="n">{money(c.valor || 0)}</td>
                 <td>{c.url && <a href={c.url} target="_blank" rel="noreferrer noopener" onClick={e => e.stopPropagation()}>fuente</a>}</td></tr>
             ))}</tbody>
           </table>
@@ -102,7 +102,7 @@ function Ranking({ titulo, rows, total, onPick }) {
     <div className="panel">
       <p className="eyebrow">{titulo}</p>
       {rows.map(([n, [v, k]]) => (
-        <div key={n} style={{ marginBottom: 6, cursor: 'pointer' }} onClick={() => onPick(n)} title="Usar como búsqueda">
+        <div key={n} role="button" tabIndex={0} style={{ marginBottom: 6, cursor: 'pointer' }} onClick={() => onPick(n)} onKeyDown={e => e.key === 'Enter' && onPick(n)} title="Usar como búsqueda">
           <div className="row small" style={{ justifyContent: 'space-between' }}><span>{n} <span className="muted">({k})</span></span><b>{money(v)}</b></div>
           <div className="bar"><i style={{ width: (v / total) * 100 + '%', background: 'var(--highlight-text)' }} /></div>
         </div>

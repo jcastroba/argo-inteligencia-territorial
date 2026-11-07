@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): Centro Democrático 4, Liberal 3, Somos Sabaneta 2, Conservador 2, Alianza Verde 1, Cambio Radical 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): Centro Democrático 5, Liberal 2, Somos Sabaneta 2, Conservador 2, Alianza Verde 1, Cambio Radical 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Carlos Mario Cuartas Palacio, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -119,8 +119,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): Liberal 3, Alianza Verde 3, Centro Democrático 2, Cambio Radical 2, Creemos 1, Conservador 1, La Sabaneta Que Queremos 1",
-"detalle": "Frente a 2019: Alianza Verde +2, La Sabaneta Que Queremos +1, Creemos +1, Cambio Radical +1, Conservador -1, Somos Sabaneta -2, Centro Democrático -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Liberal 3, Alianza Verde 3, Centro Democrático 2, Creemos 2, Cambio Radical 1, Conservador 1, La Sabaneta Que Queremos 1",
+"detalle": "Frente a 2019: Creemos +2, Alianza Verde +2, Liberal +1, La Sabaneta Que Queremos +1, Conservador -1, Somos Sabaneta -2, Centro Democrático -3. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Ivan Alonso Montoya Urrego, Creemos), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -570,8 +570,8 @@
 "anio": 2019,
 "curules": 13,
 "fam": {
-"derecha": 4,
-"liberal": 3,
+"derecha": 5,
+"liberal": 2,
 "independiente": 2,
 "conservador": 2,
 "verde": 1,

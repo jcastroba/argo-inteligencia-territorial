@@ -4,7 +4,7 @@ import { sankey, sankeyLinkHorizontal, sankeyJustify } from 'd3-sankey'
 import { useJSON, useElecciones, getJSON, go, fmt, pct } from '../lib/data.js'
 import { FAMILIAS } from '../lib/familias.js'
 import { indices, ranking, sumar, famEntrada } from '../lib/electoral.js'
-import { estimarFlujos } from '../lib/modelos.js'
+import { inferenciaEcologica } from '../lib/modelos.js'
 
 const titulo = s => String(s).toLowerCase().replace(/(^|\s)\S/g, m => m.toUpperCase())
 const N = 6 // candidates per side; the rest go to "Otros"
@@ -45,17 +45,16 @@ export default function Transferencia({ params }) {
     const ia = indices(ua.data), ib = indices(ub.data)
     const top = (units) => new Set(ranking(sumar(Object.values(units)).v).slice(0, N).map(([k]) => k))
     const topA = top(ua.units), topB = top(ub.units)
-    const F = estimarFlujos(ua.units, ub.units, topA, topB)
+    const ei = inferenciaEcologica(ua.units, ub.units, topA, topB)
     const name = (k, idx) => k === '_otros' ? 'Otros' : k === '_bn' ? 'Blanco / nulo' : titulo(idx.C[k]?.n || k)
     const fam = (k, idx) => k.startsWith('_') ? 'otros' : famEntrada(idx.C[k])
     const nodes = [], links = [], id = {}
     const node = (key, label, f) => (id[key] ??= (nodes.push({ key, label, f }), nodes.length - 1))
-    for (const [kk, v] of Object.entries(F)) {
+    for (const [kk, v] of Object.entries(ei.F)) {
       const [i, j] = kk.split('|')
-      links.push({ source: node('A' + i, name(i, ia), fam(i, ia)), target: node('B' + j, name(j, ib), fam(j, ib)), value: v })
+      links.push({ source: node('A' + i, name(i, ia), fam(i, ia)), target: node('B' + j, name(j, ib), fam(j, ib)), value: v, cota: ei.cotas[kk] })
     }
-    const comunes = Object.keys(ua.units).filter(u => ub.units[u]).length
-    return { nodes, links, comunes }
+    return { nodes, links, ei }
   }, [ua, ub])
 
   const W = 1000, H = 540
@@ -97,7 +96,7 @@ export default function Transferencia({ params }) {
           <svg viewBox={`0 0 ${W} ${H}`} width="100%" role="img" aria-label="Diagrama de transferencia de votos">
             {graph.links.map((l, i) => (
               <path key={i} d={sankeyLinkHorizontal()(l)} fill="none" stroke={FAMILIAS[l.source.f].hex} strokeOpacity={0.35} strokeWidth={Math.max(1, l.width)}>
-                <title>{`${l.source.label} → ${l.target.label}: ${fmt(Math.round(l.value))} votos`}</title>
+                <title>{`${l.source.label} → ${l.target.label}: ${fmt(Math.round(l.value))} votos (rango posible ${fmt(Math.round(l.cota[0]))}–${fmt(Math.round(l.cota[1]))})`}</title>
               </path>
             ))}
             {graph.nodes.map((n, i) => (
@@ -112,8 +111,10 @@ export default function Transferencia({ params }) {
           </svg>
         )}
         <p className="src">
-          Estimación ecológica por proporcionalidad dentro de cada puesto de votación (ID estable entre elecciones) ({res?.comunes ?? 0} unidades en común).
-          No es un seguimiento de votantes individuales (el voto es secreto). Úsela como tendencia, no como cifra exacta.
+          Inferencia ecológica por puesto de votación (ID estable entre elecciones): una matriz de transferencia común estimada por máxima verosimilitud
+          y ajustada a los totales de cada puesto ({res?.ei.unidades ?? 0} puestos en común, {pct(res?.ei.cobertura ?? 0, 1)} de los votos de origen).
+          La matriz deja sin explicar el {pct(res?.ei.desajuste ?? 0, 1)} de los votos de destino: cuanto más alto, más varía la transferencia entre lugares y menos fiable es la cifra.
+          El voto es secreto: esto no sigue votantes. El rango posible (cotas de Duncan y Davis) es lo único que los datos garantizan. Método y validación en research/09.
         </p>
       </div>
       {graph && <TablaFlujos links={graph.links} />}
@@ -127,12 +128,15 @@ function TablaFlujos({ links }) {
     <div className="panel">
       <p className="eyebrow">¿A dónde fueron los votos de cada candidato?</p>
       <table>
-        <thead><tr><th>Origen</th><th>Destino principal</th><th className="n">%</th><th>Segundo destino</th><th className="n">%</th></tr></thead>
+        <thead><tr><th>Origen</th><th>Destino principal</th><th className="n">%</th><th className="n">Rango posible</th><th>Segundo destino</th><th className="n">%</th><th className="n">Rango posible</th></tr></thead>
         <tbody>{[...porOrigen].map(([o, ls]) => {
           const tot = d3.sum(ls, l => l.value), s = ls.slice().sort((a, b) => b.value - a.value)
-          return <tr key={o}><td>{o}</td><td>{s[0]?.target.label}</td><td className="n">{pct(s[0]?.value, tot)}</td><td>{s[1]?.target.label}</td><td className="n">{pct(s[1]?.value, tot)}</td></tr>
+          const rango = l => l ? `${pct(l.cota[0], tot)}–${pct(Math.min(l.cota[1], tot), tot)}` : ''
+          return <tr key={o}><td>{o}</td><td>{s[0]?.target.label}</td><td className="n">{pct(s[0]?.value, tot)}</td><td className="n muted">{rango(s[0])}</td>
+            <td>{s[1]?.target.label}</td><td className="n">{pct(s[1]?.value, tot)}</td><td className="n muted">{rango(s[1])}</td></tr>
         })}</tbody>
       </table>
+      <p className="src">Un rango estrecho significa que el dato está bien determinado; un rango de 0% a 100% significa que la cifra depende por completo del modelo.</p>
     </div>
   )
 }

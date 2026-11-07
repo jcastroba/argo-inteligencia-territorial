@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): De La U 4, Conservador 2, Centro Democrático 2, Alianza Verde 2, Aico 1, Liberal 1, Cambio Radical 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): De La U 4, Conservador 2, Centro Democrático 2, Alianza Verde 1, Aico 1, Liberal 1, Cambio Radical 1, Conservador Colombiano - Cambio Radical 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (German Alexander Velez Orozco, Conservador Colombiano - Cambio Radical), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -110,8 +110,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): De La U 4, Centro Democrático 3, Gente En 1, Nueva Fuerza Democratica 1, Salvación Nacional 1, Liberal 1, Cambio Radical 1, Dignidad Y Compromiso 1",
-"detalle": "Frente a 2019: Gente En +1, Nueva Fuerza Democratica +1, Salvación Nacional +1, Centro Democrático +1, Dignidad Y Compromiso +1, Aico -1, Conservador -2, Alianza Verde -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): De La U 4, Centro Democrático 3, Gente En 1, Nueva Fuerza Democratica 1, Salvación Nacional 1, Liberal 1, Cambio Radical 1, De La U, Conservador Y Gente En 1",
+"detalle": "Frente a 2019: Centro Democrático +1, Salvación Nacional +1, Nueva Fuerza Democratica +1, De La U, Conservador Y Gente En +1, Gente En +1, Aico -1, Conservador Colombiano - Cambio Radical -1, Alianza Verde -1, Conservador -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (John Jairo Mejia Aramburo, De La U, Conservador Y Gente En), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -571,9 +571,9 @@
 "curules": 13,
 "fam": {
 "centroderecha": 5,
-"conservador": 2,
+"conservador": 3,
 "derecha": 2,
-"verde": 2,
+"verde": 1,
 "independiente": 1,
 "liberal": 1
 }
@@ -582,12 +582,11 @@
 "anio": 2023,
 "curules": 13,
 "fam": {
-"centroderecha": 5,
+"centroderecha": 6,
 "derecha": 4,
 "independiente": 1,
 "conservador": 1,
-"liberal": 1,
-"centro": 1
+"liberal": 1
 }
 }
 ],

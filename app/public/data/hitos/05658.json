@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (7 curules): Alianza Social Independiente 3, Conservador 2, Centro Democrático 2",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (7 curules): Alianza Social Independiente 3, Conservador 2, Centro Democrático 1, En San Jose Primero La Gente 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Anibal De Jesus Granda Echavarria, En San Jose Primero La Gente), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -109,8 +109,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (7 curules): Conservador 4, Liberal 2, Centro Democrático 1",
-"detalle": "Frente a 2019: Conservador +2, Liberal +2, Centro Democrático -1, Alianza Social Independiente -3. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (7 curules): Conservador 3, Liberal 2, Centro Democrático 2",
+"detalle": "Frente a 2019: Liberal +2, Centro Democrático +1, Conservador +1, En San Jose Primero La Gente -1, Alianza Social Independiente -3. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Liliana Maria Zapata Martinez, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -537,16 +537,17 @@
 "fam": {
 "verde": 3,
 "conservador": 2,
-"derecha": 2
+"derecha": 1,
+"otros": 1
 }
 },
 {
 "anio": 2023,
 "curules": 7,
 "fam": {
-"conservador": 4,
+"conservador": 3,
 "liberal": 2,
-"derecha": 1
+"derecha": 2
 }
 }
 ],

@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (11 curules): Independiente Triunfo Unido Tu 4, Liberal 3, Centro Democrático 2, Conservador 2",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (11 curules): Independiente Triunfo Unido Tu 4, Centro Democrático 3, Liberal 2, Conservador 2",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Franklin Portillo Gomez, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -84,8 +84,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (11 curules): Diciendo Y Haciendo 3, Liberal 3, Conservador 3, De La U 2",
-"detalle": "Frente a 2019: Diciendo Y Haciendo +3, De La U +2, Conservador +1, Centro Democrático -2, Independiente Triunfo Unido Tu -4. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (11 curules): Diciendo Y Haciendo 3, Liberal 3, Conservador 2, De La U 2, Puerto Triunfo Avanza 1",
+"detalle": "Frente a 2019: Diciendo Y Haciendo +3, De La U +2, Liberal +1, Puerto Triunfo Avanza +1, Centro Democrático -3, Independiente Triunfo Unido Tu -4. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Diomar Isaza Morales, Puerto Triunfo Avanza), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -571,8 +571,8 @@
 "curules": 11,
 "fam": {
 "independiente": 4,
-"liberal": 3,
-"derecha": 2,
+"liberal": 2,
+"derecha": 3,
 "conservador": 2
 }
 },
@@ -580,9 +580,9 @@
 "anio": 2023,
 "curules": 11,
 "fam": {
-"otros": 3,
+"otros": 4,
 "liberal": 3,
-"conservador": 3,
+"conservador": 2,
 "centroderecha": 2
 }
 }

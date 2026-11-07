@@ -16,7 +16,7 @@ export default function DonantesContratistas() {
     <div className="panel">
       <p className="eyebrow">Donantes de campaña 2019 que luego contrataron con la entidad de su candidato electo</p>
       <p className="small">{fmt(new Set(rows.map(r => r.documento)).size)} donantes · {fmt(rows.length)} contratos · <b>{money(d3.sum(rows, r => +r.valor || 0))}</b> firmados durante el periodo del candidato apoyado.</p>
-      <div className="grid" style={{ gridTemplateColumns: 'minmax(0,1fr) minmax(0,2fr)' }}>
+      <div className="grid cols-1-2">
         <div>
           <p className="small muted" style={{ margin: '0 0 6px' }}>Por candidato apoyado</p>
           {porCand.map(([c, [v, nd, nc]]) => (
@@ -37,7 +37,7 @@ export default function DonantesContratistas() {
                 <td className="n">{money(r.aporte_cop)}</td>
                 <td className="small">{r.entidad_contratante}<div className="muted">{String(r.objeto || '').slice(0, 90)}</div></td>
                 <td className="n"><b>{money(r.valor)}</b></td>
-                <td className="small">{String(r.fecha_firma || '').slice(0, 10)}</td>
+                <td className="small" style={{ whiteSpace: 'nowrap' }}>{String(r.fecha_firma || '').slice(0, 10)}</td>
                 <td>{r.url && <a href={r.url} target="_blank" rel="noreferrer noopener">SECOP</a>}{+r.similitud_nombre < 60 && <span className="chip" title="El nombre en SECOP no se parece al del donante: posible error de documento">revisar</span>}</td>
               </tr>
             ))}</tbody>

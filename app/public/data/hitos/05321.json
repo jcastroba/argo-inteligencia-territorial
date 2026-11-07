@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (9 curules): Centro Democrático 3, Liberal 2, Vamos Guatape 1, De La U 1, Alianza Social Independiente 1, Alianza Verde 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (9 curules): Centro Democrático 4, Liberal 2, Vamos Guatape 1, De La U 1, Alianza Social Independiente 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Ivan Jairo Garcia Giraldo, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -101,8 +101,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (9 curules): Nuevo Liberalismo 3, Conservador 3, Alianza Social Independiente 2, Centro Democrático 1",
-"detalle": "Frente a 2019: Conservador +3, Nuevo Liberalismo +3, Alianza Social Independiente +1, De La U -1, Vamos Guatape -1, Alianza Verde -1, Liberal -2, Centro Democrático -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (9 curules): Nuevo Liberalismo 3, Conservador 2, Alianza Social Independiente 2, Centro Democrático 1, Coalicion Democratica Guatape Evoluciona 1",
+"detalle": "Frente a 2019: Nuevo Liberalismo +3, Conservador +2, Coalicion Democratica Guatape Evoluciona +1, Alianza Social Independiente +1, Vamos Guatape -1, De La U -1, Liberal -2, Centro Democrático -3. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Daisy Cristina Martinez Lopez, Coalicion Democratica Guatape Evoluciona), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -535,11 +535,11 @@
 "anio": 2019,
 "curules": 9,
 "fam": {
-"derecha": 3,
+"derecha": 4,
 "liberal": 2,
 "otros": 1,
 "centroderecha": 1,
-"verde": 2
+"verde": 1
 }
 },
 {
@@ -547,9 +547,10 @@
 "curules": 9,
 "fam": {
 "centro": 3,
-"conservador": 3,
+"conservador": 2,
 "verde": 2,
-"derecha": 1
+"derecha": 1,
+"independiente": 1
 }
 }
 ],

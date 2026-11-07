@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (11 curules): Conservador 2, Liberal 2, Cambio Radical 2, De La U 2, Aico 1, Colombia Renaciente 1, Alianza Social Independiente 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (11 curules): Conservador 2, Liberal 2, Cambio Radical 2, Colombia Renaciente 2, De La U 1, Aico 1, Alianza Social Independiente 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (William Skey Figueroa Mosquera, Colombia Renaciente), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -118,8 +118,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (11 curules): Conservador 2, Liberal 2, De La U 2, Gente En 1, Cambio Radical 1, Aico 1, Alianza Social Independiente 1, En Marcha 1",
-"detalle": "Frente a 2019: Gente En +1, En Marcha +1, Colombia Renaciente -1, Cambio Radical -1. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (11 curules): Liberal 3, Conservador 2, De La U 2, Gente En 1, Cambio Radical 1, Aico 1, Alianza Social Independiente 1",
+"detalle": "Frente a 2019: Liberal +1, De La U +1, Gente En +1, Cambio Radical -1, Colombia Renaciente -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Gibert Cartagena Rojas, Liberal), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -572,9 +572,9 @@
 "fam": {
 "conservador": 2,
 "liberal": 2,
-"centroderecha": 4,
+"centroderecha": 3,
 "independiente": 1,
-"verde": 2
+"verde": 3
 }
 },
 {
@@ -582,10 +582,10 @@
 "curules": 11,
 "fam": {
 "conservador": 2,
-"liberal": 2,
+"liberal": 3,
 "centroderecha": 3,
 "independiente": 2,
-"verde": 2
+"verde": 1
 }
 }
 ],

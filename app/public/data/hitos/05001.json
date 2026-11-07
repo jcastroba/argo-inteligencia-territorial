@@ -22,8 +22,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (21 curules): Centro Democrático 7, Conservador 3, Liberal 2, Independientes 2, Alianza Verde 2, Coalicion Cambio Radical - Mira 2, De La U 1, Estamos Listas Colombia 1, Todos Juntos 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (21 curules): Centro Democrático 8, Conservador 3, Liberal 2, Independientes 2, Alianza Verde 2, Coalicion Cambio Radical - Mira 1, De La U 1, Estamos Listas Colombia 1, Todos Juntos 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Alfredo Ramos, Centro Democrático), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -135,8 +135,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (21 curules): Creemos 8, Centro Democrático 5, Conservador 2, Liberal 1, Pacto Histórico 1, Alianza Verde 1, Juntos 1, Alianza Social Independiente 1, Independientes 1",
-"detalle": "Frente a 2019: Creemos +8, Juntos +1, Pacto Histórico +1, Alianza Social Independiente +1, Conservador -1, Estamos Listas Colombia -1, De La U -1, Liberal -1, Todos Juntos -1, Independientes -1, Alianza Verde -1, Coalicion Cambio Radical - Mira -2, Centro Democrático -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (21 curules): Creemos 7, Centro Democrático 5, Conservador 2, Independientes 2, Liberal 1, Pacto Histórico 1, Alianza Verde 1, Juntos 1, Alianza Social Independiente 1",
+"detalle": "Frente a 2019: Creemos +7, Pacto Histórico +1, Juntos +1, Alianza Social Independiente +1, Estamos Listas Colombia -1, Liberal -1, Coalicion Cambio Radical - Mira -1, Todos Juntos -1, Conservador -1, De La U -1, Alianza Verde -1, Centro Democrático -3. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Juan Carlos Upegui Vanegas, Independientes), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -621,12 +621,12 @@
 "anio": 2019,
 "curules": 21,
 "fam": {
-"derecha": 7,
+"derecha": 8,
 "conservador": 3,
 "liberal": 2,
 "progresista": 2,
 "verde": 2,
-"centroderecha": 3,
+"centroderecha": 2,
 "independiente": 2
 }
 },
@@ -634,11 +634,11 @@
 "anio": 2023,
 "curules": 21,
 "fam": {
-"centroderecha": 9,
+"centroderecha": 8,
 "derecha": 5,
 "conservador": 2,
 "liberal": 1,
-"progresista": 2,
+"progresista": 3,
 "verde": 2
 }
 }

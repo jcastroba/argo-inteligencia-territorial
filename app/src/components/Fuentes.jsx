@@ -3,7 +3,7 @@ export default function Fuentes({ f = [] }) {
   const list = (Array.isArray(f) ? f : [f]).filter(x => x && (x.url || typeof x === 'string'))
   if (!list.length) return <span className="chip" title="Sin fuente: no usar en informe">sin fuente</span>
   return (
-    <span className="small">
+    <span className="small fuentes">
       {list.map((s, i) => {
         const url = typeof s === 'string' ? s : s.url
         const label = typeof s === 'string' ? url : [s.medio, s.fecha].filter(Boolean).join(' · ') || url

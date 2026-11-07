@@ -32,8 +32,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (15 curules): Liberal 3, De La U 3, Alianza Verde 2, Cambio Radical 2, Coalicion Alianza Social Independiente -  Mira 2, Centro Democrático 1, Caldas Para Todos 1, Aico 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (15 curules): Liberal 3, De La U 3, Cambio Radical 3, Alianza Verde 2, Coalicion Alianza Social Independiente -  Mira 2, Centro Democrático 1, Caldas Para Todos 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Jorge Mario Rendon Velez, Cambio Radical), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -129,8 +129,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (15 curules): Profe Piolo Creamos 2, Creemos 2, Dialogo Ciudadano 2, Liberal 2, Cambio Radical 1, De La U 1, Conservador 1, Alianza Social Independiente 1, Centro Democratico - Mira 1, Alianza Verde 1, Nuevo Liberalismo 1",
-"detalle": "Frente a 2019: Dialogo Ciudadano +2, Profe Piolo Creamos +2, Creemos +2, Centro Democratico - Mira +1, Alianza Social Independiente +1, Conservador +1, Nuevo Liberalismo +1, Aico -1, Alianza Verde -1, Caldas Para Todos -1, Liberal -1, Centro Democrático -1, Cambio Radical -1, Coalicion Alianza Social Independiente -  Mira -2, De La U -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (15 curules): Creemos 3, Profe Piolo Creamos 2, Dialogo Ciudadano 2, Liberal 1, Cambio Radical 1, De La U 1, Conservador 1, Alianza Social Independiente 1, Centro Democratico - Mira 1, Alianza Verde 1, Nuevo Liberalismo 1",
+"detalle": "Frente a 2019: Creemos +3, Dialogo Ciudadano +2, Profe Piolo Creamos +2, Centro Democratico - Mira +1, Nuevo Liberalismo +1, Alianza Social Independiente +1, Conservador +1, Centro Democrático -1, Alianza Verde -1, Caldas Para Todos -1, De La U -2, Liberal -2, Cambio Radical -2, Coalicion Alianza Social Independiente -  Mira -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Raul Alejandro Mesa Correa, Creemos), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -600,11 +600,10 @@
 "curules": 15,
 "fam": {
 "liberal": 3,
-"centroderecha": 5,
+"centroderecha": 6,
 "verde": 4,
 "derecha": 1,
-"otros": 1,
-"independiente": 1
+"otros": 1
 }
 },
 {
@@ -612,8 +611,8 @@
 "curules": 15,
 "fam": {
 "independiente": 4,
-"centroderecha": 4,
-"liberal": 2,
+"centroderecha": 5,
+"liberal": 1,
 "conservador": 1,
 "verde": 2,
 "derecha": 1,

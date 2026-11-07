@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (13 curules): Conservador 3, Aico 2, De Reivindicacion Etnica\"Pre 2, Mais 1, Liberal 1, Ada 1, Polo Democrático 1, De La U 1, Cambio Radical 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (13 curules): Conservador 3, Aico 2, De Reivindicacion Etnica\"Pre 2, Mais 1, Liberal 1, Ada 1, Polo Democrático 1, De La U 1, Coalicion Unidos Podemos Mas Por Puerto Berrio 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Robinson Alberto Baena Zuluaga, Coalicion Unidos Podemos Mas Por Puerto Berrio), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -119,8 +119,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (13 curules): Liberal 3, Alianza Social Independiente 2, La Fuerza De La Paz 2, Conservador 2, Cambio Radical 1, Mais 1, Aico 1, Creemos 1",
-"detalle": "Frente a 2019: Liberal +2, La Fuerza De La Paz +2, Alianza Social Independiente +2, Creemos +1, Conservador -1, Polo Democrático -1, De La U -1, Ada -1, Aico -1, De Reivindicacion Etnica\"Pre -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (13 curules): Liberal 3, Alianza Social Independiente 2, La Fuerza De La Paz 2, Conservador 1, Cambio Radical 1, Mais 1, Aico 1, Creemos 1, Juntos Por La Gente 1",
+"detalle": "Frente a 2019: Liberal +2, La Fuerza De La Paz +2, Alianza Social Independiente +2, Creemos +1, Cambio Radical +1, Juntos Por La Gente +1, Aico -1, Polo Democrático -1, De La U -1, Coalicion Unidos Podemos Mas Por Puerto Berrio -1, Ada -1, De Reivindicacion Etnica\"Pre -2, Conservador -2. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Ivan Dario Laguna Zapata, Juntos Por La Gente), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -572,10 +572,10 @@
 "curules": 13,
 "fam": {
 "conservador": 3,
-"independiente": 5,
+"independiente": 6,
 "progresista": 2,
 "liberal": 1,
-"centroderecha": 2
+"centroderecha": 1
 }
 },
 {
@@ -585,9 +585,10 @@
 "liberal": 3,
 "verde": 2,
 "progresista": 3,
-"conservador": 2,
+"conservador": 1,
 "centroderecha": 2,
-"independiente": 1
+"independiente": 1,
+"otros": 1
 }
 }
 ],

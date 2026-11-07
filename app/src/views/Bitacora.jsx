@@ -69,8 +69,8 @@ export default function Bitacora({ params }) {
   const vis = notas.filter(n => !filtro || JSON.stringify(n).toLowerCase().includes(filtro.toLowerCase()))
 
   return (
-    <div className="grid" style={{ gridTemplateColumns: 'minmax(0,1fr) minmax(0,2fr)' }}>
-      <form className="panel grid" onSubmit={add} style={{ alignContent: 'start' }}>
+    <div className="grid cols-1-2">
+      <form className="panel grid sticky-col" onSubmit={add} style={{ alignContent: 'start', position: 'sticky', top: 0 }}>
         <p className="eyebrow">Nueva nota</p>
         <select value={f.tipo} onChange={e => setF({ ...f, tipo: e.target.value })} aria-label="Tipo">{TIPOS.map(t => <option key={t}>{t}</option>)}</select>
         <textarea rows={5} placeholder="Qué se dice, quién lo dice, contexto…" value={f.texto} onChange={e => setF({ ...f, texto: e.target.value })} aria-label="Texto" />

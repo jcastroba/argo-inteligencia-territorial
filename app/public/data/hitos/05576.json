@@ -14,8 +14,8 @@
 "fecha": "2019-10-27",
 "eleccion": "territoriales2019",
 "tipo": "concejo",
-"titulo": "2019 · Concejo (9 curules): Conservador 2, Cambio Radical 2, Liberal 2, De La U 1, Colombia Renaciente 1, Centro Democrático 1",
-"detalle": "Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2019 · Concejo (9 curules): Conservador 2, Cambio Radical 2, Liberal 1, De La U 1, Colombia Renaciente 1, Centro Democrático 1, Una Familia Llamada Pueblorrico 1",
+"detalle": "Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Flavio Enrique Fajardo Sierra, Una Familia Llamada Pueblorrico), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2019 Antioquia"
 },
 {
@@ -119,8 +119,8 @@
 "fecha": "2023-10-29",
 "eleccion": "territoriales2023",
 "tipo": "concejo",
-"titulo": "2023 · Concejo (7 curules): De La U 2, Centro Democrático 2, Conservador 1, Cambio Radical 1, Alianza Verde 1",
-"detalle": "Frente a 2019: De La U +1, Alianza Verde +1, Centro Democrático +1, Conservador -1, Colombia Renaciente -1, Cambio Radical -1, Liberal -2. Cifra repartidora con umbral del 50 % del cociente; número de curules inferido del tamaño máximo de lista inscrita.",
+"titulo": "2023 · Concejo (9 curules): De La U 2, Centro Democrático 2, Conservador 2, Cambio Radical 1, Alianza Verde 1, Transformamos Territorios 1",
+"detalle": "Frente a 2019: Centro Democrático +1, Transformamos Territorios +1, De La U +1, Alianza Verde +1, Liberal -1, Colombia Renaciente -1, Cambio Radical -1, Una Familia Llamada Pueblorrico -1. Cifra repartidora (umbral del 50 % del cociente) sobre N-1 curules; la otra es del segundo a la Alcaldía (Juan Fernando Ruiz Gallego, Transformamos Territorios), por el Estatuto de la Oposición. Curules inferidas de la lista más larga inscrita (Ley 1475, art. 28). Validación contra listas oficiales en research/09.",
 "fuente": "Registraduría MMV 2023-11-06"
 },
 {
@@ -546,19 +546,21 @@
 "fam": {
 "conservador": 2,
 "centroderecha": 3,
-"liberal": 2,
+"liberal": 1,
 "verde": 1,
-"derecha": 1
+"derecha": 1,
+"independiente": 1
 }
 },
 {
 "anio": 2023,
-"curules": 7,
+"curules": 9,
 "fam": {
 "centroderecha": 3,
 "derecha": 2,
-"conservador": 1,
-"verde": 1
+"conservador": 2,
+"verde": 1,
+"otros": 1
 }
 }
 ],

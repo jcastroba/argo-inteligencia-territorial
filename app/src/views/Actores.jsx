@@ -19,7 +19,7 @@ export default function Actores({ params }) {
     .filter(a => !fam || familiaDe(a.partido) === fam)
     .sort((a, b) => maxVotos(b) - maxVotos(a)), [actores, q, fam])
 
-  if (actores === undefined) return <div className="empty">Cargando actores…</div>
+  if (actores === undefined) return <div className="skeleton" role="status">Cargando actores…</div>
   if (!actores?.length) return <div className="empty">Aún no hay perfiles. Ejecute <span className="code">python -I scripts/build_actores.py</span>.</div>
 
   const sel = actores.find(a => a.id === params.id)
@@ -42,7 +42,7 @@ export default function Actores({ params }) {
           <thead><tr><th>Actor</th><th>Partido</th><th>Rol actual</th><th className="n">Votos</th><th className="n">Alertas</th></tr></thead>
           <tbody>
             {lista.map(a => (
-              <tr key={a.id} className="click" onClick={() => go('actores', { id: a.id })}>
+              <tr key={a.id} className="click" tabIndex={0} onClick={() => go('actores', { id: a.id })} onKeyDown={e => e.key === 'Enter' && go('actores', { id: a.id })}>
                 <td><span className="row" style={{ flexWrap: 'nowrap' }}><Avatar id={a.id} nombre={a.nombre} color={colorPartido(a.partido)} /><b>{a.nombre}</b></span></td>
                 <td><span className="dot" style={{ background: colorPartido(a.partido) }} /> {a.partido}</td>
                 <td className="small">{a.rol_actual}</td>
@@ -63,17 +63,19 @@ function Perfil({ a }) {
   const notas = notasDe(a.id)
   const fam = FAMILIAS[familiaDe(a.partido)]
   return (
-    <div className="grid" style={{ gridTemplateColumns: 'minmax(0,2fr) minmax(0,1fr)' }}>
-      <div className="grid">
+    <div className="grid cols-2-1">
+      <div className="grid" style={{ alignContent: 'start' }}>
         <div className="panel">
-          <button className="btn ghost" onClick={() => go('actores')}>← Todos</button>{' '}
-          <button className="btn ghost" onClick={() => go('red', { foco: a.id })}>Ver en la red</button>
-          <div className="row" style={{ marginTop: 12, alignItems: 'flex-start', flexWrap: 'nowrap', gap: 16 }}>
+          <div className="row">
+            <button className="btn ghost" onClick={() => go('actores')}>← Todos</button>
+            <button className="btn ghost" onClick={() => go('red', { foco: a.id })}>Ver en la red</button>
+          </div>
+          <div className="row" style={{ marginTop: 16, alignItems: 'flex-start', gap: 16 }}>
             <Avatar id={a.id} nombre={a.nombre} size={96} color={colorPartido(a.partido)} credito />
-            <div>
+            <div style={{ flex: '1 1 220px', minWidth: 0 }}>
               <p className="eyebrow">{a.rol_actual}</p>
               <h2 className="title">{a.nombre}</h2>
-              <p className="row small"><span className="dot" style={{ background: fam.color }} /> {a.partido} · <span className="muted">{fam.label}</span></p>
+              <p className="row small" style={{ gap: 6 }}><span className="dot" style={{ background: fam.color }} /> <b>{a.partido}</b> <span className="muted">· {fam.label}</span></p>
             </div>
           </div>
           <p>{a.resumen}</p>
@@ -166,7 +168,7 @@ function Pildora({ a, notas }) {
     notas.length && `Notas de bitácora: ${notas.length} (${notas.filter(n => !n.verificado).length} no verificadas).`,
   ].filter(Boolean)
   return (
-    <div className="panel" style={{ borderLeft: '3px solid var(--accent)' }}>
+    <div className="panel">
       <p className="eyebrow">Píldora para reunión</p>
       <ul className="small" style={{ paddingLeft: 18, margin: 0 }}>{texto.map((t, i) => <li key={i}>{t}</li>)}</ul>
       <button className="btn ghost" style={{ marginTop: 8 }} onClick={() => navigator.clipboard?.writeText(texto.join('\n'))}>Copiar</button>
