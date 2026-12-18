@@ -1,0 +1,214 @@
+{
+  "id": "marcos-daniel-pineda-garcia",
+  "nombre": "Marcos Daniel Pineda García",
+  "cedula": "78753191",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "facebook": "https://www.facebook.com/marcosdanielpinedag/",
+    "instagram": "https://www.instagram.com/marcosdanielpg/",
+    "x": "https://x.com/MarcosDanielPG",
+    "youtube": "https://www.youtube.com/c/MarcosDanielPG",
+    "tiktok": "https://www.tiktok.com/@marcosdanielpg"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "facebook",
+        "usuario": "marcosdanielpinedag",
+        "url": "https://www.facebook.com/marcosdanielpinedag/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4339",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@marcosdanielpg",
+        "url": "https://www.instagram.com/marcosdanielpg/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4339; insignia de verificación en Instagram",
+        "seguidores": 77500,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram https://www.instagram.com/marcosdanielpg/ (consultado 2026-12-10)"
+      },
+      {
+        "red": "x",
+        "usuario": "@MarcosDanielPG",
+        "url": "https://x.com/MarcosDanielPG",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4339",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "@MarcosDanielPG",
+        "url": "https://www.youtube.com/c/MarcosDanielPG",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4339",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@marcosdanielpg",
+        "url": "https://www.tiktok.com/@marcosdanielpg",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4339",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "IG 77,5K (redondeado)."
+  },
+  "resumen": "Administrador de empresas de Montería, de una familia política conservadora de Córdoba (sus padres Adolfo Pineda y Nora García fueron senadores). Fue dos veces alcalde de Montería (2008-2011 y 2016-2019), senador desde 2022 y presidente de la Comisión Quinta en 2024-2025; fue reelegido para 2026-2030. Su base es Córdoba, con unos 4.150 votos en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administración de Empresas",
+        "institucion": "Universidad Sergio Arboleda",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Comunicación y Gestión Política",
+        "institucion": "Universidad Complutense de Madrid",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Acción Política y Participación Ciudadana en el Estado de Derecho",
+        "institucion": "Universidad Francisco de Vitoria",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administrador de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "2008-01-01",
+      "hasta": "2011-12-31",
+      "cargo": "Alcalde de Montería",
+      "entidad": "Alcaldía de Montería",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4339&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marcos_Daniel_Pineda",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2016-01-01",
+      "hasta": "2019-12-31",
+      "cargo": "Alcalde de Montería",
+      "entidad": "Alcaldía de Montería",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4339&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marcos_Daniel_Pineda",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.elheraldo.co/cordoba/2016/12/20/marcos-pineda-de-monteria-elegido-alcalde-del-ano-312803/",
+          "medio": "El Heraldo",
+          "fecha": "2016-12-20"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República (Partido Conservador)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4339&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marcos_Daniel_Pineda",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2024-07",
+      "hasta": "2025-07",
+      "cargo": "Presidente de la Comisión Quinta",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/colombia/2024/07/24/dura-derrota-para-petro-en-el-senado-perdio-la-presidencia-de-la-comision-quinta-y-pacto-historico-hablo-de-traicion/",
+          "medio": "Infobae",
+          "fecha": "2024-07-24"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030 (Comisión Quinta)",
+      "entidad": "Senado de la República (Partido Conservador)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4339&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 90063,
+      "votos_antioquia": 4150,
+      "elegido": true,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

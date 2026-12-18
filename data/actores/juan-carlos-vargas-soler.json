@@ -1,0 +1,148 @@
+{
+  "id": "juan-carlos-vargas-soler",
+  "nombre": "Juan Carlos Vargas Soler",
+  "cedula": "91507646",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara, curul de paz CITREP 13 (Sur de Bolívar, incluye municipios de Antioquia) 2026-2030",
+  "partido": "Asociación de Productores de Cacao (Aprocasur)",
+  "familia_politica": "",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": []
+  },
+  "resumen": "Economista de la UIS nacido en Santa Rosa del Sur (Bolívar), de origen campesino. Fue gerente de la cooperativa financiera Coagrosur (2010-2020) y desde 2022 es representante de la curul de paz del sur de Bolívar, que incluye a Yondó (Antioquia); fue reelegido para 2026-2030 con el aval de la asociación cacaotera Aprocasur. Sus temas son las víctimas, la economía campesina y la implementación de los PDET.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Economía",
+        "institucion": "Universidad Industrial de Santander (UIS)",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Gestión de Proyectos",
+        "institucion": "Universidad Nacional Abierta y a Distancia (UNAD)",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Economía Social",
+        "institucion": "Universidad Nacional de General Sarmiento (Argentina)",
+        "anio": ""
+      }
+    ],
+    "profesion": "Economista"
+  },
+  "timeline": [
+    {
+      "desde": "2004",
+      "hasta": "2006",
+      "cargo": "Formulador de proyectos",
+      "entidad": "Programa de Desarrollo y Paz del Magdalena Medio",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-juan-carlos-vargas-soler/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-31"
+        }
+      ]
+    },
+    {
+      "desde": "2010",
+      "hasta": "2020",
+      "cargo": "Gerente general",
+      "entidad": "Cooperativa Financiera Coagrosur",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-juan-carlos-vargas-soler/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-31"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Representante a la Cámara, curul de paz CITREP 13 (sur de Bolívar)",
+      "entidad": "Cámara de Representantes (Aprocasur)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-juan-carlos-vargas-soler/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-31"
+        },
+        {
+          "url": "https://www.camara.gov.co/wp-content/uploads/2026/07/Representantes/representante-92/informes-de-gestion-legislativa/JUAN-CARLOS-VARGAS-2025-2026.pdf",
+          "medio": "Cámara de Representantes (informe de gestión 2025-2026)",
+          "fecha": "2026-07"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Representante a la Cámara 2026-2030, curul de paz CITREP 13 (Comisión Quinta)",
+      "entidad": "Cámara de Representantes (Aprocasur)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-juan-carlos-vargas-soler/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-31"
+        },
+        {
+          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/estos-son-los-16-elegidos-a-las-curules-de-paz",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": null,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "Asociación de Productores de Cacao (Aprocasur)",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ],
+      "nota": "Curul especial: votos no calculados en Argo; fuente: lista oficial del Congreso"
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "implementación de los PDET",
+      "postura": "a favor",
+      "evidencia": "Su informe de gestión 2025-2026 destaca el seguimiento a los PDET en el sur de Bolívar",
+      "fecha": "2026-07",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/wp-content/uploads/2026/07/Representantes/representante-92/informes-de-gestion-legislativa/JUAN-CARLOS-VARGAS-2025-2026.pdf",
+          "medio": "Cámara de Representantes (informe de gestión 2025-2026)",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

@@ -1,0 +1,154 @@
+{
+  "id": "juan-fernando-caicedo-callejas",
+  "nombre": "Juan Fernando Caicedo Callejas",
+  "cedula": "1110536544",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/juancaicedocal"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@juancaicedocal",
+        "url": "https://x.com/juancaicedocal",
+        "verificada": "oficial",
+        "evidencia": "Biografía: 'Senador por el Centro Democrático 2026-2030'; usuario con sus dos apellidos (Caicedo Callejas)",
+        "seguidores": 2763,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/juancaicedocal (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@juancaicedocal",
+        "url": "https://www.instagram.com/juancaicedocal/",
+        "verificada": "probable",
+        "evidencia": "Mismo usuario y nombre 'Juan Caicedo' que su X",
+        "seguidores": 821,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/juancaicedocal/ (metadatos públicos del perfil)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 20323,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/juancaicedocal (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 76,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/juancaicedocal/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Usa el nombre 'Juan Caicedo'; el usuario @juancaicedocal (Caicedo Callejas) y la bio 'Senador por el Centro Democrático 2026-2030' coinciden con el #13 de la lista cerrada del CD. Guaviare Estéreo lo cita como senador del CD. Descartado: @juancaicedo11 en Instagram (futbolista homónimo)."
+  },
+  "resumen": "Politólogo con estudios en negocios, trabajó con Álvaro Uribe en el Congreso y ha sido coordinador político del Centro Democrático. Llegó al Senado 2026-2030 en la lista cerrada del CD como parte de la renovación generacional del partido. Es hijo del político tolimense Juan Fernando Caicedo Lince; su peso en Antioquia viene del aparato uribista, no de votos propios.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ciencia Política",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Politólogo"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Asesor de Álvaro Uribe en el Congreso",
+      "entidad": "Senado de la República",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-juan-fernando-caicedo-callejas/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Coordinador político",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-juan-fernando-caicedo-callejas/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador 2026-2030 (Centro Democrático)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-juan-fernando-caicedo-callejas/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Emprendimiento juvenil",
+      "postura": "a favor",
+      "evidencia": "Propone formar a jóvenes en programación y fortalecer fondos para sus emprendimientos",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-juan-fernando-caicedo-callejas/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

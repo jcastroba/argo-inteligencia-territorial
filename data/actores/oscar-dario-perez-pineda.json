@@ -116,13 +116,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "CAMARA",
-      "votos": 52916,
+      "votos": 52920,
+      "votos_antioquia": 52920,
       "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
       "fuentes": [
         {
           "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
-          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
-          "fecha": "2026-03"
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -272,5 +274,60 @@
       ]
     }
   ],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@oscardarioperez",
+        "url": "https://x.com/oscardarioperez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil en camara.gov.co (https://www.camara.gov.co/representantes/oscar-dario-perez-pineda); bio: 'Representante a la @CamaraColombia por el @CeDemocratico'",
+        "seguidores": 12106,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "API pública vxtwitter (api.vxtwitter.com/oscardarioperez), campo followers_count, consultada 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@oscardarioperez",
+        "url": "https://www.instagram.com/oscardarioperez/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde camara.gov.co",
+        "seguidores": 15000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/oscardarioperez (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@oscardarioperezp",
+        "url": "https://www.facebook.com/oscardarioperezp",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde camara.gov.co",
+        "seguidores": 20059,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (oscardarioperezp), consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 19429,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/oscardarioperez",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 2754,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/oscardarioperez/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": ""
+  }
 }

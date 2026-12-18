@@ -1,0 +1,177 @@
+{
+  "id": "lina-marcela-garcia-ganan",
+  "nombre": "Lina Marcela García Gañan",
+  "cedula": "43208152",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "CR-LAU-MSN-OXI",
+  "familia_politica": "",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "facebook": "https://www.facebook.com/LinaGarciaG",
+    "x": "https://x.com/LinaGarciaGanan"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "facebook",
+        "usuario": "@LinaGarciaG",
+        "url": "https://www.facebook.com/LinaGarciaG",
+        "verificada": "oficial",
+        "evidencia": "Página 'Lina García Gañan' con bio 'Candidata a la Cámara de Representantes por Antioquia, Abogada Constitucionalista'",
+        "seguidores": 47331,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/LinaGarciaG (metadatos públicos de la página)"
+      },
+      {
+        "red": "x",
+        "usuario": "@LinaGarciaGanan",
+        "url": "https://x.com/LinaGarciaGanan",
+        "verificada": "oficial",
+        "evidencia": "Nombre 'Lina Garcia-Gañan', bio 'Abogada Constitucionalista, Ex Concejal, Ex Gerente @VIVAantioquia'",
+        "seguidores": 6913,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/LinaGarciaGanan (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@linagarciaganan",
+        "url": "https://www.instagram.com/linagarciaganan/",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Lina Garcia Gañán' y usuario con sus dos apellidos",
+        "seguidores": 29000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/linagarciaganan/ (metadatos públicos del perfil)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 11225,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/LinaGarciaGanan (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 2586,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/linagarciaganan/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Exconcejal de Medellín y exgerente de VIVA; candidata #117 de Cambio Radical a la Cámara por Antioquia (El Colombiano). Facebook: 'Candidata a la Cámara de Representantes por Antioquia'. Descartado: @linagarcia18 en Instagram ('Lina Marcela García Reyes')."
+  },
+  "resumen": "Abogada especialista en derecho constitucional. Fue gerente de la Empresa de Vivienda de Antioquia, VIVA (2017-2018), y concejal de Medellín elegida en 2019 por el Centro Democrático; en 2022 dejó el uribismo y se quedó en la coalición de Daniel Quintero. En 2026 fue candidata a la Cámara por Antioquia en la lista de Cambio Radical, La U, Salvación Nacional y Oxígeno, con 13.515 votos, sin ganar curul.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Derecho Constitucional",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogada"
+  },
+  "timeline": [
+    {
+      "desde": "2017",
+      "hasta": "2018-10",
+      "cargo": "Gerente",
+      "entidad": "Empresa de Vivienda de Antioquia (VIVA)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=211605",
+          "medio": "La Silla Vacía",
+          "fecha": "2023-10-27"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2023",
+      "cargo": "Concejal de Medellín",
+      "entidad": "Concejo de Medellín",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=211605",
+          "medio": "La Silla Vacía",
+          "fecha": "2023-10-27"
+        }
+      ]
+    },
+    {
+      "desde": "2024-07-29",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Fondo de Vivienda de Interes Social y Reforma Urbana - Valledupar",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026",
+      "hasta": "2026-03",
+      "cargo": "Candidata a la Cámara por Antioquia (no elegida)",
+      "entidad": "Coalición Cambio Radical-La U-Salvación Nacional-Oxígeno",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 13515,
+      "votos_antioquia": 13515,
+      "elegido": false,
+      "partido": "CR-LAU-MSN-OXI",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

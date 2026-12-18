@@ -1,0 +1,197 @@
+{
+  "id": "federico-jose-restrepo-posada",
+  "nombre": "Federico José Restrepo Posada",
+  "cedula": "70546837",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "AHORA COLOMBIA",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@FedericoRes",
+        "url": "https://x.com/FedericoRes",
+        "verificada": "probable",
+        "evidencia": "Nombre \"Federico Restrepo\", bio \"Ingeniero Civil\" (su profesión); medios han citado tuits de @FedericoRes; sin enlace oficial hallado",
+        "seguidores": 12409,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 4568,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Exgerente de EPM y aliado de Sergio Fajardo; candidato al Senado por Ahora Colombia (https://www.elcolombiano.com/antioquia/federico-restrepo-posada-anuncio-su-campana-al-senado-OH31410295). No se halló Instagram."
+  },
+  "resumen": "Ingeniero civil de la Facultad de Minas y aliado histórico de Sergio Fajardo. Fue director de Planeación de Medellín, gerente de EPM (2008-2012), cuando arrancó Hidroituango, y rector de la Universidad de Medellín (2023-2024). En 2026 fue candidato al Senado por Ahora Colombia y no salió elegido (7.185 votos; 3.852 en Antioquia). Tiene un proceso abierto en la Fiscalía por la licitación de Hidroituango.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ingeniería Civil",
+        "institucion": "Universidad Nacional de Colombia, Facultad de Minas",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Ingeniería (Hidrología y Recursos Hídricos)",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Ingeniero civil"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Ingeniero (23 años)",
+      "entidad": "Integral S.A.",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/federico-jose-restrepo-posada",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2004",
+      "hasta": "2007",
+      "cargo": "Director de Planeación de Medellín",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/federico-jose-restrepo-posada",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2008-04",
+      "hasta": "2012-01",
+      "cargo": "Gerente general",
+      "entidad": "Empresas Públicas de Medellín (EPM)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/federico-restrepo-posada-anuncio-su-campana-al-senado-OH31410295",
+          "medio": "El Colombiano",
+          "fecha": "2025-12"
+        }
+      ]
+    },
+    {
+      "desde": "2023",
+      "hasta": "2024",
+      "cargo": "Rector",
+      "entidad": "Universidad de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/federico-jose-restrepo-posada",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03",
+      "cargo": "Candidato al Senado (no elegido)",
+      "entidad": "Ahora Colombia",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/federico-restrepo-posada-anuncio-su-campana-al-senado-OH31410295",
+          "medio": "El Colombiano",
+          "fecha": "2025-12"
+        },
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 7185,
+      "votos_antioquia": 3852,
+      "elegido": false,
+      "partido": "AHORA COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "gobierno corporativo de empresas públicas",
+      "postura": "a favor de blindarlo",
+      "evidencia": "Propuso blindar los nombramientos en juntas directivas",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/federico-jose-restrepo-posada",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Proceso en la Fiscalía por presunto interés indebido en la contratación de Hidroituango",
+      "estado": "investigación",
+      "fecha": "s.f.",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/federico-jose-restrepo-posada",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "titulo": "Sanción fiscal de la Contraloría por Hidroituango, anulada por el Tribunal Administrativo de Antioquia",
+      "estado": "anulada",
+      "fecha": "s.f.",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/federico-jose-restrepo-posada",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

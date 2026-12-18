@@ -1,0 +1,71 @@
+{
+  "id": "claudia-patricia-hoyos-arismendi",
+  "nombre": "Claudia Patricia Hoyos Arismendi",
+  "cedula": "42890319",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "CREEMOS",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "@claudiahoyosa en IG es \"Claudia Hoyos Aristizábal\" (homónima). Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+  },
+  "resumen": "Candidatura a la Cámara de Representantes por Antioquia en 2026 con Creemos; obtuvo 2.747 votos según el escrutinio y no ganó curul.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2026",
+      "hasta": "2026-03",
+      "cargo": "Candidatura a la Cámara por Antioquia (no elegida)",
+      "entidad": "Creemos",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 2747,
+      "votos_antioquia": 2747,
+      "elegido": false,
+      "partido": "CREEMOS",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "nota": "Sin información pública adicional a 2026-12-10"
+}

@@ -1,0 +1,155 @@
+{
+  "id": "andres-felipe-gaviria-cano",
+  "nombre": "Andrés Felipe Gaviria Cano",
+  "cedula": "1152204610",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@andresgaviriacano",
+        "url": "https://www.instagram.com/andresgaviriacano/",
+        "verificada": "probable",
+        "evidencia": "Usuario con ambos apellidos; bio idéntica a la de X @AndresGaviriaC ('Politólogo | Gestión pública...')",
+        "seguidores": 6705,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/andresgaviriacano (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@AndresGaviriaC",
+        "url": "https://x.com/AndresGaviriaC",
+        "verificada": "probable",
+        "evidencia": "Misma bio que Instagram @andresgaviriacano",
+        "seguidores": 11468,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "API pública vxtwitter (api.vxtwitter.com/AndresGaviriaC), campo followers_count, consultada 2026-12-10",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 433,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/andresgaviriacano/",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "x",
+        "publicaciones_total": 129309,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/AndresGaviriaC",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Duda: Semana (feb-2026) lo describe como empresario antioqueño, n.º 106 en la lista CD a Cámara, mientras las cuentas se describen como 'Politólogo'; verificar. 129 mil publicaciones en X sugiere cuenta muy activa o de larga data."
+  },
+  "resumen": "Empresario antioqueño del sector privado, vinculado a la dirección del medio digital 360 Radio. Debutó en política como candidato a la Cámara por Antioquia en 2026 (n.º 106 del Centro Democrático), con un discurso de oposición al gobierno Petro, confianza jurídica y tributaria y renovación del uribismo. No fue elegido (unos 10.200 votos).",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": "Empresario"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Directivo",
+      "entidad": "360 Radio (medio digital)",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/definida-lista-camara-representantes-centro-democratico-antioquia-CP31582044",
+          "medio": "El Colombiano",
+          "fecha": "2025-12-06"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/candidatos-camara-antioquia-2026-centro-democratico-y-creemos-OC34143519",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-04"
+        }
+      ]
+    },
+    {
+      "desde": "2026-03-08",
+      "hasta": "2026-03-08",
+      "cargo": "Candidato a la Cámara por Antioquia, n.º 106 (no elegido)",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/definida-lista-camara-representantes-centro-democratico-antioquia-CP31582044",
+          "medio": "El Colombiano",
+          "fecha": "2025-12-06"
+        },
+        {
+          "url": "https://www.semana.com/politica/articulo/andres-gaviria-el-centro-democratico-sera-el-partido-mas-votado-en-antioquia/202613/",
+          "medio": "Semana",
+          "fecha": "2026-02-16"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 10199,
+      "votos_antioquia": 10199,
+      "elegido": false,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "política tributaria",
+      "postura": "simplificar el sistema tributario",
+      "evidencia": "Propone simplificar los impuestos, dar confianza jurídica y cuidar el gasto público",
+      "fecha": "2026-02-16",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/politica/articulo/andres-gaviria-el-centro-democratico-sera-el-partido-mas-votado-en-antioquia/202613/",
+          "medio": "Semana",
+          "fecha": "2026-02-16"
+        }
+      ]
+    },
+    {
+      "tema": "gobierno Petro",
+      "postura": "oposición",
+      "evidencia": "Afirma que su partido ha sido opositor 'desde el día uno'",
+      "fecha": "2026-02-16",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/politica/articulo/andres-gaviria-el-centro-democratico-sera-el-partido-mas-votado-en-antioquia/202613/",
+          "medio": "Semana",
+          "fecha": "2026-02-16"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

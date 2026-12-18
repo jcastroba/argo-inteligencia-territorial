@@ -1,0 +1,201 @@
+{
+  "id": "david-alejandro-barguil-assis",
+  "nombre": "David Alejandro Barguil Assis",
+  "cedula": "79939363",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/davidbarguil",
+    "instagram": "https://www.instagram.com/davidbarguil/",
+    "facebook": "https://www.facebook.com/share/1HfWYR8AUU/",
+    "tiktok": "https://www.tiktok.com/@david.barguil"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@davidbarguil",
+        "url": "https://x.com/davidbarguil",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8020); bio: 'Senador de la República de Colombia'",
+        "seguidores": 103165,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "API pública vxtwitter (api.vxtwitter.com/davidbarguil), campo followers_count, consultada 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@davidbarguil",
+        "url": "https://www.instagram.com/davidbarguil/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8020); insignia de verificación",
+        "seguidores": 80000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/davidbarguil (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": null,
+        "url": "https://www.facebook.com/share/1HfWYR8AUU/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8020) (enlace corto de Facebook, página 'David Barguil')",
+        "seguidores": 93018,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (https://www.facebook.com/share/1HfWYR8AUU/), consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@david.barguil",
+        "url": "https://www.tiktok.com/@david.barguil",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8020)",
+        "seguidores": 3194,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Datos públicos del embed tiktok.com/embed/@david.barguil (followerCount), consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 16113,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/davidbarguil",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 2538,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/davidbarguil/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": ""
+  },
+  "resumen": "Político conservador de Cereté (Córdoba), nacido en 1981. Fue representante por Córdoba (2010-2018), presidente del Partido Conservador (2014-2016), senador 2018-2022 y candidato presidencial conservador en 2022. Volvió al Senado en 2026 con 107.775 votos, de ellos unos 8.300 en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2010-07-20",
+      "hasta": "2018-07-19",
+      "cargo": "Representante a la Cámara por Córdoba",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=31522",
+          "medio": "La Silla Vacía",
+          "fecha": "2022"
+        }
+      ]
+    },
+    {
+      "desde": "2014-02",
+      "hasta": "2016-11",
+      "cargo": "Presidente del partido",
+      "entidad": "Partido Conservador Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Barguil",
+          "medio": "Wikipedia",
+          "fecha": "2023"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2022-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2018-2022/congresistas/senado/david-alejandro-barguil-assis",
+          "medio": "Universidad del Rosario",
+          "fecha": "2022"
+        }
+      ]
+    },
+    {
+      "desde": "2021",
+      "hasta": "2022",
+      "cargo": "Precandidato presidencial",
+      "entidad": "Partido Conservador Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elpais.com.co/colombia/david-barguil-fue-elegido-como-candidato-presidencial-del-partido-conservador.html",
+          "medio": "El País Cali",
+          "fecha": "2021"
+        }
+      ]
+    },
+    {
+      "desde": "2024-04-08",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Contraloria General de la República",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8020&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 107775,
+      "votos_antioquia": 8301,
+      "elegido": true,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

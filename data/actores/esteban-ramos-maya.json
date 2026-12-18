@@ -1,7 +1,7 @@
 {
   "id": "esteban-ramos-maya",
   "nombre": "Esteban Ramos Maya",
-  "cedula": "",
+  "cedula": "71314837",
   "tipo": "persona",
   "rol_actual": "Exgerente de la FLA; posible aspirante a la Gobernación de Antioquia",
   "partido": "Sin aval definido (cercano al uribismo)",
@@ -140,5 +140,32 @@
   "financiacion": [],
   "alertas": [],
   "controversias": [],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@EstebanRamosM",
+        "url": "https://x.com/EstebanRamosM",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Esteban Ramos', bio 'Economista y administrador de empresas, especialista en finanzas'; sin confirmación de fuente oficial o medio",
+        "seguidores": 4266,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/EstebanRamosM (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 3869,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/EstebanRamosM (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Cuenta de X solo probable: ningún medio ni la FLA la citan como suya; se registra por coincidencia de nombre, usuario (Ramos M.) y perfil profesional. Instagram @estebanramosm (12 seguidores) no se atribuye."
+  }
 }

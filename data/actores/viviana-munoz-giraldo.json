@@ -1,0 +1,98 @@
+{
+  "id": "viviana-munoz-giraldo",
+  "nombre": "Viviana Muñoz Giraldo",
+  "cedula": "43275274",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "CREEMOS",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Candidata de Creemos (El Colombiano). @VivianaMunozG (X, 2 seguidores) y @vivianamunozg (IG) no tienen evidencia de ser ella. Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+  },
+  "resumen": "Candidata a la Cámara por Antioquia en 2026 por Creemos, el movimiento de Federico Gutiérrez (número 109 de la lista); obtuvo 8.157 votos y no salió elegida.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2022-09-29",
+      "hasta": "",
+      "cargo": "Contralor auxiliar",
+      "entidad": "Contraloria Distrital de Medellín",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-09-29",
+      "hasta": "",
+      "cargo": "Subcontralor",
+      "entidad": "Contraloria Distrital de Medellín",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2025-02-10",
+      "hasta": "2025-05-15",
+      "cargo": "Director administrativo o financiero o técnico u operativo",
+      "entidad": "Contraloria Distrital de Medellín",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 8157,
+      "votos_antioquia": 8157,
+      "elegido": false,
+      "partido": "CREEMOS",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "nota": "Sin información pública adicional a 2026-12-10",
+  "actualizado": "2026-12-10"
+}

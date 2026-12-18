@@ -1,0 +1,223 @@
+{
+  "id": "paola-andrea-holguin-moreno",
+  "nombre": "Paola Andrea Holguín Moreno",
+  "cedula": "43585559",
+  "tipo": "persona",
+  "rol_actual": "Ministra de las Culturas, las Artes y los Saberes",
+  "partido": "Sin partido (renunció al Centro Democrático en junio de 2026)",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Comunicadora nacida en Medellín, asesora presidencial de Álvaro Uribe en 2003 y senadora del Centro Democrático por tres periodos (2014-2026). En junio de 2026 renunció al partido y a su curul, y desde agosto es ministra de Cultura de Abelardo de la Espriella. Pesa en las regionales de Antioquia 2027 como madrina del uribismo cercano al gobierno; seguir en el cargo después de octubre de 2026 complicaría una candidatura propia (inferencia, sin concepto jurídico).",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Comunicación Social - Periodismo",
+        "institucion": "Universidad Pontificia Bolivariana",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Estudios Políticos",
+        "institucion": "Universidad Pontificia Bolivariana",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Seguridad y Defensa Nacional",
+        "institucion": "Escuela Superior de Guerra",
+        "anio": ""
+      }
+    ],
+    "profesion": "Comunicadora social y periodista"
+  },
+  "timeline": [
+    {
+      "desde": "2003",
+      "hasta": "",
+      "cargo": "Asesora presidencial",
+      "entidad": "Presidencia de la República (gobierno Uribe)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "desde": "2014-07-20",
+      "hasta": "2026-06",
+      "cargo": "Senadora de la República (tres periodos)",
+      "entidad": "Senado",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        },
+        {
+          "url": "https://www.noticiascaracol.com/politica/paola-holguin-es-designada-como-ministra-de-cultura-por-abelardo-de-la-espriella-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-07-17"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "",
+      "cargo": "Ministro",
+      "entidad": "Ministerio de las Culturas, las Artes y los Saberes",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2026-08-11",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "electo"
+    },
+    {
+      "desde": "2026-08-07",
+      "hasta": "",
+      "cargo": "Ministra de las Culturas, las Artes y los Saberes",
+      "entidad": "Ministerio de Cultura",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.noticiascaracol.com/politica/paola-holguin-es-designada-como-ministra-de-cultura-por-abelardo-de-la-espriella-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2026/7/paola-holguin-sera-la-proxima-ministra-de-cultura-viene-de-renunciar-al-centro-democratico",
+          "medio": "Cambio",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2026-06-19",
+      "cargo": "Militante y precandidata presidencial",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elheraldo.co/politica/2026/06/19/paola-holguin-renuncia-al-centro-democratico-y-a-su-curul-en-el-senado/",
+          "medio": "El Heraldo",
+          "fecha": "2026-06-19"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "alvaro-uribe-velez",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "El Colombiano describe a Uribe como su mentor político; fue su asesora presidencial",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "con": "federico-gutierrez-zuluaga",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Cercana al alcalde; fueron socios en una consultora de seguridad",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "con": "Abelardo de la Espriella",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "La designó ministra de Cultura",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.noticiascaracol.com/politica/paola-holguin-es-designada-como-ministra-de-cultura-por-abelardo-de-la-espriella-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@PaolaHolguin",
+        "url": "https://x.com/PaolaHolguin",
+        "verificada": "probable",
+        "evidencia": "Bio: 'Ministra de Cultura de Colombia... Senadora de Colombia 2014-18, 2018-22, 2022-26'",
+        "seguidores": 270061,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": []
+  },
+  "origen": "gobierno_nacional.csv"
+}

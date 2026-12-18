@@ -1,0 +1,145 @@
+{
+  "id": "david-toledo-ospina",
+  "nombre": "David Toledo Ospina",
+  "cedula": "1036685974",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/DavidToledoOsp",
+    "facebook": "https://www.facebook.com/davidtoledoosp"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@DavidToledoOsp",
+        "url": "https://x.com/DavidToledoOsp",
+        "verificada": "oficial",
+        "evidencia": "Bio 'Abogado @eafit, Vicepresidente @medellincuentaconmigo'; publica su candidatura 'CD #116' a la Cámara (https://x.com/DavidToledoOsp/status/2016266553126486228)",
+        "seguidores": 23293,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/DavidToledoOsp (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "facebook",
+        "usuario": "@davidtoledoosp",
+        "url": "https://www.facebook.com/davidtoledoosp",
+        "verificada": "oficial",
+        "evidencia": "Página 'David Toledo Ospina' con la misma bio que su X",
+        "seguidores": 53725,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/davidtoledoosp (metadatos públicos de la página)"
+      },
+      {
+        "red": "instagram",
+        "usuario": "@davidtoledoosp",
+        "url": "https://www.instagram.com/davidtoledoosp/",
+        "verificada": "probable",
+        "evidencia": "Mismo usuario y nombre que su X y Facebook",
+        "seguidores": 69000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/davidtoledoosp/ (metadatos públicos del perfil)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 5765,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/DavidToledoOsp (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 587,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/davidtoledoosp/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [
+      {
+        "red": "x",
+        "fecha": null,
+        "url": null,
+        "resumen": "Video viral en el que encara a la aspirante al Senado Sandra Ramírez (Comunes) en un evento en EAFIT",
+        "por_que": "viral; EAFIT se pronunció",
+        "fuente": "https://x.com/Teleantioquia/status/2027516834283479062"
+      }
+    ],
+    "nota": "Segunda pasada. Candidato #116 del Centro Democrático a la Cámara por Antioquia 2026; abogado de EAFIT, vicepresidente de Medellín Cuenta Conmigo. Teleantioquia cubrió su confrontación viral con Sandra Ramírez en EAFIT."
+  },
+  "resumen": "Activista del Centro Democrático en Medellín, conocido por su participación en el movimiento de revocatoria contra el exalcalde Daniel Quintero y cercano al concejal Andrés Rodríguez ('El Gury'). Fue candidato a la Cámara por Antioquia en 2026 (n.º 116 del CD) y no fue elegido, con unos 19.400 votos.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2026-03-08",
+      "hasta": "2026-03-08",
+      "cargo": "Candidato a la Cámara por Antioquia, n.º 116 (no elegido)",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/definida-lista-camara-representantes-centro-democratico-antioquia-CP31582044",
+          "medio": "El Colombiano",
+          "fecha": "2025-12-06"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 19428,
+      "votos_antioquia": 19428,
+      "elegido": false,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "revocatoria del alcalde Daniel Quintero",
+      "postura": "a favor",
+      "evidencia": "Fue activo en el movimiento de revocatoria contra Quintero",
+      "fecha": "2025-12-06",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/definida-lista-camara-representantes-centro-democratico-antioquia-CP31582044",
+          "medio": "El Colombiano",
+          "fecha": "2025-12-06"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

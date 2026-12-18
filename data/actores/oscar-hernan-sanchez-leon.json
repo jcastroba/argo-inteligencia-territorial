@@ -1,0 +1,263 @@
+{
+  "id": "oscar-hernan-sanchez-leon",
+  "nombre": "Óscar Hernán Sánchez León",
+  "cedula": "11435997",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO LIBERAL COLOMBIANO",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/OscarSanchez10_",
+    "instagram": "https://www.instagram.com/oscarsanchezsenador10/",
+    "facebook": "https://www.facebook.com/OscarSanchezSenador10",
+    "tiktok": "https://www.tiktok.com/@oscarsanchezzl1",
+    "web": "https://www.oscarsanchezleon.com"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@OscarSanchez10_",
+        "url": "https://x.com/OscarSanchez10_",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7953)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@oscarsanchezsenador10",
+        "url": "https://www.instagram.com/oscarsanchezsenador10/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7953)",
+        "seguidores": 11000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/oscarsanchezsenador10 (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@OscarSanchezSenador10",
+        "url": "https://www.facebook.com/OscarSanchezSenador10",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7953)",
+        "seguidores": 26758,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (OscarSanchezSenador10), consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@oscarsanchezzl1",
+        "url": "https://www.tiktok.com/@oscarsanchezzl1",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7953) (contador no legible)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "web",
+        "usuario": null,
+        "url": "https://www.oscarsanchezleon.com",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7953)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 3899,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/oscarsanchezsenador10/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Seguidores en X y TikTok no medidos."
+  },
+  "resumen": "Abogado de Facatativá (Cundinamarca), del Partido Liberal (ala de César Gaviria). Fue personero de Bojacá y Facatativá, alcalde de Facatativá (2008-2011), gerente de la Beneficencia de Cundinamarca y tres veces representante a la Cámara (2014-2026), donde presidió la Comisión Primera en 2023-2024. Es senador 2026-2030 (Comisión Primera); su base es Cundinamarca, con votación menor en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "Universidad Libre",
+        "anio": ""
+      },
+      {
+        "titulo": "Especializaciones en Derecho Constitucional, Derecho Administrativo, Gerencia Pública y Control Fiscal",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "1998",
+      "hasta": "",
+      "cargo": "Personero de Bojacá",
+      "entidad": "Personería de Bojacá",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-sanchez-leon/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2004",
+      "hasta": "",
+      "cargo": "Personero de Facatativá",
+      "entidad": "Personería de Facatativá",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-sanchez-leon/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2008-01-01",
+      "hasta": "2011-12-31",
+      "cargo": "Alcalde de Facatativá",
+      "entidad": "Alcaldía de Facatativá",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-sanchez-leon/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        },
+        {
+          "url": "https://www.camara.gov.co/representantes/oscar-hernan-sanchez-leon",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2013",
+      "cargo": "Gerente",
+      "entidad": "Beneficencia de Cundinamarca",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-sanchez-leon/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2014-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Representante a la Cámara por Cundinamarca (tres periodos)",
+      "entidad": "Cámara de Representantes (Partido Liberal)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-sanchez-leon/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        },
+        {
+          "url": "https://www.camara.gov.co/representantes/oscar-hernan-sanchez-leon",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2023-07-20",
+      "hasta": "2024-07-20",
+      "cargo": "Presidente de la Comisión Primera",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-sanchez-leon/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030 (Comisión Primera)",
+      "entidad": "Senado de la República (Partido Liberal)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-sanchez-leon/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 105587,
+      "votos_antioquia": 1173,
+      "elegido": true,
+      "partido": "PARTIDO LIBERAL COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "gobierno Petro",
+      "postura": "independiente",
+      "evidencia": "Se mantuvo en la independencia que el Partido Liberal declaró frente al gobierno Petro",
+      "fecha": "2026-08-12",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-sanchez-leon/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Cuestionado por asistir a una reunión con el entonces contralor Felipe Córdoba y otros congresistas en la que, según la prensa, se buscaban pactar artículos de ley",
+      "estado": "polémica pública; sin proceso judicial conocido",
+      "fecha": "2021",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-sanchez-leon/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

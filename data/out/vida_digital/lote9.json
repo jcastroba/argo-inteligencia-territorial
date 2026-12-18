@@ -1,0 +1,688 @@
+[
+ {
+  "nombre": "Gustavo Francisco Petro Urrego",
+  "cedula": "",
+  "actor_id": "gustavo-petro-urrego",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@petrogustavo",
+    "url": "https://x.com/petrogustavo",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022); bio: 'Presidente de la República de Colombia 2022 - 2026'; activa desde 2009",
+    "seguidores": 9135597,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://api.vxtwitter.com/petrogustavo"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@gustavopetrourrego",
+    "url": "https://www.instagram.com/gustavopetrourrego/",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022)",
+    "seguidores": 3000000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/gustavopetrourrego/ (og:description del perfil público)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "GustavoPetroUrrego",
+    "url": "https://www.facebook.com/GustavoPetroUrrego",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@gustavopetrooficial",
+    "url": "https://www.tiktok.com/@gustavopetrooficial",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": "UCHAnpr1IrQjhDpe7_oj97Ww",
+    "url": "https://www.youtube.com/channel/UCHAnpr1IrQjhDpe7_oj97Ww",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "threads",
+    "usuario": "@gustavopetrourrego",
+    "url": "https://www.threads.net/@gustavopetrourrego",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "web",
+    "usuario": "gustavopetro.co",
+    "url": "https://gustavopetro.co/",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 168089,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://api.vxtwitter.com/petrogustavo",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 5116,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://www.instagram.com/gustavopetrourrego/ (og:description del perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Expresidente (2022-2026). Seguidores de Instagram redondeados por Instagram ('3M'). Facebook/TikTok/YouTube sin cifra pública obtenida en esta pasada."
+ },
+ {
+  "nombre": "Abelardo Gabriel de la Espriella Otero",
+  "cedula": "",
+  "actor_id": "abelardo-de-la-espriella",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@ABDELAESPRIELLA",
+    "url": "https://x.com/ABDELAESPRIELLA",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q137204778, https://www.wikidata.org/wiki/Q137204778); bio: 'Presidente de la República de Colombia'",
+    "seguidores": 605811,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://api.vxtwitter.com/ABDELAESPRIELLA"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@tigredelaespriella",
+    "url": "https://www.instagram.com/tigredelaespriella/",
+    "verificada": "oficial",
+    "evidencia": "Presidencia anunció el 3-dic-2026 (@infopresidencia) que adopta @tigredelaespriella como usuario oficial en redes; Portafolio: https://www.portafolio.co/economia/gobierno/de-la-espriella-consolida-su-marca-digital-y-adopta-tigredelaespriella-como-usuario-oficial-en-redes-sociales-507673; nombre de perfil 'ABELARDO DE LA ESPRIELLA'",
+    "seguidores": 4000000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/tigredelaespriella/ (og:description del perfil público)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "DELAESPRIELLAstyle",
+    "url": "https://www.facebook.com/DELAESPRIELLAstyle",
+    "verificada": "probable",
+    "evidencia": "Registrada en Wikidata (Q137204778, https://www.wikidata.org/wiki/Q137204778); registro previo al cambio de usuario del 3-dic-2026, puede haber migrado a tigredelaespriella",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@delaespriella_style",
+    "url": "https://www.tiktok.com/@delaespriella_style",
+    "verificada": "probable",
+    "evidencia": "Registrada en Wikidata (Q137204778, https://www.wikidata.org/wiki/Q137204778); registro previo al cambio de usuario del 3-dic-2026",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": "UCZZLf7AbWRJd9OpISiVFtfw",
+    "url": "https://www.youtube.com/channel/UCZZLf7AbWRJd9OpISiVFtfw",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q137204778, https://www.wikidata.org/wiki/Q137204778)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 6747,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://api.vxtwitter.com/ABDELAESPRIELLA",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 1445,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://www.instagram.com/tigredelaespriella/ (og:description del perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [
+   {
+    "red": "x",
+    "fecha": "2026-11-07",
+    "descripcion": "Mensaje de respaldo al director del Dapre Carlos Ríos tras hallazgo de tres personas con antecedentes en su casa ('quien se mete con Carlos Ríos se mete con el Presidente')",
+    "url": "https://minuto60.com/politica/espriella-lanza-advertencia-tras-caso-carlos-rios-dapre/18517"
+   },
+   {
+    "red": "x",
+    "fecha": "2026-12-03",
+    "descripcion": "Comunicado de Presidencia: adopta @tigredelaespriella como usuario oficial unificado",
+    "url": "https://www.lasillavacia.com/en-vivo/tigredelaespriella-el-presidente-unifica-su-marca-en-redes/"
+   }
+  ],
+  "nota": "Presidente de la República desde ago-2026. @delaespriella_style ya no responde en Instagram (migrado a @tigredelaespriella). En X sigue @ABDELAESPRIELLA (X limita usuarios a 15 caracteres). Cifra de IG redondeada por Instagram ('4M')."
+ },
+ {
+  "nombre": "Andrés Julián Rendón Cardona",
+  "cedula": "",
+  "actor_id": "andres-julian-rendon-cardona",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@AndresJRendonC",
+    "url": "https://x.com/AndresJRendonC",
+    "verificada": "oficial",
+    "evidencia": "Bio: 'Gobernador de Antioquia 2024 - 2027. Alcalde de Rionegro 2016 - 2019'; activa desde 2010",
+    "seguidores": 76024,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://api.vxtwitter.com/AndresJRendonC"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@andresjrendonc",
+    "url": "https://www.instagram.com/andresjrendonc/",
+    "verificada": "probable",
+    "evidencia": "Nombre de perfil 'Andrés Julián Rendón Cardona', mismo usuario que su X, volumen coherente",
+    "seguidores": 372000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/andresjrendonc/ (og:description del perfil público)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 26176,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://api.vxtwitter.com/AndresJRendonC",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 5066,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://www.instagram.com/andresjrendonc/ (og:description del perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Wikidata (Q123264960) no registra redes. Facebook/TikTok no confirmados en esta pasada."
+ },
+ {
+  "nombre": "Álvaro Uribe Vélez",
+  "cedula": "",
+  "actor_id": "alvaro-uribe-velez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@AlvaroUribeVel",
+    "url": "https://x.com/AlvaroUribeVel",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q187413, https://www.wikidata.org/wiki/Q187413); bio: 'cuenta oficial de Twitter de Álvaro Uribe Vélez'",
+    "seguidores": 4964309,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://api.vxtwitter.com/AlvaroUribeVel"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@alvarouribevelez",
+    "url": "https://www.instagram.com/alvarouribevelez/",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q187413, https://www.wikidata.org/wiki/Q187413)",
+    "seguidores": 2000000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/alvarouribevelez/ (og:description del perfil público)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "AlvaroUribeVel",
+    "url": "https://www.facebook.com/AlvaroUribeVel",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q187413, https://www.wikidata.org/wiki/Q187413)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "threads",
+    "usuario": "@alvarouribevelez",
+    "url": "https://www.threads.net/@alvarouribevelez",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q187413, https://www.wikidata.org/wiki/Q187413)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "web",
+    "usuario": "alvarouribevelez.com.co",
+    "url": "https://alvarouribevelez.com.co",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q187413, https://www.wikidata.org/wiki/Q187413)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 100738,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://api.vxtwitter.com/AlvaroUribeVel",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 11000,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://www.instagram.com/alvarouribevelez/ (og:description del perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Cifras de IG redondeadas por Instagram ('2M' seguidores, '11K' publicaciones)."
+ },
+ {
+  "nombre": "Federico Andrés Gutiérrez Zuluaga",
+  "cedula": "",
+  "actor_id": "federico-gutierrez-zuluaga",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@FicoGutierrez",
+    "url": "https://x.com/FicoGutierrez",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q19722000, https://www.wikidata.org/wiki/Q19722000); bio: 'Alcalde de Medellín'",
+    "seguidores": 1222621,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://api.vxtwitter.com/FicoGutierrez"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@ficogutierrez",
+    "url": "https://www.instagram.com/ficogutierrez/",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q19722000, https://www.wikidata.org/wiki/Q19722000)",
+    "seguidores": 1000000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/ficogutierrez/ (og:description del perfil público)"
+   },
+   {
+    "red": "web",
+    "usuario": "federicogutierrez.com",
+    "url": "http://www.federicogutierrez.com/",
+    "verificada": "probable",
+    "evidencia": "Registrada en Wikidata (Q19722000, https://www.wikidata.org/wiki/Q19722000); dominio de campañas anteriores",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 54882,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://api.vxtwitter.com/FicoGutierrez",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 8155,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://www.instagram.com/ficogutierrez/ (og:description del perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Alcalde de Medellín 2024-2027. Cifra de IG redondeada ('1M'). Facebook/TikTok no confirmados en esta pasada."
+ },
+ {
+  "nombre": "Héctor Londoño Restrepo",
+  "cedula": "",
+  "actor_id": "hector-londono",
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "No se halló cuenta oficial en X/Instagram/Facebook ni mención en medios; candidatos @HectorLondonoR y @hectorlondonor no existen en X. Perfil de baja exposición digital (jefe político del liberalismo de Envigado)."
+ },
+ {
+  "nombre": "Julián Peinado",
+  "cedula": "",
+  "actor_id": "julian-peinado",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@JulianPeinadoR",
+    "url": "https://x.com/JulianPeinadoR",
+    "verificada": "oficial",
+    "evidencia": "Bio: 'Congresista gracias al apoyo de 83.214 antioqueños. #Liberal'; activa desde 2015",
+    "seguidores": 5983,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://api.vxtwitter.com/JulianPeinadoR"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@julianpeinador",
+    "url": "https://www.instagram.com/julianpeinador/",
+    "verificada": "probable",
+    "evidencia": "Nombre de perfil 'Julián Peinado R', mismo usuario que su X",
+    "seguidores": 15000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/julianpeinador/ (og:description del perfil público)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 5141,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://api.vxtwitter.com/JulianPeinadoR",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 1022,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://www.instagram.com/julianpeinador/ (og:description del perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "@JulianPeinado en X es un homónimo (152 seguidores, perfil de datos). Bio de X aún lo presenta como congresista (periodo terminó en 2026)."
+ },
+ {
+  "nombre": "Carlos Andrés Trujillo González",
+  "cedula": "",
+  "actor_id": "carlos-andres-trujillo-gonzalez",
+  "cuentas": [
+   {
+    "red": "web",
+    "usuario": "trujillosenador.com",
+    "url": "https://trujillosenador.com/",
+    "verificada": "oficial",
+    "evidencia": "Listada en su ficha oficial del Senado: https://www.senado.gov.co/index.php/component/sppagebuilder/?id=432&view=page",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Noticias RCN (2022) acreditó fotos a '@SenadorTrujillo/Twitter', pero ese usuario ya no existe en X (404 en api.vxtwitter.com, 2026-12-10). Minuto60 reporta que anunció por Instagram su aspiración a la Alcaldía de Itagüí, sin dar el usuario; no se pudo confirmar. @carlosatrujillo y @CarlosTrujilloG en X son homónimos."
+ },
+ {
+  "nombre": "Julián Bedoya Pulgarín",
+  "cedula": "",
+  "actor_id": "julian-bedoya",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@JulianBedoyaGo",
+    "url": "https://x.com/JulianBedoyaGo",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Julián Bedoya Pulgarín'; post incrustado y citado por El Universal (14-sep-2026): https://www.eluniversal.com.co/politica/2026/09/14/no-negocio-cargos-ni-cuotas-julian-bedoya-responde-a-de-la-espriella/",
+    "seguidores": 4816,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://api.vxtwitter.com/JulianBedoyaGo"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@julianbedoyapulgarin",
+    "url": "https://www.instagram.com/julianbedoyapulgarin/",
+    "verificada": "probable",
+    "evidencia": "Nombre de perfil 'Julián Bedoya Pulgarín', volumen coherente",
+    "seguidores": 18000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/julianbedoyapulgarin/ (og:description del perfil público)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 3979,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://api.vxtwitter.com/JulianBedoyaGo",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 953,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://www.instagram.com/julianbedoyapulgarin/ (og:description del perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [
+   {
+    "red": "x",
+    "fecha": "2026-09-14",
+    "descripcion": "Respuesta al presidente Abelardo de la Espriella: 'No negocio cargos ni cuotas'",
+    "url": "https://www.eluniversal.com.co/politica/2026/09/14/no-negocio-cargos-ni-cuotas-julian-bedoya-responde-a-de-la-espriella/"
+   }
+  ],
+  "nota": "@JulianBedoyaP en X es un homónimo (51 seguidores)."
+ },
+ {
+  "nombre": "Erasmo Elías Zuleta Bechara",
+  "cedula": "",
+  "actor_id": "erasmo-zuleta-bechara",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@ErasmoZB",
+    "url": "https://x.com/ErasmoZB",
+    "verificada": "oficial",
+    "evidencia": "Bio: 'Gobernador 2024-2027'; Infobae acredita fotos a 'Erasmo Zuleta Bechara (@ErasmoZB) | Vía X'",
+    "seguidores": 25692,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://api.vxtwitter.com/ErasmoZB"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@erasmozb",
+    "url": "https://www.instagram.com/erasmozb/",
+    "verificada": "probable",
+    "evidencia": "Nombre de perfil 'Erasmo Zuleta Bechara', mismo usuario que su X",
+    "seguidores": 243000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/erasmozb/ (og:description del perfil público)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 8144,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://api.vxtwitter.com/ErasmoZB",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 1273,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://www.instagram.com/erasmozb/ (og:description del perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [
+   {
+    "red": "x",
+    "fecha": "2026-02-10",
+    "descripcion": "Respuesta a Petro por culpar a Urrá de las inundaciones: 'no busquen culpables aguas arriba'",
+    "url": "https://www.infobae.com/colombia/2026/02/10/gobernador-de-cordoba-respondio-a-petro-tras-culpar-a-la-hidroelectrica-de-urra-por-inundaciones-en-la-region-no-busquen-culpables-aguas-arriba/"
+   }
+  ],
+  "nota": "Gobernador de Córdoba 2024-2027. El medio de la publicación destacada (Infobae) no se verificó si es trino o declaración; enlazado como reportado."
+ },
+ {
+  "nombre": "Alfredo Ramos Maya",
+  "cedula": "",
+  "actor_id": "alfredo-ramos-maya",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@AlfredoRamosM",
+    "url": "https://x.com/AlfredoRamosM",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q17462492, https://www.wikidata.org/wiki/Q17462492); nombre 'Alfredo Ramos Maya'; activa desde 2009",
+    "seguidores": 180785,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://api.vxtwitter.com/AlfredoRamosM"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@alfredoramosmaya",
+    "url": "https://www.instagram.com/alfredoramosmaya/",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q17462492, https://www.wikidata.org/wiki/Q17462492)",
+    "seguidores": 17000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/alfredoramosmaya/ (og:description del perfil público)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "AlfredoRamosOficial",
+    "url": "https://www.facebook.com/AlfredoRamosOficial",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q17462492, https://www.wikidata.org/wiki/Q17462492)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "threads",
+    "usuario": "@alfredoramosmaya",
+    "url": "https://www.threads.net/@alfredoramosmaya",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q17462492, https://www.wikidata.org/wiki/Q17462492)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 12056,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://api.vxtwitter.com/AlfredoRamosM",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 1055,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://www.instagram.com/alfredoramosmaya/ (og:description del perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": ""
+ },
+ {
+  "nombre": "Vicente Blel Saad",
+  "cedula": "",
+  "actor_id": "vicente-blel-saad",
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "No se halló cuenta oficial en X/Instagram/Facebook ni mención en medios; @VicenteBlel y @VicenteBlelS no existen en X. Las cuentas citadas por medios corresponden a su hijo, el exgobernador Vicente Blel Scaff."
+ },
+ {
+  "nombre": "José Manuel Restrepo Abondano",
+  "cedula": "",
+  "actor_id": "jose-manuel-restrepo-abondano",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@jrestrp",
+    "url": "https://x.com/jrestrp",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q55813470, https://www.wikidata.org/wiki/Q55813470); bio: 'Vicepresidente de la República de Colombia. #PatriaMilagro'",
+    "seguidores": 217024,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://api.vxtwitter.com/jrestrp"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 45896,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://api.vxtwitter.com/jrestrp",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Vicepresidente desde ago-2026. Instagram no confirmado (@jrestrp en IG es otra cuenta vacía)."
+ },
+ {
+  "nombre": "Carlos Andrés Ríos Puerta",
+  "cedula": "1128267947",
+  "actor_id": "carlos-andres-rios-puerta",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@CarlosARiosP",
+    "url": "https://x.com/CarlosARiosP",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Carlos Ríos', usuario con iniciales 'Carlos A. Ríos P.', activa desde 2011 y volumen coherente con exconcejal de Medellín; sin bio ni cita en medios que lo confirme",
+    "seguidores": 11410,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://api.vxtwitter.com/CarlosARiosP"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 4903,
+    "frecuencia": "publicaciones acumuladas en la cuenta",
+    "temas": [],
+    "fuente": "https://api.vxtwitter.com/CarlosARiosP",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Director del DAPRE. No se halló enlace oficial ni medio que cite su cuenta; Instagram no confirmado."
+ }
+]

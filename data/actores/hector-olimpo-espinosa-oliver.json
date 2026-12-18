@@ -1,0 +1,297 @@
+{
+  "id": "hector-olimpo-espinosa-oliver",
+  "nombre": "Héctor Olimpo Espinosa Oliver",
+  "cedula": "92539834",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO LIBERAL COLOMBIANO",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/hectorolimpo",
+    "instagram": "https://www.instagram.com/hectorolimpo/",
+    "tiktok": "https://www.tiktok.com/@hectorolimpo",
+    "youtube": "https://www.youtube.com/@hectorolimpoespinosao",
+    "facebook": "https://www.facebook.com/share/1C9KmLpAsK/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@hectorolimpo",
+        "url": "https://x.com/hectorolimpo",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8019)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@hectorolimpo",
+        "url": "https://www.instagram.com/hectorolimpo/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8019)",
+        "seguidores": 58000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/hectorolimpo/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@hectorolimpo",
+        "url": "https://www.tiktok.com/@hectorolimpo",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8019)",
+        "seguidores": 10000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.tiktok.com/@hectorolimpo (perfil público)"
+      },
+      {
+        "red": "youtube",
+        "usuario": "@hectorolimpoespinosao",
+        "url": "https://www.youtube.com/@hectorolimpoespinosao",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8019)",
+        "seguidores": 280,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.youtube.com/@hectorolimpoespinosao (perfil público) — cifra redondeada tal como la muestra la plataforma"
+      },
+      {
+        "red": "facebook",
+        "usuario": null,
+        "url": "https://www.facebook.com/share/1C9KmLpAsK/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8019)",
+        "seguidores": 107431,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/share/1C9KmLpAsK/ (metadatos públicos de la página)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 3469,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/hectorolimpo/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "publicaciones_total": 431,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.tiktok.com/@hectorolimpo (perfil público)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "publicaciones_total": 148,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.youtube.com/@hectorolimpoespinosao (perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+  },
+  "resumen": "Abogado del Rosario nacido en Sincé (Sucre). Fue alcalde de Sincé (2008-2011), secretario general del Partido Liberal, viceministro del Interior en el gobierno Santos, gobernador de Sucre (2020-2023) y presidente de la Federación Nacional de Departamentos. Retiró su aspiración presidencial en 2025 para ir al Senado, donde es senador liberal 2026-2030 (Comisión Primera); ha expresado apoyo al gobierno de Abelardo de la Espriella. Su base es Sucre.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "Universidad del Rosario",
+        "anio": ""
+      },
+      {
+        "titulo": "Especializaciones en Derecho Administrativo, Gerencia Pública y Control Fiscal",
+        "institucion": "Universidad del Rosario",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Gobierno y Políticas Públicas",
+        "institucion": "Universidad Externado de Colombia",
+        "anio": ""
+      },
+      {
+        "titulo": "Curso Integral de Defensa Nacional (CIDENAL)",
+        "institucion": "Escuela Superior de Guerra",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2008-01-01",
+      "hasta": "2011-12-31",
+      "cargo": "Alcalde de Sincé (Sucre)",
+      "entidad": "Alcaldía de Sincé",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/H%C3%A9ctor_Olimpo_Espinosa",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8019&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2020-01-01",
+      "hasta": "2023-12-31",
+      "cargo": "Gobernador de Sucre",
+      "entidad": "Gobernación de Sucre",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/H%C3%A9ctor_Olimpo_Espinosa",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8019&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2024-09-10",
+      "hasta": "2024-09-10",
+      "cargo": "Gobernador",
+      "entidad": "Gobernación de Sucre",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "electo"
+    },
+    {
+      "desde": "2025",
+      "hasta": "2025-12",
+      "cargo": "Aspirante presidencial (retiró su candidatura para ir al Senado)",
+      "entidad": "Partido Liberal Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/politica/articulo/hector-olimpo-renuncia-a-su-candidatura-presidencial-y-aspirara-al-congreso/202553/",
+          "medio": "Semana",
+          "fecha": "2025-12"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030 (Comisión Primera)",
+      "entidad": "Senado de la República (Partido Liberal)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8019&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretario general",
+      "entidad": "Partido Liberal Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8019&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Viceministro de Relaciones Políticas",
+      "entidad": "Ministerio del Interior",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8019&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.semana.com/politica/articulo/hector-olimpo-renuncia-a-su-candidatura-presidencial-y-aspirara-al-congreso/202553/",
+          "medio": "Semana",
+          "fecha": "2025-12"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Presidente",
+      "entidad": "Federación Nacional de Departamentos",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8019&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 98023,
+      "votos_antioquia": 2186,
+      "elegido": true,
+      "partido": "PARTIDO LIBERAL COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "gobierno de Abelardo de la Espriella",
+      "postura": "a favor",
+      "evidencia": "Es uno de los congresistas liberales que han expresado su apoyo al gobierno electo de De la Espriella",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/congreso/veo-a-abelardo-de-la-espriella-jugado-con-las-regiones-senador-hector-olimpo-espinosa-3576197",
+          "medio": "El Tiempo",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

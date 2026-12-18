@@ -3,16 +3,16 @@
   "nombre": "Wadith Alberto Manzur Imbett",
   "cedula": "1064982651",
   "tipo": "persona",
-  "rol_actual": "Senador electo 2026-2030 (con medida de aseguramiento y llamado a juicio)",
+  "rol_actual": "Senador electo 2026-2030, no posesionado (detenido por el caso UNGRD)",
   "partido": "Partido Conservador Colombiano",
   "familia_politica": "derecha",
   "territorio_base": [
     "23"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
+    "x": "https://x.com/wmanzur",
+    "instagram": "https://www.instagram.com/wmanzur/",
+    "facebook": "https://www.facebook.com/WadithManzur",
     "tiktok": "",
     "youtube": "",
     "web": ""
@@ -75,13 +75,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "SENADO",
-      "votos": 139413,
+      "votos": 139630,
+      "votos_antioquia": 4045,
       "elegido": true,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
       "fuentes": [
         {
-          "url": "https://www.registraduria.gov.co/",
-          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
-          "fecha": "2026-03-14"
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -199,8 +201,57 @@
           "fecha": "2024-05-23"
         }
       ]
+    },
+    {
+      "titulo": "El Senado le negó la posesión desde su sitio de reclusión (caso UNGRD); la curul quedó como silla vacía",
+      "estado": "en curso",
+      "fecha": "2026-07-29",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/colombia/2026/07/29/el-senado-de-la-republica-niega-posesion-de-wadith-manzur-desde-su-sitio-de-reclusion/",
+          "medio": "Vanguardia",
+          "fecha": "2026-07-29"
+        }
+      ]
     }
   ],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@wmanzur",
+        "url": "https://x.com/wmanzur",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su ficha de camara.gov.co; medios citan mensajes de su cuenta de X",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@wmanzur",
+        "url": "https://www.instagram.com/wmanzur/",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su ficha de camara.gov.co (2018-2026); Instagram con insignia de verificación y bio 'Senador 2026-2030 / Representante a la Cámara 2018-2026 / Partido Conservador'",
+        "seguidores": 46500,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '46.5K' seguidores (cifra redondeada por la plataforma)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "WadithManzur",
+        "url": "https://www.facebook.com/WadithManzur",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su ficha de camara.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Recluido (caso UNGRD); no posesionado. Publicó en X que recibía 'con serenidad' la decisión de la Corte (vía El País/Vanguardia, sin URL del trino)."
+  }
 }

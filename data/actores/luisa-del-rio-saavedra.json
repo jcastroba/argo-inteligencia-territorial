@@ -1,0 +1,74 @@
+{
+  "id": "luisa-del-rio-saavedra",
+  "nombre": "Luisa del Rio Saavedra",
+  "cedula": "24178778",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "CR-LAU-MSN-OXI",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/LuisadelRio"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@LuisadelRio",
+        "url": "https://x.com/LuisadelRio",
+        "verificada": "oficial",
+        "evidencia": "Nombre \"Luisa del Rio\"; bio \"Periodista, politóloga, PROVIDA... Candidata a la Cámara Antioquía #103\", coincidente con su candidatura",
+        "seguidores": 4482,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 4659,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "No se halló Instagram confirmado (@luisadelrio en IG es un perfil personal sin evidencia)."
+  },
+  "resumen": "Candidata a la Cámara por Antioquia en 2026 por la coalición Cambio Radical-La U-Salvación Nacional-Oxígeno; obtuvo 3.076 votos y no salió elegida.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 3076,
+      "votos_antioquia": 3076,
+      "elegido": false,
+      "partido": "CR-LAU-MSN-OXI",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py (perfil base; falta investigación)",
+  "nota": "Sin información pública adicional a 2026-12-10"
+}

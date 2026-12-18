@@ -1,0 +1,255 @@
+{
+  "id": "norma-hurtado-sanchez",
+  "nombre": "Norma Hurtado Sánchez",
+  "cedula": "38870985",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/normahurtados",
+    "facebook": "https://www.facebook.com/normahurtados",
+    "instagram": "https://www.instagram.com/normahurtados/",
+    "youtube": "https://www.youtube.com/@normahurtadosanchez9850"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@normahurtados",
+        "url": "https://x.com/normahurtados",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5149)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "@normahurtados",
+        "url": "https://www.facebook.com/normahurtados",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5149)",
+        "seguidores": 62965,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/normahurtados (metadatos públicos de la página)"
+      },
+      {
+        "red": "instagram",
+        "usuario": "@normahurtados",
+        "url": "https://www.instagram.com/normahurtados/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5149)",
+        "seguidores": 31000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/normahurtados/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+      },
+      {
+        "red": "youtube",
+        "usuario": "@normahurtadosanchez9850",
+        "url": "https://www.youtube.com/@normahurtadosanchez9850",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5149)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 6158,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/normahurtados/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Sin cifra de seguidores en: x, youtube (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+  },
+  "resumen": "Abogada de Buga (1969), del Partido de la U y cercana a la gobernadora del Valle Dilian Francisca Toro. Fue concejal de Cali, secretaria de Gobierno del Valle, representante a la Cámara (2018-2022) y senadora desde 2022; fue reelegida para 2026-2030. Fue una de las voces opositoras de La U frente a las reformas sociales del gobierno Petro. Su base es el Valle del Cauca.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "Universidad Santiago de Cali",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Políticas Públicas",
+        "institucion": "Universidad del Valle",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogada"
+  },
+  "timeline": [
+    {
+      "desde": "2004",
+      "hasta": "2008",
+      "cargo": "Gerente administrativa",
+      "entidad": "ESE Antonio Nariño",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-norma-hurtado-sanchez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2008",
+      "hasta": "2010",
+      "cargo": "Funcionaria",
+      "entidad": "Banco Agrario",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-norma-hurtado-sanchez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2012",
+      "hasta": "2015",
+      "cargo": "Concejal de Cali (Partido de la U)",
+      "entidad": "Concejo de Cali",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-norma-hurtado-sanchez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2016",
+      "hasta": "2017",
+      "cargo": "Secretaria de Gobierno",
+      "entidad": "Gobernación del Valle del Cauca",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-norma-hurtado-sanchez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2022-07-19",
+      "cargo": "Representante a la Cámara por el Valle (Partido de la U)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-norma-hurtado-sanchez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senadora (Partido de la U)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-norma-hurtado-sanchez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senadora 2026-2030 (Partido de la U), Comisión Séptima",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-norma-hurtado-sanchez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 138103,
+      "votos_antioquia": 782,
+      "elegido": true,
+      "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Reforma a la salud del gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Fue una de las ocho firmantes de la ponencia de archivo en la Comisión Séptima (2024)",
+      "fecha": "2024",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-norma-hurtado-sanchez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "tema": "Reforma pensional",
+      "postura": "propuesta alternativa",
+      "evidencia": "Presentó ponencia alternativa con umbral de 1,5 salarios mínimos; fue rechazada",
+      "fecha": "2024",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-norma-hurtado-sanchez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "tema": "Vapeadores",
+      "postura": "a favor de regularlos",
+      "evidencia": "Autora de un proyecto para regular cigarrillos electrónicos (2023)",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-norma-hurtado-sanchez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

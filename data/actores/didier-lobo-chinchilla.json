@@ -1,0 +1,248 @@
+{
+  "id": "didier-lobo-chinchilla",
+  "nombre": "Didier Lobo Chinchilla",
+  "cedula": "12566890",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/DidierLobo_Ch",
+    "instagram": "https://www.instagram.com/didierlobosenador/",
+    "facebook": "https://www.facebook.com/DidierLoboSenador",
+    "youtube": "https://www.youtube.com/channel/UClbgsBCMyTEFLV4YnauEdFg"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@DidierLobo_Ch",
+        "url": "https://x.com/DidierLobo_Ch",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=457); bio: 'Senador de Colombia'",
+        "seguidores": 6980,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@didierlobosenador",
+        "url": "https://www.instagram.com/didierlobosenador/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=457)",
+        "seguidores": 29000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "DidierLoboSenador",
+        "url": "https://www.facebook.com/DidierLoboSenador",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=457)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "channel/UClbgsBCMyTEFLV4YnauEdFg",
+        "url": "https://www.youtube.com/channel/UClbgsBCMyTEFLV4YnauEdFg",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=457)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 9168,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 3675,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Sin cuentas oficiales identificadas en esta pasada."
+  },
+  "resumen": "Político de Becerril (Cesar), fue concejal y alcalde de La Jagua de Ibirico. Es senador de Cambio Radical desde 2018 y fue reelegido en 2022 y en 2026 (91.359 votos; 3.738 en Antioquia). Fue segundo vicepresidente del Senado 2023-2024. Tiene un juicio abierto en la Corte Suprema por un contrato de su alcaldía; su peso en Antioquia es bajo.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2008",
+      "hasta": "",
+      "cargo": "Concejal de La Jagua de Ibirico",
+      "entidad": "Concejo de La Jagua de Ibirico",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237567",
+          "medio": "La Silla Vacía",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2012",
+      "hasta": "2015",
+      "cargo": "Alcalde de La Jagua de Ibirico",
+      "entidad": "Alcaldía de La Jagua de Ibirico (Cesar)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237567",
+          "medio": "La Silla Vacía",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2018",
+      "hasta": "2026",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237567",
+          "medio": "La Silla Vacía",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2023-07",
+      "hasta": "2024-07",
+      "cargo": "Segundo vicepresidente del Senado",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/13-senadores/4674-congresista-didier-lobo-chinchilla-fue-elegido-segundo-vicepresidente-del-senado-de-la-republica",
+          "medio": "Senado de la República",
+          "fecha": "2023-07"
+        }
+      ]
+    },
+    {
+      "desde": "2024-11-01",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Sin Entidad",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.valoraanalitik.com/lista-senadores-elegidos-congreso-colombia-2026-2030/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 91359,
+      "votos_antioquia": 3738,
+      "elegido": true,
+      "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Llamado a juicio por la Corte Suprema por un contrato de alimentación de 2012, cuando era alcalde de La Jagua de Ibirico",
+      "estado": "en juicio",
+      "fecha": "2026-04",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/senador-didier-lobo-juicio-contrato-irregular-durante-alcaldia-BB36043057",
+          "medio": "El Colombiano",
+          "fecha": "2026-04-30"
+        },
+        {
+          "url": "https://www.minuto60.com/judicial/senador-didier-lobo-es-llamado-juicio-presunta-corrupcion/8661",
+          "medio": "Minuto60",
+          "fecha": "2026-04-27"
+        }
+      ]
+    },
+    {
+      "titulo": "Suspensión de 6 meses de la Procuraduría por sobrecostos en paquetes nutricionales durante su alcaldía (ratificada en 2021)",
+      "estado": "sancionado",
+      "fecha": "2020",
+      "fuentes": [
+        {
+          "url": "https://www.elheraldo.co/cesar/procuraduria-sanciona-exalcalde-de-la-jagua-de-ibirico-didier-lobo-705830",
+          "medio": "El Heraldo",
+          "fecha": "2020"
+        }
+      ]
+    },
+    {
+      "titulo": "Investigación de la Corte Suprema por presunto enriquecimiento ilícito",
+      "estado": "investigación",
+      "fecha": "s.f.",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/en-vivo/corte-suprema-investiga-al-senador-didier-lobo-por-enriquecimiento-ilicito/",
+          "medio": "La Silla Vacía",
+          "fecha": "s.f."
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

@@ -1,0 +1,254 @@
+{
+  "id": "wilder-iberson-escobar-ortiz",
+  "nombre": "Wilder Iberson Escobar Ortiz",
+  "cedula": "16114304",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "ALIANZA POR COLOMBIA",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "facebook": "https://www.facebook.com/WilderEscobarO/",
+    "instagram": "https://www.instagram.com/wilderescobaro/",
+    "x": "https://x.com/WilderEscobarO",
+    "tiktok": "https://www.tiktok.com/@wilderescobaro"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "facebook",
+        "usuario": "WilderEscobarO",
+        "url": "https://www.facebook.com/WilderEscobarO/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8163",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@wilderescobaro",
+        "url": "https://www.instagram.com/wilderescobaro/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8163",
+        "seguidores": 7721,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram https://www.instagram.com/wilderescobaro/ (consultado 2026-12-10)"
+      },
+      {
+        "red": "x",
+        "usuario": "@WilderEscobarO",
+        "url": "https://x.com/WilderEscobarO",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8163",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@wilderescobaro",
+        "url": "https://www.tiktok.com/@wilderescobaro",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8163",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "IG 7.721."
+  },
+  "resumen": "Ingeniero industrial de Samaná (Caldas), aliado del exministro Mauricio Lizcano. Fue alcalde de Samaná (2012-2015), secretario social de Caldas, director de la Agencia de Desarrollo Rural en el Eje Cafetero, gerente de Empocaldas y representante a la Cámara por Caldas (2022-2026). Es senador 2026-2030 por la ASI dentro de la coalición Alianza por Colombia (Comisión Cuarta); su base es Caldas. Lo investiga la Corte Suprema por contratos del Invías.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ingeniería Industrial",
+        "institucion": "Universidad de Ibagué",
+        "anio": ""
+      },
+      {
+        "titulo": "Especializaciones en Administración de la Salud y en Finanzas Públicas",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Desarrollo Regional y Planificación del Territorio",
+        "institucion": "Universidad Autónoma de Manizales",
+        "anio": ""
+      }
+    ],
+    "profesion": "Ingeniero industrial"
+  },
+  "timeline": [
+    {
+      "desde": "2012-01-01",
+      "hasta": "2015-12-31",
+      "cargo": "Alcalde de Samaná (Caldas)",
+      "entidad": "Alcaldía de Samaná",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-wilder-iberson-escobar-ortiz/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "desde": "2016",
+      "hasta": "2016",
+      "cargo": "Secretario de Integración y Desarrollo Social",
+      "entidad": "Gobernación de Caldas",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-wilder-iberson-escobar-ortiz/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "desde": "2017",
+      "hasta": "",
+      "cargo": "Director para el Eje Cafetero",
+      "entidad": "Agencia de Desarrollo Rural",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-wilder-iberson-escobar-ortiz/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2021",
+      "cargo": "Gerente",
+      "entidad": "Empocaldas",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-wilder-iberson-escobar-ortiz/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "desde": "2021-01-12",
+      "hasta": "",
+      "cargo": "Gerente",
+      "entidad": "Empresa de Obras Sanitarias de Caldas S.a. .",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Representante a la Cámara por Caldas",
+      "entidad": "Cámara de Representantes (Gente en Movimiento)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-wilder-iberson-escobar-ortiz/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030 (Comisión Cuarta)",
+      "entidad": "Senado de la República (ASI)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-wilder-iberson-escobar-ortiz/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2011",
+      "cargo": "Jefe de control interno",
+      "entidad": "Hospital San José de Samaná",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-wilder-iberson-escobar-ortiz/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 68130,
+      "votos_antioquia": 1361,
+      "elegido": true,
+      "partido": "ALIANZA POR COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reformas sociales del gobierno Petro",
+      "postura": "a favor",
+      "evidencia": "Apoyó las reformas sociales del gobierno Petro en la Cámara",
+      "fecha": "2026-08-14",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-wilder-iberson-escobar-ortiz/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Investigación de la Corte Suprema por presuntas irregularidades en contratos del Invías",
+      "estado": "en investigación",
+      "fecha": "2025-03-02",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-wilder-iberson-escobar-ortiz/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

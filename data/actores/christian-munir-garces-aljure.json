@@ -1,0 +1,325 @@
+{
+  "id": "christian-munir-garces-aljure",
+  "nombre": "Christian Munir Garcés Aljure",
+  "cedula": "94503511",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/ChriGarces",
+    "instagram": "https://www.instagram.com/chrigarces/",
+    "facebook": "https://www.facebook.com/christian.garcesaljure",
+    "tiktok": "https://www.tiktok.com/@chrigarces",
+    "youtube": "https://www.youtube.com/channel/UC82Z_-PDykGx2Gijjv28FRQ",
+    "web": "https://christiangarces.org/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@ChriGarces",
+        "url": "https://x.com/ChriGarces",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7987)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@chrigarces",
+        "url": "https://www.instagram.com/chrigarces/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7987)",
+        "seguidores": 28000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/chrigarces (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@christian.garcesaljure",
+        "url": "https://www.facebook.com/christian.garcesaljure",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7987)",
+        "seguidores": 48999,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (christian.garcesaljure), consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@chrigarces",
+        "url": "https://www.tiktok.com/@chrigarces",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7987)",
+        "seguidores": 10600,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Datos públicos del embed tiktok.com/embed/@chrigarces (followerCount), consultado 2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "usuario": null,
+        "url": "https://www.youtube.com/channel/UC82Z_-PDykGx2Gijjv28FRQ",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7987)",
+        "seguidores": 1110,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Página pública del canal (https://www.youtube.com/channel/UC82Z_-PDykGx2Gijjv28FRQ), contador de suscriptores, consultado 2026-12-10"
+      },
+      {
+        "red": "web",
+        "usuario": null,
+        "url": "https://christiangarces.org/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7987)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 3828,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/chrigarces/",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "publicaciones_total": 8,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.youtube.com/channel/UC82Z_-PDykGx2Gijjv28FRQ",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Seguidores en X no medidos (límite de tasa)."
+  },
+  "resumen": "Administrador de empresas caleño (1976), uribista de larga data. Fue concejal de Cali y diputado del Valle por el Partido Conservador, candidato a la Gobernación del Valle en 2015 y representante a la Cámara por el Centro Democrático (2018-2026). En 2026 llegó al Senado en la lista cerrada del CD y preside el bloque parlamentario del Valle; su base es vallecaucana, no antioqueña.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administración de Empresas",
+        "institucion": "Universidad Icesi",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Gerencia Social",
+        "institucion": "Pontificia Universidad Javeriana (Cali)",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Pensamiento Estratégico y Prospectiva",
+        "institucion": "Universidad Externado de Colombia",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administrador de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "2004",
+      "hasta": "2007",
+      "cargo": "Concejal de Cali (Partido Conservador)",
+      "entidad": "Concejo de Cali",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/christian-garces-aljure/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2011",
+      "hasta": "2014",
+      "cargo": "Director de Planeación Departamental (dos periodos)",
+      "entidad": "Gobernación del Valle del Cauca",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/christian-garces-aljure/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Representante a la Cámara por el Valle (Centro Democrático)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/christian-garces-aljure/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2022-01-31",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Cámara de Representantes",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-12-05",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Sin Entidad",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador 2026-2030 (Centro Democrático), Comisión Tercera",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/christian-garces-aljure/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7987&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-08",
+      "hasta": "",
+      "cargo": "Presidente del bloque parlamentario del Valle",
+      "entidad": "Bancada del Valle del Cauca",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elpais.com.co/economia/fenalco-valle-respalda-a-christian-garces-como-nuevo-presidente-del-bloque-parlamentario-0757.html",
+          "medio": "El País (Cali)",
+          "fecha": "2026-08"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Diputado",
+      "entidad": "Asamblea del Valle del Cauca",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/christian-garces-aljure/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Porte de armas",
+      "postura": "a favor de flexibilizarlo",
+      "evidencia": "Apoyó flexibilizar las reglas de porte de armas",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/christian-garces-aljure/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "tema": "Fracking",
+      "postura": "a favor",
+      "evidencia": "Votó a favor del fracking",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/christian-garces-aljure/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "tema": "Gobierno Petro",
+      "postura": "oposición",
+      "evidencia": "Denunció al presidente Petro ante la Comisión de Acusaciones por la financiación de su campaña 2022 (agosto 2023)",
+      "fecha": "2023-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/christian-garces-aljure/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Investigación del CNE por el manejo de fondos de su campaña a la Gobernación 2015",
+      "estado": "archivada por prescripción",
+      "fecha": "2016-12",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/christian-garces-aljure/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

@@ -1,0 +1,218 @@
+{
+  "id": "ariel-fernando-avila-martinez",
+  "nombre": "Ariel Fernando Ávila Martínez",
+  "cedula": "80738375",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "ALIANZA POR COLOMBIA",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/ArielAnaliza",
+    "instagram": "https://www.instagram.com/arielavilaanaliza/",
+    "facebook": "https://www.facebook.com/ArielAvilaAnaliza/",
+    "youtube": "https://www.youtube.com/c/ArielAvilaAnaliza",
+    "tiktok": "https://www.tiktok.com/@arielavilaanaliza",
+    "web": "http://www.arielavila.com"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@ArielAnaliza",
+        "url": "https://x.com/ArielAnaliza",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@arielavilaanaliza",
+        "url": "https://www.instagram.com/arielavilaanaliza/",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co; Instagram con insignia de verificación y bio 'Senador 2026-2030 Comisión V'",
+        "seguidores": 254000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '254K' seguidores (cifra redondeada por la plataforma)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "ArielAvilaAnaliza",
+        "url": "https://www.facebook.com/ArielAvilaAnaliza/",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "ArielAvilaAnaliza",
+        "url": "https://www.youtube.com/c/ArielAvilaAnaliza",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@arielavilaanaliza",
+        "url": "https://www.tiktok.com/@arielavilaanaliza",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "web",
+        "usuario": null,
+        "url": "http://www.arielavila.com",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": ""
+  },
+  "resumen": "Politólogo y analista del conflicto armado, nacido en 1983 en San Bernardo (Cundinamarca); fue subdirector de la Fundación Paz y Reconciliación (Pares). Senador de la Alianza Verde desde 2022, presidió la Comisión Primera en 2024 y fue reelegido en 2026 con unos 90.300 votos (cerca de 6.800 en Antioquia). Es aliado crítico del petrismo y en 2026 apoyó a Iván Cepeda.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Politólogo",
+        "institucion": "Universidad Nacional de Colombia",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Sociología",
+        "institucion": "Universidad Nacional de Colombia",
+        "anio": ""
+      }
+    ],
+    "profesion": "Politólogo y analista político"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "2021",
+      "cargo": "Subdirector",
+      "entidad": "Fundación Paz y Reconciliación (Pares)",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/petrismo-y-verdes-le-coquetean-a-ariel-avila-para-que-se-lance-al-senado-article/",
+          "medio": "El Espectador",
+          "fecha": "2021"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=163646",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2024-07",
+      "hasta": "2025-07",
+      "cargo": "Presidente de la Comisión Primera",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/5694-senadores-avila-y-motoa-presiden-la-comision-primera",
+          "medio": "Senado de la República",
+          "fecha": "2024-07"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4434&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2026/4/antanas-mockus-ya-no-esta-al-verde-hay-que-reconstruirlo-mirando-al-futuro-ariel-avila",
+          "medio": "Cambio",
+          "fecha": "2026-04"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 90306,
+      "votos_antioquia": 6831,
+      "elegido": true,
+      "partido": "ALIANZA POR COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma electoral",
+      "postura": "a favor",
+      "evidencia": "Llamó a la reforma electoral 'la madre de las reformas' contra la corrupción",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/7400-reforma-electoral-madre-de-las-reformas-en-la-lucha-contra-la-corrupcion-senador-ariel-avila",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "tema": "candidatura de Iván Cepeda 2026",
+      "postura": "a favor",
+      "evidencia": "Respaldó el apoyo de los verdes a Cepeda, lo que lo enfrentó con Catherine Juvinao",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/choque-entre-catherine-juvinao-y-ariel-avila-por-apoyo-verde-a-ivan-cepeda-y-advertencia-sobre-doble-militancia-amenaza-directa-a-mi-curul-3552115",
+          "medio": "El Tiempo",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

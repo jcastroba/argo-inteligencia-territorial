@@ -1,0 +1,113 @@
+{
+  "id": "vicente-blel-saad",
+  "nombre": "Vicente Blel Saad",
+  "alias": [
+    "Vicente Blel",
+    "Vicente Blel Saad"
+  ],
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exsenador; jefe político en Bolívar",
+  "partido": "",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "13"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Exsenador por Bolívar condenado por la Corte Suprema por parapolítica, padre de la senadora conservadora Nadia Blel y del exgobernador Vicente Blel Scaff. Sigue siendo referencia de una de las casas políticas de Bolívar: según La Silla Vacía, el actual gobernador Yamil Arana contó con su apoyo en 2022.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "2008",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://cortesuprema.gov.co/corte/?p=13321",
+          "medio": "Corte Suprema de Justicia",
+          "fecha": ""
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [
+    {
+      "con": "nadia-georgette-blel-scaff",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Hija; senadora y expresidenta del Partido Conservador",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2024/7/quien-es-nadia-blel-la-nueva-presidenta-del-partido-conservador",
+          "medio": "Cambio",
+          "fecha": "2024-07"
+        }
+      ]
+    },
+    {
+      "con": "maria-camila-salas-salas",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Su cuñado, el gobernador Yamil Arana, contó con el apoyo de Blel Saad",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/maria-camila-salas-salas",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Parapolítica",
+      "detalle": "Capturado en abril de 2008 por nexos con alias 'Jorge 40' y condenado por la Corte Suprema por concertarse para promover grupos paramilitares",
+      "estado": "condenado",
+      "fecha": "",
+      "fuentes": [
+        {
+          "url": "https://cortesuprema.gov.co/corte/?p=13321",
+          "medio": "Corte Suprema de Justicia",
+          "fecha": ""
+        },
+        {
+          "url": "https://colombiareports.com/senator-implicated-in-para-politics-gets-7-year-sentence/amp",
+          "medio": "Colombia Reports",
+          "fecha": ""
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "No se halló cuenta oficial en X/Instagram/Facebook ni mención en medios; @VicenteBlel y @VicenteBlelS no existen en X. Las cuentas citadas por medios corresponden a su hijo, el exgobernador Vicente Blel Scaff."
+  },
+  "origen": "figuras_clave"
+}

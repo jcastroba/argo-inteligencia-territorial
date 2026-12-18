@@ -1,0 +1,209 @@
+{
+  "id": "alex-xavier-florez-hernandez",
+  "nombre": "Alex Xavier Florez Hernández",
+  "cedula": "1039454974",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/alexflorezh/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@alexflorezh",
+        "url": "https://www.instagram.com/alexflorezh/",
+        "verificada": "oficial",
+        "evidencia": "Insignia de verificación de Instagram; nombre 'Alex Flórez Hernández', bio 'Senador de Colombia | Pacto Histórico'. Su ficha en senado.gov.co (id=5171) muestra iconos de redes sin enlaces",
+        "seguidores": 130000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/alexflorezh/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@AlexFlorezH",
+        "url": "https://x.com/AlexFlorezH",
+        "verificada": "probable",
+        "evidencia": "Citada como fuente de foto 'Twitter - @AlexFlorezH' en medios (2022); no se pudo abrir el perfil",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [
+      {
+        "red": null,
+        "fecha": "2022-09",
+        "url": "https://www.publimetro.co/noticias/2022/09/02/reflexiono-senador-alex-florez-volvio-a-pronunciarse-y-ahora-si-pidio-disculpas/",
+        "resumen": "Pide disculpas en redes tras video en Cartagena llamando 'asesinos' a policías",
+        "por_que": "viral/polémica",
+        "fuente": "https://www.publimetro.co/noticias/2022/09/02/reflexiono-senador-alex-florez-volvio-a-pronunciarse-y-ahora-si-pidio-disculpas/"
+      },
+      {
+        "red": null,
+        "fecha": "2026-09-17",
+        "url": "https://www.publimetro.co/entretenimiento/2026/09/17/senador-del-pacto-historico-en-la-mira-de-la-corte-suprema-fue-acusado-por-presunta-violencia-intrafamiliar-y-podria-ir-a-juicio/",
+        "resumen": "Corte Suprema lo acusa por presunta violencia intrafamiliar agravada",
+        "por_que": "polémica (no es publicación en redes)",
+        "fuente": "https://www.publimetro.co/entretenimiento/2026/09/17/senador-del-pacto-historico-en-la-mira-de-la-corte-suprema-fue-acusado-por-presunta-violencia-intrafamiliar-y-podria-ir-a-juicio/"
+      }
+    ],
+    "nota": "Instagram '130K' (redondeado). Cifra de X no disponible."
+  },
+  "resumen": "Abogado nacido en Cartagena en 1991 y formado políticamente en Medellín como líder estudiantil de la Universidad de Medellín. Fue elegido concejal de Medellín en 2019, perdió la investidura en 2020 y desde 2022 es senador del Pacto Histórico; fue reelegido para 2026-2030. Es aliado cercano del exalcalde Daniel Quintero, lo que lo hace una pieza del quinterismo de cara a 2027 en Medellín y Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "Universidad de Medellín",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2018",
+      "hasta": "",
+      "cargo": "Representante estudiantil (Fenares)",
+      "entidad": "Federación Nacional de Representantes Estudiantiles",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alex-xavier-florez-hernandez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    },
+    {
+      "desde": "2020-01-01",
+      "hasta": "2020-09",
+      "cargo": "Concejal de Medellín (perdió la investidura)",
+      "entidad": "Concejo de Medellín",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alex-xavier-florez-hernandez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senador (Pacto Histórico)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alex-xavier-florez-hernandez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador 2026-2030 (Pacto Histórico), Comisión Primera",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alex-xavier-florez-hernandez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Presupuesto de universidades públicas",
+      "postura": "a favor",
+      "evidencia": "Impulsó en la Comisión Sexta una reforma a la educación para dar más presupuesto a las universidades públicas",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alex-xavier-florez-hernandez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Pérdida de investidura como concejal de Medellín, decretada por el Tribunal Administrativo de Antioquia y confirmada por el Consejo de Estado en 2021",
+      "estado": "en firme",
+      "fecha": "2021-12",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alex-xavier-florez-hernandez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    },
+    {
+      "titulo": "Incidente con policías en un hotel de Cartagena (septiembre 2022); la Procuraduría lo sancionó con suspensión e inhabilidad",
+      "estado": "sancionado (fallo revisado por el Consejo de Estado)",
+      "fecha": "2024-10-26",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/justicia/investigacion/procuraduria-abrio-investigacion-contra-alex-florez-por-video-en-cartagena-706157",
+          "medio": "El Tiempo",
+          "fecha": "2022-09"
+        },
+        {
+          "url": "https://www.eluniversal.com.co/colombia/2024/10/26/senador-del-pacto-historico-fue-suspendido-por-6-meses/",
+          "medio": "El Universal",
+          "fecha": "2024-10-26"
+        }
+      ]
+    },
+    {
+      "titulo": "Denuncias por violencia intrafamiliar en la Corte Suprema de Justicia",
+      "estado": "en proceso",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alex-xavier-florez-hernandez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

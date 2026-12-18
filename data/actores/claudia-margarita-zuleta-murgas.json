@@ -1,0 +1,179 @@
+{
+  "id": "claudia-margarita-zuleta-murgas",
+  "nombre": "Claudia Margarita Zuleta Murgas",
+  "cedula": "49716889",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/claudiamzuleta",
+    "facebook": "https://www.facebook.com/claudiamzuletam"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@claudiamzuleta",
+        "url": "https://x.com/claudiamzuleta",
+        "verificada": "oficial",
+        "evidencia": "Biografía: 'Senadora 2026-2030 Diputada 2020-2023/2024-2025 Cesarense Optómetra y abogada'; nombre completo 'Claudia Margarita Zuleta Murgas'",
+        "seguidores": 12263,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/claudiamzuleta (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@claudiamzuleta",
+        "url": "https://www.instagram.com/claudiamzuleta/",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Claudia Margarita Zuleta M.' y mismo usuario que su X; volumen coherente con su votación",
+        "seguidores": 150000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/claudiamzuleta/ (metadatos públicos del perfil)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@claudiamzuletam",
+        "url": "https://www.facebook.com/claudiamzuletam",
+        "verificada": "oficial",
+        "evidencia": "Página 'Claudia Margarita Zuleta M.' con bio 'Senadora 2026-2030 Diputada 2020-2023/2024-2025 Cesarense'",
+        "seguidores": 112475,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/claudiamzuletam (metadatos públicos de la página)"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@claudiamzuleta",
+        "url": "https://www.tiktok.com/@claudiamzuleta",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Claudia Margarita Zuleta', mismo usuario que su X e Instagram",
+        "seguidores": 70200,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.tiktok.com/@claudiamzuleta (perfil público)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 4135,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/claudiamzuleta (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 2539,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/claudiamzuleta/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "publicaciones_total": 336,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.tiktok.com/@claudiamzuleta (perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Las tres cuentas comparten la bio 'Senadora 2026-2030, Diputada 2020-2023/2024-2025, Cesarense, Optómetra y abogada'. Su ficha del Senado no enlaza redes."
+  },
+  "resumen": "Optómetra y abogada del Cesar. Fue diputada del Cesar desde 2020 y candidata a la Gobernación de ese departamento en 2019 y 2023, sin ganar. En 2026 llegó al Senado como número 3 de la lista cerrada del Centro Democrático. Su base está en la región Caribe, no en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Optómetra",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Abogada",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Optómetra y abogada"
+  },
+  "timeline": [
+    {
+      "desde": "2020-01-01",
+      "hasta": "",
+      "cargo": "Diputada del Cesar",
+      "entidad": "Asamblea del Cesar",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/?p=994343",
+          "medio": "Las2orillas",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senadora de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.bluradio.com/nacion/elecciones/promesas-propuestas/no-lo-vamos-a-permitir-claudia-zuleta-candidata-al-senado-rechaza-una-constituyente-pr30",
+          "medio": "Blu Radio",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.valoraanalitik.com/lista-senadores-elegidos-congreso-colombia-2026-2030/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "asamblea constituyente",
+      "postura": "en contra",
+      "evidencia": "Dijo 'no lo vamos a permitir' sobre una constituyente",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.bluradio.com/nacion/elecciones/promesas-propuestas/no-lo-vamos-a-permitir-claudia-zuleta-candidata-al-senado-rechaza-una-constituyente-pr30",
+          "medio": "Blu Radio",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

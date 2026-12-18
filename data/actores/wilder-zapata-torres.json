@@ -1,0 +1,131 @@
+{
+  "id": "wilder-zapata-torres",
+  "nombre": "Wilder Zapata Torres",
+  "cedula": "1128440848",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "CREEMOS",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/wilder.zapatatorres/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@wilder.zapatatorres",
+        "url": "https://www.instagram.com/wilder.zapatatorres/",
+        "verificada": "oficial",
+        "evidencia": "Nombre 'Wilder Zapata', usuario con su segundo apellido y enlace a actionblack.co (su empresa, según Blu Radio y Asuntos Legales)",
+        "seguidores": 373000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/wilder.zapatatorres/ (metadatos públicos del perfil)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@wilderzapatat",
+        "url": "https://www.facebook.com/wilderzapatat",
+        "verificada": "probable",
+        "evidencia": "Página 'Wilder Zapata', Medellín, bio 'Emprendedor, apasionado...'; usuario coincide con sus apellidos",
+        "seguidores": 12143,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/wilderzapatat (metadatos públicos de la página)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 3272,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/wilder.zapatatorres/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Fundador de Action Black y exparticipante de El Desafío 2014; candidato de Creemos al Senado 2026 (HSB Noticias, Blu Radio). El Instagram @wilder.zapatatorres enlaza actionblack.co. Descartado: @wilderzapata en Instagram (primera pasada) y @wilder.zapata ('Wilder Orlando Zapata')."
+  },
+  "resumen": "Empresario de Medellín (barrio Aranjuez), ganador del reality El Desafío en 2014 y socio de la cadena de gimnasios Action Black, con más de 100 sedes en varios países. En 2026 aspiró al Senado en la lista de Creemos sin políticos tradicionales a bordo y no fue elegido (10.426 votos).",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Comunicación",
+        "institucion": "Universidad de Antioquia",
+        "anio": ""
+      }
+    ],
+    "profesion": "Empresario"
+  },
+  "timeline": [
+    {
+      "desde": "2014",
+      "hasta": "",
+      "cargo": "Fundador y socio",
+      "entidad": "Gimnasios Action Black",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/wilder-zapata-torres",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03-08",
+      "cargo": "Candidato al Senado (no elegido)",
+      "entidad": "Creemos",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/wilder-zapata-torres",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 10426,
+      "votos_antioquia": 8751,
+      "elegido": false,
+      "partido": "CREEMOS",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Deporte y emprendimiento",
+      "postura": "a favor",
+      "evidencia": "Propone el deporte como política de salud y promover la formalización laboral",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/wilder-zapata-torres",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

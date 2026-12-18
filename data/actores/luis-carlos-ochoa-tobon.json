@@ -137,13 +137,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "CAMARA",
-      "votos": 32067,
+      "votos": 32141,
+      "votos_antioquia": 32141,
       "elegido": false,
+      "partido": "PARTIDO LIBERAL COLOMBIANO",
       "fuentes": [
         {
           "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
-          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
-          "fecha": "2026-03"
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -341,5 +343,42 @@
     }
   ],
   "controversias": [],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@lochoatobon",
+        "url": "https://x.com/lochoatobon",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/luis-carlos-ochoa-tobon)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@luiscarlosochoatobon",
+        "url": "https://www.instagram.com/luiscarlosochoatobon/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/luis-carlos-ochoa-tobon); bio 'Representante a la Cámara @partidoliberal_'",
+        "seguidores": 7781,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/luiscarlosochoatobon/ consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "LOchoaTobon",
+        "url": "https://www.facebook.com/LOchoaTobon",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/luis-carlos-ochoa-tobon)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Coinciden con redes_conocidas. Sin insignia visible en Instagram."
+  }
 }

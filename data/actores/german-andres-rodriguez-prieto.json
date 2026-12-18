@@ -1,0 +1,155 @@
+{
+  "id": "german-andres-rodriguez-prieto",
+  "nombre": "Germán Andrés Rodríguez Prieto",
+  "cedula": "79762337",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "MOVIMIENTO SALVACIÓN NACIONAL",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/germanrodriguezlaverdad/",
+    "x": "https://x.com/GermnAndrs92683",
+    "facebook": "https://www.facebook.com/share/1PxiS5mdZP/",
+    "tiktok": "https://www.tiktok.com/@german_rodriguez_p",
+    "youtube": "https://www.youtube.com/channel/UCd0vqM_XfscJCZqtUzjnF1g"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@germanrodriguezlaverdad",
+        "url": "https://www.instagram.com/germanrodriguezlaverdad/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7958)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "x",
+        "usuario": "@GermnAndrs92683",
+        "url": "https://x.com/GermnAndrs92683",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7958)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": null,
+        "url": "https://www.facebook.com/share/1PxiS5mdZP/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7958)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@german_rodriguez_p",
+        "url": "https://www.tiktok.com/@german_rodriguez_p",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7958)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": null,
+        "url": "https://www.youtube.com/channel/UCd0vqM_XfscJCZqtUzjnF1g",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7958)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram no devolvió datos al consultarlo; cifra null. El usuario de X (@GermnAndrs92683) parece autogenerado, pero es el que enlaza su ficha oficial."
+  },
+  "resumen": "Exinfante de marina con unos 20 años en la Armada y activista digital; el Senado lo presenta como el primer infante de marina en llegar al Congreso. Fue elegido en 2026 por Salvación Nacional con unos 70.500 votos (cerca de 7.500 en Antioquia) e integra la Comisión Segunda.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": "Exinfante de marina (Armada Nacional)"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Infante de marina",
+      "entidad": "Armada Nacional",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7958&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7958&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2026/9/de-la-espriella-lleva-la-pistola-porque-nos-esta-defendiendo-de-los-bandidos-senador-de-salvacion-nacional",
+          "medio": "Cambio",
+          "fecha": "2026-09"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 70547,
+      "votos_antioquia": 7479,
+      "elegido": true,
+      "partido": "MOVIMIENTO SALVACIÓN NACIONAL",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "voto de militares y policías",
+      "postura": "a favor",
+      "evidencia": "Promueve un proyecto para que militares y policías activos puedan votar",
+      "fecha": "2026-08-06",
+      "fuentes": [
+        {
+          "url": "https://www.elheraldo.co/colombia/2026/08/06/presentaran-ante-el-congreso-proyecto-de-ley-para-que-los-militares-y-policias-activos-puedan-ejercer-el-derecho-al-voto/",
+          "medio": "El Heraldo",
+          "fecha": "2026-08-06"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

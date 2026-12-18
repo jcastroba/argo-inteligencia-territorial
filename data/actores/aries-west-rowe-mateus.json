@@ -1,0 +1,126 @@
+{
+  "id": "aries-west-rowe-mateus",
+  "nombre": "Aries West Rowe Mateus",
+  "cedula": "71310233",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "CR-LAU-MSN-OXI",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/ariesrowe"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@ariesrowe",
+        "url": "https://x.com/ariesrowe",
+        "verificada": "oficial",
+        "evidencia": "Nombre \"Aries Rowe Mateus\"; bio \"Candidato a la Cámara de Antioquia | Salvación Nacional 115\", coincidente con su candidatura",
+        "seguidores": 172,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@ariesrowe",
+        "url": "https://www.instagram.com/ariesrowe/",
+        "verificada": "probable",
+        "evidencia": "Nombre \"Aries Rowe\", mismo usuario que su X",
+        "seguidores": 2485,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 28,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 114,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Su bio de X dice \"16 años enfrentando la corrupción\"; no se hallaron menciones en medios."
+  },
+  "resumen": "Fue candidato a la Asamblea de Antioquia en 2019 por el Partido Liberal (5.430 votos). En 2026 fue candidato a la Cámara por Antioquia en la coalición de Cambio Radical, La U, Salvación Nacional y Oxígeno, con 3.140 votos, sin curul.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2019",
+      "hasta": "2019-10",
+      "cargo": "Candidato a la Asamblea de Antioquia (no elegido)",
+      "entidad": "Partido Liberal Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.larepublica.co/elecciones-regionales-2019/resultados-asamblea-departamental/antioquia",
+          "medio": "La República",
+          "fecha": "2019-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2026-03",
+      "cargo": "Candidato a la Cámara por Antioquia (no elegido)",
+      "entidad": "Coalición Cambio Radical-La U-Salvación Nacional-Oxígeno",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 3140,
+      "votos_antioquia": 3140,
+      "elegido": false,
+      "partido": "CR-LAU-MSN-OXI",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "nota": "Sin información pública adicional a 2026-12-10"
+}

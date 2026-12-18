@@ -1,0 +1,175 @@
+{
+  "id": "mauricio-parodi-diaz",
+  "nombre": "Mauricio Parodi Díaz",
+  "cedula": "71671474",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "CR-LAU-MSN-OXI",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/maoparodi"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@maoparodi",
+        "url": "https://x.com/maoparodi",
+        "verificada": "oficial",
+        "evidencia": "Nombre 'Mauricio Parodi' y bio 'Mi causa: los deportistas colombianos'; publicaciones como congresista sobre deporte y la FLA",
+        "seguidores": 5796,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/maoparodi (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 36708,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/maoparodi (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Solo se confirmó X; Noticias La Unión Antioquia lo presenta como representante. Descartado: @maoparodi en Instagram ('Mauricio Parodi Zarate', homónimo, 25 seguidores) y @mauricioparodi (primera pasada)."
+  },
+  "resumen": "Odontólogo y representante a la Cámara por Antioquia de Cambio Radical entre 2019 y 2026, a donde llegó como relevo de José Ignacio Mesa. En 2026 encabezó la lista de la coalición Cambio Radical-La U-Salvación Nacional-Oxígeno, pero la curul quedó en manos de su compañera Nataly Vélez; él obtuvo 27.282 votos. Su agenda ha sido el deporte y la salud mental.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Odontología",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Estudios en salud pública y administración deportiva",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Odontólogo"
+  },
+  "timeline": [
+    {
+      "desde": "2019",
+      "hasta": "2026-07-19",
+      "cargo": "Representante a la Cámara por Antioquia (Cambio Radical)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/mauricio-parodi-diaz",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        },
+        {
+          "url": "https://www.elespectador.com/politica/elecciones-colombia-2026/por-que-votar-por-mauricio-parodi-candidato-a-la-camara/",
+          "medio": "El Espectador",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03-08",
+      "cargo": "Cabeza de lista a la Cámara por Antioquia (no reelegido)",
+      "entidad": "Coalición Cambio Radical, La U, Salvación Nacional, Oxígeno",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/mauricio-parodi-diaz",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 27282,
+      "votos_antioquia": 27282,
+      "elegido": false,
+      "partido": "CR-LAU-MSN-OXI",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Reforma a la salud del gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Votó en contra; no votó las reformas laboral y pensional",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/mauricio-parodi-diaz",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "tema": "Deporte femenino",
+      "postura": "a favor de excluir a mujeres trans de categorías femeninas",
+      "evidencia": "Anunció que volvería a presentar ese proyecto de ley",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/mauricio-parodi-diaz",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "La Corte Suprema lo vinculó en 2007 a una investigación por presuntos nexos con paramilitares",
+      "estado": "sin decisión conocida",
+      "fecha": "2007",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/mauricio-parodi-diaz",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "titulo": "Su nombre apareció en 2018 en un caso de presunta compra de votos que vinculó a la exsenadora Olga Suárez Mira",
+      "estado": "sin decisión conocida",
+      "fecha": "2018",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/mauricio-parodi-diaz",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

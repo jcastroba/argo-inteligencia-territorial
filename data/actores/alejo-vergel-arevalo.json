@@ -1,0 +1,144 @@
+{
+  "id": "alejo-vergel-arevalo",
+  "nombre": "Alejo Vergel Arevalo",
+  "cedula": "1094578271",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "FRENTE AMPLIO UNITARIO",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/YoAlejoV"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@YoAlejoV",
+        "url": "https://x.com/YoAlejoV",
+        "verificada": "oficial",
+        "evidencia": "Nombre 'Alejo Vergel', bio 'Comentarista político'; etiquetado como su cuenta por el candidato Beto Coral (https://x.com/Betocoralg/status/1994927062055096769)",
+        "seguidores": 342605,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/YoAlejoV (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "facebook",
+        "usuario": "@indignadoscol",
+        "url": "https://www.facebook.com/indignadoscol",
+        "verificada": "probable",
+        "evidencia": "Página 'Alejo Vergel' con la misma bio 'Comentarista político' que su X",
+        "seguidores": 1398593,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/indignadoscol (metadatos públicos de la página)"
+      },
+      {
+        "red": "instagram",
+        "usuario": "@alejovergelnoticias",
+        "url": "https://www.instagram.com/alejovergelnoticias/",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Alejo Vergel'; perfil de contenido político",
+        "seguidores": 232000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/alejovergelnoticias/ (metadatos públicos del perfil)"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@alejovergel",
+        "url": "https://www.tiktok.com/@alejovergel",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Alejo Vergel'; según resultados de búsqueda publica sobre su inscripción al Senado por el Frente Amplio Unitario",
+        "seguidores": 332500,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.tiktok.com/@alejovergel (perfil público)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 5530,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/YoAlejoV (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 2728,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/alejovergelnoticias/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "publicaciones_total": 383,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.tiktok.com/@alejovergel (perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Comentarista político y youtuber; candidato al Senado por el Frente Amplio Unitario (#5) en 2026. Beto Coral lo etiqueta como @YoAlejoV (https://x.com/Betocoralg/status/1994927062055096769). Su mayor audiencia está en Facebook (página 'indignadoscol')."
+  },
+  "resumen": "Abogado y comentarista político con un canal de YouTube de más de 500 mil suscriptores. Fue candidato al Senado en 2026 por la coalición Frente Amplio Unitario (impulsada por Unitarios de Clara López y La Fuerza de Roy Barreras) y no fue elegido, aunque obtuvo una votación individual alta (cerca de 62.700 votos, unos 6.600 en Antioquia).",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": "Abogado y comentarista político en redes sociales"
+  },
+  "timeline": [
+    {
+      "desde": "2026-03-08",
+      "hasta": "2026-03-08",
+      "cargo": "Candidato al Senado (no elegido)",
+      "entidad": "Coalición Frente Amplio Unitario",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/elecciones-colombia-2026/asi-quedo-la-lista-al-senado-impulsada-por-unitarios-de-clara-lopez-y-la-fuerza-de-roy-barreras-noticias-hoy/",
+          "medio": "El Espectador",
+          "fecha": "2025-11-28"
+        },
+        {
+          "url": "https://www.vanguardia.com/politica/elecciones/2026/03/08/asi-les-fue-a-los-influencers-en-camara-y-senado/",
+          "medio": "Vanguardia",
+          "fecha": "2026-03-08"
+        },
+        {
+          "url": "https://www.elpais.com.co/elecciones/famosos-e-influencers-que-se-quemaron-en-la-jornada-electoral-2026-0922.html",
+          "medio": "El País (Cali)",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 62724,
+      "votos_antioquia": 6574,
+      "elegido": false,
+      "partido": "FRENTE AMPLIO UNITARIO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

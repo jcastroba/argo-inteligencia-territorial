@@ -1,0 +1,169 @@
+{
+  "id": "juan-carlos-garces-rojas",
+  "nombre": "Juan Carlos Garcés Rojas",
+  "cedula": "79929915",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/garcesrojasjuanc/",
+    "x": "https://x.com/GarcesRojasJuan",
+    "facebook": "https://www.facebook.com/GarcesRojasJuanC",
+    "web": "https://juancarlosgarcesrojas.org/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@garcesrojasjuanc",
+        "url": "https://www.instagram.com/garcesrojasjuanc/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4470) e insignia de verificación de Instagram",
+        "seguidores": 49200,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/garcesrojasjuanc/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@GarcesRojasJuan",
+        "url": "https://x.com/GarcesRojasJuan",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4470)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "GarcesRojasJuanC",
+        "url": "https://www.facebook.com/GarcesRojasJuanC",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4470)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "web",
+        "usuario": null,
+        "url": "https://juancarlosgarcesrojas.org/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4470)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram '49.2K'. Autor de propuesta para limitar redes sociales en primera infancia (El Tiempo)."
+  },
+  "resumen": "Empresario caleño nacido en 1977, cercano al grupo de Dilian Francisca Toro en el Valle del Cauca. Fue diputado del Valle y senador de La U desde 2022, cuando fue el más votado de su partido; en 2026 se reeligió con casi 133.000 votos, muy pocos en Antioquia. Integra la Comisión Tercera.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": "Empresario"
+  },
+  "timeline": [
+    {
+      "desde": "2021-05-31",
+      "hasta": "",
+      "cargo": "Diputado",
+      "entidad": "Asamblea Departamental del Valle del Cauca",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "electo"
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=235988",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4470&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2021",
+      "cargo": "Diputado del Valle del Cauca",
+      "entidad": "Asamblea del Valle del Cauca",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=235988",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 132969,
+      "votos_antioquia": 885,
+      "elegido": true,
+      "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "redes sociales en la primera infancia",
+      "postura": "a favor de regular",
+      "evidencia": "Propone límites al uso de redes sociales en la infancia temprana: 'no es prohibir, es regular'",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/no-es-prohibir-es-regular-la-propuesta-del-senador-juan-carlos-garces-para-establecer-limites-al-uso-de-redes-sociales-en-la-infancia-temprana-3537560",
+          "medio": "El Tiempo",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

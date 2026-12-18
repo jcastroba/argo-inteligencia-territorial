@@ -33,8 +33,8 @@
   ],
   "redes": {
     "x": "",
-    "instagram": "",
-    "facebook": "",
+    "instagram": "https://www.instagram.com/diverfrancotejada/",
+    "facebook": "https://www.facebook.com/share/19AcAmPtk2/",
     "tiktok": "",
     "youtube": "",
     "web": ""
@@ -85,13 +85,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "CAMARA",
-      "votos": 59713,
+      "votos": 59742,
+      "votos_antioquia": 59742,
       "elegido": true,
+      "partido": "PARTIDO LIBERAL COLOMBIANO",
       "fuentes": [
         {
           "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
-          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
-          "fecha": "2026-03"
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -155,5 +157,32 @@
   "financiacion": [],
   "alertas": [],
   "controversias": [],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@diverfrancotejada",
+        "url": "https://www.instagram.com/diverfrancotejada/",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de camara.gov.co; bio de Instagram: 'Representante a la @camaracolombia por Antioquia 2026'",
+        "seguidores": 9493,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra 9493 seguidores"
+      },
+      {
+        "red": "facebook",
+        "usuario": null,
+        "url": "https://www.facebook.com/share/19AcAmPtk2/",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de camara.gov.co (enlace corto de compartir; usuario no visible)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "El perfil de la Cámara no enlaza X ni TikTok; no se encontró cuenta de X confirmada."
+  }
 }

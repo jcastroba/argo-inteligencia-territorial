@@ -110,11 +110,19 @@ export default function Bitacora({ params }) {
               <button className="btn ghost" onClick={() => toggle(n.id)}>{n.verificado ? 'Marcar no verificado' : 'Marcar verificado'}</button>
               <button className="btn ghost" onClick={() => del(n.id)}>Eliminar</button>
             </div>
-            <p style={{ margin: '8px 0' }}>{n.texto}</p>
-            <div className="small muted">Fuente: {n.fuente || 'sin fuente'}{n.actores?.length ? ' · Actores: ' + n.actores.map(nombre).join(', ') : ''}</div>
+            <p style={{ margin: '8px 0' }}>{String(n.texto || '').replace(/^\[no verificado\]\s*/i, '')}</p>
+            <div className="small muted">Fuente: <FuenteNota f={n.fuente} />{n.actores?.length ? ' · Actores: ' + n.actores.map(nombre).join(', ') : ''}</div>
           </div>
         ))}
       </div>
     </div>
   )
+}
+
+// 'El Colombiano https://…' -> link labelled with the outlet (or the site) instead of the raw URL.
+function FuenteNota({ f }) {
+  const m = String(f || '').match(/^(.*?)\s*(https?:\/\/\S+)\s*$/)
+  if (!m) return f || 'sin fuente'
+  const sitio = m[1] || new URL(m[2]).hostname.replace(/^www\./, '')
+  return <a href={m[2]} target="_blank" rel="noreferrer noopener">{sitio} ↗</a>
 }

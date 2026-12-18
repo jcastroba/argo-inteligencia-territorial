@@ -1,12 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
 import * as d3 from 'd3'
 import { sankey, sankeyLinkHorizontal, sankeyJustify } from 'd3-sankey'
-import { useJSON, useElecciones, getJSON, go, fmt, pct } from '../lib/data.js'
+import { useJSON, useElecciones, getJSON, go, fmt, pct, titulo } from '../lib/data.js'
 import { FAMILIAS } from '../lib/familias.js'
 import { indices, ranking, sumar, famEntrada } from '../lib/electoral.js'
 import { inferenciaEcologica } from '../lib/modelos.js'
 
-const titulo = s => String(s).toLowerCase().replace(/(^|\s)\S/g, m => m.toUpperCase())
 const N = 6 // candidates per side; the rest go to "Otros"
 
 // Units = puestos (stable pid). Whole Antioquia loads every municipio's puestos file; falls back to municipios if none exist.

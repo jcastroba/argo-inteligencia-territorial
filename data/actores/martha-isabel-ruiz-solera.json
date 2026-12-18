@@ -10,10 +10,10 @@
     "23"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
-    "tiktok": "",
+    "x": "https://x.com/martharuizsol",
+    "instagram": "https://www.instagram.com/martharuizsol/",
+    "facebook": "https://www.facebook.com/MarthaRuizSol",
+    "tiktok": "https://www.tiktok.com/@martharuizsol",
     "youtube": "",
     "web": ""
   },
@@ -164,5 +164,61 @@
   "alertas": [],
   "controversias": [],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@martharuizsol",
+        "url": "https://x.com/martharuizsol",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil en camara.gov.co (https://www.camara.gov.co/representantes/martha-isabel-ruiz-solera)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@martharuizsol",
+        "url": "https://www.instagram.com/martharuizsol/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde camara.gov.co",
+        "seguidores": 26000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/martharuizsol (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@MarthaRuizSol",
+        "url": "https://www.facebook.com/MarthaRuizSol",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde camara.gov.co",
+        "seguidores": 16553,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (MarthaRuizSol), consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@martharuizsol",
+        "url": "https://www.tiktok.com/@martharuizsol",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde camara.gov.co",
+        "seguidores": 1325,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Datos públicos del embed tiktok.com/embed/@martharuizsol (followerCount), consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 1280,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/martharuizsol/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "camara.gov.co la vincula al Partido Colombia Renaciente. Seguidores en X no medidos (límite de tasa)."
+  }
 }

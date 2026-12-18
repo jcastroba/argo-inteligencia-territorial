@@ -1,0 +1,243 @@
+{
+  "id": "gustavo-adolfo-moreno-hurtado",
+  "nombre": "Gustavo Adolfo Moreno Hurtado",
+  "cedula": "1035857000",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "ALIANZA POR COLOMBIA",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/gustavomoreno_",
+    "instagram": "https://www.instagram.com/gustavomoreno_51/",
+    "facebook": "https://www.facebook.com/gustavo.m.hurtado"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@gustavomoreno_",
+        "url": "https://x.com/gustavomoreno_",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5111)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@gustavomoreno_51",
+        "url": "https://www.instagram.com/gustavomoreno_51/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5111) (perfil no legible: posiblemente privado o renombrado)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "@gustavo.m.hurtado",
+        "url": "https://www.facebook.com/gustavo.m.hurtado",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5111)",
+        "seguidores": 19711,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (gustavo.m.hurtado), consultado 2026-12-10"
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram @gustavomoreno_ es de otra persona (médico en São Paulo); el oficial es @gustavomoreno_51 según el Senado. Seguidores en X no medidos (límite de tasa)."
+  },
+  "resumen": "Politólogo nacido en Barrancabermeja (Santander) en 1990; fue director nacional de juventudes de Cambio Radical. Llegó al Senado en 2022 con aval de la ASI, de la que fue expulsado en 2023 por su cercanía con En Marcha, y fue reelegido en 2026 por la coalición Alianza por Colombia con unos 89.500 votos. Su base está en Barrancabermeja; en Antioquia sacó unos 1.500 votos.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Politólogo",
+        "institucion": "Universidad del Rosario",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Gobierno y Gestión del Desarrollo Regional y Municipal",
+        "institucion": "Universidad Católica de Colombia",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Seguridad y Defensa Nacionales",
+        "institucion": "Escuela Superior de Guerra",
+        "anio": ""
+      }
+    ],
+    "profesion": "Politólogo"
+  },
+  "timeline": [
+    {
+      "desde": "2017",
+      "hasta": "2018",
+      "cargo": "Director nacional de juventudes",
+      "entidad": "Cambio Radical",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237608",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2020-02",
+      "hasta": "2020-08",
+      "cargo": "Enlace para el desarrollo regional y municipal",
+      "entidad": "Alcaldía de Barrancabermeja",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237608",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2021-06-29",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Superintendencia de Notariado y Registro",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2021-07-08",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Ministerio del Interior",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237608",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2023",
+      "hasta": "2024",
+      "cargo": "Presidente de la Comisión Sexta",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237608",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2023-03-29",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Alcaldía de Barrancabermeja",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=5111&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 89533,
+      "votos_antioquia": 1518,
+      "elegido": true,
+      "partido": "ALIANZA POR COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Expulsado de la ASI en 2023, junto con otros dos senadores, por acuerdos con En Marcha",
+      "estado": "decisión del partido",
+      "fecha": "2023-02",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237608",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "titulo": "Denuncias en prensa de presiones a funcionarios y contratistas para hacer campaña a su favor (Barrancabermeja y Unidad para las Víctimas)",
+      "estado": "denuncia periodística; sin decisión judicial conocida",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237608",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

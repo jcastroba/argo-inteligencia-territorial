@@ -1,0 +1,231 @@
+{
+  "id": "josue-alirio-barrera-rodriguez",
+  "nombre": "Josué Alirio Barrera Rodríguez",
+  "cedula": "74753205",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/josuealiriobarrera/",
+    "x": "https://x.com/JAlirioBarreraR",
+    "facebook": "https://www.facebook.com/JosueAlirioBarrera",
+    "tiktok": "https://www.tiktok.com/@alirio_barrera"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@josuealiriobarrera",
+        "url": "https://www.instagram.com/josuealiriobarrera/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5104) e insignia de verificación de Instagram",
+        "seguidores": 69700,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/josuealiriobarrera/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@JAlirioBarreraR",
+        "url": "https://x.com/JAlirioBarreraR",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5104)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "JosueAlirioBarrera",
+        "url": "https://www.facebook.com/JosueAlirioBarrera",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5104)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@alirio_barrera",
+        "url": "https://www.tiktok.com/@alirio_barrera",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5104)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram '69.7K'."
+  },
+  "resumen": "Político de Aguazul (Casanare), del Centro Democrático. Fue concejal de Aguazul, gobernador de Casanare (2016-2019) y senador desde 2022; fue segundo vicepresidente del Senado y precandidato presidencial del CD. Votó contra la reforma laboral en la Comisión Séptima y fue reelegido para 2026-2030. Enfrenta una investigación de la Corte Suprema abierta en abril de 2026; su base es Casanare.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Título honoris causa en Administración de Empresas",
+        "institucion": "Universidad Unitrópico",
+        "anio": ""
+      }
+    ],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2004",
+      "hasta": "2007",
+      "cargo": "Concejal de Aguazul (Casanare)",
+      "entidad": "Concejo de Aguazul",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=5104&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2016-01-01",
+      "hasta": "2019-12-31",
+      "cargo": "Gobernador de Casanare",
+      "entidad": "Gobernación de Casanare",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=5104&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Senador de la República (Comisión Séptima)",
+      "entidad": "Senado de la República (Centro Democrático)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=5104&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2024-07-20",
+      "hasta": "2025-07-20",
+      "cargo": "Segundo vicepresidente del Senado",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/5685-josue-alirio-barrera-es-el-nuevo-segundo-vicepresidente-del-senado",
+          "medio": "Senado de la República",
+          "fecha": "2024-07"
+        }
+      ]
+    },
+    {
+      "desde": "2025",
+      "hasta": "",
+      "cargo": "Precandidato presidencial",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.noticiasrcn.com/colombia/alirio-barrera-nuevo-precandidato-presidencial-del-centro-democratico-884744",
+          "medio": "Noticias RCN",
+          "fecha": "2025"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030",
+      "entidad": "Senado de la República (Centro Democrático)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=5104&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma laboral del gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Fue uno de los integrantes de la Comisión Séptima del Senado que hundió la reforma laboral",
+      "fecha": "2025",
+      "fuentes": [
+        {
+          "url": "https://www.noticiasrcn.com/colombia/alirio-barrera-nuevo-precandidato-presidencial-del-centro-democratico-884744",
+          "medio": "Noticias RCN",
+          "fecha": "2025"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Investigación formal de la Corte Suprema por presunto acto sexual violento (hechos de 2016); la Corte no ordenó su detención",
+      "estado": "en investigación",
+      "fecha": "2026-04-10",
+      "fuentes": [
+        {
+          "url": "https://www.elheraldo.co/politica/2026/04/11/corte-suprema-de-justicia-abrio-investigacion-contra-el-senador-alirio-barrera-por-acto-sexual-violento/",
+          "medio": "El Heraldo",
+          "fecha": "2026-04-11"
+        },
+        {
+          "url": "https://www.elpais.com.co/judicial/corte-suprema-deja-en-libertad-al-senador-alirio-barrera-mientras-avanza-investigacion-por-presunto-abuso-sexual-0243.html",
+          "medio": "El País (Cali)",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "titulo": "Expediente de la Agencia Nacional de Tierras sobre acumulación de predios de origen baldío",
+      "estado": "en trámite administrativo",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/justicia/investigacion/el-expediente-por-acumulacion-masiva-de-bienes-de-origen-baldio-que-enreda-al-senador-alirio-barrera-son-centenares-de-hectareas-3544489",
+          "medio": "El Tiempo",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

@@ -1,0 +1,180 @@
+{
+  "id": "walter-alfonso-rodriguez-chaparro",
+  "nombre": "Walter Alfonso Rodríguez Chaparro",
+  "cedula": "1057585551",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/MeDicenWally",
+    "instagram": "https://www.instagram.com/medicenwally/",
+    "facebook": "https://www.facebook.com/MeDicenWally",
+    "tiktok": "https://www.tiktok.com/@medicenwally",
+    "youtube": "https://www.youtube.com/@MeDicenWally",
+    "web": "https://www.medicenwally.com/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@MeDicenWally",
+        "url": "https://x.com/MeDicenWally",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7974)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@medicenwally",
+        "url": "https://www.instagram.com/medicenwally/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7974)",
+        "seguidores": 192000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/medicenwally (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@MeDicenWally",
+        "url": "https://www.facebook.com/MeDicenWally",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7974)",
+        "seguidores": 481190,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (MeDicenWally), consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@medicenwally",
+        "url": "https://www.tiktok.com/@medicenwally",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7974)",
+        "seguidores": 142900,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Datos públicos del embed tiktok.com/embed/@medicenwally (followerCount), consultado 2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "usuario": "@MeDicenWally",
+        "url": "https://www.youtube.com/@MeDicenWally",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7974)",
+        "seguidores": 549000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Página pública del canal (MeDicenWally), contador de suscriptores, consultado 2026-12-10"
+      },
+      {
+        "red": "web",
+        "usuario": null,
+        "url": "https://www.medicenwally.com/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7974)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 1003,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/medicenwally/",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "publicaciones_total": 954,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.youtube.com/@MeDicenWally",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Creador de contenido ('Wally'); audiencia digital muy superior a la media del Senado. Seguidores en X no medidos (límite de tasa)."
+  },
+  "resumen": "Abogado boyacense y creador de contenido político conocido como «Wally» (canal «Wally Opina»). Ganó el Premio Nacional de Periodismo Simón Bolívar en 2019 (opinión y análisis). Fue de los más votados en la consulta del Pacto Histórico de 2025 y fue elegido senador 2026-2030 en la lista cerrada; integra la Comisión Sexta. Su influencia es digital y nacional, sin base territorial en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "Universidad Pedagógica y Tecnológica de Colombia",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado; creador de contenido"
+  },
+  "timeline": [
+    {
+      "desde": "2016",
+      "hasta": "",
+      "cargo": "Creador de contenido «Wally Opina»",
+      "entidad": "",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7974&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7974&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        },
+        {
+          "url": "https://www.noticiascaracol.com/politica/walter-rodriguez-wally-entre-los-mas-votados-en-la-consulta-del-pacto-historico-para-senado-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2025-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

@@ -1,0 +1,210 @@
+{
+  "id": "cristian-camilo-quintero-giraldo",
+  "nombre": "Cristian Camilo Quintero Giraldo",
+  "cedula": "1128428826",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "AHORA COLOMBIA",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@camideambiente",
+        "url": "https://x.com/camideambiente",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Camilo Quintero Giraldo', bio 'Líder de la Ley contra el Ruido, Defensor de la Naturaleza', ubicada en Medellín",
+        "seguidores": 4969,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/camideambiente (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@camideambiente",
+        "url": "https://www.instagram.com/camideambiente/",
+        "verificada": "probable",
+        "evidencia": "Mismo usuario que su X; nombre 'Camilo Quintero Giraldo'",
+        "seguidores": 12000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/camideambiente/ (metadatos públicos del perfil)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 5977,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/camideambiente (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 516,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/camideambiente/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Usa 'Camilo Quintero Giraldo'. Cuentas probables: la bio 'Líder de la Ley contra el Ruido, Defensor de la Naturaleza' (Medellín) coincide con su perfil de activista ambiental y asesor de Daniel Carvalho (El Colombiano), pero ninguna fuente oficial o medio cita el usuario. Descartados: @cristianq369 (otra persona) y @camiloquinteerom (acordeonista)."
+  },
+  "resumen": "Abogado y activista ambiental nacido en Granada (Antioquia) en 1989, desplazado con su familia a Medellín en 2000. Fue director de Gobierno Abierto en el Ministerio de Ambiente y, por unos meses en 2020, subsecretario de Medio Ambiente de Medellín; desde 2020 es coordinador legislativo y ambiental del equipo de Daniel Carvalho. Fue candidato a la Cámara por Antioquia en 2026 con Ahora Colombia, buscando heredar las banderas de Carvalho, y no fue elegido (unos 11.000 votos).",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Director de Gobierno Abierto",
+      "entidad": "Ministerio de Ambiente",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-camilo-quintero-candidato-camara-antioquia-CM33840893",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-24"
+        }
+      ]
+    },
+    {
+      "desde": "2020-01",
+      "hasta": "2020-05",
+      "cargo": "Subsecretario de Medio Ambiente",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-camilo-quintero-candidato-camara-antioquia-CM33840893",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-24"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "",
+      "cargo": "Coordinador legislativo y ambiental del equipo de Daniel Carvalho",
+      "entidad": "Concejo de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-camilo-quintero-candidato-camara-antioquia-CM33840893",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-24"
+        }
+      ]
+    },
+    {
+      "desde": "2026-03-08",
+      "hasta": "2026-03-08",
+      "cargo": "Candidato a la Cámara por Antioquia, n.º 111 (no elegido)",
+      "entidad": "Coalición Ahora Colombia",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-camilo-quintero-candidato-camara-antioquia-CM33840893",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-24"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 10955,
+      "votos_antioquia": 10955,
+      "elegido": false,
+      "partido": "AHORA COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "plataformas de renta corta (tipo Airbnb)",
+      "postura": "regularlas, no prohibirlas",
+      "evidencia": "Impulsó el proyecto sobre plataformas de renta corta: 'necesitan reglas claras'",
+      "fecha": "2026-02-24",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-camilo-quintero-candidato-camara-antioquia-CM33840893",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-24"
+        }
+      ]
+    },
+    {
+      "tema": "minería de AngloGold Ashanti en el Suroeste",
+      "postura": "en contra",
+      "evidencia": "Criticó el estudio de impacto ambiental del proyecto",
+      "fecha": "2026-02-24",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-camilo-quintero-candidato-camara-antioquia-CM33840893",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-24"
+        }
+      ]
+    },
+    {
+      "tema": "Puerto Antioquia",
+      "postura": "a favor",
+      "evidencia": "Lo considera un modelo de trabajo con las comunidades",
+      "fecha": "2026-02-24",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-camilo-quintero-candidato-camara-antioquia-CM33840893",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-24"
+        }
+      ]
+    },
+    {
+      "tema": "adaptación climática del Valle de Aburrá",
+      "postura": "a favor",
+      "evidencia": "Pide aplicar la Ley de Ciudades Verdes con soluciones basadas en la naturaleza",
+      "fecha": "2026-02-24",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/entrevista-camilo-quintero-candidato-camara-antioquia-CM33840893",
+          "medio": "El Colombiano",
+          "fecha": "2026-02-24"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

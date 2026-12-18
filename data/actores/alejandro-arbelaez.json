@@ -10,8 +10,8 @@
     "05"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
+    "x": "https://x.com/alejoarbelaeza",
+    "instagram": "https://www.instagram.com/alejoarbelaeza/",
     "facebook": "",
     "tiktok": "",
     "youtube": "",
@@ -154,5 +154,60 @@
   "financiacion": [],
   "alertas": [],
   "controversias": [],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@alejoarbelaeza",
+        "url": "https://x.com/alejoarbelaeza",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q124286562, https://www.wikidata.org/wiki/Q124286562); biografía: 'Ex Gerente HIDROITUANGO S.A. Ex Viceministro de Defensa Gob. Uribe'",
+        "seguidores": 774,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/alejoarbelaeza (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@alejoarbelaeza",
+        "url": "https://www.instagram.com/alejoarbelaeza/",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q124286562, https://www.wikidata.org/wiki/Q124286562); mismo usuario que su X",
+        "seguidores": 21000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/alejoarbelaeza/ (metadatos públicos del perfil)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@AlejandroArbelaezArango",
+        "url": "https://www.facebook.com/AlejandroArbelaezArango",
+        "verificada": "probable",
+        "evidencia": "Registrada en Wikidata (Q124286562, https://www.wikidata.org/wiki/Q124286562)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 581,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/alejoarbelaeza (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 533,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/alejoarbelaeza/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada: cuentas halladas vía Wikidata (Q124286562). La bio de X dice 'Ex Gerente HIDROITUANGO S.A. Ex Viceministro de Defensa Gob. Uribe', lo que la vincula con el exgerente de Hidroituango. Descartados (primera pasada): @Alejoarbelaez en X y @alejandroarbelaez en IG (homónimos)."
+  }
 }

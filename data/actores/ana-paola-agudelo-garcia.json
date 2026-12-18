@@ -1,0 +1,240 @@
+{
+  "id": "ana-paola-agudelo-garcia",
+  "nombre": "Ana Paola Agudelo García",
+  "cedula": "28559144",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "AHORA COLOMBIA",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/AnaPaolaAgudelo",
+    "instagram": "https://www.instagram.com/anapaolaagudelo/",
+    "tiktok": "https://www.tiktok.com/@anapaolaagudelo",
+    "facebook": "https://www.facebook.com/AnaPaolaAgudelo",
+    "youtube": "https://www.youtube.com/c/AnaPoalaAgudelo"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@AnaPaolaAgudelo",
+        "url": "https://x.com/AnaPaolaAgudelo",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=373); bio: 'Senadora ... por el @PartidoMIRA'",
+        "seguidores": 44970,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@anapaolaagudelo",
+        "url": "https://www.instagram.com/anapaolaagudelo/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=373)",
+        "seguidores": 53000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@anapaolaagudelo",
+        "url": "https://www.tiktok.com/@anapaolaagudelo",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=373)",
+        "seguidores": 15900,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "AnaPaolaAgudelo",
+        "url": "https://www.facebook.com/AnaPaolaAgudelo",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=373)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "c/AnaPoalaAgudelo",
+        "url": "https://www.youtube.com/c/AnaPoalaAgudelo",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=373)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 18071,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 2913,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Bio de X dice Partido MIRA (el CSV la ubica en AHORA COLOMBIA, coalición que integra MIRA)."
+  },
+  "resumen": "Política del partido MIRA nacida en Ibagué en 1983, cabeza de lista de la coalición Ahora Colombia al Senado en 2026. Fue representante de los colombianos en el exterior (2014-2018) y es senadora desde 2018; su trabajo se centra en migrantes y temas sociales. Su votación es nacional y de base religiosa; en Antioquia su peso es pequeño.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Lenguas extranjeras y negocios internacionales",
+        "institucion": "Universidad del Tolima",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Gestión Pública y Control Fiscal",
+        "institucion": "Universidad del Rosario",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Economía Social",
+        "institucion": "Universidad de Valencia (España)",
+        "anio": ""
+      }
+    ],
+    "profesion": "Profesional en lenguas extranjeras y negocios internacionales"
+  },
+  "timeline": [
+    {
+      "desde": "2010",
+      "hasta": "",
+      "cargo": "Directora regional de proyectos (España)",
+      "entidad": "Partido MIRA",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-ana-paola-agudelo-garcia/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2014-07-20",
+      "hasta": "2018-07-19",
+      "cargo": "Representante a la Cámara por colombianos en el exterior",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-ana-paola-agudelo-garcia/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/agudelo-garcia-ana-paola",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senadora (MIRA)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-ana-paola-agudelo-garcia/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/agudelo-garcia-ana-paola",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senadora 2026-2030 (Ahora Colombia), Comisión Séptima",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-ana-paola-agudelo-garcia/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        },
+        {
+          "url": "https://www.valoraanalitik.com/lista-senadores-elegidos-congreso-colombia-2026-2030/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 103213,
+      "votos_antioquia": 639,
+      "elegido": true,
+      "partido": "AHORA COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Colombianos en el exterior",
+      "postura": "a favor",
+      "evidencia": "Autora de la Ley 1861 de 2017 (situación militar en el exterior) y de la ley de política integral migratoria",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-ana-paola-agudelo-garcia/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "tema": "Reformas laboral y de salud del gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Votó por archivar la reforma a la salud (2024) y estuvo en el grupo que archivó la reforma laboral (2025)",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-ana-paola-agudelo-garcia/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

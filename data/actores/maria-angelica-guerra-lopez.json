@@ -1,0 +1,168 @@
+{
+  "id": "maria-angelica-guerra-lopez",
+  "nombre": "María Angelica Guerra López",
+  "cedula": "52865078",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/maguerral",
+    "instagram": "https://www.instagram.com/mariangelicaguerral/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@maguerral",
+        "url": "https://x.com/maguerral",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@mariangelicaguerral",
+        "url": "https://www.instagram.com/mariangelicaguerral/",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co; Instagram con insignia de verificación y bio 'Senadora de la República'",
+        "seguidores": 13800,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '13.8K' seguidores (cifra redondeada por la plataforma)"
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": ""
+  },
+  "resumen": "Arquitecta sucreña, sobrina de la exsenadora María del Rosario Guerra e hija del exsenador Joselito Guerra. Trabajó en la Contraloría y en Findeter; en 2025 entró al Senado como reemplazo de Miguel Uribe Turbay tras su asesinato, y continúa en 2026-2030 por el Centro Democrático. Prioriza la infancia y las regiones de Sucre y La Mojana.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Arquitectura",
+        "institucion": "Pontificia Universidad Javeriana",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Diseño de Interiores",
+        "institucion": "Istituto Europeo di Design (Barcelona)",
+        "anio": ""
+      }
+    ],
+    "profesion": "Arquitecta"
+  },
+  "timeline": [
+    {
+      "desde": "2024-09-12",
+      "hasta": "",
+      "cargo": "Director",
+      "entidad": "Contraloria General de la República",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2025-08",
+      "hasta": "2026-07-19",
+      "cargo": "Senadora (reemplazo de Miguel Uribe Turbay)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-angelica-guerra-lopez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senadora 2026-2030 (Centro Democrático), Comisión Tercera",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-angelica-guerra-lopez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7268&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Gestión de proyectos técnicos",
+      "entidad": "Contraloría General de la República y Findeter",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-angelica-guerra-lopez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7268&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Niñez y Programa de Alimentación Escolar (PAE)",
+      "postura": "a favor de más control",
+      "evidencia": "Ha priorizado infancia, madres cabeza de hogar y seguimiento al PAE",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-angelica-guerra-lopez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

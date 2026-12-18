@@ -1,0 +1,111 @@
+{
+  "id": "yuri-marcela-eusse-tobon",
+  "nombre": "Yuri Marcela Eusse Tobón",
+  "cedula": "43259817",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "AHORA COLOMBIA",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Sin cuentas localizadas. Solo aparece como #103 de la lista Ahora Colombia a Cámara por Antioquia (El Colombiano)."
+  },
+  "resumen": "Fisioterapeuta y abogada, única candidata del partido MIRA en Antioquia en 2026, dentro de la coalición Ahora Colombia. Fue su primera aspiración a la Cámara por Antioquia, en fórmula con Manuel Virgüez al Senado, y no resultó elegida pese a sacar 25.458 votos. Sus banderas son familia, salud y libertad religiosa.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Fisioterapia",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Derecho",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Fisioterapeuta"
+  },
+  "timeline": [
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03-08",
+      "cargo": "Candidata a la Cámara por Antioquia (renglón 103)",
+      "entidad": "Coalición Ahora Colombia (MIRA)",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/yuri-marcela-eusse-tobon",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-03"
+        }
+      ]
+    },
+    {
+      "desde": "2026-09-20",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Senado de la República",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 25458,
+      "votos_antioquia": 25458,
+      "elegido": false,
+      "partido": "AHORA COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Niñez y violencia contra la mujer",
+      "postura": "a favor de más protección",
+      "evidencia": "Quiere trabajar por la niñez, contra la violencia hacia las mujeres y por quitar barreras en salud",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/yuri-marcela-eusse-tobon",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

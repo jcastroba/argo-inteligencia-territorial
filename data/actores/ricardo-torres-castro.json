@@ -1,0 +1,123 @@
+{
+  "id": "ricardo-torres-castro",
+  "nombre": "Ricardo Torres Castro (fray)",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Director general del SENA",
+  "partido": "Sin partido (fraile dominico)",
+  "familia_politica": "",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Fraile dominico nacido en Tunja, rector de la Universidad Santo Tomás en Medellín entre 2017 y 2023 y asesor del Centro Nacional de Memoria Histórica entre 2024 y 2026. Dirige el SENA desde agosto de 2026. Pesa en las regionales de Antioquia 2027 por la agenda: el SENA tiene presencia en las nueve subregiones.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Licenciatura en Filosofía (énfasis en pensamiento político y económico)",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Estudios en teología, negocios internacionales, mercadeo estratégico y administración",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Sacerdote y filósofo"
+  },
+  "timeline": [
+    {
+      "desde": "2017",
+      "hasta": "2023",
+      "cargo": "Rector",
+      "entidad": "Universidad Santo Tomás, sede Medellín",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/amp/politica/abelardo-de-la-espriella/los-recientes-nombramientos-de-abelardo-de-la-espriella-sena-ungrd-y-embajada-en-mexico-3572767",
+          "medio": "El Tiempo",
+          "fecha": "2026-07-21"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2026",
+      "cargo": "Asesor de la Dirección General",
+      "entidad": "Centro Nacional de Memoria Histórica",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/colombia/2026/07/21/el-fraile-ricardo-torres-fue-designado-director-del-sena-por-abelardo-de-la-espriella/",
+          "medio": "Infobae",
+          "fecha": "2026-07-21"
+        }
+      ]
+    },
+    {
+      "desde": "2026-08-19",
+      "hasta": "",
+      "cargo": "Director general",
+      "entidad": "SENA",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/colombia/2026/08/19/nuevo-director-del-sena-asume-el-cargo-con-la-mirada-puesta-en-las-regiones/",
+          "medio": "Vanguardia",
+          "fecha": "2026-08-19"
+        },
+        {
+          "url": "https://www.eltiempo.com/amp/politica/abelardo-de-la-espriella/los-recientes-nombramientos-de-abelardo-de-la-espriella-sena-ungrd-y-embajada-en-mexico-3572767",
+          "medio": "El Tiempo",
+          "fecha": "2026-07-21"
+        },
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2026/7/el-fraile-dominico-ricardo-torres-dirigira-el-sena-en-el-gobierno-de-de-la-espriella-esta-es-su-experiencia-en-educacion",
+          "medio": "Cambio",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Abelardo de la Espriella",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Lo designó director del SENA",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/amp/politica/abelardo-de-la-espriella/los-recientes-nombramientos-de-abelardo-de-la-espriella-sena-ungrd-y-embajada-en-mexico-3572767",
+          "medio": "El Tiempo",
+          "fecha": "2026-07-21"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "No se halló cuenta de redes verificable."
+  },
+  "origen": "gobierno_nacional.csv"
+}

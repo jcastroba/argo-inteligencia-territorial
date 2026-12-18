@@ -1,0 +1,163 @@
+{
+  "id": "pedro-hernando-florez-porras",
+  "nombre": "Pedro Hernando Florez Porras",
+  "cedula": "72212951",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/pedrohflorez/",
+    "x": "https://x.com/pedrohflorez",
+    "facebook": "https://www.facebook.com/pedroflorezp/",
+    "web": "https://pedroflorez.com"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@pedrohflorez",
+        "url": "https://www.instagram.com/pedrohflorez/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4392) e insignia de verificación de Instagram",
+        "seguidores": 13000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/pedrohflorez/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@pedrohflorez",
+        "url": "https://x.com/pedrohflorez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4392)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "pedroflorezp",
+        "url": "https://www.facebook.com/pedroflorezp/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4392)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "web",
+        "usuario": null,
+        "url": "https://pedroflorez.com",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4392)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram '13K'."
+  },
+  "resumen": "Químico farmacéutico nacido en Sincelejo en 1974, con base política en el Atlántico. Es senador del Pacto Histórico desde 2022 y fue reelegido en 2026; en la consulta interna del Pacto de 2025 sacó 185.029 votos. Ha presidido la Comisión Sexta y trabaja temas de salud y consumidor.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Químico farmacéutico",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Químico farmacéutico"
+  },
+  "timeline": [
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/congreso/pedro-florez-quien-es-el-congresista-salpicado-por-nicolas-petro-811725",
+          "medio": "El Tiempo",
+          "fecha": "2023"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4392&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elheraldo.co/atlantico/2025/10/28/casa-torres-e-influencers-los-grandes-ganadores-en-consulta-del-pacto-historico/",
+          "medio": "El Heraldo",
+          "fecha": "2025-10-28"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "salud y protección al consumidor",
+      "postura": "promotor",
+      "evidencia": "Radicó 17 proyectos con énfasis en salud, transparencia y consumidor",
+      "fecha": "2026-07",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/7486-senador-pedro-florez-radica-17-proyectos-con-enfasis-en-salud-transparencia-y-proteccion-al-consumidor",
+          "medio": "Senado de la República",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Nicolás Petro lo señaló ante la Fiscalía como enlace entre la familia Torres y la campaña del Pacto en el Atlántico; Flórez lo niega",
+      "estado": "señalamiento; sin decisión judicial conocida",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/congreso/pedro-florez-quien-es-el-congresista-salpicado-por-nicolas-petro-811725",
+          "medio": "El Tiempo",
+          "fecha": "2023"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

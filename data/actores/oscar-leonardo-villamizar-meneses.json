@@ -1,0 +1,259 @@
+{
+  "id": "oscar-leonardo-villamizar-meneses",
+  "nombre": "Óscar Leonardo Villamizar Meneses",
+  "cedula": "91540094",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/OscarVillamiz",
+    "instagram": "https://www.instagram.com/oscarvillamiz/",
+    "tiktok": "https://www.tiktok.com/@oscarvillamiz",
+    "youtube": "https://www.youtube.com/@oscarvillamizarmeneses"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@OscarVillamiz",
+        "url": "https://x.com/OscarVillamiz",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7983); bio: 'Senador 2026-2030 del @CeDemocratico'",
+        "seguidores": 15448,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@oscarvillamiz",
+        "url": "https://www.instagram.com/oscarvillamiz/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7983)",
+        "seguidores": 33000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@oscarvillamiz",
+        "url": "https://www.tiktok.com/@oscarvillamiz",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7983)",
+        "seguidores": 22400,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "usuario": "@oscarvillamizarmeneses",
+        "url": "https://www.youtube.com/@oscarvillamizarmeneses",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7983)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 16599,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 5757,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Cifras IG/TikTok redondeadas."
+  },
+  "resumen": "Abogado bumangués (1985) del Centro Democrático, hijo del exsenador Alirio Villamizar. Fue secretario general de la Gobernación de Santander y representante a la Cámara por Santander (2018-2026), donde fue uno de los principales opositores del gobierno Petro. Llegó al Senado 2026-2030 en la lista del CD; su base es Santander.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "Universidad Santo Tomás",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Derecho de los Negocios",
+        "institucion": "Universidad Externado de Colombia",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Derecho para el Urbanismo, Desarrollo Territorial y Sostenible",
+        "institucion": "Universidad de Santander",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2010",
+      "hasta": "2012",
+      "cargo": "Asesor de Unidad de Trabajo Legislativo",
+      "entidad": "Congreso de la República",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/oscar-villamizar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2014",
+      "hasta": "",
+      "cargo": "Asesor",
+      "entidad": "Empresa de Desarrollo Urbano de Bucaramanga (Eduba)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/oscar-villamizar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretario general",
+      "entidad": "Gobernación de Santander",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/oscar-villamizar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Representante a la Cámara por Santander (Centro Democrático)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/oscar-villamizar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2019-07-20",
+      "hasta": "2020-07-19",
+      "cargo": "Vicepresidente de la Cámara",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/oscar-villamizar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador 2026-2030 (Centro Democrático)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/oscar-villamizar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7983&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Fuerza Pública",
+      "postura": "a favor de mejoras salariales",
+      "evidencia": "Promovió mejoras salariales para la Fuerza Pública y frentes de seguridad",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/oscar-villamizar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "El Tribunal de Restitución de Tierras de Cúcuta ordenó a él y a sus hermanos devolver un predio en Girón a una familia campesina desplazada",
+      "estado": "fallo de 2021",
+      "fecha": "2021",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/oscar-villamizar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "titulo": "Como ponente en la Comisión de Acusaciones pidió archivar la investigación al expresidente Duque por el caso Odebrecht; la propuesta fue aprobada",
+      "estado": "archivada",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/oscar-villamizar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

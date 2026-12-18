@@ -10,9 +10,9 @@
     "13"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
+    "x": "https://x.com/lidiosenado",
+    "instagram": "https://www.instagram.com/lidiogarcia/",
+    "facebook": "https://www.facebook.com/lidio.turbay",
     "tiktok": "",
     "youtube": "",
     "web": ""
@@ -122,13 +122,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "SENADO",
-      "votos": 179518,
+      "votos": 179850,
+      "votos_antioquia": 6268,
       "elegido": true,
+      "partido": "PARTIDO LIBERAL COLOMBIANO",
       "fuentes": [
         {
-          "url": "https://www.registraduria.gov.co/",
-          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
-          "fecha": "2026-03-14"
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -304,5 +306,51 @@
     }
   ],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@lidiosenado",
+        "url": "https://x.com/lidiosenado",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=427)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "@lidio.turbay",
+        "url": "https://www.facebook.com/lidio.turbay",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=427)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@lidiogarcia",
+        "url": "https://www.instagram.com/lidiogarcia/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=427)",
+        "seguidores": 28000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/lidiogarcia/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 609,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/lidiogarcia/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Sin cifra de seguidores en: x, facebook (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+  }
 }

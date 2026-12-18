@@ -1,0 +1,1204 @@
+[
+ {
+  "nombre": "Alejandro Arbeláez",
+  "cedula": null,
+  "actor_id": "alejandro-arbelaez",
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Exgerente de Sociedad Hidroituango (salió el 15-jul-2026). No se halló cuenta oficial; @Alejoarbelaez en X es un homónimo (perfil de e-learning, 150 seguidores) y @alejandroarbelaez en IG (Alejandro Arbeláez Zuluaga) no tiene evidencia de ser él."
+ },
+ {
+  "nombre": "Aníbal Gaviria Correa",
+  "cedula": null,
+  "actor_id": "anibal-gaviria-correa",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@AnibalGaviria",
+    "url": "https://x.com/AnibalGaviria",
+    "verificada": "oficial",
+    "evidencia": "Bio: 'Gobernador de Antioquia 2004-2007 / 2020-2023, Alcalde de Medellín 2012-2015'; cuenta citada por medios; activa desde 2009",
+    "seguidores": 322166,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 21515,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Instagram/Facebook no confirmados en esta pasada (@anibalgaviria en IG es otra persona, 140 seguidores)."
+ },
+ {
+  "nombre": "Diana Carolina Corcho Mejía",
+  "cedula": null,
+  "actor_id": "diana-carolina-corcho-mejia",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@carolinacorcho",
+    "url": "https://x.com/carolinacorcho",
+    "verificada": "oficial",
+    "evidencia": "Biografía: 'Senadora de Colombia | Médica Psiquiatra'; cuenta citada por medios nacionales; activa desde 2011",
+    "seguidores": 233962,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@carolinacorcho",
+    "url": "https://www.instagram.com/carolinacorcho/",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Carolina Corcho' y volumen coherente con figura nacional; no se halló enlace oficial",
+    "seguidores": 289000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 22428,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 1007,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Su ficha del Senado (id=8167) no publica redes. Cifra de Instagram redondeada (289K) en el perfil."
+ },
+ {
+  "nombre": "Germán Alcides Blanco Álvarez",
+  "cedula": "71668028",
+  "actor_id": "german-alcides-blanco-alvarez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@GermanBlancoA",
+    "url": "https://x.com/GermanBlancoA",
+    "verificada": "oficial",
+    "evidencia": "Bio: 'Ex-Congresista Conservador, Abogado, Psicólogo...'; usuario coincide con su Facebook 'germanblancoa' enlazado desde camara.gov.co",
+    "seguidores": 9161,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": "germanblancoa",
+    "url": "https://www.facebook.com/germanblancoa",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/german-alcides-blanco-alvarez/)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@germanblancoalvarez",
+    "url": "https://www.instagram.com/germanblancoalvarez/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/german-alcides-blanco-alvarez/)",
+    "seguidores": 13000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "youtube",
+    "usuario": "channel/UCiKp8rnp5VK044w0ADqs3yA",
+    "url": "https://www.youtube.com/channel/UCiKp8rnp5VK044w0ADqs3yA",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/german-alcides-blanco-alvarez/)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 18050,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 1465,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Exsenador 2022-2026 no reelegido; bio de X ya dice Ex-Congresista. Cifra IG redondeada (13K)."
+ },
+ {
+  "nombre": "Jaime Alonso Cano Martínez",
+  "cedula": "8404046",
+  "actor_id": "jaime-alonso-cano-martinez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@JaimeACanoM",
+    "url": "https://x.com/JaimeACanoM",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/jaime-alonso-cano-martinez/); bio: 'Representante a la Cámara por Antioquia 2026-30'",
+    "seguidores": 5915,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@jaimecanomartinez",
+    "url": "https://www.instagram.com/jaimecanomartinez/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/jaime-alonso-cano-martinez/)",
+    "seguidores": 15000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@jaime.canom",
+    "url": "https://www.tiktok.com/@jaime.canom",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/jaime-alonso-cano-martinez/)",
+    "seguidores": 796,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 11900,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 2013,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Cifra IG redondeada (15K)."
+ },
+ {
+  "nombre": "Juan David Rangel Yanez",
+  "cedula": "10784332",
+  "actor_id": "juan-david-rangel-yanez",
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas oficiales identificadas en esta pasada."
+ },
+ {
+  "nombre": "Juliana Gutiérrez Zuluaga",
+  "cedula": "43263428",
+  "actor_id": "juliana-gutierrez-zuluaga",
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@juligu_z",
+    "url": "https://www.instagram.com/juligu_z/",
+    "verificada": "oficial",
+    "evidencia": "Nombre de perfil 'Juli Gutierrez Z. | Mindeporte'; citada como fuente de fotos por medios (Colprensa) al ser designada ministra",
+    "seguidores": 46000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 1112,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "X no confirmado (@JuliGutierrezZ existe con 79 seguidores y bio 'Economista', sin evidencia de que sea suya)."
+ },
+ {
+  "nombre": "Luis Miguel López Aristizábal",
+  "cedula": "1017210517",
+  "actor_id": "luis-miguel-lopez-aristizabal",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@LuismLopezA",
+    "url": "https://x.com/LuismLopezA",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/luis-miguel-lopez-aristizabal/); bio: 'Representante a la Cámara por Antioquia 2026-2030'",
+    "seguidores": 12479,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@luismiguellopeza",
+    "url": "https://www.instagram.com/luismiguellopeza/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/luis-miguel-lopez-aristizabal/)",
+    "seguidores": 100000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@luismiguellopeza",
+    "url": "https://www.tiktok.com/@luismiguellopeza",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/luis-miguel-lopez-aristizabal/)",
+    "seguidores": 26200,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 2859,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 963,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Instagram (100K) es su red principal; X con poca actividad relativa. Cifras IG/TikTok redondeadas."
+ },
+ {
+  "nombre": "María Clara Posada Caicedo",
+  "cedula": null,
+  "actor_id": "maria-clara-posada-caicedo",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@MaclaPosada",
+    "url": "https://x.com/MaclaPosada",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8168); bio: 'Senadora de la República por el @cedemocratico'",
+    "seguidores": 34348,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@mariaclaraposada_",
+    "url": "https://www.instagram.com/mariaclaraposada_/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8168)",
+    "seguidores": 99000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "youtube",
+    "usuario": "@maclaposada",
+    "url": "https://www.youtube.com/@maclaposada",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8168)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 16929,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [
+     "JEP",
+     "oposición al gobierno Petro"
+    ],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 1191,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [
+   {
+    "red": "x",
+    "fecha": null,
+    "url": null,
+    "resumen": "Mensaje en X contra Juan Manuel Santos y el exmagistrado Leonidas Bustos ('Dios los hace y ellos se juntan')",
+    "por_que": "polémica",
+    "fuente": "https://www.semana.com/politica/articulo/senadora-del-centro-democratico-arremetio-contra-juan-manuel-santos-y-leonidas-bustos-dios-los-hace-y-ellos-se-juntan/202611/"
+   },
+   {
+    "red": "x",
+    "fecha": null,
+    "url": null,
+    "resumen": "Denuncia en X de presuntas presiones de funcionarios de la JEP",
+    "por_que": "polémica",
+    "fuente": "https://www.minuto60.com/politica/denuncia-presuntas-presiones-funcionaros-jep/15996"
+   }
+  ],
+  "nota": "Medios reportan uso intensivo de X para denuncias contra la JEP (El País, Blu Radio). Cifra IG redondeada (99K)."
+ },
+ {
+  "nombre": "Néstor David Restrepo Bonnett",
+  "cedula": "98669380",
+  "actor_id": "nestor-david-restrepo-bonnett",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@nestorrestrepob",
+    "url": "https://x.com/nestorrestrepob",
+    "verificada": "probable",
+    "evidencia": "Nombre de perfil 'Néstor Restrepo Bonnett' (apellido compuesto poco común); bio vacía, sin enlace oficial",
+    "seguidores": 1609,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 7854,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Cuenta probable por coincidencia de nombre completo; sin confirmación independiente."
+ },
+ {
+  "nombre": "Simón Molina Gómez",
+  "cedula": "15272564",
+  "actor_id": "simon-molina-gomez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@simonmolinag",
+    "url": "https://x.com/simonmolinag",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/simon-molina-gomez/); bio: 'Vicepresidente de la Cámara #CREEMOS'",
+    "seguidores": 35104,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@simonmolinag",
+    "url": "https://www.instagram.com/simonmolinag/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/simon-molina-gomez/)",
+    "seguidores": 55000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@simonmolinag",
+    "url": "https://www.tiktok.com/@simonmolinag",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/simon-molina-gomez/)",
+    "seguidores": 28300,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": "simonmolinag",
+    "url": "https://www.facebook.com/simonmolinag",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/simon-molina-gomez/)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 46759,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 3446,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Cifras IG/TikTok redondeadas por la plataforma (55K, 28.3k)."
+ },
+ {
+  "nombre": "Alfredo Rafael Deluque Zuleta",
+  "cedula": "84083237",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@deluque",
+    "url": "https://x.com/deluque",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4374); bio: 'Senador 2022-2030'",
+    "seguidores": 22122,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@deluque",
+    "url": "https://www.instagram.com/deluque/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4374)",
+    "seguidores": 56000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": "aldeluque",
+    "url": "https://www.facebook.com/aldeluque",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4374)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 17153,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 3193,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Cifra IG redondeada (56K)."
+ },
+ {
+  "nombre": "Claudia Margarita Zuleta Murgas",
+  "cedula": "49716889",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Su ficha en senado.gov.co no publica enlaces a redes (o no se pudo ubicar); búsqueda web agotada antes de confirmar handles. Pendiente."
+ },
+ {
+  "nombre": "Oscar Leonardo Villamizar Meneses",
+  "cedula": "91540094",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@OscarVillamiz",
+    "url": "https://x.com/OscarVillamiz",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7983); bio: 'Senador 2026-2030 del @CeDemocratico'",
+    "seguidores": 15448,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@oscarvillamiz",
+    "url": "https://www.instagram.com/oscarvillamiz/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7983)",
+    "seguidores": 33000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@oscarvillamiz",
+    "url": "https://www.tiktok.com/@oscarvillamiz",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7983)",
+    "seguidores": 22400,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+   },
+   {
+    "red": "youtube",
+    "usuario": "@oscarvillamizarmeneses",
+    "url": "https://www.youtube.com/@oscarvillamizarmeneses",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7983)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 16599,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 5757,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Cifras IG/TikTok redondeadas."
+ },
+ {
+  "nombre": "Wilson Neber Arias Castillo",
+  "cedula": "16823075",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@wilsonariasc",
+    "url": "https://x.com/wilsonariasc",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=381); bio: 'Senador del Pacto Histórico'",
+    "seguidores": 380514,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@wilsonariasc",
+    "url": "https://www.tiktok.com/@wilsonariasc",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=381)",
+    "seguidores": 283500,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": "WilsonAriasC",
+    "url": "https://www.facebook.com/WilsonAriasC",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=381)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@wilsonariasc",
+    "url": "https://www.instagram.com/wilsonariasc/",
+    "verificada": "probable",
+    "evidencia": "Mismo usuario que X/TikTok enlazados por el Senado; nombre 'Wilson Arias Castillo'",
+    "seguidores": 187000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 60761,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 1733,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Cuenta de X más grande del lote (380 mil). TikTok 6,8 M de 'me gusta' acumulados."
+ },
+ {
+  "nombre": "Carlos Alberto Benavides Mora",
+  "cedula": "98378183",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@albertobemo",
+    "url": "https://x.com/albertobemo",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5106); bio: 'Senador de la República de Colombia del @pactocol'",
+    "seguidores": 10606,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@albertobemo",
+    "url": "https://www.instagram.com/albertobemo/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5106)",
+    "seguidores": 15000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@albertobemo",
+    "url": "https://www.tiktok.com/@albertobemo",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5106)",
+    "seguidores": 68,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": "AlbertoBeMo",
+    "url": "https://www.facebook.com/AlbertoBeMo",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5106)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 26081,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 3096,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "TikTok prácticamente inactivo."
+ },
+ {
+  "nombre": "Yaini Isabel Contreras Jimenez",
+  "cedula": "23030478",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Su ficha en senado.gov.co no publica enlaces a redes (o no se pudo ubicar); búsqueda web agotada antes de confirmar handles. Pendiente."
+ },
+ {
+  "nombre": "Orlando Miguel De La Hoz Garcia",
+  "cedula": "72254908",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@delahozzdice",
+    "url": "https://x.com/delahozzdice",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8158); nombre de perfil 'Orlando De La Hoz - Senador'",
+    "seguidores": 1913,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@orlandodelahozg",
+    "url": "https://www.instagram.com/orlandodelahozg/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8158)",
+    "seguidores": 24000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@delahozorlandomg",
+    "url": "https://www.tiktok.com/@delahozorlandomg",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8158)",
+    "seguidores": 4289,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": "orlandomiguel.delahozgarcia",
+    "url": "https://www.facebook.com/orlandomiguel.delahozgarcia",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8158)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 930,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 246,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas oficiales identificadas en esta pasada."
+ },
+ {
+  "nombre": "Luis Eduardo Diaz Mateus",
+  "cedula": "79364641",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Su ficha en senado.gov.co no publica enlaces a redes (o no se pudo ubicar); búsqueda web agotada antes de confirmar handles. Pendiente."
+ },
+ {
+  "nombre": "Didier Lobo Chinchilla",
+  "cedula": "12566890",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@DidierLobo_Ch",
+    "url": "https://x.com/DidierLobo_Ch",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=457); bio: 'Senador de Colombia'",
+    "seguidores": 6980,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@didierlobosenador",
+    "url": "https://www.instagram.com/didierlobosenador/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=457)",
+    "seguidores": 29000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": "DidierLoboSenador",
+    "url": "https://www.facebook.com/DidierLoboSenador",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=457)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": "channel/UClbgsBCMyTEFLV4YnauEdFg",
+    "url": "https://www.youtube.com/channel/UClbgsBCMyTEFLV4YnauEdFg",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=457)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 9168,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 3675,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas oficiales identificadas en esta pasada."
+ },
+ {
+  "nombre": "John Edickson Amaya Rodriguez",
+  "cedula": "1053664038",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@JohnAmayaR",
+    "url": "https://x.com/JohnAmayaR",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7985); bio: 'Senador de la República - Partido Alianza Verde'",
+    "seguidores": 4227,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@johnamayar",
+    "url": "https://www.instagram.com/johnamayar/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7985)",
+    "seguidores": 16000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@johnamayar",
+    "url": "https://www.tiktok.com/@johnamayar",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7985)",
+    "seguidores": 7450,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+   },
+   {
+    "red": "youtube",
+    "usuario": "@johnamayar",
+    "url": "https://www.youtube.com/@johnamayar",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7985)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 1861,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 751,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas oficiales identificadas en esta pasada."
+ },
+ {
+  "nombre": "Carlos Eduardo Enriquez Caicedo",
+  "cedula": "81715491",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@eduenriquezc",
+    "url": "https://x.com/eduenriquezc",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7952); bio: 'Senador de la República, Nariñense'",
+    "seguidores": 3306,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@eduardoenriquezc",
+    "url": "https://www.instagram.com/eduardoenriquezc/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7952)",
+    "seguidores": 5693,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 1280,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 272,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas oficiales identificadas en esta pasada."
+ },
+ {
+  "nombre": "Ana Paola Agudelo Garcia",
+  "cedula": "28559144",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@AnaPaolaAgudelo",
+    "url": "https://x.com/AnaPaolaAgudelo",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=373); bio: 'Senadora ... por el @PartidoMIRA'",
+    "seguidores": 44970,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@anapaolaagudelo",
+    "url": "https://www.instagram.com/anapaolaagudelo/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=373)",
+    "seguidores": 53000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@anapaolaagudelo",
+    "url": "https://www.tiktok.com/@anapaolaagudelo",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=373)",
+    "seguidores": 15900,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": "AnaPaolaAgudelo",
+    "url": "https://www.facebook.com/AnaPaolaAgudelo",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=373)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": "c/AnaPoalaAgudelo",
+    "url": "https://www.youtube.com/c/AnaPoalaAgudelo",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=373)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 18071,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 2913,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Bio de X dice Partido MIRA (el CSV la ubica en AHORA COLOMBIA, coalición que integra MIRA)."
+ },
+ {
+  "nombre": "Alix Yirley Vargas Torrado",
+  "cedula": "37391331",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@yirley.vargas",
+    "url": "https://www.instagram.com/yirley.vargas/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7964)",
+    "seguidores": 42000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 653,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Su ficha del Senado solo enlaza Instagram; X no confirmado."
+ },
+ {
+  "nombre": "Laura Ester Fortich Sanchez",
+  "cedula": "45546723",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Su ficha en senado.gov.co no publica enlaces a redes (o no se pudo ubicar); búsqueda web agotada antes de confirmar handles. Pendiente."
+ },
+ {
+  "nombre": "Wilder Zapata Torres",
+  "cedula": "1128440848",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Empresario (Action Black), candidato de Creemos al Senado. @wilderzapata en IG (268 seguidores) no confirmado como suyo."
+ },
+ {
+  "nombre": "Juan Camilo Londoño Barrera",
+  "cedula": "71368204",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@camilolondono13",
+    "url": "https://x.com/camilolondono13",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/juan-camilo-londono-barrera/)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@camilolondono13",
+    "url": "https://www.instagram.com/camilolondono13/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/juan-camilo-londono-barrera/)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "CamiloLondonoB",
+    "url": "https://www.facebook.com/CamiloLondonoB",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/juan-camilo-londono-barrera/)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@camilolondonocongresista",
+    "url": "https://www.tiktok.com/@camilolondonocongresista",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/juan-camilo-londono-barrera/)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Exrepresentante 2022-2026 (Alianza Verde). Sin cifras: X limitado por tasa (429) e Instagram/TikTok no devolvieron metadatos en la consulta."
+ },
+ {
+  "nombre": "Julian Fernando Lopera Garzon",
+  "cedula": "1036622162",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas confirmadas; @julianlopera en IG corresponde a otra persona (Julián Lopera Forero)."
+ },
+ {
+  "nombre": "Mariela Henao Florez",
+  "cedula": "39188436",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Cuarta en la lista de Cambio Radical a la Cámara por Antioquia; no elegida. Sin cuentas confirmadas (@marielahenao en IG es otra persona)."
+ }
+]

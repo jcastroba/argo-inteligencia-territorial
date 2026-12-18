@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import * as d3 from 'd3'
-import { getJSON, useJSON, useElecciones, go, fmt, pct } from '../lib/data.js'
+import { getJSON, useJSON, useElecciones, go, fmt, pct, dec1 } from '../lib/data.js'
 import { validos } from '../lib/electoral.js'
 
 const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase().replace(/[^A-Z ]/g, ' ').split(/\s+/).filter(Boolean)
@@ -53,14 +53,14 @@ export default function BaseElectoral({ nombre }) {
             const r = byMun[f.properties.code]
             return <path key={f.properties.code} d={path(f)} fill={r ? color(r.s) : 'var(--surface-2)'} stroke="var(--surface)" strokeWidth={0.5}
               style={{ cursor: 'pointer' }} onClick={() => go('mapa', { e: h.e.id, c: h.c.id, m: 'cand:' + h.k, mun: f.properties.code })}>
-              <title>{`${codigos[f.properties.code]?.n}: ${r ? fmt(r.v) + ' votos · ' + (r.s * 100).toFixed(1) + '%' : 'sin votos'}`}</title>
+              <title>{`${codigos[f.properties.code]?.n}: ${r ? fmt(r.v) + ' votos · ' + dec1((r.s * 100)) + '%' : 'sin votos'}`}</title>
             </path>
           })}
         </svg>
         <table>
           <thead><tr><th>Municipio</th><th className="n">Votos</th><th className="n">% local</th></tr></thead>
           <tbody>{filas.slice(0, 10).map(f => (
-            <tr key={f.d}><td><span className="code">{codigos[f.d]?.c}</span> {codigos[f.d]?.n}</td><td className="n">{fmt(f.v)}</td><td className="n">{(f.s * 100).toFixed(1)}%</td></tr>
+            <tr key={f.d}><td><span className="code">{codigos[f.d]?.c}</span> {codigos[f.d]?.n}</td><td className="n">{fmt(f.v)}</td><td className="n">{dec1((f.s * 100))}%</td></tr>
           ))}</tbody>
         </table>
       </div>

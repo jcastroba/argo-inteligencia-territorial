@@ -1,0 +1,233 @@
+{
+  "id": "fabio-raul-amin-saleme",
+  "nombre": "Fabio Raúl Amin Saleme",
+  "cedula": "79939507",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO LIBERAL COLOMBIANO",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/fabioamins/",
+    "x": "https://x.com/fabioaminsaleme",
+    "facebook": "https://www.facebook.com/fabioamins",
+    "tiktok": "https://www.tiktok.com/@fabio.amin2"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@fabioamins",
+        "url": "https://www.instagram.com/fabioamins/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=378) e insignia de verificación de Instagram",
+        "seguidores": 22300,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/fabioamins/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@fabioaminsaleme",
+        "url": "https://x.com/fabioaminsaleme",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=378)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "fabioamins",
+        "url": "https://www.facebook.com/fabioamins",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=378)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@fabio.amin2",
+        "url": "https://www.tiktok.com/@fabio.amin2",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=378)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram '22.3K'."
+  },
+  "resumen": "Economista de Lorica (Córdoba), de una familia liberal que ha dado tres gobernadores de Córdoba. Fue diputado de Córdoba, representante a la Cámara (2006-2018), presidente de la Cámara en 2014 y senador liberal desde 2018; fue reelegido para 2026-2030. Su base electoral está en Córdoba; es leal al jefe liberal César Gaviria, aunque apoyó iniciativas del gobierno Petro desde la Comisión Primera.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Economía",
+        "institucion": "Pontificia Universidad Javeriana",
+        "anio": ""
+      }
+    ],
+    "profesion": "Economista"
+  },
+  "timeline": [
+    {
+      "desde": "1999",
+      "hasta": "",
+      "cargo": "Secretario general",
+      "entidad": "Alcaldía de Lorica",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/fabio-amin-saleme/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2004",
+      "hasta": "2006",
+      "cargo": "Diputado",
+      "entidad": "Asamblea de Córdoba",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/fabio-amin-saleme/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2006",
+      "hasta": "2018-07-19",
+      "cargo": "Representante a la Cámara por Córdoba (Partido Liberal)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/fabio-amin-saleme/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        },
+        {
+          "url": "https://www.camara.gov.co/representantes/fabio-raul-amin-saleme",
+          "medio": "Cámara de Representantes",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "desde": "2014-07-20",
+      "hasta": "2015-07-19",
+      "cargo": "Presidente de la Cámara",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/fabio-amin-saleme/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2014",
+      "hasta": "",
+      "cargo": "Copresidente de la Dirección Nacional Liberal",
+      "entidad": "Partido Liberal Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/fabio-amin-saleme/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senador (Partido Liberal)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/fabio-amin-saleme/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador 2026-2030 (Partido Liberal), Comisión Primera",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/fabio-amin-saleme/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 97102,
+      "votos_antioquia": 877,
+      "elegido": true,
+      "partido": "PARTIDO LIBERAL COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Reforma política y regulación del cannabis",
+      "postura": "a favor",
+      "evidencia": "Como presidente de la Comisión Primera impulsó la reforma política del gobierno y votó a favor de regular el cannabis",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/fabio-amin-saleme/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Indagación previa de la Corte Suprema contra él y otros 18 congresistas liberales por presuntas cuotas en el Fondo Nacional del Ahorro",
+      "estado": "indagación previa (2023)",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/fabio-amin-saleme/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

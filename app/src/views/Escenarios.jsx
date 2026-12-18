@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { useJSON, useElecciones, go, fmt, pct } from '../lib/data.js'
+import { useJSON, useElecciones, go, fmt, pct, dec1 } from '../lib/data.js'
 import { FAMILIAS, textoSobre } from '../lib/familias.js'
 import { indices, porFamilia } from '../lib/electoral.js'
 import { aplicar, dhondt, backtestSwing } from '../lib/modelos.js'
@@ -106,12 +106,12 @@ export default function Escenarios({ params }) {
                 <tr key={f}>
                   <td><i className="dot" style={{ background: FAMILIAS[f].hex }} /> {FAMILIAS[f].label}</td>
                   <td className="n">{pct(calc.base[f], tb)}</td><td className="n"><b>{pct(calc.proy[f], tp)}</b></td>
-                  <td className="n">{((calc.proy[f] / tp - calc.base[f] / tb) * 100).toFixed(1)}</td>
+                  <td className="n">{dec1((calc.proy[f] / tp - calc.base[f] / tb) * 100)}</td>
                   <td className="n">{calc.ganaBase[f] || 0} → {calc.ganaProy[f] || 0}</td>
                 </tr>
               ))}</tbody>
             </table>
-            <p className="src">Votos proyectados: {fmt(Math.round(tp))}. Familias de partido según la clasificación editable en <span className="code">lib/familias.js</span>.</p>
+            <p className="src">Votos proyectados: {fmt(Math.round(tp))}. Cada partido se asigna a una familia política según la metodología del proyecto.</p>
           </div>
           <div className="panel">
             <p className="eyebrow">Curules (cifra repartidora)</p>
@@ -125,8 +125,8 @@ export default function Escenarios({ params }) {
           <div className="panel">
             <p className="eyebrow">¿Cuánto fiarse? Prueba hacia atrás</p>
             {bt ? <p className="small">Si se hubiera proyectado esta elección desde {prev.nombre} aplicando a cada municipio la variación departamental real
-              (variación uniforme), el error medio habría sido de <b>±{bt.mae.toFixed(1)} puntos</b> por familia y municipio
-              (sin aplicar variación: ±{bt.maeSinSwing.toFixed(1)}), y la familia ganadora habría acertado en el <b>{Math.round(bt.aciertoGanador * 100)}%</b> de {bt.unidades} municipios.
+              (variación uniforme), el error medio habría sido de <b>±{dec1(bt.mae)} puntos</b> por familia y municipio
+              (sin aplicar variación: ±{dec1(bt.maeSinSwing)}), y la familia ganadora habría acertado en el <b>{Math.round(bt.aciertoGanador * 100)}%</b> de {bt.unidades} municipios.
               Lea los resultados municipales del escenario con ese margen; las cifras departamentales no tienen ese error porque el escenario las fija.</p>
               : <p className="small muted">{prev ? 'Calculando…' : 'No hay una elección anterior del mismo tipo para la prueba.'}</p>}
             <p className="src">Método y resultados para todas las corporaciones en research/09.</p>

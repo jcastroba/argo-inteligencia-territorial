@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { parseHash, go } from './lib/data.js'
+import { parseHash, go, useJSON } from './lib/data.js'
 import Mapa from './views/Mapa.jsx'
 import Actores from './views/Actores.jsx'
 import Red from './views/Red.jsx'
@@ -31,7 +31,11 @@ function useTheme() {
   return [theme, setTheme]
 }
 
+const MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic']
+const fechaCorta = iso => { const [y, m, d] = String(iso).split('-'); return d ? `${+d} ${MES[m - 1]} ${y}` : '…' }
+
 export default function App() {
+  const corte = fechaCorta(useJSON('/data/meta.json')?.corte)
   const [route, setRoute] = useState(parseHash)
   const [theme, setTheme] = useTheme()
   useEffect(() => {
@@ -57,13 +61,14 @@ export default function App() {
           <button onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>
             Tema {theme === 'dark' ? 'claro' : 'oscuro'}
           </button>
+          {' · '}<a href="/logout" style={{ color: 'inherit' }}>Salir</a>
         </div>
       </aside>
       <main className="main">
         <header className="topbar">
           <h1>{question}</h1>
           <span className="spacer" />
-          <span className="small muted">Corte de datos: 6 nov 2026</span>
+          <span className="small muted">Corte de datos: {corte}</span>
           <button className="btn ghost theme-top" aria-label={`Cambiar a tema ${theme === 'dark' ? 'claro' : 'oscuro'}`}
             onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>{theme === 'dark' ? 'Claro' : 'Oscuro'}</button>
         </header>

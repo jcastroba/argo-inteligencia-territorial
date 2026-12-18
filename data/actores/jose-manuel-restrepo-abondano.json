@@ -1,0 +1,215 @@
+{
+  "id": "jose-manuel-restrepo-abondano",
+  "nombre": "José Manuel Restrepo Abondano",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Vicepresidente de la República 2026-2030",
+  "partido": "Sin partido (fórmula de Defensores de la Patria)",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/jrestrp",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Economista bogotano, exrector del CESA y de la Universidad del Rosario, y ministro de Comercio y de Hacienda de Iván Duque. Entre noviembre de 2022 y marzo de 2026 fue rector de la Universidad EIA, en Envigado, y renunció para ser fórmula vicepresidencial de Abelardo de la Espriella. Pesa en las regionales de Antioquia 2027 como interlocutor del gobierno con empresarios y universidades paisas, no como aspirante.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Doctorado en Gestión de la Educación Superior",
+        "institucion": "University of Bath",
+        "anio": "2015"
+      },
+      {
+        "titulo": "Maestría en Economía",
+        "institucion": "London School of Economics",
+        "anio": ""
+      },
+      {
+        "titulo": "Economía (pregrado)",
+        "institucion": "Universidad del Rosario",
+        "anio": ""
+      }
+    ],
+    "profesion": "Economista"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "2014",
+      "cargo": "Rector",
+      "entidad": "Colegio de Estudios Superiores de Administración (CESA)",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/jose-manuel-restrepo-renuncia-universidad-eia-vicepresidencia-abelardo-GG34454453",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-10"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Manuel_Restrepo_Abondano",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2014-09-22",
+      "hasta": "2018-08",
+      "cargo": "Rector",
+      "entidad": "Universidad del Rosario",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Manuel_Restrepo_Abondano",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2018-08-07",
+      "hasta": "2021-05-03",
+      "cargo": "Ministro de Comercio, Industria y Turismo",
+      "entidad": "MinCIT",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cabinet_of_Iv%C3%A1n_Duque",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.elcolombiano.com/colombia/jose-manuel-restrepo-renuncia-universidad-eia-vicepresidencia-abelardo-GG34454453",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-10"
+        }
+      ]
+    },
+    {
+      "desde": "2021-05-18",
+      "hasta": "2022-08-07",
+      "cargo": "Ministro de Hacienda y Crédito Público",
+      "entidad": "MinHacienda",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cabinet_of_Iv%C3%A1n_Duque",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Manuel_Restrepo_Abondano",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2022-11",
+      "hasta": "2026-03",
+      "cargo": "Rector",
+      "entidad": "Universidad EIA (Envigado)",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/jose-manuel-restrepo-renuncia-universidad-eia-vicepresidencia-abelardo-GG34454453",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-03",
+      "hasta": "2026-06",
+      "cargo": "Fórmula vicepresidencial de Abelardo de la Espriella",
+      "entidad": "Campaña De la Espriella",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/jose-manuel-restrepo-renuncia-universidad-eia-vicepresidencia-abelardo-GG34454453",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-08-07",
+      "hasta": "",
+      "cargo": "Vicepresidente de la República",
+      "entidad": "Vicepresidencia",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/jose-manuel-restrepo-el-economista-y-docente-que-estara-en-la-vicepresidencia-3565993",
+          "medio": "El Tiempo",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.eluniversal.com.co/colombia/2026/09/11/que-hara-jose-manuel-restrepo-estas-son-sus-5-nuevas-funciones-como-vicepresidente/",
+          "medio": "El Universal",
+          "fecha": "2026-09-11"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Abelardo de la Espriella",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fue su fórmula vicepresidencial en 2026",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/jose-manuel-restrepo-renuncia-universidad-eia-vicepresidencia-abelardo-GG34454453",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-10"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@jrestrp",
+        "url": "https://x.com/jrestrp",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q55813470, https://www.wikidata.org/wiki/Q55813470); bio: 'Vicepresidente de la República de Colombia. #PatriaMilagro'",
+        "seguidores": 217024,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://api.vxtwitter.com/jrestrp",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 45896,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://api.vxtwitter.com/jrestrp",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Vicepresidente desde ago-2026. Instagram no confirmado (@jrestrp en IG es otra cuenta vacía)."
+  },
+  "origen": "gobierno_nacional.csv"
+}

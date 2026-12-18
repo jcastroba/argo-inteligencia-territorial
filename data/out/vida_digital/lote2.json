@@ -1,0 +1,896 @@
+[
+ {
+  "nombre": "Ana Ligia Mora Martínez",
+  "cedula": "32105713",
+  "actor_id": "ana-ligia-mora-martinez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@amoramartinez1",
+    "url": "https://x.com/amoramartinez1",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@amoramartinez1",
+    "url": "https://www.instagram.com/amoramartinez1/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co (ana-ligia-mora-martinez); bio de Instagram: 'Representante a la Cámara por Antioquia. Centro Democrático'",
+    "seguidores": 10400,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '10.4K' seguidores (cifra redondeada por la plataforma)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "AnaLigiaMoraM",
+    "url": "https://www.facebook.com/AnaLigiaMoraM",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@amoramartinez1",
+    "url": "https://www.tiktok.com/@amoramartinez1",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": null,
+    "frecuencia": "sin dato",
+    "temas": [
+     "ambiente (#LaVozAmbiental)",
+     "gestión legislativa"
+    ],
+    "fuente": "https://www.instagram.com/amoramartinez1/",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Cifras de X/Facebook/TikTok no visibles sin sesión. Exdirectora de Corantioquia."
+ },
+ {
+  "nombre": "Camilo Andrés Gómez Mosquera",
+  "cedula": "1037606179",
+  "actor_id": "camilo-andres-gomez-mosquera",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@camilogomezmo",
+    "url": "https://x.com/camilogomezmo",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@camilogomezmo",
+    "url": "https://www.instagram.com/camilogomezmo/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co; Instagram con insignia de verificación y bio 'Representante a la Cámara Departamento de Antioquia 2026-2030'",
+    "seguidores": 10700,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '10.7K' seguidores (cifra redondeada por la plataforma)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "CamiloGomezMo",
+    "url": "https://www.facebook.com/CamiloGomezMo/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@camilogomezmos",
+    "url": "https://www.tiktok.com/@camilogomezmos",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Exconcejal de Envigado. No confundir con Camilo Gómez Castro (La U, Tolima)."
+ },
+ {
+  "nombre": "Diver Ney Franco Tejada",
+  "cedula": "98703318",
+  "actor_id": "diver-ney-franco-tejada",
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@diverfrancotejada",
+    "url": "https://www.instagram.com/diverfrancotejada/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co; bio de Instagram: 'Representante a la @camaracolombia por Antioquia 2026'",
+    "seguidores": 9493,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra 9493 seguidores"
+   },
+   {
+    "red": "facebook",
+    "usuario": null,
+    "url": "https://www.facebook.com/share/19AcAmPtk2/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co (enlace corto de compartir; usuario no visible)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "El perfil de la Cámara no enlaza X ni TikTok; no se encontró cuenta de X confirmada."
+ },
+ {
+  "nombre": "Germán Darío Hoyos Giraldo",
+  "cedula": "71679356",
+  "actor_id": "german-dario-hoyos-giraldo",
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "No se encontró cuenta confirmada en fuentes oficiales ni en medios. Exsenador (La U), excandidato Creemos 2026. Perfil de bajo perfil digital."
+ },
+ {
+  "nombre": "Jhon Jairo Berrío López",
+  "cedula": "70977297",
+  "actor_id": "jhon-jairo-berrio-lopez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@jberriolopez",
+    "url": "https://x.com/jberriolopez",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co; Infobae cita video de @jberriolopez",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@jhonjairoberriolopez",
+    "url": "https://www.instagram.com/jhonjairoberriolopez/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co; bio de Instagram: 'Representante a la Cámara por Antioquia 2018-2022. 2022-2026. 2026-2030'",
+    "seguidores": 38500,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '38.5K' seguidores (cifra redondeada por la plataforma)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "JJBerrioL",
+    "url": "https://www.facebook.com/JJBerrioL",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@jhonjairoberriolp",
+    "url": "https://www.tiktok.com/@jhonjairoberriolp",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [
+   {
+    "red": "x",
+    "fecha": "2025-06-20",
+    "url": null,
+    "resumen": "Video en el que llama a Petro 'el campeón del sacaculismo'",
+    "por_que": "polémica",
+    "fuente": "https://www.infobae.com/colombia/2025/06/20/representante-uribista-se-desato-y-le-dio-nuevo-calificativo-a-gustavo-petro-es-el-campeon-del-sacaculismo/"
+   }
+  ],
+  "nota": "Fecha de la publicación destacada = fecha del artículo de Infobae."
+ },
+ {
+  "nombre": "Juan David Zuluaga Zuluaga",
+  "cedula": "1128269690",
+  "actor_id": "juan-david-zuluaga-zuluaga",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@juandazuluagaz",
+    "url": "https://x.com/juandazuluagaz",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@juandavidzuluagazuluaga",
+    "url": "https://www.instagram.com/juandavidzuluagazuluaga/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co; bio de Instagram: 'Representante a la Cámara por Antioquia CD'",
+    "seguidores": 29600,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '29.6K' seguidores (cifra redondeada por la plataforma)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "juandavidzuluagaz",
+    "url": "https://www.facebook.com/juandavidzuluagaz/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co (rotulado como TikTok en la ficha, pero la URL es de Facebook)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Exalcalde de El Santuario."
+ },
+ {
+  "nombre": "Kamelia Edith Zuluaga Navarro",
+  "cedula": null,
+  "actor_id": "kamelia-edith-zuluaga-navarro",
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Ficha del Senado sin enlace de perfil ni redes; búsquedas en medios no citan cuentas. Votación concentrada en Sahagún (Córdoba)."
+ },
+ {
+  "nombre": "Luis Pérez Gutiérrez",
+  "cedula": null,
+  "actor_id": "luis-perez-gutierrez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@Luis_Perez_G",
+    "url": "https://x.com/Luis_Perez_G",
+    "verificada": "probable",
+    "evidencia": "Citada por La Silla Vacía y otros medios como su cuenta de X (trinos 2018 y anuncio de retiro presidencial 2022)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "@luisperezgutierrez en Instagram NO es suya (2 seguidores, sin actividad desde 2015). Sin cifra de seguidores publicada."
+ },
+ {
+  "nombre": "María Eugenia Lopera Monsalve",
+  "cedula": "43639656",
+  "actor_id": "maria-eugenia-lopera-monsalve",
+  "cuentas": [
+   {
+    "red": "facebook",
+    "usuario": "MariaEugeniaLoperaM",
+    "url": "https://www.facebook.com/MariaEugeniaLoperaM/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co (ficha como representante 2022-2026)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Ficha del Senado con campo de redes vacío; no se confirmó cuenta de X ni Instagram."
+ },
+ {
+  "nombre": "Nicolás Albeiro Echeverry Alvarán",
+  "cedula": "71675316",
+  "actor_id": "nicolas-albeiro-echeverry-alvaran",
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuenta confirmada: no aparece en el directorio actual del Senado y las búsquedas no devolvieron enlaces fiables."
+ },
+ {
+  "nombre": "Wadith Alberto Manzur Imbett",
+  "cedula": "1064982651",
+  "actor_id": "wadith-alberto-manzur-imbett",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@wmanzur",
+    "url": "https://x.com/wmanzur",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su ficha de camara.gov.co; medios citan mensajes de su cuenta de X",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@wmanzur",
+    "url": "https://www.instagram.com/wmanzur/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su ficha de camara.gov.co (2018-2026); Instagram con insignia de verificación y bio 'Senador 2026-2030 / Representante a la Cámara 2018-2026 / Partido Conservador'",
+    "seguidores": 46500,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '46.5K' seguidores (cifra redondeada por la plataforma)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "WadithManzur",
+    "url": "https://www.facebook.com/WadithManzur",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su ficha de camara.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Recluido (caso UNGRD); no posesionado. Publicó en X que recibía 'con serenidad' la decisión de la Corte (vía El País/Vanguardia, sin URL del trino)."
+ },
+ {
+  "nombre": "John Moises Besaile Fayad",
+  "cedula": "15048520",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Ficha del Senado sin redes personales; no se confirmó la cuenta de X en medios."
+ },
+ {
+  "nombre": "Carlos Manuel Meisel Vergara",
+  "cedula": "72357139",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@carlosmeiselv",
+    "url": "https://x.com/carlosmeiselv",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@carlosmeisel",
+    "url": "https://www.instagram.com/carlosmeisel/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co; Instagram con insignia de verificación y bio 'Senador del @cedemocratico'",
+    "seguidores": 59100,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '59.1K' seguidores (cifra redondeada por la plataforma)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "carlosmeiselv",
+    "url": "https://www.facebook.com/carlosmeiselv",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": ""
+ },
+ {
+  "nombre": "Maria Angelica Guerra Lopez",
+  "cedula": "52865078",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@maguerral",
+    "url": "https://x.com/maguerral",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@mariangelicaguerral",
+    "url": "https://www.instagram.com/mariangelicaguerral/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co; Instagram con insignia de verificación y bio 'Senadora de la República'",
+    "seguidores": 13800,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '13.8K' seguidores (cifra redondeada por la plataforma)"
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": ""
+ },
+ {
+  "nombre": "Laura Cristina Ahumada Garcia",
+  "cedula": "1032411209",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Ficha del Senado sin enlace; medios no citan cuentas. Polémica dic-2026: se presentó como socióloga sin graduarse (Vanguardia, Blu Radio)."
+ },
+ {
+  "nombre": "Sandra Claudia Chindoy Jamioy",
+  "cedula": "1122783927",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@sandra_chindoy",
+    "url": "https://www.instagram.com/sandra_chindoy/",
+    "verificada": "probable",
+    "evidencia": "Crédito '@sandra_chindoy' en artículo de Radio Nacional",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Activa en X según medios (ataques racistas reportados por RTVC), pero no se confirmó el usuario de X. Expresentadora de RTVC."
+ },
+ {
+  "nombre": "Cristian Kevin Gomez Paz",
+  "cedula": "1118284299",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@ckevingomez",
+    "url": "https://x.com/ckevingomez",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@ckevingomez",
+    "url": "https://www.instagram.com/ckevingomez/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co; Instagram con insignia de verificación y bio 'Senador | @pactohistoricooficial'",
+    "seguidores": 85100,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '85.1K' seguidores (cifra redondeada por la plataforma)"
+   },
+   {
+    "red": "facebook",
+    "usuario": null,
+    "url": "https://www.facebook.com/share/18ZUBiBBHY/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co (enlace corto)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": "@ckevingomez",
+    "url": "https://youtube.com/@ckevingomez",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@ckevingomez",
+    "url": "https://www.tiktok.com/@ckevingomez",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "web",
+    "usuario": null,
+    "url": "https://kevingomezpaz.com/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": ""
+ },
+ {
+  "nombre": "Mary Jurado Palomino",
+  "cedula": "31262518",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@maryjuradop54",
+    "url": "https://x.com/maryjuradop54",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@maryjuradopalomino",
+    "url": "https://www.instagram.com/maryjuradopalomino/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co; Instagram con insignia de verificación y bio 'Senadora Pacto Histórico'",
+    "seguidores": 1561,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra 1561 seguidores"
+   },
+   {
+    "red": "facebook",
+    "usuario": "mary.jurado.125",
+    "url": "https://www.facebook.com/mary.jurado.125",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": ""
+ },
+ {
+  "nombre": "Juan Carlos Garcia Gomez",
+  "cedula": "88232721",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Ficha del Senado con campos de redes y web vacíos; no se confirmaron cuentas."
+ },
+ {
+  "nombre": "Gonzalo Dimas Baute Gonzalez",
+  "cedula": "72142877",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@gonzalobaute",
+    "url": "https://x.com/gonzalobaute",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@gonza_baute",
+    "url": "https://www.instagram.com/gonza_baute/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co; Instagram con insignia de verificación y título 'Gonzalo Baute | Senador de la República'",
+    "seguidores": 14700,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '14.7K' seguidores (cifra redondeada por la plataforma)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "gonzabaute",
+    "url": "https://www.facebook.com/gonzabaute",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@gonzalobaute_",
+    "url": "https://www.tiktok.com/@gonzalobaute_",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": ""
+ },
+ {
+  "nombre": "Ariel Fernando Avila Martinez",
+  "cedula": "80738375",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@ArielAnaliza",
+    "url": "https://x.com/ArielAnaliza",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@arielavilaanaliza",
+    "url": "https://www.instagram.com/arielavilaanaliza/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co; Instagram con insignia de verificación y bio 'Senador 2026-2030 Comisión V'",
+    "seguidores": 254000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '254K' seguidores (cifra redondeada por la plataforma)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "ArielAvilaAnaliza",
+    "url": "https://www.facebook.com/ArielAvilaAnaliza/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": "ArielAvilaAnaliza",
+    "url": "https://www.youtube.com/c/ArielAvilaAnaliza",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@arielavilaanaliza",
+    "url": "https://www.tiktok.com/@arielavilaanaliza",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "web",
+    "usuario": null,
+    "url": "http://www.arielavila.com",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": ""
+ },
+ {
+  "nombre": "Luis Alfonso Mejia Nuñez",
+  "cedula": "13458915",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin ficha enlazada en el Senado ni cuentas citadas en medios. Exconcejal de Cúcuta y exdiputado de Norte de Santander."
+ },
+ {
+  "nombre": "Manuel Antonio Virguez Piraquive",
+  "cedula": "72162878",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@virguez",
+    "url": "https://x.com/virguez",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@manuelvirguezp",
+    "url": "https://www.instagram.com/manuelvirguezp/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co; Instagram con insignia de verificación y bio 'Senador de la República por el @partidomira'",
+    "seguidores": 33200,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '33.2K' seguidores (cifra redondeada por la plataforma)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "virguezmira",
+    "url": "https://facebook.com/virguezmira",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "web",
+    "usuario": null,
+    "url": "http://www.manuelvirguez.com",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": ""
+ },
+ {
+  "nombre": "Gersson Vargas Valdeleon",
+  "cedula": "80032055",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@bitersenador",
+    "url": "https://x.com/bitersenador",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@bitersenador",
+    "url": "https://www.instagram.com/bitersenador/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co; bio de Instagram 'Senador de los CONDUCTORES del país' (sin insignia visible)",
+    "seguidores": 51100,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '51.1K' seguidores (cifra redondeada por la plataforma)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "BiterSenador",
+    "url": "https://www.facebook.com/BiterSenador",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@bitersenador",
+    "url": "https://www.tiktok.com/@bitersenador",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": ""
+ },
+ {
+  "nombre": "Luis Guillermo Patiño Aristizabal",
+  "cedula": "71743015",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@LuisGPatino",
+    "url": "https://x.com/LuisGPatino",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@luisguipatino",
+    "url": "https://www.instagram.com/luisguipatino/",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co; Instagram con insignia de verificación y bio 'Congresista ... Representante por Antioquia de Creemos'",
+    "seguidores": 14400,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '14.4K' seguidores (cifra redondeada por la plataforma)"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@luisguipatino",
+    "url": "https://www.tiktok.com/@luisguipatino",
+    "verificada": "oficial",
+    "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": ""
+ },
+ {
+  "nombre": "Rawdy Reales Rois",
+  "cedula": "1082930448",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@soyrawdy",
+    "url": "https://www.instagram.com/soyrawdy/",
+    "verificada": "probable",
+    "evidencia": "Insignia de verificación, nombre 'El profe Rawdy' y enlace a drrawdy.com; HypeAuditor la atribuye a él. Ningún sitio del partido la enlaza",
+    "seguidores": 326000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '326K' seguidores (cifra redondeada)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": null,
+    "frecuencia": "sin dato",
+    "temas": [
+     "divulgación médica (medicina interna, nutrición)",
+     "cursos y libro propios"
+    ],
+    "fuente": "https://www.eluniversal.com.co/salud/2025/04/09/el-suero-costeno-es-saludable-dr-rawdy-contesta/",
+    "fecha": "2025-04-09"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Médico internista y creador de contenido. El Heraldo (2025-12-11) le atribuye 'más de dos millones de seguidores' sumando plataformas, y El Universal 'más de un millón' (TikTok, Instagram, Facebook); no se desglosa por red. TikTok no verificable (la página no carga). @drrawdy en Instagram (820 seguidores) no parece suya."
+ },
+ {
+  "nombre": "Juan David Florez Cano",
+  "cedula": "1036655762",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Solo aparece en la lista de Alianza Verde a la Cámara por Antioquia (El Colombiano); no se hallaron cuentas."
+ },
+ {
+  "nombre": "Maria Teresa Montoya Alvarez",
+  "cedula": "42890196",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Solo aparece en la lista del Centro Democrático a la Cámara por Antioquia (El Colombiano, dic-2025); no se hallaron cuentas."
+ }
+]

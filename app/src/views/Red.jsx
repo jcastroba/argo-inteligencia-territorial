@@ -19,9 +19,10 @@ const REL = {
   vinculo_contrato: ['dotted', '--highlight-text', 'vínculo contractual'], financiacion: ['solid', '--ok', 'financiación'], aliado: ['solid', '--text', 'aliado'],
   padrino_politico: ['solid', '--primary', 'padrino político'], rival: ['dashed', '--accent', 'rival'], empleador: ['dotted', '--primary', 'empleador'],
   socio: ['solid', '--muted', 'socio'], medio_afin: ['dotted', '--muted', 'medio afín'], no_verificado: ['dashed', '--unverified', 'no verificado'],
-  contratista: ['solid', '--highlight-text', 'contratista'],
+  contratista: ['solid', '--highlight-text', 'contratista'], cargo: ['dotted', '--primary', 'cargo'],
 }
-const DIR = new Set(['contrato', 'financiacion', 'empleador', 'vinculo_contrato', 'contratista'])
+const DIR = new Set(['contrato', 'financiacion', 'empleador', 'vinculo_contrato', 'contratista', 'cargo'])
+const TIPO_LBL = { persona: 'personas', partido: 'partidos', empresa: 'empresas', entidad: 'entidades', medio: 'medios', organizacion: 'organizaciones' }
 const relLbl = r => REL[r]?.[2] || String(r).replace(/_/g, ' ')
 
 function style() {
@@ -315,7 +316,7 @@ export default function Red({ params }) {
       <div style={{ display: 'flex', flexDirection: 'column', gap: 8, minHeight: 0 }}>
         <div className="row small">
           {Object.keys(tipos).map(t => (
-            <label key={t} className="row"><input type="checkbox" checked={tipos[t]} onChange={e => setTipos({ ...tipos, [t]: e.target.checked })} /> {t}</label>
+            <label key={t} className="row"><input type="checkbox" checked={tipos[t]} onChange={e => setTipos({ ...tipos, [t]: e.target.checked })} /> {TIPO_LBL[t] || t}</label>
           ))}
           <label className="row" title="Vínculos de la Bitácora sin fuente pública"><input type="checkbox" checked={verNoVerif} onChange={e => setVerNoVerif(e.target.checked)} /> mostrar no verificado</label>
           <label className="row" title="Oculta los nodos con una sola conexión"><input type="checkbox" checked={nucleo} onChange={e => setNucleo(e.target.checked)} /> solo núcleo</label>
@@ -366,7 +367,7 @@ export default function Red({ params }) {
           <div className="panel">
             <div className="row" style={{ flexWrap: 'nowrap', alignItems: 'flex-start' }}>
               <Avatar id={sel.node.id} nombre={sel.node.label} size={64} color={sel.node.fill === '#ccc' ? 'var(--primary)' : sel.node.fill} logo={sel.node.tipo !== 'persona'} credito />
-              <div><p className="eyebrow">{sel.node.tipo}</p><h3>{sel.node.label}</h3></div>
+              <div><p className="eyebrow">{TIPO_LBL[sel.node.tipo]?.replace(/s$/, '').replace(/ione$/, 'ión').replace(/de$/, 'd') || sel.node.tipo}</p><h3>{sel.node.label}</h3></div>
             </div>
             {sel.node.partido && <p className="small muted">{sel.node.partido}</p>}
             <div className="row" style={{ marginTop: 8 }}>
@@ -388,7 +389,7 @@ export default function Red({ params }) {
         <details className="panel small" open>
           <summary style={{ cursor: 'pointer', fontWeight: 700 }}>Leyenda</summary>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2px 12px', marginTop: 8 }}>
-            {Object.entries(GLIFO).map(([t, g]) => <span key={t}><span aria-hidden="true" style={{ display: 'inline-block', width: 18 }}>{g}</span>{t}</span>)}
+            {Object.entries(GLIFO).map(([t, g]) => <span key={t}><span aria-hidden="true" style={{ display: 'inline-block', width: 18 }}>{g}</span>{{ organizacion: 'organización' }[t] || t}</span>)}
           </div>
           <p className="muted" style={{ margin: '6px 0' }}>Borde rojo grueso: electo vigente. Foto o logo cuando hay fuente.</p>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2px 12px' }}>

@@ -1,0 +1,263 @@
+{
+  "id": "ivan-velasquez-gomez",
+  "nombre": "Iván Velásquez Gómez",
+  "cedula": "2773858",
+  "tipo": "persona",
+  "rol_actual": "Exministro de Defensa (2022-2025) y exembajador ante la Santa Sede",
+  "partido": "Independiente",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado medellinense de la Universidad de Antioquia, procurador departamental de Antioquia y director de Fiscalías de Medellín en los años noventa, y magistrado auxiliar de la Corte Suprema que dirigió las investigaciones de la parapolítica. Encabezó la CICIG en Guatemala (2013-2019) y fue ministro de Defensa de Gustavo Petro de 2022 a 2025. Pesa en las regionales de Antioquia 2027 como referente simbólico; no hay señales de aspiración.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "Universidad de Antioquia",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "1991",
+      "hasta": "1994",
+      "cargo": "Procurador departamental de Antioquia",
+      "entidad": "Procuraduría General de la Nación",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Vel%C3%A1squez_G%C3%B3mez",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/gustavo-petro-tiene-a-tres-ministros-paisas-en-su-gabinete-EM18142611",
+          "medio": "El Colombiano",
+          "fecha": "2022-08"
+        }
+      ]
+    },
+    {
+      "desde": "1996",
+      "hasta": "1997",
+      "cargo": "Magistrado auxiliar",
+      "entidad": "Consejo de Estado",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Vel%C3%A1squez_G%C3%B3mez",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "1997",
+      "hasta": "1999",
+      "cargo": "Director regional de Fiscalías de Medellín",
+      "entidad": "Fiscalía General de la Nación",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Vel%C3%A1squez_G%C3%B3mez",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/gustavo-petro-tiene-a-tres-ministros-paisas-en-su-gabinete-EM18142611",
+          "medio": "El Colombiano",
+          "fecha": "2022-08"
+        }
+      ]
+    },
+    {
+      "desde": "2000",
+      "hasta": "2012",
+      "cargo": "Magistrado auxiliar",
+      "entidad": "Corte Suprema de Justicia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Vel%C3%A1squez_G%C3%B3mez",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/gustavo-petro-tiene-a-tres-ministros-paisas-en-su-gabinete-EM18142611",
+          "medio": "El Colombiano",
+          "fecha": "2022-08"
+        }
+      ]
+    },
+    {
+      "desde": "2013",
+      "hasta": "2019",
+      "cargo": "Comisionado (jefe)",
+      "entidad": "Comisión Internacional contra la Impunidad en Guatemala (CICIG)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Vel%C3%A1squez_G%C3%B3mez",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/gustavo-petro-tiene-a-tres-ministros-paisas-en-su-gabinete-EM18142611",
+          "medio": "El Colombiano",
+          "fecha": "2022-08"
+        }
+      ]
+    },
+    {
+      "desde": "2022-08-07",
+      "hasta": "2025-02-11",
+      "cargo": "Ministro de Defensa Nacional",
+      "entidad": "MinDefensa",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Gustavo_Petro",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/gustavo-petro-tiene-a-tres-ministros-paisas-en-su-gabinete-EM18142611",
+          "medio": "El Colombiano",
+          "fecha": "2022-08"
+        }
+      ]
+    },
+    {
+      "desde": "2022-08-07",
+      "hasta": "2025-03-03",
+      "cargo": "Ministro",
+      "entidad": "Ministerio de Defensa Nacional",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2025-05",
+      "hasta": "2026-08",
+      "cargo": "Embajador ante la Santa Sede",
+      "entidad": "Cancillería",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Vel%C3%A1squez_G%C3%B3mez",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2025-07-04",
+      "hasta": "2026-08-12",
+      "cargo": "Embajador extraordinario y plenipotenciario",
+      "entidad": "Ministerio de Relaciones Exteriores",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Gustavo Petro",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Lo nombró ministro de Defensa y luego embajador ante la Santa Sede",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Gustavo_Petro",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Vel%C3%A1squez_G%C3%B3mez",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "con": "alvaro-uribe-velez",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "En 2007 Uribe presentó un supuesto complot de Velásquez con alias Tasmania, que luego se retractó; la justicia concluyó que fue un montaje",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Vel%C3%A1squez_G%C3%B3mez",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Moción de censura en su contra como ministro de Defensa (2024); no prosperó",
+      "estado": "archivado",
+      "fecha": "2024",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Vel%C3%A1squez_G%C3%B3mez",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "titulo": "Orden de captura emitida en Guatemala (junio de 2025) por investigaciones de la CICIG; la ONU sostiene que los juristas de la CICIG tienen inmunidad",
+      "estado": "investigación",
+      "fecha": "2025-06",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Vel%C3%A1squez_G%C3%B3mez",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "No se halló cuenta oficial; @ivanvelasquezg en X tiene 103 seguidores y 5 publicaciones, sin evidencia de ser suya."
+  },
+  "origen": "gobierno_nacional.csv"
+}

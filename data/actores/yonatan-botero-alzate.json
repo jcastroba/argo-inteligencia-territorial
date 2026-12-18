@@ -1,0 +1,51 @@
+{
+  "id": "yonatan-botero-alzate",
+  "nombre": "Yonatan Botero Alzate",
+  "cedula": "98763796",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "No se halló ninguna cuenta ni mención en medios que permita identificarlo; @yonatanbotero en Instagram (1 seguidor, 0 publicaciones) no tiene evidencia de ser él."
+  },
+  "resumen": "Candidato al Senado en 2026 por la coalición Cambio Radical-ALMA; obtuvo 17.114 votos (unos 3.100 en Antioquia) y no salió elegido.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 17114,
+      "votos_antioquia": 3061,
+      "elegido": false,
+      "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py (perfil base; falta investigación)",
+  "nota": "Sin información pública adicional a 2026-12-10"
+}

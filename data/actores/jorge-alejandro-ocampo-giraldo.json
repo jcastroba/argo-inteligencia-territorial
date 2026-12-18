@@ -1,0 +1,194 @@
+{
+  "id": "jorge-alejandro-ocampo-giraldo",
+  "nombre": "Jorge Alejandro Ocampo Giraldo",
+  "cedula": "14838849",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/alejoocampog",
+    "instagram": "https://www.instagram.com/alejoocampog/",
+    "facebook": "https://www.facebook.com/AlejoOcampoG",
+    "tiktok": "https://www.tiktok.com/@alejoocampogi",
+    "youtube": "https://www.youtube.com/@AlejandroOcampoG"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@alejoocampog",
+        "url": "https://x.com/alejoocampog",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8165)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@alejoocampog",
+        "url": "https://www.instagram.com/alejoocampog/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8165)",
+        "seguidores": 147000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/alejoocampog (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@AlejoOcampoG",
+        "url": "https://www.facebook.com/AlejoOcampoG",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8165)",
+        "seguidores": 528075,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (AlejoOcampoG), consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@alejoocampogi",
+        "url": "https://www.tiktok.com/@alejoocampogi",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8165)",
+        "seguidores": 223500,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Datos públicos del embed tiktok.com/embed/@alejoocampogi (followerCount), consultado 2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "usuario": "@AlejandroOcampoG",
+        "url": "https://www.youtube.com/@AlejandroOcampoG",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8165)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 3204,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/alejoocampog/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "YouTube: no se pudo leer el contador. Seguidores en X no medidos (límite de tasa)."
+  },
+  "resumen": "Profesional del deporte nacido en Sevilla (Valle del Cauca). Fue representante a la Cámara por el Valle (2022-2026) y en 2026 fue elegido senador en la lista cerrada del Pacto Histórico; es segundo vicepresidente del Senado 2026-2027. Ha planteado aspirar a la Alcaldía de Cali en 2027 (El Tiempo, El País). Su peso en Antioquia es bajo.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Profesional en deporte",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Formación en derecho y política social",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Profesional del deporte"
+  },
+  "timeline": [
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara por el Valle del Cauca",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/confidenciales/articulo/alejandro-ocampo-espera-saltar-de-la-camara-al-senado-en-las-elecciones-de-2026/202537/",
+          "medio": "Semana",
+          "fecha": "2025"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8165&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2026-07",
+      "hasta": "2027-07",
+      "cargo": "Segundo vicepresidente del Senado",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/7473-nueva-mesa",
+          "medio": "Senado de la República",
+          "fecha": "2026-07"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "",
+      "cargo": "Posible aspirante a la Alcaldía de Cali 2028-2031",
+      "entidad": "Pacto Histórico",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/representante-alejandro-ocampo-ya-comienza-a-plantear-una-candidatura-a-la-alcaldia-de-cali-sin-haberse-posesionado-como-senador-3544289",
+          "medio": "El Tiempo",
+          "fecha": "2026-03"
+        },
+        {
+          "url": "https://www.elpais.com.co/cali/alejandro-ocampo-varias-encuestas-me-dan-como-ganador-de-la-alcaldia-de-cali-0250.html",
+          "medio": "El País",
+          "fecha": "2026-08-02"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

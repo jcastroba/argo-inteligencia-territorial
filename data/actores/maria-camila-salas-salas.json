@@ -11,10 +11,10 @@
     "13001"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
-    "tiktok": "",
+    "x": "https://x.com/CamilaSalas",
+    "instagram": "https://www.instagram.com/salascamila/",
+    "facebook": "https://www.facebook.com/people/Ma-Camila-Salas/61585956578785/",
+    "tiktok": "https://www.tiktok.com/@mariacamilasalas01",
     "youtube": "",
     "web": ""
   },
@@ -189,5 +189,52 @@
   ],
   "controversias": [],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@CamilaSalas",
+        "url": "https://x.com/CamilaSalas",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.camara.gov.co/representantes/maria-camila-salas-salas",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@salascamila",
+        "url": "https://www.instagram.com/salascamila/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.camara.gov.co/representantes/maria-camila-salas-salas; insignia de verificación en Instagram",
+        "seguidores": 15100,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram https://www.instagram.com/salascamila/ (consultado 2026-12-10)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "Ma Camila Salas",
+        "url": "https://www.facebook.com/people/Ma-Camila-Salas/61585956578785/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.camara.gov.co/representantes/maria-camila-salas-salas",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@mariacamilasalas01",
+        "url": "https://www.tiktok.com/@mariacamilasalas01",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.camara.gov.co/representantes/maria-camila-salas-salas",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "IG 15,1K (redondeado)."
+  }
 }

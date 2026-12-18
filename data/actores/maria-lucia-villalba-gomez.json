@@ -1,0 +1,253 @@
+{
+  "id": "maria-lucia-villalba-gomez",
+  "nombre": "María Lucía Villalba Gómez",
+  "cedula": "1020755502",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "AHORA COLOMBIA",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/maluvillalba/",
+    "x": "https://x.com/maluvillalba",
+    "facebook": "https://www.facebook.com/malu.villalba",
+    "tiktok": "https://www.tiktok.com/@maluvillalbag"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@maluvillalba",
+        "url": "https://www.instagram.com/maluvillalba/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7965) e insignia de verificación de Instagram",
+        "seguidores": 14700,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/maluvillalba/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@maluvillalba",
+        "url": "https://x.com/maluvillalba",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7965)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "malu.villalba",
+        "url": "https://www.facebook.com/malu.villalba",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7965)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@maluvillalbag",
+        "url": "https://www.tiktok.com/@maluvillalbag",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7965)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram '14.7K'; bio 'Senadora @nvliberalismo... ExConsejera Presidencial TIC'."
+  },
+  "resumen": "Economista nacida en Neiva, hija del gobernador del Huila Rodrigo Villalba Mosquera. Fue vicepresidenta del Fondo Nacional de Turismo, directora de innovación de la Cámara de Comercio de Bogotá y jefa de gabinete del alcalde Carlos Fernando Galán (2024). Es senadora 2026-2030 por el Nuevo Liberalismo (coalición Ahora Colombia), en la Comisión Sexta; su base es el Huila y su votación en Antioquia es mínima.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Economía",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Desarrollo Internacional (Nueva York)",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Economista"
+  },
+  "timeline": [
+    {
+      "desde": "2021-06-01",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Sin Entidad",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2021-07-13",
+      "hasta": "",
+      "cargo": "Asesor presidencial i",
+      "entidad": "Departamento Administrativo de la Presidencia de la República",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2021-09-30",
+      "hasta": "2022-08-04",
+      "cargo": "Consejero presidencial",
+      "entidad": "Departamento Administrativo de la Presidencia de la República",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022",
+      "hasta": "2023",
+      "cargo": "Directora de innovación",
+      "entidad": "Cámara de Comercio de Bogotá",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-lucia-villalba-gomez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2022-08-04",
+      "hasta": "2022-08-04",
+      "cargo": "Alto consejero presidencial",
+      "entidad": "Departamento Administrativo de la Presidencia de la República",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2023-12-18",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Alcaldía Mayor de Bogotá",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2024",
+      "hasta": "2025",
+      "cargo": "Jefa de gabinete",
+      "entidad": "Alcaldía de Bogotá",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-lucia-villalba-gomez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2024-01-01",
+      "hasta": "",
+      "cargo": "Jefe de oficina",
+      "entidad": "Alcaldía Mayor de Bogotá",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senadora de la República 2026-2030 (Comisión Sexta)",
+      "entidad": "Senado de la República (Nuevo Liberalismo)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-lucia-villalba-gomez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Asesora y luego vicepresidenta",
+      "entidad": "Fondo Nacional de Turismo (Fontur)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-maria-lucia-villalba-gomez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 59463,
+      "votos_antioquia": 231,
+      "elegido": true,
+      "partido": "AHORA COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

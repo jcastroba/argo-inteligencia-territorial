@@ -1,0 +1,104 @@
+{
+  "id": "david-santiago-tamayo-roldan",
+  "nombre": "David Santiago Tamayo Roldán",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Director de la UNGRD",
+  "partido": "Sin partido (perfil técnico)",
+  "familia_politica": "",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Ingeniero geólogo y magíster en gestión del riesgo de la Universidad de Antioquia, que trabajó en la unidad de gestión del riesgo de Sabaneta. Dirige la UNGRD desde agosto de 2026 (Decreto 1170), entidad marcada por el escándalo de corrupción del gobierno anterior. Pesa en las regionales de Antioquia 2027 por la agenda de emergencias y como posible ficha técnica.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ingeniería Geológica",
+        "institucion": "Universidad de Antioquia",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Gestión del Riesgo",
+        "institucion": "Universidad de Antioquia",
+        "anio": ""
+      }
+    ],
+    "profesion": "Ingeniero geólogo"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Profesional de la Unidad Municipal de Gestión del Riesgo",
+      "entidad": "Alcaldía de Sabaneta",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "desde": "2026-08-11",
+      "hasta": "",
+      "cargo": "Director general (Decreto 1170 de 2026)",
+      "entidad": "UNGRD",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://newsroom.rcnradio.com/colombia/david-tamayo-nuevo-director-de-la-ungrd-fue-designado-por-abelardo-de-la-espriella-y-asumira-la-crisis-por-el-terremoto",
+          "medio": "RCN Radio",
+          "fecha": "2026-08"
+        },
+        {
+          "url": "https://www.eltiempo.com/amp/politica/abelardo-de-la-espriella/los-recientes-nombramientos-de-abelardo-de-la-espriella-sena-ungrd-y-embajada-en-mexico-3572767",
+          "medio": "El Tiempo",
+          "fecha": "2026-07-21"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Abelardo de la Espriella",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Lo designó director de la UNGRD",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/amp/politica/abelardo-de-la-espriella/los-recientes-nombramientos-de-abelardo-de-la-espriella-sena-ungrd-y-embajada-en-mexico-3572767",
+          "medio": "El Tiempo",
+          "fecha": "2026-07-21"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "No se halló cuenta de redes verificable."
+  },
+  "origen": "gobierno_nacional.csv"
+}

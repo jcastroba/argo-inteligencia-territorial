@@ -1,7 +1,7 @@
 {
   "id": "hernan-dario-cadavid-marquez",
   "nombre": "Hernán Darío Cadavid Márquez",
-  "cedula": "",
+  "cedula": "1035222817",
   "tipo": "persona",
   "rol_actual": "Senador de la República 2026-2030",
   "partido": "Partido Centro Democrático",
@@ -11,11 +11,11 @@
     "05079"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
-    "tiktok": "",
-    "youtube": "",
+    "x": "https://x.com/hernancadavidma",
+    "instagram": "https://www.instagram.com/hernancadavidma/",
+    "facebook": "https://www.facebook.com/hernancadavidma",
+    "tiktok": "https://www.tiktok.com/@hernancadavidma",
+    "youtube": "https://www.youtube.com/@hernancadavidma",
     "web": ""
   },
   "resumen": "Abogado de Barbosa, de 39 años, que fue asistente del expresidente Álvaro Uribe. Antes fue asesor legislativo en el Senado y director jurídico de la Oficina del Alto Comisionado para la Paz, y representante desde 2022. Fue el cuarto renglón de la lista cerrada del CD al Senado y hoy es vocero de la bancada (Comisión Primera).",
@@ -26,6 +26,54 @@
     "profesion": "Abogado"
   },
   "timeline": [
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-12"
+        }
+      ]
+    },
+    {
+      "desde": "2024-05-29",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Cámara de Representantes",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Senador de la República (renglón 4 de la lista cerrada del CD)",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/noticias/2025/12/05/con-uribe-en-la-casilla-25-el-centro-democratico-define-su-lista-cerrada-al-senado-para-2026/",
+          "medio": "Publimetro",
+          "fecha": "2025-12-05"
+        },
+        {
+          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/lista-de-senadores-elegidos-2026-del-centro-democratico-el-partido-del-expresidente-alvaro-uribe-velez-quienes-son-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-03"
+        }
+      ]
+    },
     {
       "desde": "",
       "hasta": "",
@@ -67,57 +115,21 @@
           "fecha": "2026-03"
         }
       ]
-    },
-    {
-      "desde": "2022",
-      "hasta": "2026",
-      "cargo": "Representante a la Cámara por Antioquia",
-      "entidad": "Cámara de Representantes",
-      "tipo": "electo",
-      "fuentes": [
-        {
-          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
-          "medio": "El Colombiano",
-          "fecha": "2026-03-12"
-        }
-      ]
-    },
-    {
-      "desde": "2026",
-      "hasta": "2030",
-      "cargo": "Senador de la República (renglón 4 de la lista cerrada del CD)",
-      "entidad": "Senado de la República",
-      "tipo": "electo",
-      "fuentes": [
-        {
-          "url": "https://www.publimetro.co/noticias/2025/12/05/con-uribe-en-la-casilla-25-el-centro-democratico-define-su-lista-cerrada-al-senado-para-2026/",
-          "medio": "Publimetro",
-          "fecha": "2025-12-05"
-        },
-        {
-          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/lista-de-senadores-elegidos-2026-del-centro-democratico-el-partido-del-expresidente-alvaro-uribe-velez-quienes-son-rg10",
-          "medio": "Noticias Caracol",
-          "fecha": "2026-03"
-        }
-      ]
     }
   ],
   "electoral": [
     {
       "eleccion": "congreso2026",
       "corporacion": "SENADO",
-      "votos": null,
+      "votos": 0,
+      "votos_antioquia": 0,
       "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
       "fuentes": [
         {
-          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
-          "medio": "El Colombiano",
-          "fecha": "2026-03-12"
-        },
-        {
-          "url": "https://www.publimetro.co/noticias/2025/12/05/con-uribe-en-la-casilla-25-el-centro-democratico-define-su-lista-cerrada-al-senado-para-2026/",
-          "medio": "Publimetro",
-          "fecha": "2025-12-05"
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -161,5 +173,79 @@
   "alertas": [],
   "controversias": [],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Votos: lista cerrada, no hay votos individuales. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@hernancadavidma",
+        "url": "https://x.com/hernancadavidma",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8157)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@hernancadavidma",
+        "url": "https://www.instagram.com/hernancadavidma/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8157)",
+        "seguidores": 37000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/hernancadavidma/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@hernancadavidma",
+        "url": "https://www.facebook.com/hernancadavidma",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8157)",
+        "seguidores": 65694,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/hernancadavidma (metadatos públicos de la página)"
+      },
+      {
+        "red": "youtube",
+        "usuario": "@hernancadavidma",
+        "url": "https://www.youtube.com/@hernancadavidma",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8157)",
+        "seguidores": 8330,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.youtube.com/@hernancadavidma (perfil público) — cifra redondeada tal como la muestra la plataforma"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@hernancadavidma",
+        "url": "https://www.tiktok.com/@hernancadavidma",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8157)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 1382,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/hernancadavidma/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "publicaciones_total": 762,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.youtube.com/@hernancadavidma (perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Todas las cuentas enlazadas desde senado.gov.co. El perfil de TikTok enlazado aparece vacío/sin datos públicos al consultarlo el 2026-12-10. Sin cifra de seguidores en: x, tiktok (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+  }
 }

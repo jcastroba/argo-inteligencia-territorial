@@ -1,0 +1,139 @@
+{
+  "id": "karen-juliana-lopez-salazar",
+  "nombre": "Karen Juliana López Salazar",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara, curul de paz CITREP 16 (Urabá antioqueño) 2026-2030",
+  "partido": "Yo soy Urabá",
+  "familia_politica": "",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": []
+  },
+  "resumen": "Odontóloga de la Universidad del Sinú, nacida en Sincelejo (1995) y criada en el Urabá antioqueño; hija del exconcejal de Turbo Jaime López Puentes. Ganó en 2022 la curul de paz de Urabá con el movimiento 'Yo soy Urabá' y fue reelegida para 2026-2030 (Comisión Tercera). Es la única congresista de este lote con circunscripción íntegramente en Antioquia; según la prensa, su elección contó con apoyo de políticos tradicionales de Urabá, incluida la estructura del exsenador liberal Julián Bedoya.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Odontología",
+        "institucion": "Universidad del Sinú",
+        "anio": ""
+      }
+    ],
+    "profesion": "Odontóloga"
+  },
+  "timeline": [
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Representante a la Cámara, curul de paz CITREP 16 (Urabá antioqueño)",
+      "entidad": "Cámara de Representantes (Yo soy Urabá)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-karen-juliana-lopez-salazar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-31"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Representante a la Cámara 2026-2030, curul de paz CITREP 16 (Comisión Tercera)",
+      "entidad": "Cámara de Representantes (Yo soy Urabá)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-karen-juliana-lopez-salazar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-31"
+        },
+        {
+          "url": "https://www.camara.gov.co/representantes/karen-juliana-lopez-salazar",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/estos-son-los-16-elegidos-a-las-curules-de-paz",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": null,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "Yo soy Urabá",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ],
+      "nota": "Curul especial: votos no calculados en Argo; fuente: lista oficial del Congreso"
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reformas del gobierno Petro",
+      "postura": "a favor",
+      "evidencia": "Respaldó las reformas del gobierno Petro y fue ponente del nuevo proyecto de reforma laboral",
+      "fecha": "2026-08-31",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-karen-juliana-lopez-salazar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-31"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Cuestionamientos porque no era reconocida como lideresa de víctimas y por su cercanía con políticos tradicionales de Urabá",
+      "estado": "debate público",
+      "fecha": "2022",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-karen-juliana-lopez-salazar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-31"
+        },
+        {
+          "url": "https://www.infobae.com/colombia/2026/03/20/informe-revelo-que-las-curules-de-paz-quedaron-en-poder-de-los-grupos-politicos-tradicionales-que-no-tienen-que-ver-con-el-conflicto/",
+          "medio": "Infobae",
+          "fecha": "2026-03-20"
+        }
+      ]
+    },
+    {
+      "titulo": "Denuncia periodística (El Armadillo) de que su campaña de 2022 superó el tope de gastos fijado por el CNE",
+      "estado": "denuncia de prensa; sin decisión conocida",
+      "fecha": "2022",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-karen-juliana-lopez-salazar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-31"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

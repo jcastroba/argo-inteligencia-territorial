@@ -1,0 +1,112 @@
+{
+  "id": "selmen-david-arana-cano",
+  "nombre": "Selmen David Arana Cano",
+  "cedula": "1140843058",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/SELMENAC"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@SELMENAC",
+        "url": "https://x.com/SELMENAC",
+        "verificada": "oficial",
+        "evidencia": "Nombre 'Selmen Arana Cano' y bio 'Senador de la República 2026-2030, Ex concejal de Magangué'",
+        "seguidores": 642,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/SELMENAC (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 1657,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/SELMENAC (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Solo se confirmó X. Exconcejal de Magangué, del sector de Luis Eduardo Díaz Granados (aliado de la casa Char), según Jean-Pierre Serna (https://x.com/jpserna/status/1951653971967279265)."
+  },
+  "resumen": "Empresario del transporte de Magangué (Bolívar) y exconcejal de ese municipio. Es primo del gobernador de Bolívar, Yamil Arana, cuya red apoyó su campaña. Fue elegido senador 2026-2030 en la coalición Cambio Radical-ALMA con 94.588 votos (744 en Antioquia) e integra la Comisión Séptima. Su peso en Antioquia es bajo.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": "Empresario del transporte"
+  },
+  "timeline": [
+    {
+      "desde": "2016",
+      "hasta": "",
+      "cargo": "Concejal de Magangué (elección anulada por un juez)",
+      "entidad": "Concejo de Magangué",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=437623",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.valoraanalitik.com/lista-senadores-elegidos-congreso-colombia-2026-2030/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-03"
+        },
+        {
+          "url": "https://www.lasillavacia.com/tag/selmen-arana-cano/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 94588,
+      "votos_antioquia": 744,
+      "elegido": true,
+      "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

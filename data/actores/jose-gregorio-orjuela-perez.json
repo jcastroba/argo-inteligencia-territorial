@@ -34,11 +34,11 @@
     "05873"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
-    "tiktok": "",
-    "youtube": "",
+    "x": "https://x.com/gregoriorjuela",
+    "instagram": "https://www.instagram.com/gregoriorjuela/",
+    "facebook": "https://www.facebook.com/share/14m9CFrDJZt/",
+    "tiktok": "https://www.tiktok.com/@gregoriodiputado",
+    "youtube": "https://youtube.com/@gregoriorjuela",
     "web": ""
   },
   "resumen": "Abogado de Rionegro (Oriente antioqueño). Fue concejal de Rionegro y dos veces diputado. En 2024 perdió su curul en la Asamblea por la inhabilidad de su hermano, funcionario de la Alcaldía de Rionegro. Sus fuentes de partido lo describen como el 'representante' del gobernador Andrés Julián Rendón, con quien trabaja hace 30 años. En 2026 fue el segundo más votado a la Cámara en Antioquia y gana en 25 municipios, con fuerza en el Oriente y el Suroeste. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. Las redes oficiales no se verificaron.",
@@ -101,13 +101,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "CAMARA",
-      "votos": 94727,
+      "votos": 94782,
+      "votos_antioquia": 94782,
       "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
       "fuentes": [
         {
           "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
-          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
-          "fecha": "2026-03"
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -241,5 +243,62 @@
       ]
     }
   ],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@gregoriorjuela",
+        "url": "https://x.com/gregoriorjuela",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/jose-gregorio-orjuela-perez)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@gregoriorjuela",
+        "url": "https://www.instagram.com/gregoriorjuela/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/jose-gregorio-orjuela-perez) e insignia de verificación",
+        "seguidores": 13400,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/gregoriorjuela/ consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": null,
+        "url": "https://www.facebook.com/share/14m9CFrDJZt/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/jose-gregorio-orjuela-perez)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "@gregoriorjuela",
+        "url": "https://youtube.com/@gregoriorjuela",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/jose-gregorio-orjuela-perez)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@gregoriodiputado",
+        "url": "https://www.tiktok.com/@gregoriodiputado",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/jose-gregorio-orjuela-perez)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram '13.4K' (redondeado). TikTok conserva nombre de su etapa de diputado."
+  }
 }

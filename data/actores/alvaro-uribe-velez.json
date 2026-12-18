@@ -1,0 +1,386 @@
+{
+  "id": "alvaro-uribe-velez",
+  "nombre": "Álvaro Uribe Vélez",
+  "alias": [
+    "Álvaro Uribe",
+    "Uribe",
+    "Expresidente Uribe"
+  ],
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Expresidente de Colombia; líder del Centro Democrático",
+  "partido": "Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/AlvaroUribeVel",
+    "instagram": "https://www.instagram.com/alvarouribevelez/",
+    "facebook": "https://www.facebook.com/AlvaroUribeVel",
+    "tiktok": "",
+    "youtube": "",
+    "web": "https://alvarouribevelez.com.co",
+    "threads": "https://www.threads.net/@alvarouribevelez"
+  },
+  "resumen": "Exalcalde de Medellín, exgobernador de Antioquia y presidente entre 2002 y 2010; fundador y líder del Centro Democrático. En marzo de 2026 fue el renglón 25 de la lista al Senado y no alcanzó curul, y en Antioquia De la Espriella superó a la candidata uribista. Sigue siendo quien define los precandidatos del CD a la Gobernación de 2027 y negocia coaliciones con Creemos y el partido del presidente.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Abogado",
+        "institucion": "Universidad de Antioquia",
+        "anio": "1977"
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "1982-08-26",
+      "hasta": "1982-12",
+      "cargo": "Alcalde de Medellín",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Álvaro_Uribe_Vélez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "1986-07-20",
+      "hasta": "1994-07-20",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Álvaro_Uribe_Vélez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "1995-01-01",
+      "hasta": "1997-12-31",
+      "cargo": "Gobernador de Antioquia",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Álvaro_Uribe_Vélez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2002-08-07",
+      "hasta": "2010-08-07",
+      "cargo": "Presidente de la República",
+      "entidad": "Presidencia de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Álvaro_Uribe_Vélez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2014-07-20",
+      "hasta": "2020-08-18",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Álvaro_Uribe_Vélez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-03-08",
+      "hasta": "2026-03-08",
+      "cargo": "Candidato al Senado (renglón 25, no electo)",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/alvaro-uribe-se-quemo-el-expresidente-no-logro-curul-en-el-senado-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "coaliciones 2027",
+      "postura": "a favor",
+      "evidencia": "Dijo que los candidatos del CD estarán abiertos a coaliciones",
+      "fecha": "2026-10-10",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/medellin/dilema-creemos-elecciones-de-2027-HC42159608",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-10"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [
+    {
+      "con": "alejandro-arbelaez",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Lo identificó como precandidato del CD a la Gobernación",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/centro-democratico-de-uribe-y-pacto-historico-de-petro-alistan-movimientos-para-revelar-candidatos-en-elecciones-del-2027/",
+          "medio": "El Espectador",
+          "fecha": "2026-09-28"
+        }
+      ]
+    },
+    {
+      "con": "luis-horacio-gallon-arango",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Lo presentó como precandidato a la Gobernación",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/horacio-gallon-afianza-su-precandidatura-a-la-gobernacion-de-antioquia-con-el-respaldo-de-alvaro-uribe/1720549/",
+          "medio": "Minuto30",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "andres-julian-rendon-cardona",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "El CD busca la continuidad de su gobierno en 2027",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/medellin/dilema-creemos-elecciones-de-2027-HC42159608",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "con": "paola-andrea-holguin-moreno",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "El Colombiano lo describe como su mentor político",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "con": "oscar-dario-perez-pineda",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Entre los más cercanos a Uribe en el partido",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=31822",
+          "medio": "La Silla Vacía",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "con": "gustavo-petro-urrego",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Cruces públicos recurrentes",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.colombia.com/actualidad/nacionales/petro-le-contesta-a-uribe-por-acusaciones-sobre-el-asesinato-de-miguel-uribe-turbay-531542",
+          "medio": "Colombia.com",
+          "fecha": "2025-08"
+        }
+      ]
+    },
+    {
+      "con": "ivan-cepeda-castro",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Contraparte en el proceso por soborno de testigos",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Álvaro_Uribe_Vélez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "con": "hernan-muriel-perez",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Lo señaló de dirigir una protesta frente a su casa",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/colombia/2026/05/20/quien-es-hernan-muriel-el-congresista-lider-de-la-violenta-protesta-frente-a-la-casa-de-alvaro-uribe/",
+          "medio": "Vanguardia",
+          "fecha": "2026-05-20"
+        }
+      ]
+    },
+    {
+      "con": "ivan-velasquez-gomez",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Enfrentamiento desde 2007 por el caso 'Tasmania'",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Vel%C3%A1squez_G%C3%B3mez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Soborno de testigos y fraude procesal",
+      "detalle": "Condenado en primera instancia a 12 años el 1 de agosto de 2025; el Tribunal Superior de Bogotá lo absolvió el 21 de octubre de 2025; la contraparte anunció casación",
+      "estado": "absuelto en segunda instancia; casación anunciada",
+      "fecha": "2025-10-21",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Álvaro_Uribe_Vélez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.elpais.com.co/politica/alvaro-uribe-habla-tras-absolucion-del-tribunal-superior-de-bogota-he-dicho-la-verdad-2141.html",
+          "medio": "El País",
+          "fecha": "2025-10"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@AlvaroUribeVel",
+        "url": "https://x.com/AlvaroUribeVel",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q187413, https://www.wikidata.org/wiki/Q187413); bio: 'cuenta oficial de Twitter de Álvaro Uribe Vélez'",
+        "seguidores": 4964309,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://api.vxtwitter.com/AlvaroUribeVel",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@alvarouribevelez",
+        "url": "https://www.instagram.com/alvarouribevelez/",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q187413, https://www.wikidata.org/wiki/Q187413)",
+        "seguidores": 2000000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/alvarouribevelez/ (og:description del perfil público)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "AlvaroUribeVel",
+        "url": "https://www.facebook.com/AlvaroUribeVel",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q187413, https://www.wikidata.org/wiki/Q187413)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "threads",
+        "usuario": "@alvarouribevelez",
+        "url": "https://www.threads.net/@alvarouribevelez",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q187413, https://www.wikidata.org/wiki/Q187413)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "web",
+        "usuario": "alvarouribevelez.com.co",
+        "url": "https://alvarouribevelez.com.co",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q187413, https://www.wikidata.org/wiki/Q187413)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 100738,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://api.vxtwitter.com/AlvaroUribeVel",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 11000,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://www.instagram.com/alvarouribevelez/ (og:description del perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Cifras de IG redondeadas por Instagram ('2M' seguidores, '11K' publicaciones)."
+  },
+  "origen": "figuras_clave"
+}

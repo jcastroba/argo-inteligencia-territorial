@@ -1,0 +1,115 @@
+{
+  "id": "jose-miguel-zuluaga-mora",
+  "nombre": "José Miguel Zuluaga Mora",
+  "cedula": "1152212302",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "CREEMOS",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/JoseMiguelZM"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@JoseMiguelZM",
+        "url": "https://x.com/JoseMiguelZM",
+        "verificada": "oficial",
+        "evidencia": "Nombre completo 'José Miguel Zuluaga Mora'; bio 'Gracias a los 31.189 que creyeron | Economista y Magíster en Gobierno y Políticas Públicas | Cr(ee)mos en que es con la gente'",
+        "seguidores": 1666,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/JoseMiguelZM (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 4449,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/JoseMiguelZM (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Bio de X agradece '31.189' votos y alude a Creemos; Voces lo reporta como primo de Federico Gutiérrez y vinculado a la Vicepresidencia (https://x.com/vocesco/status/2110420016256479350)."
+  },
+  "resumen": "Economista con maestría en Gobierno, de 29 años en 2026, primo del alcalde de Medellín Federico Gutiérrez y cercano al concejal Andrés Tobón. Trabajó en la Consejería Presidencial para las Regiones y en el Ministerio del Interior del gobierno Duque. En 2026 fue candidato a la Cámara por Creemos (número 108) con 31.169 votos y no salió elegido.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Economista",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Gobierno",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Economista"
+  },
+  "timeline": [
+    {
+      "desde": "2018",
+      "hasta": "2022",
+      "cargo": "Funcionario de la Consejería Presidencial para las Regiones y del Ministerio del Interior",
+      "entidad": "Gobierno nacional",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/las-caras-nuevas-que-quieren-llegar-a-la-camara-por-antioquia-DN32847242",
+          "medio": "El Colombiano",
+          "fecha": "2026-01-25"
+        }
+      ]
+    },
+    {
+      "desde": "2021-01-18",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Ministerio del Interior",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 31169,
+      "votos_antioquia": 31169,
+      "elegido": false,
+      "partido": "CREEMOS",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

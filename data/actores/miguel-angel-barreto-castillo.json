@@ -1,0 +1,192 @@
+{
+  "id": "miguel-angel-barreto-castillo",
+  "nombre": "Miguel Ángel Barreto Castillo",
+  "cedula": "93408504",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/MiguebarretoC",
+    "facebook": "https://www.facebook.com/MiguelBarretoC",
+    "instagram": "https://www.instagram.com/miguebarretoc/",
+    "youtube": "https://www.youtube.com/channel/UCW4QHOJ8Ffv2fU8uXytMMsA"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@MiguebarretoC",
+        "url": "https://x.com/MiguebarretoC",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=385)",
+        "seguidores": 6290,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/MIgueBarretoC (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "facebook",
+        "usuario": "@MiguelBarretoC",
+        "url": "https://www.facebook.com/MiguelBarretoC",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=385)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@miguebarretoc",
+        "url": "https://www.instagram.com/miguebarretoc/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=385)",
+        "seguidores": 5932,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/miguebarretoc/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+      },
+      {
+        "red": "youtube",
+        "usuario": null,
+        "url": "https://www.youtube.com/channel/UCW4QHOJ8Ffv2fU8uXytMMsA",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=385)",
+        "seguidores": 53,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.youtube.com/channel/UCW4QHOJ8Ffv2fU8uXytMMsA (perfil público) — cifra redondeada tal como la muestra la plataforma"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 8512,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/MIgueBarretoC (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 2110,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/miguebarretoc/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "publicaciones_total": 28,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.youtube.com/channel/UCW4QHOJ8Ffv2fU8uXytMMsA (perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Sin cifra de seguidores en: facebook (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+  },
+  "resumen": "Político conservador del Tolima, nacido en Sutatenza (Boyacá) y primo del exgobernador Óscar Barreto, con quien rompió en 2022. Fue representante por el Tolima (2010-2018) y es senador desde 2018; en 2026 fue reelegido con unos 95.500 votos (cerca de 1.400 en Antioquia). La Corte Suprema lo acusó en 2022 por fraude procesal.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2010-07-20",
+      "hasta": "2018-07-19",
+      "cargo": "Representante a la Cámara por el Tolima",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237963",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2018-2022/congresistas/senado/miguel-angel-barreto-castillo",
+          "medio": "Universidad del Rosario",
+          "fecha": "2022"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/tag/miguel-angel-barreto-castillo/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 95505,
+      "votos_antioquia": 1357,
+      "elegido": true,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "minería ilegal",
+      "postura": "en contra",
+      "evidencia": "Alertó que la minería ilegal podría superar al narcotráfico",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/el-senado/noticias/7713-mineria-ilegal-podria-superar-al-narcotrafico-alerta-senador-barreto",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Acusado por la Corte Suprema de Justicia por fraude procesal y falsedad en documento privado",
+      "estado": "acusación; proceso judicial",
+      "fecha": "2022-05",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237963",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

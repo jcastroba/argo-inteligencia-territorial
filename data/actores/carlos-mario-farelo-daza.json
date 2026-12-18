@@ -1,0 +1,220 @@
+{
+  "id": "carlos-mario-farelo-daza",
+  "nombre": "Carlos Mario Farelo Daza",
+  "cedula": "72346359",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/carlosmfarelo",
+    "instagram": "https://www.instagram.com/carlosmfarelo/",
+    "facebook": "https://www.facebook.com/share/185mSg3HGZ/",
+    "tiktok": "https://www.tiktok.com/@carlosmariofarelodaza",
+    "web": "https://farelosenador.com"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@carlosmfarelo",
+        "url": "https://x.com/carlosmfarelo",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5147)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@carlosmfarelo",
+        "url": "https://www.instagram.com/carlosmfarelo/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5147)",
+        "seguidores": 16000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/carlosmfarelo (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": null,
+        "url": "https://www.facebook.com/share/185mSg3HGZ/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5147) (enlace corto, página 'Carlos Mario Farelo Daza')",
+        "seguidores": 13250,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (https://www.facebook.com/share/185mSg3HGZ/), consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@carlosmariofarelodaza",
+        "url": "https://www.tiktok.com/@carlosmariofarelodaza",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5147)",
+        "seguidores": 2029,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Datos públicos del embed tiktok.com/embed/@carlosmariofarelodaza (followerCount), consultado 2026-12-10"
+      },
+      {
+        "red": "web",
+        "usuario": null,
+        "url": "https://farelosenador.com",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5147)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 1398,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/carlosmfarelo/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Seguidores en X no medidos (límite de tasa)."
+  },
+  "resumen": "Administrador de empresas de Ariguaní (Magdalena) y senador de Cambio Radical. Fue representante por Magdalena y llegó al Senado en 2022 con unos 84.000 votos; en 2026 fue reelegido con 71.460 votos (solo 453 en Antioquia). Es vocero de la bancada de Cambio Radical en el Senado para 2026-2027, partido que se declaró de gobierno de Abelardo de la Espriella.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administración de Empresas",
+        "institucion": "Universidad Autónoma del Caribe",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Participación y Gestión Política (candidato)",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administrador de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237598",
+          "medio": "La Silla Vacía",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2022-01-24",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Cámara de Representantes",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-05-31",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Sin Entidad",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07",
+      "hasta": "2027-07",
+      "cargo": "Vocero de la bancada en el Senado",
+      "entidad": "Cambio Radical",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/7482-carlos-mario-farelo-y-edgardo-espitia-nuevos-voceros-de-cambio-radical-en-el-senado",
+          "medio": "Senado de la República",
+          "fecha": "2026-07"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=5147&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2022",
+      "cargo": "Representante a la Cámara por Magdalena",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=5147&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 71460,
+      "votos_antioquia": 453,
+      "elegido": true,
+      "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

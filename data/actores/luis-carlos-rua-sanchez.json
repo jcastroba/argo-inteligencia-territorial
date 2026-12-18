@@ -1,0 +1,197 @@
+{
+  "id": "luis-carlos-rua-sanchez",
+  "nombre": "Luis Carlos Rua Sánchez",
+  "cedula": "1088299925",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "ALIANZA POR COLOMBIA",
+  "familia_politica": "",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/elingenierorua/",
+    "x": "https://x.com/elefantescol",
+    "facebook": "https://www.facebook.com/elefantescol",
+    "youtube": "https://www.youtube.com/@elefantescol",
+    "tiktok": "https://www.tiktok.com/@elefantescol"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@elingenierorua",
+        "url": "https://www.instagram.com/elingenierorua/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8004)",
+        "seguidores": 20300,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/elingenierorua/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@elefantescol",
+        "url": "https://x.com/elefantescol",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8004)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "elefantescol",
+        "url": "https://www.facebook.com/elefantescol",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8004)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "@elefantescol",
+        "url": "https://www.youtube.com/@elefantescol",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8004)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@elefantescol",
+        "url": "https://www.tiktok.com/@elefantescol",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8004)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Usa la marca 'elefantescol' (Elefantes) en X/FB/YouTube/TikTok. Instagram '20.3K', bio 'Senador Electo 2026 - 2030. Ingeniero litigante.'"
+  },
+  "resumen": "Ingeniero industrial de Pereira, conocido como «Elefante Blanco», el veedor que desde 2021 denuncia en redes obras públicas abandonadas. Fue elegido senador 2026-2030 por la coalición Alianza por Colombia con 125.669 votos; 28.454 vinieron de Antioquia, una de sus mayores votaciones. Llegó al Capitolio disfrazado de elefante y su bandera es la lucha contra la corrupción en la contratación.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ingeniería Industrial",
+        "institucion": "Universidad Tecnológica de Pereira",
+        "anio": ""
+      }
+    ],
+    "profesion": "Ingeniero industrial; veedor ciudadano"
+  },
+  "timeline": [
+    {
+      "desde": "2021",
+      "hasta": "",
+      "cargo": "Veedor ciudadano «Elefante Blanco»",
+      "entidad": "Colombia Consciente",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.portafolio.co/economia/gobierno/quien-es-elefante-blanco-el-veedor-que-paso-de-denunciar-obras-inconclusas-a-ganar-una-curul-en-el-senado-489674",
+          "medio": "Portafolio",
+          "fecha": "2026-03"
+        }
+      ]
+    },
+    {
+      "desde": "2021-07-02",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Alcaldía Distrital de Santa Marta Distrito Turistico Cultural e Historico",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-06-02",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Universidad Nacional de Colombia",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8004&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        },
+        {
+          "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/el-elefante-blanco-logro-obtener-su-curul-como-senador-en-el-periodo-2026-2030-vamos-a-hacer-historia-3538563",
+          "medio": "El Tiempo",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 125669,
+      "votos_antioquia": 28454,
+      "elegido": true,
+      "partido": "ALIANZA POR COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "obras inconclusas y corrupción en contratación",
+      "postura": "denuncia y control",
+      "evidencia": "Su campaña y su llegada al Senado se basaron en denunciar obras abandonadas",
+      "fecha": "2026-07",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/bogota/2026/07/21/quien-es-el-senador-que-se-disfrazo-de-elefante-en-la-instalacion-del-congreso-y-cual-es-su-mensaje",
+          "medio": "Publimetro",
+          "fecha": "2026-07-21"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

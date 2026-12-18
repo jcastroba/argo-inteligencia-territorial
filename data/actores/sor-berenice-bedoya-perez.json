@@ -1,0 +1,231 @@
+{
+  "id": "sor-berenice-bedoya-perez",
+  "nombre": "Sor Berenice Bedoya Pérez",
+  "cedula": "32557852",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "ALIANZA POR COLOMBIA",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/berenicebedoya/",
+    "x": "https://x.com/berenicebedoya1",
+    "facebook": "https://www.facebook.com/BereniceBedoyaPerez",
+    "youtube": "https://www.youtube.com/channel/UCBxseNfPuFUylonxo6_F7ng",
+    "tiktok": "https://www.tiktok.com/@berenicebedoyasenadora"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@berenicebedoya",
+        "url": "https://www.instagram.com/berenicebedoya/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4336) e insignia de verificación; bio 'Presidenta del Partido Alianza Social Independiente'",
+        "seguidores": 7995,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/berenicebedoya/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@berenicebedoya1",
+        "url": "https://x.com/berenicebedoya1",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4336)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "BereniceBedoyaPerez",
+        "url": "https://www.facebook.com/BereniceBedoyaPerez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4336)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": null,
+        "url": "https://www.youtube.com/channel/UCBxseNfPuFUylonxo6_F7ng",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4336)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@berenicebedoyasenadora",
+        "url": "https://www.tiktok.com/@berenicebedoyasenadora",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4336)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [
+      {
+        "red": null,
+        "fecha": null,
+        "url": "https://www.minuto60.com/elecciones-2026/denuncia-contra-senadora-presuntamente-pedia-parte-salario-un-asesor/6064",
+        "resumen": "Exasesor la acusa públicamente de pedirle parte del salario",
+        "por_que": "polémica (no es publicación en redes)",
+        "fuente": "https://www.minuto60.com/elecciones-2026/denuncia-contra-senadora-presuntamente-pedia-parte-salario-un-asesor/6064"
+      }
+    ],
+    "nota": "Enlaces de su ficha de senadora 2022-2026. En 2026 obtuvo ~36.230 votos (preconteo) y no habría sido reelegida."
+  },
+  "resumen": "Contadora pública antioqueña, presidenta de la Alianza Social Independiente (ASI) desde 2017 y senadora entre 2022 y 2026. Desde la Comisión Séptima integró el bloque que hundió las reformas laboral y de salud del gobierno Petro. En 2026 aspiró a la reelección en la lista de Alianza por Colombia y no fue elegida (36.958 votos).",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Contaduría Pública",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Contadora pública"
+  },
+  "timeline": [
+    {
+      "desde": "2012",
+      "hasta": "2013",
+      "cargo": "Gerente",
+      "entidad": "Aguas del Norte Antioqueño",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/sor-berenice-bedoya-perez",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "desde": "2017",
+      "hasta": "",
+      "cargo": "Presidenta",
+      "entidad": "Alianza Social Independiente (ASI)",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/sor-berenice-bedoya-perez",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senadora (ASI, Coalición Centro Esperanza)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/sor-berenice-bedoya-perez",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03-08",
+      "cargo": "Candidata al Senado (no reelegida)",
+      "entidad": "Alianza por Colombia",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/sor-berenice-bedoya-perez",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 36958,
+      "votos_antioquia": 7531,
+      "elegido": false,
+      "partido": "ALIANZA POR COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Reformas laboral y de salud del gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Integró en la Comisión Séptima el bloque que las hundió",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/sor-berenice-bedoya-perez",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "tema": "Agro y víctimas",
+      "postura": "a favor",
+      "evidencia": "Sus banderas son el agro campesino, las víctimas y la salud",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/sor-berenice-bedoya-perez",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "La Red de Veedurías anunció denuncia ante la Corte Suprema tras la acusación de un exasesor de que ella exigía parte de los salarios de su equipo",
+      "estado": "denuncia anunciada",
+      "fecha": "2026-02-16",
+      "fuentes": [
+        {
+          "url": "https://www.colombia.com/actualidad/politica/periodista-denuncia-corrupcion-de-la-senadora-berenice-bedoya-564074",
+          "medio": "Colombia.com",
+          "fecha": "2026-02-16"
+        }
+      ]
+    },
+    {
+      "titulo": "La Silla Vacía reveló que su yerno fue postulado por la Presidencia a la subgerencia del Fondo Adaptación durante el trámite de la reforma a la salud; el nombramiento no se dio",
+      "estado": "sin nombramiento",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/sor-berenice-bedoya-perez",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

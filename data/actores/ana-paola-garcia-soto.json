@@ -11,8 +11,8 @@
     "05490"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
+    "x": "https://x.com/AnaPaolaGarciaU",
+    "instagram": "https://www.instagram.com/anapgarcias/",
     "facebook": "",
     "tiktok": "",
     "youtube": "",
@@ -108,13 +108,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "SENADO",
-      "votos": 93422,
+      "votos": 93608,
+      "votos_antioquia": 10420,
       "elegido": true,
+      "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
       "fuentes": [
         {
-          "url": "https://www.registraduria.gov.co/",
-          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
-          "fecha": "2026-03-14"
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -471,5 +473,50 @@
     }
   ],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@AnaPaolaGarciaU",
+        "url": "https://x.com/AnaPaolaGarciaU",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil en camara.gov.co (https://www.camara.gov.co/representantes/ana-paola-garcia-soto) y su informe de gestión 2025-2026; bio: 'Senadora 2026-2030'",
+        "seguidores": 2698,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "API pública vxtwitter (api.vxtwitter.com/AnaPaolaGarciaU), campo followers_count, consultada 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@anapgarcias",
+        "url": "https://www.instagram.com/anapgarcias/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil en camara.gov.co (https://www.camara.gov.co/representantes/ana-paola-garcia-soto)",
+        "seguidores": 19000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/anapgarcias (og:description; Instagram redondea a K), consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 1501,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/AnaPaolaGarciaU",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 503,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/anapgarcias/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Sin perfil con enlace en senado.gov.co (aún sin 'Ver más'). No se identificaron Facebook/TikTok/YouTube oficiales. No confundir con Ana Paola Agudelo García (MIRA)."
+  }
 }

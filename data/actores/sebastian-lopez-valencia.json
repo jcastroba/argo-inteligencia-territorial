@@ -1,7 +1,7 @@
 {
   "id": "sebastian-lopez-valencia",
   "nombre": "Sebastián López Valencia",
-  "cedula": "",
+  "cedula": "98764731",
   "tipo": "persona",
   "rol_actual": "Exconcejal; aspirante a la Alcaldía de Medellín 2028-2031",
   "partido": "Centro Democrático (evalúa ir por firmas)",
@@ -10,7 +10,7 @@
     "05001"
   ],
   "redes": {
-    "x": "",
+    "x": "https://x.com/sebaslopezv",
     "instagram": "",
     "facebook": "",
     "tiktok": "",
@@ -355,5 +355,39 @@
       ]
     }
   ],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@sebaslopezv",
+        "url": "https://x.com/sebaslopezv",
+        "verificada": "oficial",
+        "evidencia": "Publicaciones de @sebaslopezv embebidas por El Espectador (2026-05-04, anuncio de renuncia al Concejo) y Pulzo (ene-2025)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [
+      {
+        "red": "x",
+        "fecha": "2026-05-03",
+        "url": null,
+        "resumen": "Anuncia su renuncia al Concejo de Medellín y una 'nueva etapa' (aspiración a la Alcaldía 2028)",
+        "por_que": "anuncio",
+        "fuente": "https://www.elespectador.com/colombia/medellin/renuncio-el-concejal-sebastian-lopez-de-medellin-cuales-son-las-motivaciones/"
+      },
+      {
+        "red": "x",
+        "fecha": "2025-01-17",
+        "url": null,
+        "resumen": "Video en el que acusa al gobierno Petro de respaldar milicias en Medellín; Petro pidió investigarlo",
+        "por_que": "polémica",
+        "fuente": "https://www.elcolombiano.com/medellin/petro-pide-investigar-a-concejal-medellin-sebastian-lopez-por-decir-que-dirige-milicias-MB26416794"
+      }
+    ],
+    "nota": "Ojo homónimo: @sebaslopezv en Instagram es otra persona (empresario en Costa Rica). No se encontró su Instagram ni cifras de seguidores."
+  }
 }

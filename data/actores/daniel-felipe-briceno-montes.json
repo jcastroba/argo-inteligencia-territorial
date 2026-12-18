@@ -10,7 +10,7 @@
     "11"
   ],
   "redes": {
-    "x": "",
+    "x": "https://x.com/Danielbricen",
     "instagram": "",
     "facebook": "",
     "tiktok": "",
@@ -230,5 +230,31 @@
     }
   ],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@Danielbricen",
+        "url": "https://x.com/Danielbricen",
+        "verificada": "oficial",
+        "evidencia": "Citada por Infobae (2026-02-20) como su cuenta de X: https://www.infobae.com/colombia/2026/02/20/daniel-briceno-desato-la-indignacion-de-artistas-por-compartir-su-foto-con-un-critica-al-gobierno-haces-campana-con-mi-imagen/",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [
+      {
+        "red": "x",
+        "fecha": "2026-02-19",
+        "url": null,
+        "resumen": "Foto frente al Ministerio de Salud con pancarta de artistas que apoyaron a Petro: '¡El gobierno Petro nos está matando con la reforma a la salud!'",
+        "por_que": "polémica (artistas reclamaron por uso de su imagen en campaña)",
+        "fuente": "https://www.infobae.com/colombia/2026/02/20/daniel-briceno-desato-la-indignacion-de-artistas-por-compartir-su-foto-con-un-critica-al-gobierno-haces-campana-con-mi-imagen/"
+      }
+    ],
+    "nota": "Solo se confirmó X (citada por medios). Instagram/TikTok/Facebook no confirmados por fuente oficial; su ficha en camara.gov.co no enlaza redes personales. Pérdida de investidura en estudio en el Consejo de Estado (Cambio, oct-2026). Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+  }
 }

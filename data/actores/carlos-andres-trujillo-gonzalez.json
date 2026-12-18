@@ -1,0 +1,152 @@
+{
+  "id": "carlos-andres-trujillo-gonzalez",
+  "nombre": "Carlos Andrés Trujillo González",
+  "alias": [
+    "Carlos Andrés Trujillo",
+    "Trujillo"
+  ],
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exsenador; aspirante a la Alcaldía de Itagüí 2028-2031",
+  "partido": "Partido Conservador Colombiano",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05360"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": "https://trujillosenador.com/"
+  },
+  "resumen": "Exalcalde de Itagüí (2012-2015) y senador conservador desde 2018; es el jefe político del conservatismo en Itagüí. En octubre de 2025 anunció que no volvería al Senado y que aspirará de nuevo a la Alcaldía de Itagüí, y dejó como relevo a Daniel Restrepo. En julio de 2026 la Corte Suprema se abstuvo de investigarlo formalmente por el caso UNGRD.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2012-01-01",
+      "hasta": "2015-12-31",
+      "cargo": "Alcalde de Itagüí",
+      "entidad": "Alcaldía de Itagüí",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senador-carlos-andres-trujillo-corrupcion-ungrd-buscara-la-alcaldia-de-itagui-KB30139443",
+          "medio": "El Colombiano",
+          "fecha": "2025-10-20"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senador-carlos-andres-trujillo-corrupcion-ungrd-buscara-la-alcaldia-de-itagui-KB30139443",
+          "medio": "El Colombiano",
+          "fecha": "2025-10-20"
+        }
+      ]
+    },
+    {
+      "desde": "2025-10-20",
+      "hasta": "",
+      "cargo": "Aspirante a la Alcaldía de Itagüí",
+      "entidad": "Partido Conservador Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senador-carlos-andres-trujillo-corrupcion-ungrd-buscara-la-alcaldia-de-itagui-KB30139443",
+          "medio": "El Colombiano",
+          "fecha": "2025-10-20"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [
+    {
+      "con": "daniel-restrepo-carmona",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Lo anunció como su reemplazo en el Senado",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senador-carlos-andres-trujillo-corrupcion-ungrd-buscara-la-alcaldia-de-itagui-KB30139443",
+          "medio": "El Colombiano",
+          "fecha": "2025-10-20"
+        }
+      ]
+    },
+    {
+      "con": "jaime-alonso-cano-martinez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Hace parte de su equipo; buscaría la curul de Restrepo en la Cámara",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senador-carlos-andres-trujillo-corrupcion-ungrd-buscara-la-alcaldia-de-itagui-KB30139443",
+          "medio": "El Colombiano",
+          "fecha": "2025-10-20"
+        }
+      ]
+    }
+  ],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Caso UNGRD",
+      "detalle": "Fue señalado por su cercanía con Olmedo López; la Corte Suprema se inhibió de abrir investigación formal por falta de pruebas, y un tribunal ordenó a Carlos Carrillo rectificar sus acusaciones",
+      "estado": "inhibitorio a su favor",
+      "fecha": "2026-07-21",
+      "fuentes": [
+        {
+          "url": "https://www.noticiasrcn.com/colombia/corte-suprema-se-inhibio-de-abrir-investigacion-formal-contra-carlos-andres-trujillo-por-caso-ungrd-1042625",
+          "medio": "Noticias RCN",
+          "fecha": "2026-07-21"
+        },
+        {
+          "url": "https://www.bluradio.com/nacion/tribunal-ordena-a-carlos-carrillo-rectificar-senalamientos-contra-carlos-trujillo-por-caso-ungrd-rg10",
+          "medio": "Blu Radio",
+          "fecha": ""
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "web",
+        "usuario": "trujillosenador.com",
+        "url": "https://trujillosenador.com/",
+        "verificada": "oficial",
+        "evidencia": "Listada en su ficha oficial del Senado: https://www.senado.gov.co/index.php/component/sppagebuilder/?id=432&view=page",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Noticias RCN (2022) acreditó fotos a '@SenadorTrujillo/Twitter', pero ese usuario ya no existe en X (404 en api.vxtwitter.com, 2026-12-10). Minuto60 reporta que anunció por Instagram su aspiración a la Alcaldía de Itagüí, sin dar el usuario; no se pudo confirmar. @carlosatrujillo y @CarlosTrujilloG en X son homónimos."
+  },
+  "origen": "figuras_clave"
+}

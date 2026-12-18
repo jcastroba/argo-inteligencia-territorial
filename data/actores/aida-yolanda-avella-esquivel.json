@@ -1,0 +1,251 @@
+{
+  "id": "aida-yolanda-avella-esquivel",
+  "nombre": "Aida Yolanda Avella Esquivel",
+  "cedula": "41391027",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/AidaAvellaE",
+    "facebook": "https://www.facebook.com/aidaavellae",
+    "instagram": "https://www.instagram.com/aidaavella/",
+    "tiktok": "https://www.tiktok.com/@aidaavellae",
+    "youtube": "https://www.youtube.com/channel/UCG33obtlnh4Jf2Ez3Md2WfA"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@AidaAvellaE",
+        "url": "https://x.com/AidaAvellaE",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4320)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "@aidaavellae",
+        "url": "https://www.facebook.com/aidaavellae",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4320)",
+        "seguidores": 232086,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/aidaavellae (metadatos públicos de la página)"
+      },
+      {
+        "red": "instagram",
+        "usuario": "@aidaavella",
+        "url": "https://www.instagram.com/aidaavella/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4320)",
+        "seguidores": 45000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/aidaavella/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@aidaavellae",
+        "url": "https://www.tiktok.com/@aidaavellae",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4320)",
+        "seguidores": 2375,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.tiktok.com/@aidaavellae (perfil público)"
+      },
+      {
+        "red": "youtube",
+        "usuario": null,
+        "url": "https://www.youtube.com/channel/UCG33obtlnh4Jf2Ez3Md2WfA",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4320)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 1002,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/aidaavella/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "publicaciones_total": 52,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.tiktok.com/@aidaavellae (perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Sin cifra de seguidores en: x, youtube (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+  },
+  "resumen": "Dirigente de la Unión Patriótica (UP), nacida en Sogamoso (Boyacá) en 1947. Fue constituyente en 1991, concejal de Bogotá y presidenta de la UP; tras un atentado en 1996 vivió 17 años exiliada en Suiza. Es senadora desde 2018 y fue reelegida en la lista cerrada del Pacto Histórico para 2026-2030, donde defiende las reformas del gobierno Petro desde la Comisión Cuarta (presupuesto). Su base es nacional y de izquierda, no antioqueña.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Pedagogía (título reconocido por ella; estudió Psicología en la Universidad Nacional sin graduarse)",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Líder sindical y política"
+  },
+  "timeline": [
+    {
+      "desde": "1991",
+      "hasta": "1991",
+      "cargo": "Constituyente",
+      "entidad": "Asamblea Nacional Constituyente",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/aida-avella-esquivel/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "desde": "1991",
+      "hasta": "",
+      "cargo": "Presidenta",
+      "entidad": "Unión Patriótica",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/aida-avella-esquivel/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "1996-05-07",
+      "cargo": "Concejal de Bogotá (dos periodos)",
+      "entidad": "Concejo de Bogotá",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/aida-avella-esquivel/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senadora",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/aida-avella-esquivel/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4320&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senadora 2026-2030 (Pacto Histórico)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/aida-avella-esquivel/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4320&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Reformas del gobierno Petro",
+      "postura": "a favor",
+      "evidencia": "En la Comisión Cuarta del Senado ha defendido la política económica del gobierno Petro",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/aida-avella-esquivel/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "tema": "Reforma agraria y derechos humanos",
+      "postura": "a favor",
+      "evidencia": "Sus banderas son la reforma agraria, la lucha sindical y los derechos humanos",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/aida-avella-esquivel/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Reconoció que no se graduó de Psicología en la Universidad Nacional; dijo que cursó la carrera sin hacer la tesis y que tiene título en pedagogía",
+      "estado": "aclarado por ella",
+      "fecha": "2026-12-01",
+      "fuentes": [
+        {
+          "url": "https://www.noticiasrcn.com/colombia/la-senadora-aida-avella-reconocio-que-no-se-graduo-de-psicologia-en-la-universidad-nacional-1087556",
+          "medio": "Noticias RCN",
+          "fecha": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

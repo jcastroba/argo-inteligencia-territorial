@@ -1,7 +1,7 @@
 {
   "id": "luis-horacio-gallon-arango",
   "nombre": "Luis Horacio Gallón Arango",
-  "cedula": "",
+  "cedula": "15530100",
   "tipo": "persona",
   "rol_actual": "Precandidato a la Gobernación de Antioquia 2028-2031 (CD)",
   "partido": "Centro Democrático",
@@ -24,44 +24,6 @@
     "profesion": ""
   },
   "timeline": [
-    {
-      "desde": "",
-      "hasta": "",
-      "cargo": "Concejal y alcalde",
-      "entidad": "Municipio de Andes",
-      "tipo": "electo",
-      "fuentes": [
-        {
-          "url": "https://www.minuto30.com/amp/a-paso-firme-por-antioquia-asi-sera-la-gira-de-luis-horacio-gallon-por-el-oriente-antioqueno/1718602/",
-          "medio": "Minuto30",
-          "fecha": "2026-09-10"
-        },
-        {
-          "url": "https://www.bluradio.com/regiones/antioquia/andres-julian-rendon-pidio-renuncia-protocolaria-a-gabinete-5-funcionarios-irian-por-la-gobernacion-rg10",
-          "medio": "Blu Radio",
-          "fecha": "2026-06-25"
-        }
-      ]
-    },
-    {
-      "desde": "",
-      "hasta": "",
-      "cargo": "Representante a la Cámara por Antioquia",
-      "entidad": "Cámara de Representantes",
-      "tipo": "electo",
-      "fuentes": [
-        {
-          "url": "https://www.minuto30.com/amp/a-paso-firme-por-antioquia-asi-sera-la-gira-de-luis-horacio-gallon-por-el-oriente-antioqueno/1718602/",
-          "medio": "Minuto30",
-          "fecha": "2026-09-10"
-        },
-        {
-          "url": "https://www.bluradio.com/regiones/antioquia/andres-julian-rendon-pidio-renuncia-protocolaria-a-gabinete-5-funcionarios-irian-por-la-gobernacion-rg10",
-          "medio": "Blu Radio",
-          "fecha": "2026-06-25"
-        }
-      ]
-    },
     {
       "desde": "2024",
       "hasta": "2026-07-01",
@@ -97,6 +59,44 @@
           "url": "https://www.elespectador.com/politica/centro-democratico-de-uribe-y-pacto-historico-de-petro-alistan-movimientos-para-revelar-candidatos-en-elecciones-del-2027/",
           "medio": "El Espectador",
           "fecha": "2026-09-28"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Concejal y alcalde",
+      "entidad": "Municipio de Andes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/amp/a-paso-firme-por-antioquia-asi-sera-la-gira-de-luis-horacio-gallon-por-el-oriente-antioqueno/1718602/",
+          "medio": "Minuto30",
+          "fecha": "2026-09-10"
+        },
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/andres-julian-rendon-pidio-renuncia-protocolaria-a-gabinete-5-funcionarios-irian-por-la-gobernacion-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2026-06-25"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/amp/a-paso-firme-por-antioquia-asi-sera-la-gira-de-luis-horacio-gallon-por-el-oriente-antioqueno/1718602/",
+          "medio": "Minuto30",
+          "fecha": "2026-09-10"
+        },
+        {
+          "url": "https://www.bluradio.com/regiones/antioquia/andres-julian-rendon-pidio-renuncia-protocolaria-a-gabinete-5-funcionarios-irian-por-la-gobernacion-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2026-06-25"
         }
       ]
     }
@@ -184,5 +184,32 @@
   "financiacion": [],
   "alertas": [],
   "controversias": [],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@horaciogallon",
+        "url": "https://www.instagram.com/horaciogallon/",
+        "verificada": "oficial",
+        "evidencia": "Biografía del perfil: exsecretario de Infraestructura de Antioquia, #APasoFirmePorAntioquia; insignia de verificación",
+        "seguidores": 15500,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram https://www.instagram.com/horaciogallon/ (consultado 2026-12-10)"
+      },
+      {
+        "red": "x",
+        "usuario": "@GallonHoracio",
+        "url": "https://x.com/GallonHoracio",
+        "verificada": "probable",
+        "evidencia": "Enlazada desde su ficha de excongresista (2014-2018) https://www.camara.gov.co/representantes/luis-horacio-gallon-arango; puede estar desactualizada",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "IG 15,5K (redondeado). La X proviene de la ficha de la Cámara de su periodo 2014-2018: no se comprobó que siga activa."
+  }
 }

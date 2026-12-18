@@ -1,0 +1,257 @@
+{
+  "id": "mauricio-tobon-franco",
+  "nombre": "Mauricio Tobón Franco",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Embajador de Colombia en México",
+  "partido": "Movimiento El Parche (grupo significativo de ciudadanos)",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Economista medellinense, concejal de Medellín desde 2004 (presidente del Concejo en 2007) y gerente del IDEA con Luis Pérez entre 2016 y 2018. Fue candidato a la Gobernación de Antioquia en 2019 y 2023, cofundó el portal Minuto30 y hoy es embajador en México de Abelardo de la Espriella, por quien hizo campaña. Pesa en las regionales de Antioquia 2027 como padrino con influencia en medios; una candidatura propia es poco probable mientras sea embajador (inferencia).",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Economía",
+        "institucion": "Universidad EAFIT",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Ciencias Políticas",
+        "institucion": "Universidad Pontificia Bolivariana",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Administración de Empresas",
+        "institucion": "Instituto de Empresa (Madrid)",
+        "anio": ""
+      }
+    ],
+    "profesion": "Economista y empresario"
+  },
+  "timeline": [
+    {
+      "desde": "1998",
+      "hasta": "",
+      "cargo": "Gerente",
+      "entidad": "Homini",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "desde": "2004",
+      "hasta": "2007",
+      "cargo": "Concejal de Medellín (presidente del Concejo en 2007)",
+      "entidad": "Concejo de Medellín",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        },
+        {
+          "url": "https://www.elcolombiano.com/elecciones-2019/tobon-entre-luces-y-sombras-EE11732060",
+          "medio": "El Colombiano",
+          "fecha": "2019"
+        }
+      ]
+    },
+    {
+      "desde": "2012",
+      "hasta": "",
+      "cargo": "Cofundador",
+      "entidad": "Minuto30",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/elecciones-2019/tobon-entre-luces-y-sombras-EE11732060",
+          "medio": "El Colombiano",
+          "fecha": "2019"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "desde": "2016-01",
+      "hasta": "2018-10-25",
+      "cargo": "Gerente",
+      "entidad": "Instituto para el Desarrollo de Antioquia (IDEA)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/elecciones-2019/tobon-entre-luces-y-sombras-EE11732060",
+          "medio": "El Colombiano",
+          "fecha": "2019"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "desde": "2019-01-30",
+      "hasta": "2019-10",
+      "cargo": "Candidato a la Gobernación de Antioquia (movimiento Tú Puedes)",
+      "entidad": "Tú Puedes",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/elecciones-2019/tobon-entre-luces-y-sombras-EE11732060",
+          "medio": "El Colombiano",
+          "fecha": "2019"
+        }
+      ]
+    },
+    {
+      "desde": "2023",
+      "hasta": "2023-10",
+      "cargo": "Candidato a la Gobernación de Antioquia (GSC El Parche)",
+      "entidad": "El Parche",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/colombia/medellin/elecciones-2023-quienes-son-los-candidatos-a-la-gobernacion-de-antioquia-815510",
+          "medio": "El Tiempo",
+          "fecha": "2023"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "desde": "2026-08",
+      "hasta": "",
+      "cargo": "Embajador en México",
+      "entidad": "Cancillería",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/amp/politica/abelardo-de-la-espriella/los-recientes-nombramientos-de-abelardo-de-la-espriella-sena-ungrd-y-embajada-en-mexico-3572767",
+          "medio": "El Tiempo",
+          "fecha": "2026-07-21"
+        },
+        {
+          "url": "https://www.elcolombiano.com/colombia/asi-va-el-cuerpo-diplomatico-nuevo-gobierno-BN39704511",
+          "medio": "El Colombiano",
+          "fecha": "2026-08-06"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "luis-perez-gutierrez",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Fue gerente del IDEA en el gobierno departamental de Luis Pérez",
+      "desde": "2016",
+      "hasta": "2018",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/elecciones-2019/tobon-entre-luces-y-sombras-EE11732060",
+          "medio": "El Colombiano",
+          "fecha": "2019"
+        },
+        {
+          "url": "https://www.eltiempo.com/amp/politica/abelardo-de-la-espriella/los-recientes-nombramientos-de-abelardo-de-la-espriella-sena-ungrd-y-embajada-en-mexico-3572767",
+          "medio": "El Tiempo",
+          "fecha": "2026-07-21"
+        }
+      ]
+    },
+    {
+      "con": "Abelardo de la Espriella",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Hizo campaña por él y lo nombró embajador en México",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/amp/politica/abelardo-de-la-espriella/los-recientes-nombramientos-de-abelardo-de-la-espriella-sena-ungrd-y-embajada-en-mexico-3572767",
+          "medio": "El Tiempo",
+          "fecha": "2026-07-21"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "otro",
+      "descripcion": "El Colombiano recoge, citando a El Armadillo y sin confirmarlo, que Minuto30 (medio que cofundó) recibió unos 2.047 millones de pesos en publicidad de la Alcaldía de Daniel Quintero (2020-2023).",
+      "severidad": "baja",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    }
+  ],
+  "controversias": [
+    {
+      "titulo": "La Fundación Paz y Reconciliación señaló en 2019 que la sociedad mixta Valor + (IDEA) habría favorecido a aliados políticos y omitido procesos de contratación; Tobón lo calificó de calumnia",
+      "estado": "denuncia_prensa",
+      "fecha": "2019-03",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/elecciones-2019/tobon-entre-luces-y-sombras-EE11732060",
+          "medio": "El Colombiano",
+          "fecha": "2019"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@Mauriciotobonf",
+        "url": "https://x.com/Mauriciotobonf",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Mauricio Tobón Franco'; bio 'Economista Empresario Edutech. Premio Nacional de Alta Gerencia'",
+        "seguidores": 20090,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": []
+  },
+  "origen": "gobierno_nacional.csv"
+}

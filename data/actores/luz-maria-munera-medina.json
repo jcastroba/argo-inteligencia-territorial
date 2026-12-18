@@ -1,0 +1,195 @@
+{
+  "id": "luz-maria-munera-medina",
+  "nombre": "Luz María Múnera Medina",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exconsejera presidencial para las Regiones (2024-2026)",
+  "partido": "Polo Democrático / Pacto Histórico",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Administradora pública nacida en Medellín, concejal de la ciudad por el Polo Democrático (2016-2019) y representante a la Cámara por el Pacto Histórico hasta que el Consejo de Estado anuló su elección en 2023. Fue viceministra en el Ministerio de la Igualdad y consejera presidencial para las Regiones de Gustavo Petro hasta agosto de 2026. Pesa en las regionales de Antioquia 2027 como figura de la izquierda paisa; la prensa la ha mencionado para 2027, pero no hay anuncio verificado.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administración Pública Territorial",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administradora pública"
+  },
+  "timeline": [
+    {
+      "desde": "2016",
+      "hasta": "2019",
+      "cargo": "Concejal de Medellín",
+      "entidad": "Concejo de Medellín",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/luz-maria-mujera-podria-ser-consejera-regiones-petro-GG24441124",
+          "medio": "El Colombiano",
+          "fecha": "2024-05-07"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2023-08",
+      "cargo": "Representante a la Cámara por Antioquia (elección anulada por el Consejo de Estado)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/colombia/2023/08/05/consejo-de-estado-anulo-la-eleccion-de-representante-a-la-camara-del-pacto-historico/",
+          "medio": "Infobae",
+          "fecha": "2023-08-05"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/luz-maria-mujera-podria-ser-consejera-regiones-petro-GG24441124",
+          "medio": "El Colombiano",
+          "fecha": "2024-05-07"
+        }
+      ]
+    },
+    {
+      "desde": "2023-10",
+      "hasta": "",
+      "cargo": "Viceministra para las Poblaciones y Territorios Excluidos",
+      "entidad": "Ministerio de la Igualdad",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/gobierno/luz-maria-munera-tambien-llega-al-minigualdad-sera-viceministra-de-territorios-811047",
+          "medio": "El Tiempo",
+          "fecha": "2023-10"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/luz-maria-mujera-podria-ser-consejera-regiones-petro-GG24441124",
+          "medio": "El Colombiano",
+          "fecha": "2024-05-07"
+        }
+      ]
+    },
+    {
+      "desde": "2024-05-06",
+      "hasta": "2026-08-07",
+      "cargo": "Consejera presidencial para las Regiones",
+      "entidad": "DAPRE",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/luz-maria-mujera-podria-ser-consejera-regiones-petro-GG24441124",
+          "medio": "El Colombiano",
+          "fecha": "2024-05-07"
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Gustavo_Petro",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.funcionpublica.gov.co/dafpIndexerBHV/hvSigep/detallarHV/S1649845-0018-4",
+          "medio": "SIGEP - Función Pública",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "jhon-jairo-berrio-lopez",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "El Consejo de Estado anuló su elección a la Cámara por una demanda que llevó la curul a Berrío (Centro Democrático)",
+      "desde": "",
+      "hasta": "",
+      "confianza": "verificado",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/colombia/2023/08/05/consejo-de-estado-anulo-la-eleccion-de-representante-a-la-camara-del-pacto-historico/",
+          "medio": "Infobae",
+          "fecha": "2023-08-05"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/luz-maria-mujera-podria-ser-consejera-regiones-petro-GG24441124",
+          "medio": "El Colombiano",
+          "fecha": "2024-05-07"
+        }
+      ]
+    },
+    {
+      "con": "daniel-quintero-calle",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Criticó su gestión y se opuso a la llegada de sus allegados al Pacto Histórico en Antioquia",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/luz-maria-mujera-podria-ser-consejera-regiones-petro-GG24441124",
+          "medio": "El Colombiano",
+          "fecha": "2024-05-07"
+        }
+      ]
+    },
+    {
+      "con": "Gustavo Petro",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "La nombró consejera presidencial para las Regiones",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/luz-maria-mujera-podria-ser-consejera-regiones-petro-GG24441124",
+          "medio": "El Colombiano",
+          "fecha": "2024-05-07"
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Gustavo_Petro",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@luzmamunera",
+        "url": "https://x.com/luzmamunera",
+        "verificada": "probable",
+        "evidencia": "Nombre 'LuzMa Múnera'; bio 'Administradora pública, defensora de derechos, con el corazón bien puesto en la izquierda'",
+        "seguidores": 31190,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": []
+  },
+  "origen": "gobierno_nacional.csv"
+}

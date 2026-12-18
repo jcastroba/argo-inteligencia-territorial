@@ -108,5 +108,22 @@
   "financiacion": [],
   "alertas": [],
   "controversias": [],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@Luis_Perez_G",
+        "url": "https://x.com/Luis_Perez_G",
+        "verificada": "probable",
+        "evidencia": "Citada por La Silla Vacía y otros medios como su cuenta de X (trinos 2018 y anuncio de retiro presidencial 2022)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "@luisperezgutierrez en Instagram NO es suya (2 seguidores, sin actividad desde 2015). Sin cifra de seguidores publicada."
+  }
 }

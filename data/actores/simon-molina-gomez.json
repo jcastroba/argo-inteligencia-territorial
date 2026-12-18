@@ -11,10 +11,10 @@
     "05887"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
-    "tiktok": "",
+    "x": "https://x.com/simonmolinag",
+    "instagram": "https://www.instagram.com/simonmolinag/",
+    "facebook": "https://www.facebook.com/simonmolinag",
+    "tiktok": "https://www.tiktok.com/@simonmolinag",
     "youtube": "",
     "web": ""
   },
@@ -92,13 +92,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "CAMARA",
-      "votos": 64252,
+      "votos": 64255,
+      "votos_antioquia": 64255,
       "elegido": true,
+      "partido": "CREEMOS",
       "fuentes": [
         {
-          "url": "https://www.registraduria.gov.co/",
-          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
-          "fecha": "2026-03-14"
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -493,5 +495,70 @@
   ],
   "controversias": [],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@simonmolinag",
+        "url": "https://x.com/simonmolinag",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/simon-molina-gomez/); bio: 'Vicepresidente de la Cámara #CREEMOS'",
+        "seguidores": 35104,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@simonmolinag",
+        "url": "https://www.instagram.com/simonmolinag/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/simon-molina-gomez/)",
+        "seguidores": 55000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@simonmolinag",
+        "url": "https://www.tiktok.com/@simonmolinag",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/simon-molina-gomez/)",
+        "seguidores": 28300,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "simonmolinag",
+        "url": "https://www.facebook.com/simonmolinag",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/simon-molina-gomez/)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 46759,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 3446,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Cifras IG/TikTok redondeadas por la plataforma (55K, 28.3k)."
+  }
 }

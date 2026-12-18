@@ -10,11 +10,11 @@
     "68"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
-    "tiktok": "",
-    "youtube": "",
+    "x": "https://x.com/JotaPeHernandez",
+    "instagram": "https://www.instagram.com/jotapehernandez/",
+    "facebook": "https://www.facebook.com/JotaPeHernandez",
+    "tiktok": "https://www.tiktok.com/@jotapehernandez",
+    "youtube": "https://www.youtube.com/c/JotaPeHernandez",
     "web": ""
   },
   "resumen": "Youtuber y creador de contenido. Llegó al Senado en 2022 por la Alianza Verde como uno de los más votados del país (más de 189 mil votos) y se volvió un opositor duro del gobierno Petro dentro de un partido de gobierno. Fue precandidato presidencial en 2025. Perdió la cabeza de lista frente a Lucho Garzón, quedó en el último renglón y aun así fue el más votado de la coalición en 2026 (160.599 votos).",
@@ -70,13 +70,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "SENADO",
-      "votos": 160599,
+      "votos": 163513,
+      "votos_antioquia": 16614,
       "elegido": true,
+      "partido": "ALIANZA POR COLOMBIA",
       "fuentes": [
         {
-          "url": "https://www.registraduria.gov.co/",
-          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
-          "fecha": "2026-03-14"
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -159,5 +161,96 @@
     }
   ],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@JotaPeHernandez",
+        "url": "https://x.com/JotaPeHernandez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329)",
+        "seguidores": 203063,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@jotapehernandez",
+        "url": "https://www.instagram.com/jotapehernandez/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329)",
+        "seguidores": 830000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/jotapehernandez/ (metadatos públicos del perfil)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@JotaPeHernandez",
+        "url": "https://www.facebook.com/JotaPeHernandez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329)",
+        "seguidores": 2448608,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/JotaPeHernandez (metadatos públicos de la página)"
+      },
+      {
+        "red": "youtube",
+        "usuario": null,
+        "url": "https://www.youtube.com/c/JotaPeHernandez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329)",
+        "seguidores": 1250000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.youtube.com/c/JotaPeHernandez (perfil público)"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@jotapehernandez",
+        "url": "https://www.tiktok.com/@jotapehernandez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329); insignia de verificación en TikTok",
+        "seguidores": 2000000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.tiktok.com/@jotapehernandez (perfil público)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 747,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/jotapehernandez/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "publicaciones_total": 630,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.youtube.com/c/JotaPeHernandez (perfil público)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "publicaciones_total": 671,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.tiktok.com/@jotapehernandez (perfil público)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "x",
+        "publicaciones_total": 36674,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Exyoutuber; su mayor audiencia está en Facebook y TikTok. Asuntos Legales (13-mar-2025) lo reportó como el político con más seguidores en TikTok (1,3 M). Cuenta de TikTok con insignia de verificación. Senador reelegido 2026-2030."
+  }
 }

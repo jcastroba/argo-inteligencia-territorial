@@ -1,0 +1,213 @@
+{
+  "id": "jennifer-dalley-pedraza-sandoval",
+  "nombre": "Jennifer Dalley Pedraza Sandoval",
+  "cedula": "1010227070",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "AHORA COLOMBIA",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/jenniferpedraz",
+    "instagram": "https://www.instagram.com/jenniferpedrazas/",
+    "tiktok": "https://www.tiktok.com/@jenniferpedrazas",
+    "youtube": "https://www.youtube.com/@jenniferpedraza916",
+    "facebook": "https://www.facebook.com/share/19BS24zimE/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@jenniferpedraz",
+        "url": "https://x.com/jenniferpedraz",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8000)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@jenniferpedrazas",
+        "url": "https://www.instagram.com/jenniferpedrazas/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8000)",
+        "seguidores": 198000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/jenniferpedrazas/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@jenniferpedrazas",
+        "url": "https://www.tiktok.com/@jenniferpedrazas",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8000); insignia de verificación en TikTok",
+        "seguidores": 441600,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.tiktok.com/@jenniferpedrazas (perfil público)"
+      },
+      {
+        "red": "youtube",
+        "usuario": "@jenniferpedraza916",
+        "url": "https://www.youtube.com/@jenniferpedraza916",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8000)",
+        "seguidores": 1860,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.youtube.com/@jenniferpedraza916 (perfil público) — cifra redondeada tal como la muestra la plataforma"
+      },
+      {
+        "red": "facebook",
+        "usuario": null,
+        "url": "https://www.facebook.com/share/19BS24zimE/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8000)",
+        "seguidores": 105307,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/share/19BS24zimE/ (metadatos públicos de la página)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 2084,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/jenniferpedrazas/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "publicaciones_total": 1088,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.tiktok.com/@jenniferpedrazas (perfil público)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "publicaciones_total": 238,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.youtube.com/@jenniferpedraza916 (perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+  },
+  "resumen": "Economista de la Universidad Nacional nacida en 1996 en Floridablanca (Santander) y exlíder estudiantil. Fue representante a la Cámara por Bogotá (2022-2026) por Dignidad & Compromiso y en 2026 encabezó la lista al Senado de la coalición Ahora Colombia, con unos 79.000 votos (más de 10.500 en Antioquia). Es conocida por el control político y por su crítica al gobierno Petro.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Economista",
+        "institucion": "Universidad Nacional de Colombia",
+        "anio": ""
+      }
+    ],
+    "profesion": "Economista"
+  },
+  "timeline": [
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Representante a la Cámara por Bogotá",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jennifer-dalley-pedraza-sandoval/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2025-11",
+      "hasta": "2026-03",
+      "cargo": "Cabeza de lista al Senado",
+      "entidad": "Coalición Ahora Colombia",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/colombia/2025/11/20/jennifer-pedraza-acepto-llamativa-propuesta-de-jorge-enrique-robledo-con-la-que-promete-dar-un-golpe-de-opinion-en-el-senado-esto-dijo/",
+          "medio": "Infobae",
+          "fecha": "2025-11-20"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senadora de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8000&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.publimetro.co/noticias/2026/03/09/sergio-fajardo-fue-a-celebrar-con-jennifer-pedraza-su-eleccion-como-senadora-de-dignidad-y-compromiso/",
+          "medio": "Publimetro",
+          "fecha": "2026-03-09"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 79164,
+      "votos_antioquia": 10531,
+      "elegido": true,
+      "partido": "AHORA COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "gobierno Petro",
+      "postura": "crítica",
+      "evidencia": "Dijo que las rupturas con el gobierno Petro 'son profundas'",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/gobierno-petro-decepciones-rupturasson-profundas-jennifer-pedraza-LI33912559",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "tema": "segunda vuelta presidencial 2026",
+      "postura": "voto por Iván Cepeda",
+      "evidencia": "Tras ser jefa de debate de Sergio Fajardo, anunció su voto por Cepeda",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/ivan-cepeda-apoyo-jennifer-pedraza-elecciones-HO37935929",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

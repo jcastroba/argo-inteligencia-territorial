@@ -1,0 +1,201 @@
+{
+  "id": "julian-bedoya",
+  "nombre": "Julián Bedoya Pulgarín",
+  "alias": [
+    "Julián Bedoya"
+  ],
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exsenador; director de Renovación Liberal",
+  "partido": "Partido Liberal",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/JulianBedoyaGo",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Exsenador liberal (2018-2022) y jefe de Renovación Liberal, una de las maquinarias del liberalismo en Antioquia; fue candidato a la Gobernación en 2023. Enfrenta un juicio penal por presunta obtención irregular de su título de abogado, que el Consejo de Estado mantiene suspendido. En 2026 el presidente De la Espriella rechazó en público una alianza con su movimiento.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2018-07-20",
+      "hasta": "2022-07-20",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lafm.com.co/politica/sancionan-por-10-meses-al-exsenador-julian-bedoya-por-irregularidades-en-su-titulo-como",
+          "medio": "La FM",
+          "fecha": "2024-01"
+        }
+      ]
+    },
+    {
+      "desde": "2023",
+      "hasta": "2023",
+      "cargo": "Candidato a la Gobernación de Antioquia",
+      "entidad": "Partido Liberal",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2023/9/los-candidatos-verdes-de-antioquia-que-se-subieron-la-campana-de-julian-bedoya",
+          "medio": "Cambio",
+          "fecha": "2023-09"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [
+    {
+      "con": "diver-ney-franco-tejada",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Hace parte de Renovación Liberal",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-diver-nei-franco-tejada/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "maria-eugenia-lopera-monsalve",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Respaldó su campaña a la Asamblea en 2019",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/maria-eugenia-lopera-maquinaria-politica-antioquia-ministro-de-salud-MB33238510",
+          "medio": "El Colombiano",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "con": "abelardo-de-la-espriella",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "El presidente rechazó una alianza con él y Renovación Liberal",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://cambiocolombia.com/asi-fue-la-rencilla-entre-abelardo-de-la-espriella-y-julian-bedoya-por-el-acercamiento-de-renovacion-liberal/",
+          "medio": "Cambio",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Sanción disciplinaria por su título",
+      "detalle": "La Procuraduría lo suspendió 10 meses con inhabilidad especial por usar su cargo para obtener el título de abogado en la Universidad de Medellín",
+      "estado": "sancionado",
+      "fecha": "2024-01",
+      "fuentes": [
+        {
+          "url": "https://cambiocolombia.com/pais/articulo/2024/1/suspenden-e-inhabilitan-julian-bedoya-por-irregularidades-en-el-titulo-universitario",
+          "medio": "Cambio",
+          "fecha": "2024-01"
+        }
+      ]
+    },
+    {
+      "titulo": "Juicio penal por el título",
+      "detalle": "La Fiscalía lo llamó a juicio por falsedad en documento privado y fraude procesal; el Consejo de Estado ratificó la suspensión provisional del título; él dice que es persecución",
+      "estado": "en juicio",
+      "fecha": "2026-05-05",
+      "fuentes": [
+        {
+          "url": "https://cambiocolombia.com/pais/articulo/2024/6/fiscalia-llama-juicio-al-exsenador-julian-bedoya-por-que",
+          "medio": "Cambio",
+          "fecha": "2024-06"
+        },
+        {
+          "url": "https://www.infobae.com/colombia/2026/05/05/consejo-de-estado-ratifica-suspension-provisional-del-titulo-de-julian-bedoya-persisten-dudas-sobre-su-grado-en-derecho/",
+          "medio": "Infobae",
+          "fecha": "2026-05-05"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@JulianBedoyaGo",
+        "url": "https://x.com/JulianBedoyaGo",
+        "verificada": "oficial",
+        "evidencia": "Nombre 'Julián Bedoya Pulgarín'; post incrustado y citado por El Universal (14-sep-2026): https://www.eluniversal.com.co/politica/2026/09/14/no-negocio-cargos-ni-cuotas-julian-bedoya-responde-a-de-la-espriella/",
+        "seguidores": 4816,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://api.vxtwitter.com/JulianBedoyaGo",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@julianbedoyapulgarin",
+        "url": "https://www.instagram.com/julianbedoyapulgarin/",
+        "verificada": "probable",
+        "evidencia": "Nombre de perfil 'Julián Bedoya Pulgarín', volumen coherente",
+        "seguidores": 18000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/julianbedoyapulgarin/ (og:description del perfil público)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 3979,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://api.vxtwitter.com/JulianBedoyaGo",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 953,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://www.instagram.com/julianbedoyapulgarin/ (og:description del perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [
+      {
+        "red": "x",
+        "fecha": "2026-09-14",
+        "descripcion": "Respuesta al presidente Abelardo de la Espriella: 'No negocio cargos ni cuotas'",
+        "url": "https://www.eluniversal.com.co/politica/2026/09/14/no-negocio-cargos-ni-cuotas-julian-bedoya-responde-a-de-la-espriella/"
+      }
+    ],
+    "nota": "@JulianBedoyaP en X es un homónimo (51 seguidores)."
+  },
+  "origen": "figuras_clave"
+}

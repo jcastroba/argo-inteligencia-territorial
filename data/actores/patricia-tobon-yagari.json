@@ -1,0 +1,114 @@
+{
+  "id": "patricia-tobon-yagari",
+  "nombre": "Patricia Tobón Yagarí",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exdirectora de la Unidad para las Víctimas (2022-2024)",
+  "partido": "Sin partido (liderazgo indígena emberá)",
+  "familia_politica": "",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogada emberá chamí del resguardo Karmatarrúa (Antioquia), formada en la Universidad de Antioquia. Fue comisionada de la Comisión de la Verdad, a cargo del capítulo étnico del Informe Final, y directora de la Unidad para las Víctimas de Gustavo Petro entre agosto de 2022 y abril de 2024, cuando renunció a pedido del presidente. Pesa en las regionales de Antioquia 2027 como posible articuladora del voto indígena (inferencia).",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "Universidad de Antioquia",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogada"
+  },
+  "timeline": [
+    {
+      "desde": "2018",
+      "hasta": "2022",
+      "cargo": "Comisionada",
+      "entidad": "Comisión para el Esclarecimiento de la Verdad",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/colombia-20/informe-final-comision-de-la-verdad/patricia-tobon-yagari-comisionada-de-la-comision-de-la-verdad-que-lucha-contra-los-prejuicios-y-el-racismo/",
+          "medio": "El Espectador",
+          "fecha": "2022"
+        },
+        {
+          "url": "https://www.infobae.com/america/colombia/2022/08/23/ella-es-patricia-tobon-yagari-la-nueva-directora-de-la-unidad-para-las-victimas/",
+          "medio": "Infobae",
+          "fecha": "2022-08-23"
+        }
+      ]
+    },
+    {
+      "desde": "2022-08",
+      "hasta": "2024-04-22",
+      "cargo": "Directora general",
+      "entidad": "Unidad para la Atención y Reparación Integral a las Víctimas",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/america/colombia/2022/08/23/ella-es-patricia-tobon-yagari-la-nueva-directora-de-la-unidad-para-las-victimas/",
+          "medio": "Infobae",
+          "fecha": "2022-08-23"
+        },
+        {
+          "url": "https://www.unidadvictimas.gov.co/74099/",
+          "medio": "Unidad para las Víctimas",
+          "fecha": "2022-08"
+        },
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2024/4/renuncio-patricia-tobon-directora-de-la-unidad-para-las-victimas",
+          "medio": "Cambio",
+          "fecha": "2024-04"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Gustavo Petro",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "La nombró directora de la Unidad para las Víctimas y luego le pidió la renuncia",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/america/colombia/2022/08/23/ella-es-patricia-tobon-yagari-la-nueva-directora-de-la-unidad-para-las-victimas/",
+          "medio": "Infobae",
+          "fecha": "2022-08-23"
+        },
+        {
+          "url": "https://cambiocolombia.com/poder/articulo/2024/4/renuncio-patricia-tobon-directora-de-la-unidad-para-las-victimas",
+          "medio": "Cambio",
+          "fecha": "2024-04"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "No se halló cuenta de redes verificable."
+  },
+  "origen": "gobierno_nacional.csv"
+}

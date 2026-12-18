@@ -1,0 +1,86 @@
+{
+  "id": "ivan-alonso-montoya-urrego",
+  "nombre": "Iván Alonso Montoya Urrego",
+  "cedula": "98545937",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "CREEMOS",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Exalcalde de Sabaneta (2016-2019), candidato de Creemos (El Colombiano: https://www.elcolombiano.com/antioquia/candidatos-camara-antioquia-2026-centro-democratico-y-creemos-OC34143519). Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+  },
+  "resumen": "Exalcalde de Sabaneta, impulsado en 2019 por el grupo liberal de la casa Londoño; luego buscó de nuevo esa alcaldía con aval de Creemos. En 2026 fue candidato a la Cámara por Antioquia en la lista de Creemos (número 104) con 4.484 votos y no salió elegido.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2020-01-01",
+      "hasta": "2023-12-31",
+      "cargo": "Alcalde de Sabaneta",
+      "entidad": "Alcaldía de Sabaneta",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=440677",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/candidatos-camara-antioquia-2026-centro-democratico-y-creemos-OC34143519",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-04"
+        }
+      ]
+    },
+    {
+      "desde": "2024-01-09",
+      "hasta": "",
+      "cargo": "Concejal",
+      "entidad": "Concejo de Sabaneta",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "electo"
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 4484,
+      "votos_antioquia": 4484,
+      "elegido": false,
+      "partido": "CREEMOS",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

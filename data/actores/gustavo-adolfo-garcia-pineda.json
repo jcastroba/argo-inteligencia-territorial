@@ -1,0 +1,217 @@
+{
+  "id": "gustavo-adolfo-garcia-pineda",
+  "nombre": "Gustavo Adolfo García Pineda",
+  "cedula": "70908917",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "COALICIÓN ALIANZA VERDE, EN MARCHA, ASI",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@gustavogarciapineda",
+        "url": "https://www.instagram.com/gustavogarciapineda/",
+        "verificada": "probable",
+        "evidencia": "Nombre de perfil \"Gustavo Garcia Pineda\" coincide exactamente con nombre y apellidos, pero sin enlace oficial ni actividad que lo vincule a la candidatura",
+        "seguidores": 96,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 10,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Perfil de Instagram prácticamente vacío (10 publicaciones); podría ser personal o un homónimo. Candidato/a a la Cámara por Antioquia 2026 según El Colombiano (https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154)."
+  },
+  "resumen": "Sociólogo y líder social del Oriente antioqueño conocido como 'el Marinillo'; nació en San Francisco y llegó desplazado a Marinilla en 1995. Fue concejal de Marinilla y en 2026 fue candidato a la Cámara por Antioquia en la coalición Alianza Verde como fórmula del senador León Fredy Muñoz, sin resultar elegido (7.140 votos). Se ha opuesto al Área Metropolitana del Oriente y a las pequeñas centrales hidroeléctricas.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Sociología",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Estudios en alta gerencia",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Sociólogo"
+  },
+  "timeline": [
+    {
+      "desde": "2016",
+      "hasta": "2019",
+      "cargo": "Concejal de Marinilla",
+      "entidad": "Concejo de Marinilla",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/gustavo-adolfo-garcia-pineda",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "desde": "2019",
+      "hasta": "2019",
+      "cargo": "Candidato a la Asamblea de Antioquia (no elegido)",
+      "entidad": "Asamblea de Antioquia",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/gustavo-adolfo-garcia-pineda",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "desde": "2021-11-03",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Area Metropolitana del Valle de Aburra",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2021-11-12",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Universidad Nacional de Colombia",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-01-13",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Cámara de Representantes",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2024-01-22",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Servicio Nacional de Aprendizaje",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03-08",
+      "cargo": "Candidato a la Cámara por Antioquia (renglón 108)",
+      "entidad": "Coalición Alianza Verde, En Marcha, ASI",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/gustavo-adolfo-garcia-pineda",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 7140,
+      "votos_antioquia": 7140,
+      "elegido": false,
+      "partido": "COALICIÓN ALIANZA VERDE, EN MARCHA, ASI",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Área Metropolitana del Oriente",
+      "postura": "en contra",
+      "evidencia": "Se ha opuesto a la propuesta del gobernador Andrés Julián Rendón",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/gustavo-adolfo-garcia-pineda",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "tema": "Pequeñas centrales hidroeléctricas",
+      "postura": "en contra",
+      "evidencia": "Como líder del Oriente se ha opuesto a ellas; propone defender el agua y la autonomía territorial",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/gustavo-adolfo-garcia-pineda",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

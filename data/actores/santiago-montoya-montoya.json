@@ -27,9 +27,9 @@
     "05895"
   ],
   "redes": {
-    "x": "",
+    "x": "https://x.com/santimontoyaSab",
     "instagram": "",
-    "facebook": "",
+    "facebook": "https://www.facebook.com/santimontoyasabaneta",
     "tiktok": "",
     "youtube": "",
     "web": ""
@@ -85,6 +85,21 @@
       ]
     },
     {
+      "desde": "2023-10-26",
+      "hasta": "2025-12-10",
+      "cargo": "Alcalde",
+      "entidad": "Alcaldía de Sabaneta",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "electo"
+    },
+    {
       "desde": "2024",
       "hasta": "2024",
       "cargo": "Contratista de apoyo jurídico, Contraloría Delegada para el Sector Agropecuario",
@@ -97,6 +112,21 @@
           "fecha": "2024-06-28"
         }
       ]
+    },
+    {
+      "desde": "2024-04-16",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Contraloria General de la República",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
     },
     {
       "desde": "2026",
@@ -117,13 +147,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "SENADO",
-      "votos": 89501,
+      "votos": 89834,
+      "votos_antioquia": 73369,
       "elegido": true,
+      "partido": "PARTIDO LIBERAL COLOMBIANO",
       "fuentes": [
         {
           "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
-          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
-          "fecha": "2026-03"
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -459,5 +491,60 @@
       ]
     }
   ],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@santimontoyaSab",
+        "url": "https://x.com/santimontoyaSab",
+        "verificada": "oficial",
+        "evidencia": "Bio 'Senador de la República · Comisión Séptima: salud, trabajo y vivienda · Exalcalde de Sabaneta'",
+        "seguidores": 4333,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/santimontoyaSab (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "facebook",
+        "usuario": "@santimontoyasabaneta",
+        "url": "https://www.facebook.com/santimontoyasabaneta",
+        "verificada": "oficial",
+        "evidencia": "Página 'Santi Montoya' (Sabaneta) con bio 'Senador de la República 2026-'",
+        "seguidores": 29914,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/santimontoyasabaneta (metadatos públicos de la página)"
+      },
+      {
+        "red": "instagram",
+        "usuario": "@santimontoyamontoya",
+        "url": "https://www.instagram.com/santimontoyamontoya/",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Santi Montoya' y usuario con sus dos apellidos; según resultados de búsqueda la bio lo presenta como senador 2026-2030",
+        "seguidores": 37000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/santimontoyamontoya/ (metadatos públicos del perfil)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 2079,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/santimontoyaSab (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 2064,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/santimontoyamontoya/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Usa 'Santi Montoya'. X y Facebook: 'Senador de la República 2026-, Comisión Séptima, Exalcalde de Sabaneta'. La Procuraduría le formuló pliego de cargos por su gestión como alcalde 2020-2023 (https://x.com/PGN_COL/status/1998717555838693671). TikTok @santimontoyamontoya (23 seguidores) no se registró por falta de evidencia."
+  }
 }

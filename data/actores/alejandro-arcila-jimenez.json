@@ -1,0 +1,109 @@
+{
+  "id": "alejandro-arcila-jimenez",
+  "nombre": "Alejandro Arcila Jiménez",
+  "cedula": "1036397113",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "AHORA COLOMBIA",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Candidato de Ahora Colombia; participó en el debate Eafit-El Espectador-Blu Radio (https://www.elespectador.com/politica/elecciones-colombia-2026/antioquia-decide-candidatos-a-la-camara-hablan-en-medellin-en-debate-de-eafit-el-espectador-y-blu-radio-noticias-hoy/). Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+  },
+  "resumen": "Abogado del Oriente antioqueño, concejal de El Carmen de Viboral por dos periodos. Renunció al Concejo para ser candidato a la Cámara por Antioquia en Ahora Colombia, como fórmula de Jorge Enrique Robledo; sacó 4.518 votos, sin curul. Se opone al Área Metropolitana del Oriente propuesta por el gobernador Andrés Julián Rendón.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Estudios en derecho administrativo y filosofía",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "2025",
+      "cargo": "Concejal de El Carmen de Viboral (dos periodos)",
+      "entidad": "Concejo de El Carmen de Viboral",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/alejandro-arcila-jimenez",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2026-03",
+      "cargo": "Candidato a la Cámara por Antioquia (no elegido)",
+      "entidad": "Ahora Colombia (Dignidad y Compromiso)",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 4518,
+      "votos_antioquia": 4518,
+      "elegido": false,
+      "partido": "AHORA COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Área Metropolitana del Oriente antioqueño",
+      "postura": "en contra",
+      "evidencia": "Se opone a la propuesta del gobernador Rendón",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/alejandro-arcila-jimenez",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

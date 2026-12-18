@@ -1,0 +1,1274 @@
+[
+ {
+  "nombre": "Andrés Felipe Guerra Hoyos",
+  "cedula": "71394456",
+  "actor_id": "andres-felipe-guerra-hoyos",
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@andresguerraho",
+    "url": "https://www.instagram.com/andresguerraho/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4682) e insignia de verificación de Instagram",
+    "seguidores": 101000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/andresguerraho/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@andresguerraho",
+    "url": "https://x.com/andresguerraho",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4682)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "andresguerraho",
+    "url": "https://www.facebook.com/andresguerraho/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4682)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@andresguerraho",
+    "url": "https://www.tiktok.com/@andresguerraho",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4682)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Enlaces tomados de su ficha de senador 2022-2026; su ficha de representante 2026-2030 en camara.gov.co no lista redes. Instagram muestra '101K' (cifra redondeada). X/TikTok/Facebook no permiten leer seguidores sin sesión."
+ },
+ {
+  "nombre": "Daniel Restrepo Carmona",
+  "cedula": "1036635133",
+  "actor_id": "daniel-restrepo-carmona",
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@danielrestrepoc_",
+    "url": "https://www.instagram.com/danielrestrepoc_/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/daniel-restrepo-carmona), insignia de verificación; bio 'Senador de Colombia 2026-2030'",
+    "seguidores": 8841,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/danielrestrepoc_/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@danielrestrepoc",
+    "url": "https://x.com/danielrestrepoc",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/daniel-restrepo-carmona) y su informe de gestión 2025-2026",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "DanielRestreepoC",
+    "url": "https://www.facebook.com/DanielRestreepoC",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/daniel-restrepo-carmona)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [
+   {
+    "red": null,
+    "fecha": "2026-03",
+    "url": "https://www.minuto30.com/partido-conservador-investigara-posible-compra-de-votos-que-involucraria-al-candidato-daniel-restrepo/1700142/",
+    "resumen": "Partido Conservador abre investigación interna tras incautación de dinero y publicidad de su campaña en La Guajira",
+    "por_que": "polémica (no es publicación en redes)",
+    "fuente": "https://www.minuto30.com/partido-conservador-investigara-posible-compra-de-votos-que-involucraria-al-candidato-daniel-restrepo/1700142/"
+   }
+  ],
+  "nota": "Su ficha de senador 2026-2030 no muestra enlaces; se usaron los de su ficha de representante 2022-2026 (bio de Instagram ya actualizada a senador). Sin cifras de X/Facebook."
+ },
+ {
+  "nombre": "Eugenio Prieto Soto",
+  "cedula": null,
+  "actor_id": "eugenio-prieto-soto",
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@eugenioprietos",
+    "url": "https://www.instagram.com/eugenioprietos/",
+    "verificada": "oficial",
+    "evidencia": "Insignia de verificación de Instagram; nombre 'Eugenio Prieto Soto' y bio 'Exdirector Departamento Administrativo de Planeación @gobantioquia...'",
+    "seguidores": 9816,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/eugenioprietos/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@EugenioPrietoS",
+    "url": "https://x.com/EugenioPrietoS",
+    "verificada": "probable",
+    "evidencia": "Citada como 'Cuenta oficial de Twitter @EugenioPrietoS' en crédito de foto de El Tiempo (2023); no se pudo abrir el perfil",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin web personal localizada. Cifra de X no disponible."
+ },
+ {
+  "nombre": "Hernán Muriel Pérez",
+  "cedula": null,
+  "actor_id": "hernan-muriel-perez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@Hernan_MurielP",
+    "url": "https://x.com/hernan_murielp",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/hernan-muriel-perez)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@hernan.muriel",
+    "url": "https://www.instagram.com/hernan.muriel/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/hernan-muriel-perez); bio 'Congresista de la República de Colombia, Pacto Histórico'",
+    "seguidores": 108000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/hernan.muriel/ consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": null,
+    "url": "https://www.facebook.com/share/1JmvfpsF4z/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/hernan-muriel-perez); enlace corto de compartir",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@cofradiacambio",
+    "url": "https://www.tiktok.com/@cofradiacambio",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/hernan-muriel-perez); medios lo describen como creador de contenido conocido como 'Cofradía para el cambio'",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "tiktok",
+    "publicaciones_total": null,
+    "frecuencia": "creador de contenido político activo",
+    "temas": [
+     "Pacto Histórico",
+     "campaña de Iván Cepeda en Antioquia",
+     "memoria de víctimas / falsos positivos",
+     "críticas a Álvaro Uribe"
+    ],
+    "fuente": "https://www.vanguardia.com/colombia/2026/05/20/quien-es-hernan-muriel-el-congresista-lider-de-la-violenta-protesta-frente-a-la-casa-de-alvaro-uribe/",
+    "fecha": "2026-05-20"
+   }
+  ],
+  "publicaciones_destacadas": [
+   {
+    "red": null,
+    "fecha": "2026-05-19",
+    "url": "https://www.elcolombiano.com/colombia/marcha-casa-uribe-hernan-muriel-elecciones-BC36706777",
+    "resumen": "Lidera 'pedagogía de la memoria' frente a la casa de Álvaro Uribe en Llanogrande que termina en choque con simpatizantes del CD",
+    "por_que": "polémica",
+    "fuente": "https://www.vanguardia.com/colombia/2026/05/20/quien-es-hernan-muriel-el-congresista-lider-de-la-violenta-protesta-frente-a-la-casa-de-alvaro-uribe/"
+   }
+  ],
+  "nota": "Instagram muestra '108K' (redondeado). Perfil de creador de contenido: su TikTok @cofradiacambio es su marca digital principal según medios; sin cifra legible."
+ },
+ {
+  "nombre": "José Gregorio Orjuela Pérez",
+  "cedula": "15438256",
+  "actor_id": "jose-gregorio-orjuela-perez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@gregoriorjuela",
+    "url": "https://x.com/gregoriorjuela",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/jose-gregorio-orjuela-perez)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@gregoriorjuela",
+    "url": "https://www.instagram.com/gregoriorjuela/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/jose-gregorio-orjuela-perez) e insignia de verificación",
+    "seguidores": 13400,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/gregoriorjuela/ consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": null,
+    "url": "https://www.facebook.com/share/14m9CFrDJZt/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/jose-gregorio-orjuela-perez)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": "@gregoriorjuela",
+    "url": "https://youtube.com/@gregoriorjuela",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/jose-gregorio-orjuela-perez)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@gregoriodiputado",
+    "url": "https://www.tiktok.com/@gregoriodiputado",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/jose-gregorio-orjuela-perez)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Instagram '13.4K' (redondeado). TikTok conserva nombre de su etapa de diputado."
+ },
+ {
+  "nombre": "Juan Fernando Espinal Ramírez",
+  "cedula": null,
+  "actor_id": "juan-fernando-espinal-ramirez",
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@juan_espinalr",
+    "url": "https://www.instagram.com/juan_espinalr/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7992&view=page) e insignia de verificación de Instagram",
+    "seguidores": 43400,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/juan_espinalr/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@Juan_EspinalR",
+    "url": "https://x.com/Juan_EspinalR",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7992&view=page)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": null,
+    "url": "https://www.facebook.com/share/1Jksrud2kb/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7992&view=page)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": "@juanespinaloficial",
+    "url": "https://www.youtube.com/@juanespinaloficial",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7992&view=page)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@juan_espinalr",
+    "url": "https://www.tiktok.com/@juan_espinalr",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7992&view=page)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "web",
+    "usuario": null,
+    "url": "https://juanespinal.co",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7992&view=page)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Instagram '43.4K' (redondeado); bio 'Senador de Colombia - Presidente Comisión Quinta... Mi Causa es la Seguridad'."
+ },
+ {
+  "nombre": "Luis Carlos Ochoa Tobón",
+  "cedula": "71172510",
+  "actor_id": "luis-carlos-ochoa-tobon",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@lochoatobon",
+    "url": "https://x.com/lochoatobon",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/luis-carlos-ochoa-tobon)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@luiscarlosochoatobon",
+    "url": "https://www.instagram.com/luiscarlosochoatobon/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/luis-carlos-ochoa-tobon); bio 'Representante a la Cámara @partidoliberal_'",
+    "seguidores": 7781,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/luiscarlosochoatobon/ consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": "LOchoaTobon",
+    "url": "https://www.facebook.com/LOchoaTobon",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en camara.gov.co (https://www.camara.gov.co/representantes/luis-carlos-ochoa-tobon)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Coinciden con redes_conocidas. Sin insignia visible en Instagram."
+ },
+ {
+  "nombre": "Marcos Javier Madera Camero",
+  "cedula": "9142768",
+  "actor_id": "marcos-javier-madera-camero",
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "No se encontraron cuentas atribuibles con evidencia (búsqueda en medios y web). Fue alcalde de Nechí; Blu Radio reportó audios que lo comprometían en delitos electorales (https://www.bluradio.com/blu360/antioquia/piden-investigacion-al-alcalde-de-nechi-en-antioquia-por-presuntos-delitos-electorales-pr30)."
+ },
+ {
+  "nombre": "Nadia Georgette Blel Scaff",
+  "cedula": "52890539",
+  "actor_id": "nadia-georgette-blel-scaff",
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@nadiablel",
+    "url": "https://www.instagram.com/nadiablel/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=389) e insignia de verificación de Instagram",
+    "seguidores": 28200,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/nadiablel/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@nadiablel",
+    "url": "https://x.com/nadiablel",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=389)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "nadia.blel",
+    "url": "https://www.facebook.com/nadia.blel/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=389)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": "nadiablel",
+    "url": "https://www.youtube.com/user/nadiablel",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=389)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "web",
+    "usuario": null,
+    "url": "http://nadiablel.com/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=389)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "En senado.gov.co figura como 'Nadya Georgette Blel Scaf'. Instagram '28.2K'."
+ },
+ {
+  "nombre": "Santiago Montoya Montoya",
+  "cedula": "8105862",
+  "actor_id": "santiago-montoya-montoya",
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "No se localizaron cuentas con evidencia: su ficha en el listado de senado.gov.co no tiene enlace a perfil y los medios (Minuto30, Blu Radio) citan videos suyos sin nombrar la cuenta. Exalcalde de Sabaneta 2020-2023. Revisar manualmente."
+ },
+ {
+  "nombre": "Juan Carlos Garces Rojas",
+  "cedula": "79929915",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@garcesrojasjuanc",
+    "url": "https://www.instagram.com/garcesrojasjuanc/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4470) e insignia de verificación de Instagram",
+    "seguidores": 49200,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/garcesrojasjuanc/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@GarcesRojasJuan",
+    "url": "https://x.com/GarcesRojasJuan",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4470)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "GarcesRojasJuanC",
+    "url": "https://www.facebook.com/GarcesRojasJuanC",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4470)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "web",
+    "usuario": null,
+    "url": "https://juancarlosgarcesrojas.org/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4470)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Instagram '49.2K'. Autor de propuesta para limitar redes sociales en primera infancia (El Tiempo)."
+ },
+ {
+  "nombre": "Andres Eduardo Forero Molina",
+  "cedula": "80820932",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@andres.forerom",
+    "url": "https://www.instagram.com/andres.forerom/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8164) e insignia de verificación de Instagram",
+    "seguidores": 52200,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/andres.forerom/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@AForeroM",
+    "url": "https://x.com/AForeroM",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8164)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "AForeroM",
+    "url": "https://www.facebook.com/AForeroM/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8164)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": "@aforerom",
+    "url": "https://www.youtube.com/@aforerom",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8164)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Instagram '52.2K'."
+ },
+ {
+  "nombre": "Josue Alirio Barrera Rodriguez",
+  "cedula": "74753205",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@josuealiriobarrera",
+    "url": "https://www.instagram.com/josuealiriobarrera/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5104) e insignia de verificación de Instagram",
+    "seguidores": 69700,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/josuealiriobarrera/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@JAlirioBarreraR",
+    "url": "https://x.com/JAlirioBarreraR",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5104)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "JosueAlirioBarrera",
+    "url": "https://www.facebook.com/JosueAlirioBarrera",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5104)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@alirio_barrera",
+    "url": "https://www.tiktok.com/@alirio_barrera",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5104)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Instagram '69.7K'."
+ },
+ {
+  "nombre": "Pedro Hernando Florez Porras",
+  "cedula": "72212951",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@pedrohflorez",
+    "url": "https://www.instagram.com/pedrohflorez/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4392) e insignia de verificación de Instagram",
+    "seguidores": 13000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/pedrohflorez/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@pedrohflorez",
+    "url": "https://x.com/pedrohflorez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4392)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "pedroflorezp",
+    "url": "https://www.facebook.com/pedroflorezp/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4392)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "web",
+    "usuario": null,
+    "url": "https://pedroflorez.com",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4392)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Instagram '13K'."
+ },
+ {
+  "nombre": "Ferney Silva Idrobo",
+  "cedula": "10487216",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@ferneysilvaidrobo",
+    "url": "https://www.instagram.com/ferneysilvaidrobo/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=6141) e insignia de verificación de Instagram",
+    "seguidores": 9986,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/ferneysilvaidrobo/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@ferneysilvaid",
+    "url": "https://x.com/ferneysilvaid",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=6141)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "ferneysilvaidrobo",
+    "url": "https://www.facebook.com/ferneysilvaidrobo",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=6141)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@ferneysilvaid",
+    "url": "https://www.tiktok.com/@ferneysilvaid",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=6141)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": ""
+ },
+ {
+  "nombre": "Alex Xavier Florez Hernandez",
+  "cedula": "1039454974",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@alexflorezh",
+    "url": "https://www.instagram.com/alexflorezh/",
+    "verificada": "oficial",
+    "evidencia": "Insignia de verificación de Instagram; nombre 'Alex Flórez Hernández', bio 'Senador de Colombia | Pacto Histórico'. Su ficha en senado.gov.co (id=5171) muestra iconos de redes sin enlaces",
+    "seguidores": 130000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/alexflorezh/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@AlexFlorezH",
+    "url": "https://x.com/AlexFlorezH",
+    "verificada": "probable",
+    "evidencia": "Citada como fuente de foto 'Twitter - @AlexFlorezH' en medios (2022); no se pudo abrir el perfil",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [
+   {
+    "red": null,
+    "fecha": "2022-09",
+    "url": "https://www.publimetro.co/noticias/2022/09/02/reflexiono-senador-alex-florez-volvio-a-pronunciarse-y-ahora-si-pidio-disculpas/",
+    "resumen": "Pide disculpas en redes tras video en Cartagena llamando 'asesinos' a policías",
+    "por_que": "viral/polémica",
+    "fuente": "https://www.publimetro.co/noticias/2022/09/02/reflexiono-senador-alex-florez-volvio-a-pronunciarse-y-ahora-si-pidio-disculpas/"
+   },
+   {
+    "red": null,
+    "fecha": "2026-09-17",
+    "url": "https://www.publimetro.co/entretenimiento/2026/09/17/senador-del-pacto-historico-en-la-mira-de-la-corte-suprema-fue-acusado-por-presunta-violencia-intrafamiliar-y-podria-ir-a-juicio/",
+    "resumen": "Corte Suprema lo acusa por presunta violencia intrafamiliar agravada",
+    "por_que": "polémica (no es publicación en redes)",
+    "fuente": "https://www.publimetro.co/entretenimiento/2026/09/17/senador-del-pacto-historico-en-la-mira-de-la-corte-suprema-fue-acusado-por-presunta-violencia-intrafamiliar-y-podria-ir-a-juicio/"
+   }
+  ],
+  "nota": "Instagram '130K' (redondeado). Cifra de X no disponible."
+ },
+ {
+  "nombre": "David Ricardo Racero Mayorca",
+  "cedula": "1018406464",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@davidracerom",
+    "url": "https://www.instagram.com/davidracerom/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8014) e insignia de verificación de Instagram",
+    "seguidores": 116000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/davidracerom/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@DavidRacero",
+    "url": "https://x.com/DavidRacero",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8014)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "DavidRaceroM",
+    "url": "https://www.facebook.com/DavidRaceroM/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8014)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": "@DavidRacero",
+    "url": "https://www.youtube.com/@DavidRacero",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8014)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@davidracerom",
+    "url": "https://www.tiktok.com/@davidracerom",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8014)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "web",
+    "usuario": null,
+    "url": "https://davidracero.co/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8014)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Instagram '116K'."
+ },
+ {
+  "nombre": "Diela Liliana Benavides Solarte",
+  "cedula": "59820575",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@lilianabenavidessolarte",
+    "url": "https://www.instagram.com/lilianabenavidessolarte/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4351)",
+    "seguidores": 3387,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/lilianabenavidessolarte/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@lilianabsenado",
+    "url": "https://x.com/lilianabsenado",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4351)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "dielaliliana.benavidessolarte",
+    "url": "https://www.facebook.com/dielaliliana.benavidessolarte",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4351)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@liliana.b.senadora",
+    "url": "https://www.tiktok.com/@liliana.b.senadora",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4351)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "web",
+    "usuario": null,
+    "url": "https://www.lilianabenavides.com",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4351)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin insignia visible en Instagram."
+ },
+ {
+  "nombre": "Jose Nicolas Gomez Medina",
+  "cedula": "80765591",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "No se localizaron cuentas: el listado de senado.gov.co no enlaza su ficha y se agotó el presupuesto de búsquedas web antes de una segunda pasada. Ojo: no confundir con Nicolás Gómez, hijo de Enrique Gómez (Salvación Nacional)."
+ },
+ {
+  "nombre": "Luis Carlos Rua Sanchez",
+  "cedula": "1088299925",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@elingenierorua",
+    "url": "https://www.instagram.com/elingenierorua/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8004)",
+    "seguidores": 20300,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/elingenierorua/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@elefantescol",
+    "url": "https://x.com/elefantescol",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8004)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "elefantescol",
+    "url": "https://www.facebook.com/elefantescol",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8004)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": "@elefantescol",
+    "url": "https://www.youtube.com/@elefantescol",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8004)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@elefantescol",
+    "url": "https://www.tiktok.com/@elefantescol",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8004)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Usa la marca 'elefantescol' (Elefantes) en X/FB/YouTube/TikTok. Instagram '20.3K', bio 'Senador Electo 2026 - 2030. Ingeniero litigante.'"
+ },
+ {
+  "nombre": "Duvalier Sanchez Arango",
+  "cedula": "1144035425",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@duvaliersanchez",
+    "url": "https://www.instagram.com/duvaliersanchez/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7986) e insignia de verificación de Instagram",
+    "seguidores": 415000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/duvaliersanchez/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@DuvalierSanchez",
+    "url": "https://x.com/DuvalierSanchez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7986)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "duvaliersan",
+    "url": "https://www.facebook.com/duvaliersan",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7986)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": "@duvaliersanchez",
+    "url": "https://www.youtube.com/@duvaliersanchez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7986)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@duvaliersanchezarango",
+    "url": "https://www.tiktok.com/@duvaliersanchezarango",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7986)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "web",
+    "usuario": null,
+    "url": "https://www.duvaliersanchez.com/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7986)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Instagram '415K' (la mayor audiencia del lote)."
+ },
+ {
+  "nombre": "German Andres Rodriguez Prieto",
+  "cedula": "79762337",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@germanrodriguezlaverdad",
+    "url": "https://www.instagram.com/germanrodriguezlaverdad/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7958)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "x",
+    "usuario": "@GermnAndrs92683",
+    "url": "https://x.com/GermnAndrs92683",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7958)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": null,
+    "url": "https://www.facebook.com/share/1PxiS5mdZP/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7958)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@german_rodriguez_p",
+    "url": "https://www.tiktok.com/@german_rodriguez_p",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7958)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": null,
+    "url": "https://www.youtube.com/channel/UCd0vqM_XfscJCZqtUzjnF1g",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7958)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Instagram no devolvió datos al consultarlo; cifra null. El usuario de X (@GermnAndrs92683) parece autogenerado, pero es el que enlaza su ficha oficial."
+ },
+ {
+  "nombre": "Maria Lucia Villalba Gomez",
+  "cedula": "1020755502",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@maluvillalba",
+    "url": "https://www.instagram.com/maluvillalba/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7965) e insignia de verificación de Instagram",
+    "seguidores": 14700,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/maluvillalba/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@maluvillalba",
+    "url": "https://x.com/maluvillalba",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7965)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "malu.villalba",
+    "url": "https://www.facebook.com/malu.villalba",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7965)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@maluvillalbag",
+    "url": "https://www.tiktok.com/@maluvillalbag",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7965)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Instagram '14.7K'; bio 'Senadora @nvliberalismo... ExConsejera Presidencial TIC'."
+ },
+ {
+  "nombre": "Fabio Raul Amin Saleme",
+  "cedula": "79939507",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@fabioamins",
+    "url": "https://www.instagram.com/fabioamins/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=378) e insignia de verificación de Instagram",
+    "seguidores": 22300,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/fabioamins/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@fabioaminsaleme",
+    "url": "https://x.com/fabioaminsaleme",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=378)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "fabioamins",
+    "url": "https://www.facebook.com/fabioamins",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=378)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@fabio.amin2",
+    "url": "https://www.tiktok.com/@fabio.amin2",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=378)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Instagram '22.3K'."
+ },
+ {
+  "nombre": "Sor Berenice Bedoya Perez",
+  "cedula": "32557852",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@berenicebedoya",
+    "url": "https://www.instagram.com/berenicebedoya/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4336) e insignia de verificación; bio 'Presidenta del Partido Alianza Social Independiente'",
+    "seguidores": 7995,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "Perfil público https://www.instagram.com/berenicebedoya/ consultado 2026-12-10"
+   },
+   {
+    "red": "x",
+    "usuario": "@berenicebedoya1",
+    "url": "https://x.com/berenicebedoya1",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4336)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "BereniceBedoyaPerez",
+    "url": "https://www.facebook.com/BereniceBedoyaPerez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4336)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "youtube",
+    "usuario": null,
+    "url": "https://www.youtube.com/channel/UCBxseNfPuFUylonxo6_F7ng",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4336)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@berenicebedoyasenadora",
+    "url": "https://www.tiktok.com/@berenicebedoyasenadora",
+    "verificada": "oficial",
+    "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4336)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [
+   {
+    "red": null,
+    "fecha": null,
+    "url": "https://www.minuto60.com/elecciones-2026/denuncia-contra-senadora-presuntamente-pedia-parte-salario-un-asesor/6064",
+    "resumen": "Exasesor la acusa públicamente de pedirle parte del salario",
+    "por_que": "polémica (no es publicación en redes)",
+    "fuente": "https://www.minuto60.com/elecciones-2026/denuncia-contra-senadora-presuntamente-pedia-parte-salario-un-asesor/6064"
+   }
+  ],
+  "nota": "Enlaces de su ficha de senadora 2022-2026. En 2026 obtuvo ~36.230 votos (preconteo) y no habría sido reelegida."
+ },
+ {
+  "nombre": "Yuri Marcela Eusse Tobon",
+  "cedula": "43259817",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas localizadas. Solo aparece como #103 de la lista Ahora Colombia a Cámara por Antioquia (El Colombiano)."
+ },
+ {
+  "nombre": "Ligia Estela Gil Perez",
+  "cedula": "32226023",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas localizadas. Solo aparece como #111 de la lista del Centro Democrático a Cámara por Antioquia (El Colombiano)."
+ },
+ {
+  "nombre": "Mauricio Parodi Diaz",
+  "cedula": "71671474",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas confirmadas: su ficha en camara.gov.co (2022-2026) no lista redes; la cuenta Instagram @mauricioparodi existe pero con 15 seguidores y sin bio, no se atribuye. Dirigente deportivo, exrepresentante Cambio Radical (2006-2010, 2018-2026)."
+ }
+]

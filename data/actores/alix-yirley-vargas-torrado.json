@@ -1,0 +1,148 @@
+{
+  "id": "alix-yirley-vargas-torrado",
+  "nombre": "Alix Yirley Vargas Torrado",
+  "cedula": "37391331",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO LIBERAL COLOMBIANO",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/yirley.vargas/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@yirley.vargas",
+        "url": "https://www.instagram.com/yirley.vargas/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7964)",
+        "seguidores": 42000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 653,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Su ficha del Senado solo enlaza Instagram; X no confirmado."
+  },
+  "resumen": "Senadora del Partido Liberal para 2026-2030, elegida con 124.402 votos (1.585 en Antioquia). Nació en Cúcuta y su base está en Norte de Santander; La Silla Vacía la presenta como esposa del alcalde de Cúcuta, Jorge Acevedo. Su tema principal es el cuidado: lideró el sistema municipal de cuidado de Cúcuta y en el Senado impulsa una ley del cuidado. Su peso en Antioquia es bajo.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ingeniería (agronómica según el Senado; industrial según La Silla Vacía)",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Abogada",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en gestión pública",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en derecho público",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Ingeniera y abogada"
+  },
+  "timeline": [
+    {
+      "desde": "2023-12-13",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Alcaldía de San Jose de Cucuta",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7964&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        },
+        {
+          "url": "https://www.lasillavacia.com/tag/alix-yirley-vargas-torrado/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 124402,
+      "votos_antioquia": 1585,
+      "elegido": true,
+      "partido": "PARTIDO LIBERAL COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "ley del cuidado",
+      "postura": "a favor",
+      "evidencia": "Presentó en audiencia pública del Senado los avances de mesas territoriales para radicar un proyecto de ley de cuidado",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/el-senado/noticias/7785-cuidadoras-llevaron-al-senado-sus-propuestas-para-una-ley-del-cuidado",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

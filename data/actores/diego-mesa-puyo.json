@@ -1,0 +1,170 @@
+{
+  "id": "diego-mesa-puyo",
+  "nombre": "Diego Mesa Puyo",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exministro de Minas y Energía (2020-2022)",
+  "partido": "Sin partido (perfil técnico)",
+  "familia_politica": "",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Economista nacido en Medellín en 1982 y criado en Envigado, formado en Concordia y McGill (Canadá) y economista del FMI. Fue viceministro de Energía y ministro de Minas y Energía de Iván Duque (2020-2022), el único ministro antioqueño de ese gobierno según El Colombiano. Después volvió al FMI y fue elegido para dirigir el Fondo para el Medio Ambiente Mundial (GEF). Pesa poco en las regionales de Antioquia 2027: es un referente técnico sin señales de aspiración.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Economía (pregrado)",
+        "institucion": "Universidad Concordia (Canadá)",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Economía",
+        "institucion": "Universidad McGill (Canadá)",
+        "anio": ""
+      }
+    ],
+    "profesion": "Economista"
+  },
+  "timeline": [
+    {
+      "desde": "2007",
+      "hasta": "2018",
+      "cargo": "Economista",
+      "entidad": "Fondo Monetario Internacional",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/negocios/diego-mesa-el-paisa-detras-de-la-transicion-energetica-del-pais-NB17348225",
+          "medio": "El Colombiano",
+          "fecha": "2022-05-01"
+        }
+      ]
+    },
+    {
+      "desde": "2018",
+      "hasta": "2020",
+      "cargo": "Viceministro de Energía",
+      "entidad": "Ministerio de Minas y Energía",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/negocios/diego-mesa-el-paisa-detras-de-la-transicion-energetica-del-pais-NB17348225",
+          "medio": "El Colombiano",
+          "fecha": "2022-05-01"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2022-08-07",
+      "cargo": "Ministro de Minas y Energía",
+      "entidad": "Ministerio de Minas y Energía",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.larepublica.co/economia/diego-mesa-se-posesiono-hoy-como-el-nuevo-ministro-de-minas-y-energia-3026078",
+          "medio": "La República",
+          "fecha": "2020"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cabinet_of_Iv%C3%A1n_Duque",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.elcolombiano.com/negocios/diego-mesa-el-paisa-detras-de-la-transicion-energetica-del-pais-NB17348225",
+          "medio": "El Colombiano",
+          "fecha": "2022-05-01"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "",
+      "cargo": "Subjefe de la División de Política Climática",
+      "entidad": "Fondo Monetario Internacional",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.energypolicy.columbia.edu/diego-mesa-puyo",
+          "medio": "Center on Global Energy Policy, Columbia University",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Investigador no residente",
+      "entidad": "Center on Global Energy Policy, Columbia University",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.energypolicy.columbia.edu/diego-mesa-puyo",
+          "medio": "Center on Global Energy Policy, Columbia University",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Elegido CEO y presidente",
+      "entidad": "Fondo para el Medio Ambiente Mundial (GEF)",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.energypolicy.columbia.edu/diego-mesa-puyo",
+          "medio": "Center on Global Energy Policy, Columbia University",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Iván Duque",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Lo nombró viceministro de Energía y luego ministro de Minas y Energía",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/negocios/diego-mesa-el-paisa-detras-de-la-transicion-energetica-del-pais-NB17348225",
+          "medio": "El Colombiano",
+          "fecha": "2022-05-01"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cabinet_of_Iv%C3%A1n_Duque",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "No se halló cuenta de redes verificable."
+  },
+  "origen": "gobierno_nacional.csv"
+}

@@ -1,0 +1,144 @@
+{
+  "id": "juan-carlos-garcia-gomez",
+  "nombre": "Juan Carlos García Gómez",
+  "cedula": "88232721",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "facebook": "https://www.facebook.com/C10SenadoJuanCarlosGarcia"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "facebook",
+        "usuario": "@C10SenadoJuanCarlosGarcia",
+        "url": "https://www.facebook.com/C10SenadoJuanCarlosGarcia",
+        "verificada": "oficial",
+        "evidencia": "Página 'Juan Carlos García Gómez' (usuario C10SenadoJuanCarlosGarcia, número de su lista conservadora al Senado); bio 'Conservador'",
+        "seguidores": 10866,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/C10SenadoJuanCarlosGarcia (metadatos públicos de la página)"
+      },
+      {
+        "red": "instagram",
+        "usuario": "@juan_carlos_garcia_gomez",
+        "url": "https://www.instagram.com/juan_carlos_garcia_gomez/",
+        "verificada": "probable",
+        "evidencia": "Nombre completo coincide; sin bio verificable",
+        "seguidores": 7956,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/juan_carlos_garcia_gomez/ (metadatos públicos del perfil)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 230,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/juan_carlos_garcia_gomez/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Página de Facebook de campaña 'C10 Senado' (Conservador, tarjetón #10). La cuenta @c10senadojuancarlosgarcia de Instagram aparece indexada pero ya no está disponible; @juan_carlos_garcia_gomez coincide en nombre, sin bio legible. No se confirmó X (@JuanCGarciaG es un homónimo)."
+  },
+  "resumen": "Político conservador de Cúcuta (Norte de Santander). Fue concejal de Cúcuta, representante a la Cámara (2010-2018) y senador desde 2018. En 2026 fue reelegido senador del Partido Conservador con 81.602 votos (1.073 en Antioquia). La Silla Vacía señala la influencia de su familia en cajas de compensación de Norte de Santander. Su peso en Antioquia es bajo.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2004",
+      "hasta": "2010",
+      "cargo": "Concejal de Cúcuta",
+      "entidad": "Concejo de Cúcuta",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2018-2022/congresistas/senado/juan-carlos-garcia-gomez",
+          "medio": "Universidad del Rosario",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2010",
+      "hasta": "2018",
+      "cargo": "Representante a la Cámara por Norte de Santander",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2018-2022/congresistas/senado/juan-carlos-garcia-gomez",
+          "medio": "Universidad del Rosario",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2018",
+      "hasta": "2026",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/juan-carlos-garcia-gomez/",
+          "medio": "La Silla Vacía",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.valoraanalitik.com/lista-senadores-elegidos-congreso-colombia-2026-2030/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 81602,
+      "votos_antioquia": 1073,
+      "elegido": true,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

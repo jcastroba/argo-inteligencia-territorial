@@ -1,0 +1,314 @@
+{
+  "id": "carlos-andres-rios-puerta",
+  "nombre": "Carlos Andrés Ríos Puerta",
+  "cedula": "1128267947",
+  "tipo": "persona",
+  "rol_actual": "Director del DAPRE y director encargado de la ARN",
+  "partido": "Defensores de la Patria (antes Centro Democrático)",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado de EAFIT, exviceministro de Defensa y concejal de Medellín por el Centro Democrático desde 2022. Fue operador político del gobernador Andrés Julián Rendón y director del Dagran hasta octubre de 2025; luego gerenció la campaña presidencial de Abelardo de la Espriella y hoy dirige el DAPRE. Pesa en las regionales de Antioquia 2027 como puente entre el grupo de Rendón y la Casa de Nariño.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "Universidad EAFIT",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Estudios Políticos",
+        "institucion": "Universidad Pontificia Bolivariana",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Seguridad y Defensa Nacional",
+        "institucion": "Escuela Superior de Guerra",
+        "anio": ""
+      },
+      {
+        "titulo": "Doctorado en Estudios Políticos y Jurídicos (candidato)",
+        "institucion": "Universidad Pontificia Bolivariana",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2022-07",
+      "hasta": "2023-12",
+      "cargo": "Concejal de Medellín (reemplazo de Simón Molina)",
+      "entidad": "Concejo de Medellín",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://telemedellin.tv/?p=86199",
+          "medio": "Telemedellín",
+          "fecha": "2022-07-11"
+        }
+      ]
+    },
+    {
+      "desde": "2024",
+      "hasta": "2025-10-31",
+      "cargo": "Director",
+      "entidad": "Departamento Administrativo de Gestión del Riesgo de Desastres de Antioquia (Dagran)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/gobernmacion-de-antioquia-andres-julian-rendon-PB30467778",
+          "medio": "El Colombiano",
+          "fecha": "2025-10-30"
+        }
+      ]
+    },
+    {
+      "desde": "2024-07-03",
+      "hasta": "2025-10-31",
+      "cargo": "Director de departamento administrativo",
+      "entidad": "Gobernación de Antioquia",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-08-07",
+      "hasta": "",
+      "cargo": "Director del DAPRE / secretario general de la Presidencia",
+      "entidad": "DAPRE",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/en-vivo/rios-lafaurie-gomez-y-sandoval-los-nuevos-designados-por-de-la-espriella/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-07-19"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "desde": "2026-08-07",
+      "hasta": "",
+      "cargo": "Director de departamento administrativo",
+      "entidad": "Departamento Administrativo de la Presidencia de la República",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-09-23",
+      "hasta": "",
+      "cargo": "Director encargado",
+      "entidad": "Agencia para la Reincorporación y la Normalización (ARN)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=450641",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-09-23"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Viceministro",
+      "entidad": "Ministerio de Defensa Nacional",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://telemedellin.tv/?p=86199",
+          "medio": "Telemedellín",
+          "fecha": "2022-07-11"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretario de Participación Ciudadana",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2026-06",
+      "cargo": "Gerente general de la campaña presidencial",
+      "entidad": "Campaña De la Espriella",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/en-vivo/rios-lafaurie-gomez-y-sandoval-los-nuevos-designados-por-de-la-espriella/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-07-19"
+        },
+        {
+          "url": "https://www.lasillavacia.com/?p=450641",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-09-23"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "andres-julian-rendon-cardona",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fue su operador político y luego director del Dagran en su gobierno",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/en-vivo/rios-lafaurie-gomez-y-sandoval-los-nuevos-designados-por-de-la-espriella/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-07-19"
+        }
+      ]
+    },
+    {
+      "con": "Abelardo de la Espriella",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Gerente general de su campaña y parte de su círculo cercano",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/en-vivo/rios-lafaurie-gomez-y-sandoval-los-nuevos-designados-por-de-la-espriella/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-07-19"
+        },
+        {
+          "url": "https://www.lasillavacia.com/?p=450641",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-09-23"
+        }
+      ]
+    },
+    {
+      "con": "simon-molina-gomez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Llegó al Concejo de Medellín en 2022 en reemplazo de Molina, por la lista del Centro Democrático",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://telemedellin.tv/?p=86199",
+          "medio": "Telemedellín",
+          "fecha": "2022-07-11"
+        }
+      ]
+    },
+    {
+      "con": "daniel-quintero-calle",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Al llegar al Concejo en 2022 se declaró en oposición a la administración de Quintero",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://telemedellin.tv/?p=86199",
+          "medio": "Telemedellín",
+          "fecha": "2022-07-11"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [
+    {
+      "patron": "otro",
+      "descripcion": "Según La Silla Vacía, Ríos prestó unos 768 millones de pesos a la campaña presidencial y su hermana, tesorera de la campaña, unos 897 millones; también es accionista, con sus hermanos, de la empresa Estaco.",
+      "severidad": "baja",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=450641",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-09-23"
+        }
+      ]
+    }
+  ],
+  "controversias": [],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@CarlosARiosP",
+        "url": "https://x.com/CarlosARiosP",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Carlos Ríos', usuario con iniciales 'Carlos A. Ríos P.', activa desde 2011 y volumen coherente con exconcejal de Medellín; sin bio ni cita en medios que lo confirme",
+        "seguidores": 11410,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://api.vxtwitter.com/CarlosARiosP",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 4903,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://api.vxtwitter.com/CarlosARiosP",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Director del DAPRE. No se halló enlace oficial ni medio que cite su cuenta; Instagram no confirmado."
+  },
+  "origen": "gobierno_nacional.csv"
+}

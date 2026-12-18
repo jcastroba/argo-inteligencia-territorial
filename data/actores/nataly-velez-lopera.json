@@ -1,0 +1,193 @@
+{
+  "id": "nataly-velez-lopera",
+  "nombre": "Nataly Velez Lopera",
+  "cedula": "1017179950",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030",
+  "partido": "CR-LAU-MSN-OXI",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/NatalyVelezL",
+    "instagram": "https://www.instagram.com/natalyvelez/",
+    "tiktok": "https://www.tiktok.com/@natyvelezlopera"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@NatalyVelezL",
+        "url": "https://x.com/NatalyVelezL",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil en camara.gov.co (https://www.camara.gov.co/representantes/nataly-velez-lopera); bio: 'Representante a la Cámara, Concejal de Medellín 2016-2023'",
+        "seguidores": 10667,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "API pública vxtwitter (api.vxtwitter.com/NatalyVelezL), campo followers_count, consultada 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@natalyvelez",
+        "url": "https://www.instagram.com/natalyvelez/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde camara.gov.co",
+        "seguidores": 19000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/natalyvelez (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@natyvelezlopera",
+        "url": "https://www.tiktok.com/@natyvelezlopera",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde camara.gov.co",
+        "seguidores": 1788,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Datos públicos del embed tiktok.com/embed/@natyvelezlopera (followerCount), consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 14391,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/NatalyVelezL",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 3962,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/natalyvelez/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Sin Facebook listado en camara.gov.co."
+  },
+  "resumen": "Ingeniera administradora y exconcejal de Medellín (2016-2023). Llegó al Concejo con el Centro Democrático, del que salió en 2022 para acercarse a Daniel Quintero; el CNE dijo que ese partido ejerció violencia política de género en su contra. En 2026 encabezó la lista de la coalición de Cambio Radical a la Cámara por Antioquia y ganó la curul con 30.170 votos, en alianza con Abelardo de la Espriella. Su agenda es la niñez.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ingeniería Administrativa",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Estudios en gobierno",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Ingeniera administradora"
+  },
+  "timeline": [
+    {
+      "desde": "2016",
+      "hasta": "2023",
+      "cargo": "Concejal de Medellín",
+      "entidad": "Concejo de Medellín",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/nataly-velez-lopera",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.camara.gov.co/representantes/nataly-velez-lopera",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elespectador.com/colombia/medellin/asi-quedo-la-camara-de-representantes-por-antioquia-solo-cuatro-lograron-conservar-su-curul/",
+          "medio": "El Espectador",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 30170,
+      "votos_antioquia": 30170,
+      "elegido": true,
+      "partido": "CR-LAU-MSN-OXI",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "abuso sexual infantil",
+      "postura": "penas máximas (pena de muerte / cadena perpetua para violadores de niños)",
+      "evidencia": "Hizo campaña con la propuesta de pena de muerte para violadores de niños, en alianza con De la Espriella",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/colombia/medellin/pena-de-muerte-para-violadores-de-ninos-y-ninas-esta-es-la-propuesta-con-la-que-nataly-velez-busca-llegar-a-la-camara-en-alianza-con-de-la-espriella-3533906",
+          "medio": "El Tiempo",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "tema": "programa Buen Comienzo (primera infancia)",
+      "postura": "a favor",
+      "evidencia": "Su perfil oficial destaca la defensa de Buen Comienzo y la lucha contra la explotación sexual infantil",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/nataly-velez-lopera",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "En 2023 su esposo, Miguel Iguarán, ocupó la curul del Concejo de Medellín que ella dejó, con unos 10.000 votos",
+      "estado": "hecho documentado",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/nataly-velez-lopera",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

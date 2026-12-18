@@ -1,0 +1,176 @@
+{
+  "id": "maria-irma-norena-arboleda",
+  "nombre": "María Irma Noreña Arboleda",
+  "cedula": "42113222",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/MariaIrmaNorena",
+    "instagram": "https://www.instagram.com/mariairmanorena/",
+    "facebook": "https://www.facebook.com/mariairmanorenaarboleda",
+    "tiktok": "https://www.tiktok.com/@mariairmanorena",
+    "web": "https://www.mariairma.com/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@MariaIrmaNorena",
+        "url": "https://x.com/MariaIrmaNorena",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7950)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@mariairmanorena",
+        "url": "https://www.instagram.com/mariairmanorena/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7950)",
+        "seguidores": 50000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/mariairmanorena (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@mariairmanorenaarboleda",
+        "url": "https://www.facebook.com/mariairmanorenaarboleda",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7950)",
+        "seguidores": 55440,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (mariairmanorenaarboleda), consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@mariairmanorena",
+        "url": "https://www.tiktok.com/@mariairmanorena",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7950)",
+        "seguidores": 12000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Datos públicos del embed tiktok.com/embed/@mariairmanorena (followerCount), consultado 2026-12-10"
+      },
+      {
+        "red": "web",
+        "usuario": null,
+        "url": "https://www.mariairma.com/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7950)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 681,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/mariairmanorena/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Seguidores en X no medidos (límite de tasa)."
+  },
+  "resumen": "Contadora pública nacida en Roldanillo (Valle del Cauca). Fue elegida senadora del Partido de la U para 2026-2030 con 91.416 votos (1.787 en Antioquia). El Colombiano la registra como esposa del alcalde de Pereira, Mauricio Salazar. En el Senado integra la Comisión Segunda y ha hecho control a la UNGRD por los subsidios a damnificados de un sismo.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Contaduría Pública",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Gestión de Ciudades y Territorio",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Marketing y Gerencia de Campañas",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Administración",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Contadora pública"
+  },
+  "timeline": [
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7950&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        },
+        {
+          "url": "https://www.elcolombiano.com/colombia/esposas-alcaldes-pereira-cucuta-llegan-senado-elecciones-2026-MD34407946",
+          "medio": "El Colombiano",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 91416,
+      "votos_antioquia": 1787,
+      "elegido": true,
+      "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "atención a damnificados del sismo",
+      "postura": "exige agilizar subsidios de arriendo",
+      "evidencia": "Citó a la UNGRD a debate de control en la Comisión Segunda y obtuvo compromiso de agilizar subsidios",
+      "fecha": "2026-11",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/el-senado/noticias/13-senadores/7706-senadora-maria-irma-exige-agilizar-el-subsidio-de-arrendamientos-para-damnificados-y-obtiene-compromiso-de-la-ungrd",
+          "medio": "Senado de la República",
+          "fecha": "2026-11"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

@@ -1,9 +1,8 @@
 import { useMemo } from 'react'
-import { useJSON, useElecciones, fmt, pct } from '../lib/data.js'
+import { useJSON, useElecciones, fmt, pct, titulo, dec1 } from '../lib/data.js'
 import { FAMILIAS, familiaDe } from '../lib/familias.js'
 import { sumar, indices, validos, ranking, porFamilia } from '../lib/electoral.js'
 
-const titulo = s => String(s || '').toLowerCase().replace(/(^|\s)\S/g, m => m.toUpperCase())
 const sinTildes = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '')
 const STOP = new Set(['PARTIDO', 'POLITICO', 'COLOMBIANO', 'MOVIMIENTO', 'DE', 'LA', 'EL', 'LOS', 'Y'])
 // Same party across years despite label changes ("PARTIDO CONSERVADOR" ~ "PARTIDO CONSERVADOR COLOMBIANO").
@@ -33,7 +32,7 @@ function useFila(eleccion, corp, mun, com) {
 }
 
 const Delta = ({ v, sufijo = ' pp' }) => v == null || !isFinite(v) ? <span className="muted">—</span>
-  : <b style={{ whiteSpace: 'nowrap', color: Math.abs(v) < 0.05 ? 'var(--muted)' : v > 0 ? 'var(--ok)' : 'var(--accent)' }}>{v > 0 ? '▲ +' : v < 0 ? '▼ ' : ''}{v.toFixed(1)}{sufijo}</b>
+  : <b style={{ whiteSpace: 'nowrap', color: Math.abs(v) < 0.05 ? 'var(--muted)' : v > 0 ? 'var(--ok)' : 'var(--accent)' }}>{v > 0 ? '▲ +' : v < 0 ? '▼ ' : ''}{dec1(v)}{sufijo}</b>
 
 // "What changed" vs the previous election of the same corporation (and same round), plus 1st vs 2nd round.
 export default function Comparacion({ elec, corp, mun, com, actual }) {
@@ -71,8 +70,8 @@ function FrenteA({ prev, antes, actual }) {
   if (ga && gb && llave(ga) !== llave(gb)) hall.push(`Cambia la fuerza más votada: ${titulo(gb)} (${FAMILIAS[familiaDe(gb)].label}) → ${titulo(ga)} (${FAMILIAS[familiaDe(ga)].label}).`)
   else if (ga) hall.push(`${titulo(ga)} repite como fuerza más votada.`)
   const sube = fams.filter(x => x.d >= ALTO).sort((x, y) => y.d - x.d)[0], baja = fams.filter(x => x.d <= -ALTO).sort((x, y) => x.d - y.d)[0]
-  if (sube) hall.push(`Crece fuerte: ${FAMILIAS[sube.f].label} (+${sube.d.toFixed(1)} pp).`)
-  if (baja) hall.push(`Cae fuerte: ${FAMILIAS[baja.f].label} (${baja.d.toFixed(1)} pp).`)
+  if (sube) hall.push(`Crece fuerte: ${FAMILIAS[sube.f].label} (+${dec1(sube.d)} pp).`)
+  if (baja) hall.push(`Cae fuerte: ${FAMILIAS[baja.f].label} (${dec1(baja.d)} pp).`)
   const dVot = b.r.vot ? (a.r.vot / b.r.vot - 1) * 100 : null
   if (dVot != null && Math.abs(dVot) >= 15) hall.push(`Votantes ${dVot > 0 ? 'aumentan' : 'disminuyen'} ${Math.abs(dVot).toFixed(0)}% (${fmt(b.r.vot)} → ${fmt(a.r.vot)}).`)
 

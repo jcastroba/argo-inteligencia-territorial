@@ -1,0 +1,188 @@
+{
+  "id": "ferney-silva-idrobo",
+  "nombre": "Ferney Silva Idrobo",
+  "cedula": "10487216",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/ferneysilvaidrobo/",
+    "x": "https://x.com/ferneysilvaid",
+    "facebook": "https://www.facebook.com/ferneysilvaidrobo",
+    "tiktok": "https://www.tiktok.com/@ferneysilvaid"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@ferneysilvaidrobo",
+        "url": "https://www.instagram.com/ferneysilvaidrobo/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=6141) e insignia de verificación de Instagram",
+        "seguidores": 9986,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/ferneysilvaidrobo/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@ferneysilvaid",
+        "url": "https://x.com/ferneysilvaid",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=6141)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "ferneysilvaidrobo",
+        "url": "https://www.facebook.com/ferneysilvaidrobo",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=6141)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@ferneysilvaid",
+        "url": "https://www.tiktok.com/@ferneysilvaid",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=6141)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": ""
+  },
+  "resumen": "Contador y docente universitario de Santander de Quilichao (Cauca), del Pacto Histórico. Trabajó en Prosperidad Social y en la Gobernación del Cauca; fue senador 2022-2026, coordinador ponente de la reforma laboral en la Comisión Séptima, y fue reelegido para 2026-2030 en la lista cerrada del Pacto. Su base es el Cauca; no tiene votación personal registrada en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Contaduría Pública",
+        "institucion": "Universidad del Cauca",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Innovación y Gestión de Ciudades Inteligentes",
+        "institucion": "Universidad Externado de Colombia",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Administración Hospitalaria",
+        "institucion": "Universidad EAN",
+        "anio": ""
+      }
+    ],
+    "profesion": "Contador público y docente universitario"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Funcionario",
+      "entidad": "Departamento para la Prosperidad Social (Cauca)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=6141",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Funcionario",
+      "entidad": "Gobernación del Cauca",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=6141",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Senador de la República (Comisión Séptima)",
+      "entidad": "Senado de la República (Pacto Histórico)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=6141",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/el-senado/noticias/6032-la-reforma-laboral-ya-tiene-ponentes",
+          "medio": "Senado de la República",
+          "fecha": "2024-11"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030 (Comisión Séptima)",
+      "entidad": "Senado de la República (Pacto Histórico)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=6141",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma laboral del gobierno Petro",
+      "postura": "a favor",
+      "evidencia": "Fue uno de los tres coordinadores ponentes de la reforma laboral en la Comisión Séptima del Senado",
+      "fecha": "2024-11",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/el-senado/noticias/6032-la-reforma-laboral-ya-tiene-ponentes",
+          "medio": "Senado de la República",
+          "fecha": "2024-11"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

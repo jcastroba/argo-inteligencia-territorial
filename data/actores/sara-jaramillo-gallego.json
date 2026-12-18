@@ -1,0 +1,130 @@
+{
+  "id": "sara-jaramillo-gallego",
+  "nombre": "Sara Jaramillo Gallego",
+  "cedula": "43222050",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "CREEMOS",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "No se halló cuenta identificable; los perfiles @sarajaramillog (IG \"Sara Jaramillo Gutiérrez\" y X vacía) son homónimos."
+  },
+  "resumen": "Médica veterinaria y zootecnista de Medellín con 18 años de experiencia y activismo por los animales; tuvo un programa de bienestar animal en Teleantioquia. En 2026 aspiró por primera vez, al Senado en la lista de Creemos, y no fue elegida (3.963 votos).",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Medicina Veterinaria y Zootecnia",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Médica veterinaria y zootecnista"
+  },
+  "timeline": [
+    {
+      "desde": "2025-04-23",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Hospital Mental de Antioquia - Homo",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2025-05-08",
+      "hasta": "2025-11-28",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Television de Antioquia Ltda. -teleantioquia-",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03-08",
+      "cargo": "Candidata al Senado (no elegida)",
+      "entidad": "Creemos",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/sara-jaramillo-gallego",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Consultorio propio y empresa de terapia asistida con animales",
+      "entidad": "Sector privado",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/sara-jaramillo-gallego",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 3963,
+      "votos_antioquia": 3049,
+      "elegido": false,
+      "partido": "CREEMOS",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Bienestar animal",
+      "postura": "a favor de más presupuesto",
+      "evidencia": "Propuso más recursos para las políticas vigentes de bienestar animal",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/sara-jaramillo-gallego",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

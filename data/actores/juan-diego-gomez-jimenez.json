@@ -16,7 +16,7 @@
     "05893"
   ],
   "redes": {
-    "x": "",
+    "x": "https://x.com/Juandiegogj",
     "instagram": "",
     "facebook": "",
     "tiktok": "",
@@ -89,6 +89,21 @@
       ]
     },
     {
+      "desde": "2023-12-28",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Contraloria General de la República",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
       "desde": "2024",
       "hasta": "2024",
       "cargo": "Contratista: asesor de la Unidad de Reacción Inmediata (CGR) y asesor jurídico legislativo (CAR Cundinamarca)",
@@ -101,6 +116,21 @@
           "fecha": "2024-04-03"
         }
       ]
+    },
+    {
+      "desde": "2024-02-08",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Corporacion Autonoma Regional de Cundinamarca",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
     }
   ],
   "electoral": [
@@ -120,13 +150,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "SENADO",
-      "votos": 45543,
+      "votos": 45806,
+      "votos_antioquia": 32232,
       "elegido": false,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
       "fuentes": [
         {
           "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
-          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
-          "fecha": "2026-03"
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -277,5 +309,31 @@
       ]
     }
   ],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@Juandiegogj",
+        "url": "https://x.com/Juandiegogj",
+        "verificada": "oficial",
+        "evidencia": "Resultado de búsqueda x.com/Juandiegogj con nombre 'Juan Diego Gómez Jiménez' y bio 'Expresidente del Congreso de la República (2021-2022)'; medios (agenciapi.co) citan sus trinos",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [
+      {
+        "red": "x",
+        "fecha": "2026-07-27",
+        "url": "https://x.com/Juandiegogj",
+        "resumen": "Cruce de mensajes con el presidente Petro tras captura de un abogado en Medellín",
+        "por_que": "polémica",
+        "fuente": "https://www.agenciapi.co/noticia/politica/cruce-de-mensajes-entre-el-presidente-petro-y-el-exsenador-juan-diego-gomez-tras-captura-de-abogado-en-medellin"
+      }
+    ],
+    "nota": "Seguidores en X no medidos (límite de tasa del servicio de consulta). Instagram @juandiegogj pertenece a otra persona (JuanDiego Garcés). Facebook/Instagram propios no confirmados (Congreso Visible menciona Facebook sin URL visible)."
+  }
 }

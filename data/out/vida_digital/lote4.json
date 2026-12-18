@@ -1,0 +1,1186 @@
+[
+ {
+  "nombre": "Andrés Felipe Bedoya Rendón",
+  "cedula": "71368344",
+  "actor_id": "andres-felipe-bedoya-rendon",
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas confirmadas: notas de Minuto30/Telemedellín sobre su campaña al Senado no citan sus redes; no se halló enlace oficial. Buscar en canales de Creemos."
+ },
+ {
+  "nombre": "Daniel Felipe Briceño Montes",
+  "cedula": "1010199050",
+  "actor_id": "daniel-felipe-briceno-montes",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@Danielbricen",
+    "url": "https://x.com/Danielbricen",
+    "verificada": "oficial",
+    "evidencia": "Citada por Infobae (2026-02-20) como su cuenta de X: https://www.infobae.com/colombia/2026/02/20/daniel-briceno-desato-la-indignacion-de-artistas-por-compartir-su-foto-con-un-critica-al-gobierno-haces-campana-con-mi-imagen/",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [
+   {
+    "red": "x",
+    "fecha": "2026-02-19",
+    "url": null,
+    "resumen": "Foto frente al Ministerio de Salud con pancarta de artistas que apoyaron a Petro: '¡El gobierno Petro nos está matando con la reforma a la salud!'",
+    "por_que": "polémica (artistas reclamaron por uso de su imagen en campaña)",
+    "fuente": "https://www.infobae.com/colombia/2026/02/20/daniel-briceno-desato-la-indignacion-de-artistas-por-compartir-su-foto-con-un-critica-al-gobierno-haces-campana-con-mi-imagen/"
+   }
+  ],
+  "nota": "Solo se confirmó X (citada por medios). Instagram/TikTok/Facebook no confirmados por fuente oficial; su ficha en camara.gov.co no enlaza redes personales. Pérdida de investidura en estudio en el Consejo de Estado (Cambio, oct-2026). Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Esteban Ramos Maya",
+  "cedula": null,
+  "actor_id": "esteban-ramos-maya",
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas confirmadas. Dejó la gerencia de la FLA en jul-2026 (Valora Analitik/Blu Radio); aspiración a Gobernación o Asamblea no formalizada."
+ },
+ {
+  "nombre": "Hernán Darío Cadavid Márquez",
+  "cedula": null,
+  "actor_id": "hernan-dario-cadavid-marquez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@hernancadavidma",
+    "url": "https://x.com/hernancadavidma",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8157)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@hernancadavidma",
+    "url": "https://www.instagram.com/hernancadavidma/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8157)",
+    "seguidores": 37000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/hernancadavidma/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@hernancadavidma",
+    "url": "https://www.facebook.com/hernancadavidma",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8157)",
+    "seguidores": 65694,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/hernancadavidma (metadatos públicos de la página)"
+   },
+   {
+    "red": "youtube",
+    "usuario": "@hernancadavidma",
+    "url": "https://www.youtube.com/@hernancadavidma",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8157)",
+    "seguidores": 8330,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.youtube.com/@hernancadavidma (perfil público) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@hernancadavidma",
+    "url": "https://www.tiktok.com/@hernancadavidma",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8157)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 1382,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/hernancadavidma/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "youtube",
+    "publicaciones_total": 762,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.youtube.com/@hernancadavidma (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Todas las cuentas enlazadas desde senado.gov.co. El perfil de TikTok enlazado aparece vacío/sin datos públicos al consultarlo el 2026-12-10. Sin cifra de seguidores en: x, tiktok (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Jonathan Ferney Pulido Hernández ('Jota Pe Hernández')",
+  "cedula": "1095927582",
+  "actor_id": "jonathan-ferney-pulido-hernandez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@JotaPeHernandez",
+    "url": "https://x.com/JotaPeHernandez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@jotapehernandez",
+    "url": "https://www.instagram.com/jotapehernandez/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329)",
+    "seguidores": 830000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/jotapehernandez/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@JotaPeHernandez",
+    "url": "https://www.facebook.com/JotaPeHernandez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329)",
+    "seguidores": 2448608,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/JotaPeHernandez (metadatos públicos de la página)"
+   },
+   {
+    "red": "youtube",
+    "usuario": null,
+    "url": "https://www.youtube.com/c/JotaPeHernandez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329)",
+    "seguidores": 1250000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.youtube.com/c/JotaPeHernandez (perfil público) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@jotapehernandez",
+    "url": "https://www.tiktok.com/@jotapehernandez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329); insignia de verificación en TikTok",
+    "seguidores": 2000000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.tiktok.com/@jotapehernandez (perfil público)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 747,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/jotapehernandez/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "youtube",
+    "publicaciones_total": 630,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.youtube.com/c/JotaPeHernandez (perfil público)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "publicaciones_total": 671,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.tiktok.com/@jotapehernandez (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Exyoutuber; su mayor audiencia está en Facebook y TikTok. Asuntos Legales (13-mar-2025) lo reportó como el político con más seguidores en TikTok (1,3 M). Cuenta de TikTok con insignia de verificación. Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Juan Felipe Lemos Uribe",
+  "cedula": "71769373",
+  "actor_id": "juan-felipe-lemos-uribe",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@JFLemosU",
+    "url": "https://x.com/JFLemosU",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su ficha de la Cámara (https://www.camara.gov.co/representantes/juan-felipe-lemos-uribe)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@jflemosu",
+    "url": "https://www.instagram.com/jflemosu/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su ficha de la Cámara (https://www.camara.gov.co/representantes/juan-felipe-lemos-uribe)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "@JFLemosU",
+    "url": "https://www.facebook.com/JFLemosU",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su ficha de la Cámara (https://www.camara.gov.co/representantes/juan-felipe-lemos-uribe)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Enlaces tomados de su ficha como representante (periodo anterior) en camara.gov.co. Las2orillas lo ubica luego en la presidencia del CNE; no verificado. Sin cifra de seguidores en: x, instagram, facebook (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Lidio Arturo García Turbay",
+  "cedula": "73547966",
+  "actor_id": "lidio-arturo-garcia-turbay",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@lidiosenado",
+    "url": "https://x.com/lidiosenado",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=427)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "@lidio.turbay",
+    "url": "https://www.facebook.com/lidio.turbay",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=427)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@lidiogarcia",
+    "url": "https://www.instagram.com/lidiogarcia/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=427)",
+    "seguidores": 28000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/lidiogarcia/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 609,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/lidiogarcia/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cifra de seguidores en: x, facebook (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Manuel Villa Mejía",
+  "cedula": null,
+  "actor_id": "manuel-villa-mejia",
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas confirmadas. Exdirector de Creemos y exsecretario de Seguridad de Medellín; La Silla Vacía no confirma precandidatura formal."
+ },
+ {
+  "nombre": "Melissa Orrego Eusse",
+  "cedula": "1152695103",
+  "actor_id": "melissa-orrego-eusse",
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas confirmadas: su ficha en camara.gov.co no enlaza redes personales y los medios revisados (El Colombiano, La Silla Vacía) no las citan."
+ },
+ {
+  "nombre": "Óscar Mauricio Giraldo Hernández",
+  "cedula": "71275554",
+  "actor_id": "oscar-mauricio-giraldo-hernandez",
+  "cuentas": [
+   {
+    "red": "facebook",
+    "usuario": "@MauricioGiraldo",
+    "url": "https://www.facebook.com/MauricioGiraldo",
+    "verificada": "probable",
+    "evidencia": "Crédito de foto 'Facebook @MauricioGiraldo' en su perfil de La Silla Vacía (https://www.lasillavacia.com/quien-es-quien/quien-es-oscar-mauricio-giraldo-hernandez/)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Solo un indicio de Facebook (crédito fotográfico en La Silla Vacía). X/Instagram no confirmados; ya no tiene perfil vigente en senado.gov.co. Sin cifra de seguidores en: facebook (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Norma Hurtado Sanchez",
+  "cedula": "38870985",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@normahurtados",
+    "url": "https://x.com/normahurtados",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5149)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "@normahurtados",
+    "url": "https://www.facebook.com/normahurtados",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5149)",
+    "seguidores": 62965,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/normahurtados (metadatos públicos de la página)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@normahurtados",
+    "url": "https://www.instagram.com/normahurtados/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5149)",
+    "seguidores": 31000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/normahurtados/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "youtube",
+    "usuario": "@normahurtadosanchez9850",
+    "url": "https://www.youtube.com/@normahurtadosanchez9850",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=5149)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 6158,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/normahurtados/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cifra de seguidores en: x, youtube (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Antonio Jose Correa Jimenez",
+  "cedula": "72003250",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@senador_antoniocorrea",
+    "url": "https://www.instagram.com/senador_antoniocorrea/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4417)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "x",
+    "usuario": "@antoniojcorreaj",
+    "url": "https://x.com/antoniojcorreaj",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4417)",
+    "seguidores": 24669,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/AntonioJCorreaJ (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "facebook",
+    "usuario": null,
+    "url": "https://www.facebook.com/profile.php?id=100076011855440",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4417)",
+    "seguidores": 129850,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/profile.php?id=100076011855440 (metadatos públicos de la página)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 10288,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/AntonioJCorreaJ (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cifra de seguidores en: instagram (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Honorio Miguel Henriquez Pinedo",
+  "cedula": "85461456",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@honohenriquez",
+    "url": "https://x.com/honohenriquez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1860)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "@honorio.henriquez",
+    "url": "https://www.facebook.com/honorio.henriquez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1860)",
+    "seguidores": 12830,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/honorio.henriquez (metadatos públicos de la página)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@honoriohenriquez",
+    "url": "https://www.instagram.com/honoriohenriquez/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1860)",
+    "seguidores": 61000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/honoriohenriquez/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "youtube",
+    "usuario": "@honoriohenriquezsenador908",
+    "url": "https://www.youtube.com/@honoriohenriquezsenador908",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1860)",
+    "seguidores": 388,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.youtube.com/@honoriohenriquezsenador908 (perfil público) — cifra redondeada tal como la muestra la plataforma"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 3613,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/honoriohenriquez/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "youtube",
+    "publicaciones_total": 74,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.youtube.com/@honoriohenriquezsenador908 (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "El Senado enlaza TikTok a una página de búsqueda (tiktok.com/discover/HonorioHenriquez), no a un perfil; no se registró. Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Zandra Maria Bernal Rincon",
+  "cedula": "1049615186",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@zandrambernal",
+    "url": "https://www.instagram.com/zandrambernal/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7973)",
+    "seguidores": 32000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/zandrambernal/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "x",
+    "usuario": "@zandrambernal",
+    "url": "https://x.com/zandrambernal",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7973)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 650,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/zandrambernal/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Aida Yolanda Avella Esquivel",
+  "cedula": "41391027",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@AidaAvellaE",
+    "url": "https://x.com/AidaAvellaE",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4320)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "@aidaavellae",
+    "url": "https://www.facebook.com/aidaavellae",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4320)",
+    "seguidores": 232086,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/aidaavellae (metadatos públicos de la página)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@aidaavella",
+    "url": "https://www.instagram.com/aidaavella/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4320)",
+    "seguidores": 45000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/aidaavella/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@aidaavellae",
+    "url": "https://www.tiktok.com/@aidaavellae",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4320)",
+    "seguidores": 2375,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.tiktok.com/@aidaavellae (perfil público)"
+   },
+   {
+    "red": "youtube",
+    "usuario": null,
+    "url": "https://www.youtube.com/channel/UCG33obtlnh4Jf2Ez3Md2WfA",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4320)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 1002,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/aidaavella/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "publicaciones_total": 52,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.tiktok.com/@aidaavellae (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cifra de seguidores en: x, youtube (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Maria Eugenia Londoño Ocampo",
+  "cedula": "25161977",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@MariaEugeniaLo",
+    "url": "https://x.com/MariaEugeniaLo",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8012)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@mariaeugenialond",
+    "url": "https://www.instagram.com/mariaeugenialond/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8012)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@mariaeugeniapacto",
+    "url": "https://www.tiktok.com/@mariaeugeniapacto",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8012)",
+    "seguidores": 15100,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.tiktok.com/@mariaeugeniapacto (perfil público)"
+   },
+   {
+    "red": "facebook",
+    "usuario": null,
+    "url": "https://www.facebook.com/profile.php?id=61580414818655",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8012)",
+    "seguidores": 47552,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/profile.php?id=61580414818655 (metadatos públicos de la página)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "tiktok",
+    "publicaciones_total": 86,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.tiktok.com/@mariaeugeniapacto (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cifra de seguidores en: x, instagram (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Deisy Johana Osorio Marquez",
+  "cedula": "1123998350",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas confirmadas: su ficha en el listado del Senado no tiene perfil con redes enlazadas."
+ },
+ {
+  "nombre": "Miguel Angel Barreto Castillo",
+  "cedula": "93408504",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@MiguebarretoC",
+    "url": "https://x.com/MiguebarretoC",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=385)",
+    "seguidores": 6290,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/MIgueBarretoC (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@MiguelBarretoC",
+    "url": "https://www.facebook.com/MiguelBarretoC",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=385)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@miguebarretoc",
+    "url": "https://www.instagram.com/miguebarretoc/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=385)",
+    "seguidores": 5932,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/miguebarretoc/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "youtube",
+    "usuario": null,
+    "url": "https://www.youtube.com/channel/UCW4QHOJ8Ffv2fU8uXytMMsA",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=385)",
+    "seguidores": 53,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.youtube.com/channel/UCW4QHOJ8Ffv2fU8uXytMMsA (perfil público) — cifra redondeada tal como la muestra la plataforma"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 8512,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/MIgueBarretoC (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 2110,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/miguebarretoc/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "youtube",
+    "publicaciones_total": 28,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.youtube.com/channel/UCW4QHOJ8Ffv2fU8uXytMMsA (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cifra de seguidores en: facebook (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Edgardo Miguel Espitia Cabrales",
+  "cedula": "10933516",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@edgardoespitia",
+    "url": "https://x.com/edgardoespitia",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8059)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@edgardomiguelespitia",
+    "url": "https://www.instagram.com/edgardomiguelespitia/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8059)",
+    "seguidores": 18000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/edgardomiguelespitia/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@edgardomiguelespitia",
+    "url": "https://www.tiktok.com/@edgardomiguelespitia",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8059)",
+    "seguidores": 2475,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.tiktok.com/@edgardomiguelespitia (perfil público)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 357,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/edgardomiguelespitia/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "publicaciones_total": 42,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.tiktok.com/@edgardomiguelespitia (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Nelson Javier Lopez Rodriguez",
+  "cedula": "91480445",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@nelsonlopez01",
+    "url": "https://x.com/nelsonlopez01",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7969)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "@Nelsonjalopez",
+    "url": "https://www.facebook.com/Nelsonjalopez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7969)",
+    "seguidores": 7235,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/Nelsonjalopez (metadatos públicos de la página)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@nelsonjalopez",
+    "url": "https://www.instagram.com/nelsonjalopez/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7969)",
+    "seguidores": 9474,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/nelsonjalopez/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@nelsonjalopez",
+    "url": "https://www.tiktok.com/@nelsonjalopez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7969)",
+    "seguidores": 1388,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.tiktok.com/@nelsonjalopez (perfil público)"
+   },
+   {
+    "red": "youtube",
+    "usuario": "@nelsonjalopez",
+    "url": "https://www.youtube.com/@nelsonjalopez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7969)",
+    "seguidores": 40,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.youtube.com/@nelsonjalopez (perfil público) — cifra redondeada tal como la muestra la plataforma"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 204,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/nelsonjalopez/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "publicaciones_total": 48,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.tiktok.com/@nelsonjalopez (perfil público)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "youtube",
+    "publicaciones_total": 5,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.youtube.com/@nelsonjalopez (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Jose Gutemberg Macea Gomez",
+  "cedula": "92529521",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@maceasenador",
+    "url": "https://www.instagram.com/maceasenador/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8001)",
+    "seguidores": 6594,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/maceasenador/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@maceasenador",
+    "url": "https://www.tiktok.com/@maceasenador",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8001)",
+    "seguidores": 1990,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.tiktok.com/@maceasenador (perfil público)"
+   },
+   {
+    "red": "facebook",
+    "usuario": null,
+    "url": "https://www.facebook.com/share/1EGhEs2mGX/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8001)",
+    "seguidores": 4295,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/share/1EGhEs2mGX/ (metadatos públicos de la página)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 256,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/maceasenador/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "publicaciones_total": 50,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.tiktok.com/@maceasenador (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "El Senado no enlaza cuenta de X."
+ },
+ {
+  "nombre": "Sara Jimena Castellanos Rodriguez",
+  "cedula": "1136883919",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas confirmadas: su ficha en el listado del Senado no tiene perfil con redes enlazadas."
+ },
+ {
+  "nombre": "Jennifer Dalley Pedraza Sandoval",
+  "cedula": "1010227070",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@jenniferpedraz",
+    "url": "https://x.com/jenniferpedraz",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8000)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@jenniferpedrazas",
+    "url": "https://www.instagram.com/jenniferpedrazas/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8000)",
+    "seguidores": 198000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/jenniferpedrazas/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@jenniferpedrazas",
+    "url": "https://www.tiktok.com/@jenniferpedrazas",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8000); insignia de verificación en TikTok",
+    "seguidores": 441600,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.tiktok.com/@jenniferpedrazas (perfil público)"
+   },
+   {
+    "red": "youtube",
+    "usuario": "@jenniferpedraza916",
+    "url": "https://www.youtube.com/@jenniferpedraza916",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8000)",
+    "seguidores": 1860,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.youtube.com/@jenniferpedraza916 (perfil público) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "facebook",
+    "usuario": null,
+    "url": "https://www.facebook.com/share/19BS24zimE/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8000)",
+    "seguidores": 105307,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/share/19BS24zimE/ (metadatos públicos de la página)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 2084,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/jenniferpedrazas/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "publicaciones_total": 1088,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.tiktok.com/@jenniferpedrazas (perfil público)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "youtube",
+    "publicaciones_total": 238,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.youtube.com/@jenniferpedraza916 (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Hector Olimpo Espinosa Oliver",
+  "cedula": "92539834",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@hectorolimpo",
+    "url": "https://x.com/hectorolimpo",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8019)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "instagram",
+    "usuario": "@hectorolimpo",
+    "url": "https://www.instagram.com/hectorolimpo/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8019)",
+    "seguidores": 58000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/hectorolimpo/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@hectorolimpo",
+    "url": "https://www.tiktok.com/@hectorolimpo",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8019)",
+    "seguidores": 10000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.tiktok.com/@hectorolimpo (perfil público)"
+   },
+   {
+    "red": "youtube",
+    "usuario": "@hectorolimpoespinosao",
+    "url": "https://www.youtube.com/@hectorolimpoespinosao",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8019)",
+    "seguidores": 280,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.youtube.com/@hectorolimpoespinosao (perfil público) — cifra redondeada tal como la muestra la plataforma"
+   },
+   {
+    "red": "facebook",
+    "usuario": null,
+    "url": "https://www.facebook.com/share/1C9KmLpAsK/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8019)",
+    "seguidores": 107431,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/share/1C9KmLpAsK/ (metadatos públicos de la página)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 3469,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/hectorolimpo/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "publicaciones_total": 431,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.tiktok.com/@hectorolimpo (perfil público)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "youtube",
+    "publicaciones_total": 148,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.youtube.com/@hectorolimpoespinosao (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+ },
+ {
+  "nombre": "Carlos Fernando Motoa Solarte",
+  "cedula": "94324051",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas confirmadas (presupuesto de búsqueda web agotado antes de verificar)."
+ },
+ {
+  "nombre": "Alejo Vergel Arevalo",
+  "cedula": "1094578271",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas confirmadas (presupuesto de búsqueda web agotado antes de verificar)."
+ },
+ {
+  "nombre": "David Toledo Ospina",
+  "cedula": "1036685974",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas confirmadas (presupuesto de búsqueda web agotado antes de verificar)."
+ },
+ {
+  "nombre": "Jose Miguel Zuluaga Mora",
+  "cedula": "1152212302",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuentas confirmadas (presupuesto de búsqueda web agotado antes de verificar)."
+ }
+]

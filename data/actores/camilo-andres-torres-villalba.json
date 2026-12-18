@@ -1,0 +1,139 @@
+{
+  "id": "camilo-andres-torres-villalba",
+  "nombre": "Camilo Andrés Torres Villalba",
+  "cedula": "1044428025",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO LIBERAL COLOMBIANO",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "facebook": "https://www.facebook.com/camilotorresvillalba/",
+    "instagram": "https://www.instagram.com/camilotorresvillalba/",
+    "x": "https://x.com/camilotorresv"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "facebook",
+        "usuario": "camilotorresvillalba",
+        "url": "https://www.facebook.com/camilotorresvillalba/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7949",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@camilotorresvillalba",
+        "url": "https://www.instagram.com/camilotorresvillalba/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7949; insignia de verificación en Instagram",
+        "seguidores": 11500,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram https://www.instagram.com/camilotorresvillalba/ (consultado 2026-12-10)"
+      },
+      {
+        "red": "x",
+        "usuario": "@camilotorresv",
+        "url": "https://x.com/camilotorresv",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7949",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "IG 11,5K (redondeado)."
+  },
+  "resumen": "Administrador de empresas del Atlántico. Fue diputado del Atlántico (elegido en 2023 con 55.504 votos) y en 2026 llegó al Senado por el Partido Liberal con más de 122.000 votos, casi todos fuera de Antioquia. Es hijo de los exalcaldes de Puerto Colombia Camilo Torres y Martha Villalba, y sobrino del contratista Euclides Torres, según El Colombiano.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administrador de empresas",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administrador de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "2024-01-01",
+      "hasta": "2025-10",
+      "cargo": "Diputado del Atlántico",
+      "entidad": "Asamblea del Atlántico",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/especiales/elecciones-2026/perfil-senador-camilo-torres-heredero-euclides-torres-GF34462343",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7949&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elcolombiano.com/especiales/elecciones-2026/perfil-senador-camilo-torres-heredero-euclides-torres-GF34462343",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "",
+      "cargo": "Vicepresidente de la Comisión de Ordenamiento Territorial",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/el-senado/noticias/13-senadores/7530-comision-de-ordenamiento-territorial-elige-nueva-mesa-directiva",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 127308,
+      "votos_antioquia": 722,
+      "elegido": true,
+      "partido": "PARTIDO LIBERAL COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

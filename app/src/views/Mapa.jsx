@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import * as d3 from 'd3'
-import { useJSON, useElecciones, go, fmt, pct } from '../lib/data.js'
+import { useJSON, useElecciones, go, fmt, pct, titulo } from '../lib/data.js'
 import { FAMILIAS } from '../lib/familias.js'
 import Medios from '../components/Medios.jsx'
 import { BotonLineaTiempo } from '../components/LineaTiempo.jsx'
@@ -11,7 +11,6 @@ const METRICAS = [
   ['ganador', 'Candidato ganador (familia)'], ['partido', 'Partido más votado (familia)'],
   ['eje', 'Balance progresista ↔ conservador'], ['participacion', 'Participación'],
 ]
-const titulo = s => s.toLowerCase().replace(/(^|\s)\S/g, m => m.toUpperCase())
 
 // Callback-ref sizing: the box mounts after data loads, so a plain ref effect would miss it.
 function useSize() {

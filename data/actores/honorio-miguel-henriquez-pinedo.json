@@ -1,0 +1,256 @@
+{
+  "id": "honorio-miguel-henriquez-pinedo",
+  "nombre": "Honorio Miguel Henriquez Pinedo",
+  "cedula": "85461456",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/honohenriquez",
+    "facebook": "https://www.facebook.com/honorio.henriquez",
+    "instagram": "https://www.instagram.com/honoriohenriquez/",
+    "youtube": "https://www.youtube.com/@honoriohenriquezsenador908"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@honohenriquez",
+        "url": "https://x.com/honohenriquez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1860)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "@honorio.henriquez",
+        "url": "https://www.facebook.com/honorio.henriquez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1860)",
+        "seguidores": 12830,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/honorio.henriquez (metadatos públicos de la página)"
+      },
+      {
+        "red": "instagram",
+        "usuario": "@honoriohenriquez",
+        "url": "https://www.instagram.com/honoriohenriquez/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1860)",
+        "seguidores": 61000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/honoriohenriquez/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+      },
+      {
+        "red": "youtube",
+        "usuario": "@honoriohenriquezsenador908",
+        "url": "https://www.youtube.com/@honoriohenriquezsenador908",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1860)",
+        "seguidores": 388,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.youtube.com/@honoriohenriquezsenador908 (perfil público) — cifra redondeada tal como la muestra la plataforma"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 3613,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/honoriohenriquez/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "publicaciones_total": 74,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.youtube.com/@honoriohenriquezsenador908 (perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "El Senado enlaza TikTok a una página de búsqueda (tiktok.com/discover/HonorioHenriquez), no a un perfil; no se registró. Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+  },
+  "resumen": "Abogado samario (1971), uno de los senadores más cercanos a Álvaro Uribe y del Centro Democrático desde 2014. Fue secretario general del Ministerio del Interior y de Justicia, director de la ESAP y gobernador encargado de Córdoba. En julio de 2026 fue elegido presidente del Senado para 2026-2027 con apoyo del CD y del Pacto Histórico, derrotando al candidato del presidente electo. Su base está en Magdalena y el Caribe.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "Universidad de La Sabana",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Opinión Pública y Mercadeo Político",
+        "institucion": "Pontificia Universidad Javeriana",
+        "anio": ""
+      },
+      {
+        "titulo": "Estudios de Seguridad y Defensa Nacional",
+        "institucion": "Escuela Superior de Guerra",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2003",
+      "hasta": "",
+      "cargo": "Secretario general",
+      "entidad": "Ministerio del Interior y de Justicia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-honorio-miguel-henriquez-pinedo/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=1860&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2006",
+      "hasta": "2012",
+      "cargo": "Director",
+      "entidad": "Escuela Superior de Administración Pública (ESAP)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-honorio-miguel-henriquez-pinedo/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2006-01",
+      "hasta": "2006",
+      "cargo": "Gobernador encargado de Córdoba",
+      "entidad": "Gobernación de Córdoba",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-honorio-miguel-henriquez-pinedo/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2014-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senador (Centro Democrático)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-honorio-miguel-henriquez-pinedo/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=1860&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador 2026-2030 (Centro Democrático)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-honorio-miguel-henriquez-pinedo/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2027-07-19",
+      "cargo": "Presidente del Senado y del Congreso",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/7471-honorio-henriquez-nuevo-presidente-del-senado-para-el-primer-ano-legislativo-2026-2027",
+          "medio": "Senado de la República",
+          "fecha": "2026-07-20"
+        },
+        {
+          "url": "https://www.valoraanalitik.com/honorio-henriquez-respaldado-por-el-centro-democratico-y-el-pacto-historico-gana-a-voto-finish-la-presidencia-del-senado-sobre-alfredo-deluque/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-07-20"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Reformas laboral, pensional y de salud del gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Firmó el archivo de la reforma laboral (2025) y de la salud (2024) y votó en contra de la pensional (2023)",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-honorio-miguel-henriquez-pinedo/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "El Consejo de Estado anuló su elección como senador 2014-2018 por irregularidades en los escrutinios",
+      "estado": "fallo de 2018",
+      "fecha": "2018-02",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-honorio-miguel-henriquez-pinedo/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-12"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

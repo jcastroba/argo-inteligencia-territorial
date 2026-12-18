@@ -1,0 +1,294 @@
+{
+  "id": "yuly-esmeralda-hernandez-silva",
+  "nombre": "Yuly Esmeralda Hernández Silva",
+  "cedula": "1032365459",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "facebook": "https://www.facebook.com/EsmeraldaActivista",
+    "instagram": "https://www.instagram.com/esmehernandezsi/",
+    "x": "https://x.com/EsmeHernandezSi",
+    "youtube": "https://www.youtube.com/@EsmeHernandezSi",
+    "tiktok": "https://www.tiktok.com/@esmehernandezsi",
+    "web": "https://esmeraldahernandez.com/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "facebook",
+        "usuario": "EsmeraldaActivista",
+        "url": "https://www.facebook.com/EsmeraldaActivista",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4337",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@esmehernandezsi",
+        "url": "https://www.instagram.com/esmehernandezsi/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4337; insignia de verificación en Instagram",
+        "seguidores": 141000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram https://www.instagram.com/esmehernandezsi/ (consultado 2026-12-10)"
+      },
+      {
+        "red": "x",
+        "usuario": "@EsmeHernandezSi",
+        "url": "https://x.com/EsmeHernandezSi",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4337",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "@EsmeHernandezSi",
+        "url": "https://www.youtube.com/@EsmeHernandezSi",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4337",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@esmehernandezsi",
+        "url": "https://www.tiktok.com/@esmehernandezsi",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4337",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "web",
+        "usuario": "esmeraldahernandez.com",
+        "url": "https://esmeraldahernandez.com/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4337",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": null,
+        "frecuencia": null,
+        "temas": [
+          "animalismo",
+          "ambiente",
+          "Ley No Más Olé (corridas de toros, corralejas, peleas de gallos)"
+        ],
+        "fuente": "https://www.instagram.com/esmehernandezsi/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Usa el nombre 'Esmeralda Hernández'. IG 141K (redondeado)."
+  },
+  "resumen": "Administradora pública bogotana, conocida como Esmeralda Hernández, cuñada del exgobernador Camilo Romero. Fue alcaldesa local de Teusaquillo (2020-2021) y senadora del Pacto Histórico desde 2022; fue reelegida para 2026-2030 (Comisión Primera). Es conocida por la causa animalista, incluida la prohibición de las corridas de toros, y por proyectos contra el glifosato y el fracking. No tiene base electoral propia en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administración Pública",
+        "institucion": "Escuela Superior de Administración Pública (ESAP)",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Análisis de Políticas Públicas",
+        "institucion": "Universidad Nacional de Colombia",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Gerencia para el Desarrollo",
+        "institucion": "Universidad Externado de Colombia",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administradora pública"
+  },
+  "timeline": [
+    {
+      "desde": "2010",
+      "hasta": "2014",
+      "cargo": "Coordinadora de la Unidad de Trabajo Legislativo del senador Camilo Romero",
+      "entidad": "Senado de la República",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-esmeralda-hernandez-silva/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    },
+    {
+      "desde": "2016",
+      "hasta": "2016",
+      "cargo": "Asesora para Nariño",
+      "entidad": "USAID y Federación Nacional de Departamentos",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-esmeralda-hernandez-silva/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4337&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2021",
+      "cargo": "Alcaldesa local de Teusaquillo",
+      "entidad": "Alcaldía de Bogotá",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-esmeralda-hernandez-silva/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4337&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2021-01-25",
+      "hasta": "",
+      "cargo": "Alcalde",
+      "entidad": "Alcaldía Mayor de Bogotá",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "electo"
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Senadora de la República",
+      "entidad": "Senado de la República (Pacto Histórico)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-esmeralda-hernandez-silva/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4337&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senadora de la República 2026-2030 (Comisión Primera)",
+      "entidad": "Senado de la República (Pacto Histórico)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-esmeralda-hernandez-silva/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4337&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "corridas de toros y peleas de gallos",
+      "postura": "a favor de prohibirlas",
+      "evidencia": "Ha promovido proyectos de ley para prohibir corridas de toros y peleas de gallos",
+      "fecha": "2026-08-11",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-esmeralda-hernandez-silva/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    },
+    {
+      "tema": "glifosato para erradicar cultivos ilícitos",
+      "postura": "en contra",
+      "evidencia": "Es autora de proyectos para frenar el uso de glifosato",
+      "fecha": "2026-08-11",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-esmeralda-hernandez-silva/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    },
+    {
+      "tema": "fracking",
+      "postura": "en contra",
+      "evidencia": "Ha presentado proyectos contra el fracking",
+      "fecha": "2026-08-11",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-esmeralda-hernandez-silva/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

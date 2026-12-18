@@ -1,0 +1,225 @@
+{
+  "id": "alfredo-rafael-deluque-zuleta",
+  "nombre": "Alfredo Rafael Deluque Zuleta",
+  "cedula": "84083237",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/deluque",
+    "instagram": "https://www.instagram.com/deluque/",
+    "facebook": "https://www.facebook.com/aldeluque"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@deluque",
+        "url": "https://x.com/deluque",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4374); bio: 'Senador 2022-2030'",
+        "seguidores": 22122,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@deluque",
+        "url": "https://www.instagram.com/deluque/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4374)",
+        "seguidores": 56000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "aldeluque",
+        "url": "https://www.facebook.com/aldeluque",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4374)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 17153,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 3193,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Cifra IG redondeada (56K)."
+  },
+  "resumen": "Abogado guajiro del Partido de la U, líder del grupo Nueva Guajira. Fue representante a la Cámara por La Guajira tres periodos (2010-2022) y senador desde 2022; en 2026 fue reelegido con unos 115.700 votos, muy pocos de ellos en Antioquia. En julio de 2026 perdió la Presidencia del Senado frente a Honorio Henríquez (CD) por 56 votos contra 45. Su peso para Antioquia es indirecto: es una figura clave de La U en la Comisión Primera.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Abogado",
+        "institucion": "Universidad Externado de Colombia",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Derecho de las Telecomunicaciones",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Derecho Económico",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2010-07-20",
+      "hasta": "2022-07-19",
+      "cargo": "Representante a la Cámara por La Guajira (tres periodos)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alfredo-rafael-deluque-zuleta/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2022-05-06",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Cámara de Representantes",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alfredo-rafael-deluque-zuleta/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alfredo-rafael-deluque-zuleta/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4374&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Candidato a la Presidencia del Senado (no elegido; 45 votos frente a 56 de Honorio Henríquez)",
+      "entidad": "Senado de la República",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/honorio-henriquez-respaldado-por-el-centro-democratico-y-el-pacto-historico-gana-a-voto-finish-la-presidencia-del-senado-sobre-alfredo-deluque/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-07-20"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Copresidente, vocero y jefe de partido en La Guajira",
+      "entidad": "Partido de la U",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elpais.com.co/politica/quien-es-alfredo-deluque-la-carta-de-de-la-espriella-para-presidir-el-senado-1620.html",
+          "medio": "El País Cali",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 115719,
+      "votos_antioquia": 1496,
+      "elegido": true,
+      "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "agenda legislativa 2026",
+      "postura": "promotor",
+      "evidencia": "El Senado reseñó sus apuestas en seguridad, regulación de redes sociales, servidores públicos y deporte",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/el-senado/noticias/7619-seguridad-redes-sociales-servidores-publicos-y-deporte-cuatro-apuestas-legislativas-de-alfredo-deluque-2",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "martha-rocio-alfonso-bernal",
+  "nombre": "Martha Rocío Alfonso Bernal",
+  "cedula": "46363146",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "FRENTE AMPLIO UNITARIO",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@marthaalfonsob",
+        "url": "https://x.com/marthaalfonsob",
+        "verificada": "probable",
+        "evidencia": "Nombre \"Martha Rocio Alfonso\"; bio: integrante Comité Ejecutivo de Fecode; sin enlace oficial hallado",
+        "seguidores": 7949,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@marthaalfonsob",
+        "url": "https://www.instagram.com/marthaalfonsob/",
+        "verificada": "probable",
+        "evidencia": "Nombre completo \"Martha Rocio Alfonso Bernal\"; mismo usuario que en X",
+        "seguidores": 8386,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 26942,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 248,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Dirigente de Fecode. No confundir con Martha Lisbeth Alfonso Jurado (representante por Tolima, @MarthaAlfonsoJ)."
+  },
+  "resumen": "Candidata al Senado en 2026 por la coalición Frente Amplio Unitario; obtuvo 12.473 votos (unos 3.700 en Antioquia) y no salió elegida. No debe confundirse con Martha Viviana Bernal, precandidata presidencial de la misma coalición.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 12473,
+      "votos_antioquia": 3668,
+      "elegido": false,
+      "partido": "FRENTE AMPLIO UNITARIO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py (perfil base; falta investigación)",
+  "nota": "Sin información pública adicional a 2026-12-10"
+}

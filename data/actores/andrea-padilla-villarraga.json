@@ -1,0 +1,207 @@
+{
+  "id": "andrea-padilla-villarraga",
+  "nombre": "Andrea Padilla Villarraga",
+  "cedula": "52440836",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "ALIANZA POR COLOMBIA",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "facebook": "https://www.facebook.com/andreanimalidad/",
+    "instagram": "https://www.instagram.com/andreanimalidad/",
+    "x": "https://x.com/andreanimalidad",
+    "youtube": "https://www.youtube.com/c/andreapadillavillarraga",
+    "tiktok": "https://www.tiktok.com/@andreanimalidad",
+    "web": "http://www.andreapadilla.org"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "facebook",
+        "usuario": "andreanimalidad",
+        "url": "https://www.facebook.com/andreanimalidad/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4404",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@andreanimalidad",
+        "url": "https://www.instagram.com/andreanimalidad/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4404; insignia de verificación en Instagram",
+        "seguidores": 180000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram https://www.instagram.com/andreanimalidad/ (consultado 2026-12-10)"
+      },
+      {
+        "red": "x",
+        "usuario": "@andreanimalidad",
+        "url": "https://x.com/andreanimalidad",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4404",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "@andreapadillavillarraga",
+        "url": "https://www.youtube.com/c/andreapadillavillarraga",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4404",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@andreanimalidad",
+        "url": "https://www.tiktok.com/@andreanimalidad",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4404",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "web",
+        "usuario": "andreapadilla.org",
+        "url": "http://www.andreapadilla.org",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4404",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": null,
+        "frecuencia": null,
+        "temas": [
+          "animalismo",
+          "#LeyEsterilizarSalva",
+          "#LeyAngel"
+        ],
+        "fuente": "https://www.instagram.com/andreanimalidad/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "IG 180K (redondeado)."
+  },
+  "resumen": "Activista por los derechos de los animales, nacida en Bogotá en 1978 y doctora en Derecho de la Universidad de los Andes. Fue concejala de Bogotá por la Alianza Verde (2020-2021) y senadora desde 2022; en 2026 fue reelegida con unos 109.900 votos, de ellos cerca de 11.800 en Antioquia. Su tema central es la protección animal.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Doctorado en Derecho",
+        "institucion": "Universidad de los Andes",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogada y activista por los derechos de los animales"
+  },
+  "timeline": [
+    {
+      "desde": "2020-01-01",
+      "hasta": "2021-12",
+      "cargo": "Concejala de Bogotá",
+      "entidad": "Concejo de Bogotá",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237547",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senadora de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237547",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senadora de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4404&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 109860,
+      "votos_antioquia": 11792,
+      "elegido": true,
+      "partido": "ALIANZA POR COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "derechos de los animales",
+      "postura": "a favor de más protección legal",
+      "evidencia": "Ha puesto la protección animal como primera prioridad de su agenda legislativa",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.latintimes.com/andrea-padilla-senator-elevating-animal-rights-top-legislative-agenda-colombia-579921",
+          "medio": "Latin Times",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "tema": "relación con el Centro Democrático",
+      "postura": "crítica",
+      "evidencia": "Dijo que los congresistas del CD han sido 'el palo en la rueda' de sus iniciativas",
+      "fecha": "2025",
+      "fuentes": [
+        {
+          "url": "https://cambiocolombia.com/politica/congresistas-del-centro-democratico-han-sido-el-palo-en-la-rueda-andrea-padilla",
+          "medio": "Cambio",
+          "fecha": "2025"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

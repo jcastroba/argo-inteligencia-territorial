@@ -43,3 +43,20 @@ export function useElecciones() {
   const d = useJSON('/data/elecciones.json')
   return useMemo(() => d && [...d].sort((a, b) => b.fecha.localeCompare(a.fecha) || b.id.localeCompare(a.id)), [d])
 }
+
+// Title case for names that arrive in CAPITALS (Registraduría): particles stay lower case, acronyms stay upper case.
+const PARTICULAS = new Set(['de', 'del', 'la', 'las', 'los', 'y', 'e', 'en', 'por', 'para', 'con', 'al', 'el'])
+const SIGLAS = new Set(['MAIS', 'AICO', 'ALMA', 'ASI', 'MIRA', 'CR', 'LAU', 'MSN', 'OXI', 'PH', 'CD', 'U', 'ADA', 'PRE', 'CITREP', 'JAL', 'UNGRD', 'SAS', 'ESP', 'EPM', 'DNP', 'II', 'III'])
+export const titulo = s => String(s ?? '').split(/(\s+|-|\/)/).map((w, i) => {
+  if (!w.trim() || /^[-/]$/.test(w)) return w
+  if (SIGLAS.has(w.toUpperCase().replace(/[.,()]/g, ''))) return w.toUpperCase()
+  const l = w.toLowerCase()
+  return i > 0 && PARTICULAS.has(l) ? l : l.replace(/^([("«]?)(\p{L})/u, (_, p, c) => p + c.toUpperCase())
+}).join('')
+// Only re-case text that is ALL CAPS; leave well-written names alone.
+export const nombreLegible = s => (s && s === s.toUpperCase() && /\p{L}{3}/u.test(s) ? titulo(s) : s || '')
+// Sentence case for long ALL-CAPS text (contract objects).
+export const oracion = s => (s && s === s.toUpperCase() ? s.charAt(0) + s.slice(1).toLowerCase() : s || '')
+// Company NIT (9 digits starting with 8 or 9) can be shown; a person's cédula is never shown as text.
+export const docVisible = d => (/^[89]\d{8}$/.test(String(d || '').replace(/\D/g, '').slice(0, 9)) ? d : '')
+export const dec1 = n => Number(n).toLocaleString('es-CO', { minimumFractionDigits: 1, maximumFractionDigits: 1 })

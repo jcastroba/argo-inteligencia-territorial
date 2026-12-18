@@ -1,0 +1,177 @@
+{
+  "id": "yulieth-andrea-sanchez-carreno",
+  "nombre": "Yulieth Andrea Sánchez Carreño",
+  "cedula": "43928440",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/Yuliethandreas4"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@Yuliethandreas4",
+        "url": "https://x.com/Yuliethandreas4",
+        "verificada": "oficial",
+        "evidencia": "Nombre completo 'Yulieth Andrea Sanchez Carreño'; bio 'Exrepresentante a la Cámara 2022-2026 ... Ex-Gerente del @inderbello'",
+        "seguidores": 1248,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/Yuliethandreas4 (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@yulieth_sanchez_carreno",
+        "url": "https://www.instagram.com/yulieth_sanchez_carreno/",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Yulieth Andrea Sanchez' y usuario con sus apellidos",
+        "seguidores": 15000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/yulieth_sanchez_carreno/ (metadatos públicos del perfil)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 976,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/Yuliethandreas4 (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 388,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/yulieth_sanchez_carreno/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Bio de X: 'Exrepresentante a la Cámara 2022-2026, Ex-Gerente del @inderbello'; usaba #CD 108 en la campaña de 2022."
+  },
+  "resumen": "Licenciada en educación básica de Bello. Fue secretaria de Deporte de Bello y representante a la Cámara por Antioquia del Centro Democrático (2022-2026), con el apoyo inicial del exalcalde Óscar Pérez, con quien rompió en 2023. Buscó la reelección en 2026 y sacó 13.237 votos, sin conservar la curul. Sus banderas son el deporte y los adultos mayores.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Licenciatura en Educación Básica",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Estudios en gestión pública y gobierno",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Licenciada en educación"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretaria de Deporte de Bello",
+      "entidad": "Alcaldía de Bello",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/yulieth-andrea-sanchez-carreno",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/yulieth-andrea-sanchez-carreno",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2026-03",
+      "cargo": "Candidata a la Cámara por Antioquia (no reelegida)",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/colombia/medellin/asi-quedo-la-camara-de-representantes-por-antioquia-solo-cuatro-lograron-conservar-su-curul/",
+          "medio": "El Espectador",
+          "fecha": "2026-03"
+        },
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 13237,
+      "votos_antioquia": 13237,
+      "elegido": false,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reformas del gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Votó en contra de las reformas del gobierno",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/yulieth-andrea-sanchez-carreno",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Un asesor de su UTL atropelló a una ciclista en Bogotá con un vehículo asignado a su oficina; ella no iba en el carro",
+      "estado": "hecho documentado",
+      "fecha": "2024",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/partidos-politicos/quien-es-yulieth-sanchez-carreno-la-representante-cuyo-asesor-atropello-a-una-ciclista-en-bogota-3354799",
+          "medio": "El Tiempo",
+          "fecha": "2024"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

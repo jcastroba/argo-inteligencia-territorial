@@ -1,6 +1,6 @@
 {
   "id": "juan-david-rangel-yanez",
-  "nombre": "Juan David Rangel Yanez",
+  "nombre": "Juan David Rangel Yáñez",
   "cedula": "10784332",
   "tipo": "persona",
   "rol_actual": "Representante a la Cámara por Córdoba 2026-2030",
@@ -11,7 +11,7 @@
     "23001"
   ],
   "redes": {
-    "x": "",
+    "x": "https://x.com/JuanDRangel20",
     "instagram": "",
     "facebook": "",
     "tiktok": "",
@@ -143,5 +143,32 @@
   "alertas": [],
   "controversias": [],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@JuanDRangel20",
+        "url": "https://x.com/JuanDRangel20",
+        "verificada": "oficial",
+        "evidencia": "Nombre completo 'Juan David Rangel Yanez' y bio 'Representante a la Cámara 2026 - 2030 ... Concejal de Montería (2022-2025)'",
+        "seguidores": 336,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/JuanDRangel20 (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 342,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/JuanDRangel20 (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Solo se confirmó X: 'Representante a la Cámara 2026-2030, Pr1mero Córdoba, Concejal de Montería (2022-2025)'. Descartado: @juandavidel20 (perfil distinto)."
+  }
 }

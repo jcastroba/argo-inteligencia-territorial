@@ -1,0 +1,220 @@
+{
+  "id": "juan-carlos-wills-ospina",
+  "nombre": "Juan Carlos Wills Ospina",
+  "cedula": "5820507",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/juanchowills",
+    "instagram": "https://www.instagram.com/juanchowills/",
+    "facebook": "https://www.facebook.com/JuanCWills",
+    "youtube": "https://www.youtube.com/@juancarloswillsospina7397"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@juanchowills",
+        "url": "https://x.com/juanchowills",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial de la Cámara (https://www.camara.gov.co/representantes/juan-carlos-wills-ospina); bio actual: \"Magistrado CNE, Ex Representante a la Cámara\"",
+        "seguidores": 6275,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@juanchowills",
+        "url": "https://www.instagram.com/juanchowills/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial de la Cámara (https://www.camara.gov.co/representantes/juan-carlos-wills-ospina)",
+        "seguidores": 12000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@JuanCWills",
+        "url": "https://www.facebook.com/JuanCWills",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial de la Cámara (https://www.camara.gov.co/representantes/juan-carlos-wills-ospina)",
+        "seguidores": 7904,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description de la página pública de Facebook, consultado 2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "usuario": "@juancarloswillsospina7397",
+        "url": "https://www.youtube.com/@juancarloswillsospina7397",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial de la Cámara (https://www.camara.gov.co/representantes/juan-carlos-wills-ospina)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 6820,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 2590,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Representante a la Cámara por Bogotá 2018-2026 (conservador). Su bio de X lo presenta como magistrado del CNE (dato de la propia cuenta, no verificado aparte). Instagram: cifra redondeada (12K)."
+  },
+  "resumen": "Abogado tolimense del Partido Conservador. Fue secretario general del partido (2012-2017) en el grupo del senador Efraín Cepeda y representante a la Cámara por Bogotá (2018-2026), donde fue de los conservadores aliados del gobierno Petro en la Comisión Primera. En 2026 aspiró al Senado (renglón 11) y no fue elegido (47.356 votos). Su base es Bogotá y Tolima, no Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2012",
+      "hasta": "2017",
+      "cargo": "Secretario general",
+      "entidad": "Partido Conservador Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-carlos-wills-ospina",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Representante a la Cámara por Bogotá (Partido Conservador)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-carlos-wills-ospina",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03-08",
+      "cargo": "Candidato al Senado (no elegido)",
+      "entidad": "Partido Conservador Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-carlos-wills-ospina",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "desde": "2026-09-01",
+      "hasta": "",
+      "cargo": "Magistrado",
+      "entidad": "Consejo Nacional Electoral",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretario general",
+      "entidad": "Concejo de Ibagué",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-carlos-wills-ospina",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Coordinador de análisis político de la Zona Andina",
+      "entidad": "Organización Demócrata Cristiana de América (ODCA)",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-carlos-wills-ospina",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 47356,
+      "votos_antioquia": 4194,
+      "elegido": false,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Porte legal de armas",
+      "postura": "a favor",
+      "evidencia": "Presentó un proyecto para legalizar el porte de armas",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-carlos-wills-ospina",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

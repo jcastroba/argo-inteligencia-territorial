@@ -1,0 +1,192 @@
+{
+  "id": "edgardo-miguel-espitia-cabrales",
+  "nombre": "Edgardo Miguel Espitia Cabrales",
+  "cedula": "10933516",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/edgardoespitia",
+    "instagram": "https://www.instagram.com/edgardomiguelespitia/",
+    "tiktok": "https://www.tiktok.com/@edgardomiguelespitia"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@edgardoespitia",
+        "url": "https://x.com/edgardoespitia",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8059)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@edgardomiguelespitia",
+        "url": "https://www.instagram.com/edgardomiguelespitia/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8059)",
+        "seguidores": 18000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/edgardomiguelespitia/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@edgardomiguelespitia",
+        "url": "https://www.tiktok.com/@edgardomiguelespitia",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8059)",
+        "seguidores": 2475,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.tiktok.com/@edgardomiguelespitia (perfil público)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 357,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/edgardomiguelespitia/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "publicaciones_total": 42,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.tiktok.com/@edgardomiguelespitia (perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+  },
+  "resumen": "Político de Montería (Córdoba), nacido en 1979. En 2026 fue el senador más votado de Cambio Radical, con más de 125.000 votos (unos 2.500 en Antioquia), y es vocero de la bancada en el Senado para 2026-2027. Su base está en Córdoba y el Caribe.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2021-01-25",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Ministerio del Interior",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-06-30",
+      "hasta": "2022-06-30",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Sin Entidad",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-07-01",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Agencia Nacional de Mineria",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2024-01-05",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Alcaldía de Monteria",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07",
+      "hasta": "2027-07",
+      "cargo": "Vocero de la bancada en el Senado",
+      "entidad": "Cambio Radical",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/7482-carlos-mario-farelo-y-edgardo-espitia-nuevos-voceros-de-cambio-radical-en-el-senado",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8059&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 131341,
+      "votos_antioquia": 2483,
+      "elegido": true,
+      "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

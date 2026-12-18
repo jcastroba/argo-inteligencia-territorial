@@ -1,0 +1,91 @@
+{
+  "id": "mariana-carvajal-lopez",
+  "nombre": "Mariana Carvajal López",
+  "cedula": "1017219028",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@marianacarvajallopez",
+        "url": "https://www.instagram.com/marianacarvajallopez/",
+        "verificada": "probable",
+        "evidencia": "Nombre de perfil \"mariana carvajal lopez\" coincide exactamente con nombre y apellidos, pero sin enlace oficial ni actividad que lo vincule a la candidatura",
+        "seguidores": 9,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 0,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Perfil de Instagram prácticamente vacío (0 publicaciones); podría ser personal o un homónimo. Candidato/a a la Cámara por Antioquia 2026 según El Colombiano (https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154)."
+  },
+  "resumen": "Candidatura a la Cámara de Representantes por Antioquia en 2026 con Partido Conservador Colombiano; obtuvo 3.146 votos según el escrutinio y no ganó curul.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2026",
+      "hasta": "2026-03",
+      "cargo": "Candidatura a la Cámara por Antioquia (no elegida)",
+      "entidad": "Partido Conservador Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 3146,
+      "votos_antioquia": 3146,
+      "elegido": false,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "nota": "Sin información pública adicional a 2026-12-10"
+}

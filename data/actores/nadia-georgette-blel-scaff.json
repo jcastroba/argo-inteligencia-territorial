@@ -10,12 +10,12 @@
     "13"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
+    "x": "https://x.com/nadiablel",
+    "instagram": "https://www.instagram.com/nadiablel/",
+    "facebook": "https://www.facebook.com/nadia.blel/",
     "tiktok": "",
-    "youtube": "",
-    "web": ""
+    "youtube": "https://www.youtube.com/user/nadiablel",
+    "web": "http://nadiablel.com/"
   },
   "resumen": "Abogada de Cartagena, nacida en 1981, senadora desde 2014. En 2024 se convirtió en la primera mujer en presidir el Partido Conservador y luego renunció a la presidencia. Es hija del exsenador Vicente Blel Saad, condenado por la Corte Suprema por concierto para delinquir agravado (alianzas con paramilitares), y hermana del exgobernador de Bolívar Vicente Blel Scaff. En 2026 fue la mujer más votada al Senado (182.333 según el MMV).",
   "perfil_tecnico": {
@@ -45,6 +45,21 @@
       ]
     },
     {
+      "desde": "2022-02-22",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Senado de la República",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
       "desde": "2024",
       "hasta": "2025",
       "cargo": "Presidenta del Partido Conservador",
@@ -68,13 +83,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "SENADO",
-      "votos": 182333,
+      "votos": 182715,
+      "votos_antioquia": 1508,
       "elegido": true,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
       "fuentes": [
         {
-          "url": "https://www.registraduria.gov.co/",
-          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
-          "fecha": "2026-03-14"
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -202,5 +219,62 @@
   "alertas": [],
   "controversias": [],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@nadiablel",
+        "url": "https://www.instagram.com/nadiablel/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=389) e insignia de verificación de Instagram",
+        "seguidores": 28200,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/nadiablel/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@nadiablel",
+        "url": "https://x.com/nadiablel",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=389)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "nadia.blel",
+        "url": "https://www.facebook.com/nadia.blel/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=389)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "nadiablel",
+        "url": "https://www.youtube.com/user/nadiablel",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=389)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "web",
+        "usuario": null,
+        "url": "http://nadiablel.com/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=389)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "En senado.gov.co figura como 'Nadya Georgette Blel Scaf'. Instagram '28.2K'."
+  }
 }

@@ -1,0 +1,214 @@
+{
+  "id": "luis-guillermo-patino-aristizabal",
+  "nombre": "Luis Guillermo Patiño Aristizabal",
+  "cedula": "71743015",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara por Antioquia 2026-2030",
+  "partido": "CREEMOS",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/LuisGPatino",
+    "instagram": "https://www.instagram.com/luisguipatino/",
+    "tiktok": "https://www.tiktok.com/@luisguipatino"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@LuisGPatino",
+        "url": "https://x.com/LuisGPatino",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@luisguipatino",
+        "url": "https://www.instagram.com/luisguipatino/",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de camara.gov.co; Instagram con insignia de verificación y bio 'Congresista ... Representante por Antioquia de Creemos'",
+        "seguidores": 14400,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '14.4K' seguidores (cifra redondeada por la plataforma)"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@luisguipatino",
+        "url": "https://www.tiktok.com/@luisguipatino",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": ""
+  },
+  "resumen": "Profesor y exdirector de la Facultad de Ciencias Políticas de la UPB, fue secretario de Educación de Medellín en las dos alcaldías de Federico Gutiérrez. Encabezó la lista de Creemos a la Cámara por Antioquia y fue elegido para 2026-2030 con el respaldo de 'Fico'. Es la principal ficha legislativa del movimiento de Gutiérrez, pieza clave del bloque Creemos de cara a 2027.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Licenciatura en Ciencias Sociales",
+        "institucion": "Universidad de Antioquia",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Estudios Políticos",
+        "institucion": "Universidad Pontificia Bolivariana",
+        "anio": ""
+      },
+      {
+        "titulo": "Doctorado en Filosofía",
+        "institucion": "Universidad Pontificia Bolivariana",
+        "anio": ""
+      }
+    ],
+    "profesion": "Docente e investigador"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Director de la Facultad de Ciencias Políticas",
+      "entidad": "Universidad Pontificia Bolivariana",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/el-profesor-luis-guillermo-patino-asume-como-cabeza-de-lista-a-la-camara-de-representantes-por-creemos/1690962/",
+          "medio": "Minuto30",
+          "fecha": "2025-12-05"
+        }
+      ]
+    },
+    {
+      "desde": "2016",
+      "hasta": "2019",
+      "cargo": "Secretario de Educación de Medellín",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-luis-guillermo-patino-aristizabal/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-27"
+        },
+        {
+          "url": "https://www.minuto30.com/el-profesor-luis-guillermo-patino-asume-como-cabeza-de-lista-a-la-camara-de-representantes-por-creemos/1690962/",
+          "medio": "Minuto30",
+          "fecha": "2025-12-05"
+        }
+      ]
+    },
+    {
+      "desde": "2024-01-01",
+      "hasta": "2025",
+      "cargo": "Secretario de Educación de Medellín",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-luis-guillermo-patino-aristizabal/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-27"
+        },
+        {
+          "url": "https://www.minuto30.com/el-profesor-luis-guillermo-patino-asume-como-cabeza-de-lista-a-la-camara-de-representantes-por-creemos/1690962/",
+          "medio": "Minuto30",
+          "fecha": "2025-12-05"
+        },
+        {
+          "url": "https://www.elcolombiano.com/medellin/federico-gutierrz-eligio-a-luis-guillermo-patino-como-secretario-educacion-medellin-BL23283471",
+          "medio": "El Colombiano",
+          "fecha": "2023-12"
+        }
+      ]
+    },
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03",
+      "cargo": "Cabeza de lista a la Cámara por Antioquia",
+      "entidad": "Creemos",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/el-profesor-luis-guillermo-patino-asume-como-cabeza-de-lista-a-la-camara-de-representantes-por-creemos/1690962/",
+          "medio": "Minuto30",
+          "fecha": "2025-12-05"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Representante a la Cámara por Antioquia 2026-2030 (Creemos)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-luis-guillermo-patino-aristizabal/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-27"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 68301,
+      "votos_antioquia": 68301,
+      "elegido": true,
+      "partido": "CREEMOS",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Deserción escolar y condiciones de los docentes",
+      "postura": "a favor",
+      "evidencia": "Su agenda legislativa prioriza combatir la deserción escolar y mejorar las condiciones de los maestros",
+      "fecha": "2025-12-05",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/el-profesor-luis-guillermo-patino-asume-como-cabeza-de-lista-a-la-camara-de-representantes-por-creemos/1690962/",
+          "medio": "Minuto30",
+          "fecha": "2025-12-05"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Una juez ordenó cinco días de arresto contra él y el alcalde por desacato en el pago de una licencia de maternidad; la sanción se cayó tras el pago",
+      "estado": "sanción levantada",
+      "fecha": "2025",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-luis-guillermo-patino-aristizabal/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-27"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

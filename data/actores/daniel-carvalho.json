@@ -10,7 +10,7 @@
     "05001"
   ],
   "redes": {
-    "x": "",
+    "x": "https://x.com/davalho",
     "instagram": "",
     "facebook": "",
     "tiktok": "",
@@ -139,5 +139,60 @@
   "financiacion": [],
   "alertas": [],
   "controversias": [],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@davalho",
+        "url": "https://x.com/davalho",
+        "verificada": "oficial",
+        "evidencia": "El Colombiano firma sus columnas con @davalho; bio: 'Urbanista, activista... Fui congresista y concejal'",
+        "seguidores": 79855,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "API pública vxtwitter (api.vxtwitter.com/davalho), campo followers_count, consultada 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@davalho",
+        "url": "https://www.instagram.com/davalho/",
+        "verificada": "probable",
+        "evidencia": "Mismo usuario que su X; bio: 'Representante a Cámara por Antioquia 2022-2026, Concejal de Medellín 2016-2021'",
+        "seguidores": 118000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/davalho (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@davalho",
+        "url": "https://www.facebook.com/davalho",
+        "verificada": "probable",
+        "evidencia": "Página 'Daniel Carvalho' con el mismo usuario que su X citado por El Colombiano",
+        "seguidores": 37999,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (davalho), consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 28051,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/davalho",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 2329,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/davalho/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Cédula no disponible en el lote. TikTok @davalho existe pero con 30 seguidores y sin evidencia de ser suyo; no se incluyó."
+  }
 }

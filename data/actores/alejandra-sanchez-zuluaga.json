@@ -1,0 +1,120 @@
+{
+  "id": "alejandra-sanchez-zuluaga",
+  "nombre": "Alejandra Sánchez Zuluaga",
+  "cedula": "1032497695",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "AHORA COLOMBIA",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+  },
+  "resumen": "Politóloga de La Ceja, especialista en derechos humanos, de 27 años en 2026; trabajó en la oficina de la congresista Jennifer Pedraza. En 2026 fue la candidata más joven de la lista de Ahora Colombia a la Cámara por Antioquia (número 117) con 6.539 votos y no salió elegida. Sus banderas son feministas y culturales.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Politóloga",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en derechos humanos",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Politóloga"
+  },
+  "timeline": [
+    {
+      "desde": "2022-06-17",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Secretaria Distrital de Integracion Social",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-21",
+      "hasta": "",
+      "cargo": "Asistente v",
+      "entidad": "Senado de la República",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Integrante de la Unidad de Trabajo Legislativo de la representante Jennifer Pedraza",
+      "entidad": "Cámara de Representantes",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/las-caras-nuevas-que-quieren-llegar-a-la-camara-por-antioquia-DN32847242",
+          "medio": "El Colombiano",
+          "fecha": "2026-01-25"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 6539,
+      "votos_antioquia": 6539,
+      "elegido": false,
+      "partido": "AHORA COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "tango como patrimonio",
+      "postura": "a favor",
+      "evidencia": "Defiende el tango como patrimonio vivo de Medellín",
+      "fecha": "2026-01-25",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/las-caras-nuevas-que-quieren-llegar-a-la-camara-por-antioquia-DN32847242",
+          "medio": "El Colombiano",
+          "fecha": "2026-01-25"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

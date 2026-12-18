@@ -1,0 +1,318 @@
+{
+  "id": "federico-gutierrez-zuluaga",
+  "nombre": "Federico Andrés Gutiérrez Zuluaga",
+  "alias": [
+    "Federico Gutiérrez",
+    "Fico",
+    "Fico Gutiérrez"
+  ],
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Alcalde de Medellín (2024-2027)",
+  "partido": "Creemos",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05001"
+  ],
+  "redes": {
+    "x": "https://x.com/FicoGutierrez",
+    "instagram": "https://www.instagram.com/ficogutierrez/",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Ingeniero civil, dos veces alcalde de Medellín y candidato presidencial en 2022; líder del movimiento Creemos. Apoyó a De la Espriella desde enero de 2026, lo que lo distanció de Uribe, y su hermana Juliana es ministra del Deporte. Para 2027 Creemos debe decidir si se une al partido del presidente o va solo, y alista candidatos a la Alcaldía como Andrés Felipe Tobón y Manuel Villa.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ingeniero civil",
+        "institucion": "Universidad de Medellín",
+        "anio": "1996"
+      }
+    ],
+    "profesion": "Ingeniero civil"
+  },
+  "timeline": [
+    {
+      "desde": "2004",
+      "hasta": "2011",
+      "cargo": "Concejal de Medellín",
+      "entidad": "Concejo de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Federico_Gutiérrez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2016-01-01",
+      "hasta": "2019-12-31",
+      "cargo": "Alcalde de Medellín",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Federico_Gutiérrez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2022-03",
+      "hasta": "2022-05",
+      "cargo": "Candidato presidencial (Equipo por Colombia)",
+      "entidad": "Equipo por Colombia",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Federico_Gutiérrez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2024-01-01",
+      "hasta": "",
+      "cargo": "Alcalde de Medellín",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Federico_Gutiérrez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "presidenciales 2026",
+      "postura": "a favor de De la Espriella",
+      "evidencia": "Creemos anunció su respaldo a De la Espriella",
+      "fecha": "2026-01-27",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/medellin/federico-gutierrez-creemos-apoyara-la-candidatura-presidencial-de-abelardo-de-la-espriella-GJ32911676",
+          "medio": "El Colombiano",
+          "fecha": "2026-01-27"
+        }
+      ]
+    },
+    {
+      "tema": "gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Acusó a Petro de venir a Medellín 'a mentir y generar odio'",
+      "fecha": "2026-06-18",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/medellin/2026/06/18/solo-venis-a-medellin-a-mentir-y-generar-odio-federico-gutierrez-se-despacho-por-visita-de-petro/",
+          "medio": "Publimetro",
+          "fecha": "2026-06-18"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [
+    {
+      "con": "juliana-gutierrez-zuluaga",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Hermana; ministra del Deporte",
+      "desde": "",
+      "hasta": "",
+      "confianza": "verificado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "con": "abelardo-de-la-espriella",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Creemos lo apoyó desde enero de 2026",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/medellin/federico-gutierrez-creemos-apoyara-la-candidatura-presidencial-de-abelardo-de-la-espriella-GJ32911676",
+          "medio": "El Colombiano",
+          "fecha": "2026-01-27"
+        },
+        {
+          "url": "https://www.elcolombiano.com/medellin/dilema-creemos-elecciones-de-2027-HC42159608",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "con": "gustavo-petro-urrego",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Choques públicos frecuentes",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/medellin/2026/06/18/solo-venis-a-medellin-a-mentir-y-generar-odio-federico-gutierrez-se-despacho-por-visita-de-petro/",
+          "medio": "Publimetro",
+          "fecha": "2026-06-18"
+        }
+      ]
+    },
+    {
+      "con": "paola-andrea-holguin-moreno",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fueron socios en una consultora de seguridad",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "con": "andres-felipe-tobon-villada",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Concejal de Creemos y posible candidato a la Alcaldía",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/medellin/dilema-creemos-elecciones-de-2027-HC42159608",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "con": "manuel-villa-mejia",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Su secretario de Seguridad y posible candidato de Creemos",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/medellin/dilema-creemos-elecciones-de-2027-HC42159608",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "con": "simon-molina-gomez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fue su secretario privado; impulsó su llegada a la Cámara",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/simon-molina-gomez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Caso Gustavo Villegas",
+      "detalle": "Su secretario de Seguridad fue capturado en 2017 y condenado a 33 meses por vínculos con la Oficina de Envigado; Gutiérrez negó las acusaciones en su contra",
+      "estado": "cerrado (condena a Villegas)",
+      "fecha": "2017",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Federico_Gutiérrez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@FicoGutierrez",
+        "url": "https://x.com/FicoGutierrez",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q19722000, https://www.wikidata.org/wiki/Q19722000); bio: 'Alcalde de Medellín'",
+        "seguidores": 1222621,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://api.vxtwitter.com/FicoGutierrez",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@ficogutierrez",
+        "url": "https://www.instagram.com/ficogutierrez/",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q19722000, https://www.wikidata.org/wiki/Q19722000)",
+        "seguidores": 1000000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/ficogutierrez/ (og:description del perfil público)"
+      },
+      {
+        "red": "web",
+        "usuario": "federicogutierrez.com",
+        "url": "http://www.federicogutierrez.com/",
+        "verificada": "probable",
+        "evidencia": "Registrada en Wikidata (Q19722000, https://www.wikidata.org/wiki/Q19722000); dominio de campañas anteriores",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 54882,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://api.vxtwitter.com/FicoGutierrez",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 8155,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://www.instagram.com/ficogutierrez/ (og:description del perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Alcalde de Medellín 2024-2027. Cifra de IG redondeada ('1M'). Facebook/TikTok no confirmados en esta pasada."
+  },
+  "origen": "figuras_clave"
+}

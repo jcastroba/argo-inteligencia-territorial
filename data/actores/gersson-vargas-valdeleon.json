@@ -1,0 +1,146 @@
+{
+  "id": "gersson-vargas-valdeleon",
+  "nombre": "Gersson Vargas Valdeleon",
+  "cedula": "80032055",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO LIBERAL COLOMBIANO",
+  "familia_politica": "",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/bitersenador",
+    "instagram": "https://www.instagram.com/bitersenador/",
+    "facebook": "https://www.facebook.com/BiterSenador",
+    "tiktok": "https://www.tiktok.com/@bitersenador"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@bitersenador",
+        "url": "https://x.com/bitersenador",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@bitersenador",
+        "url": "https://www.instagram.com/bitersenador/",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co; bio de Instagram 'Senador de los CONDUCTORES del país' (sin insignia visible)",
+        "seguidores": 51100,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '51.1K' seguidores (cifra redondeada por la plataforma)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "BiterSenador",
+        "url": "https://www.facebook.com/BiterSenador",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@bitersenador",
+        "url": "https://www.tiktok.com/@bitersenador",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": ""
+  },
+  "resumen": "Administrador de empresas conocido en redes como «Señor Biter», dedicado a temas de tránsito, transporte y conductores. Fue elegido senador del Partido Liberal para 2026-2030 con 123.185 votos, de los cuales 12.206 fueron en Antioquia. Se presenta como el primer representante del gremio de conductores en el Congreso y en el Senado impulsa cambios al Código Nacional de Tránsito.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administración de Empresas",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Diplomado en Alta Gerencia",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Máster en Dirección Comercial y Marketing",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administrador de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8274&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 123185,
+      "votos_antioquia": 12206,
+      "elegido": true,
+      "partido": "PARTIDO LIBERAL COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma al Código Nacional de Tránsito",
+      "postura": "a favor de modificarlo",
+      "evidencia": "Impulsó una audiencia pública para cambiar el código; dijo que el actual no atiende los siniestros viales",
+      "fecha": "2026-09",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/el-senado/noticias/7567-senador-gersson-vargas-impulso-audiencia-para-modificacion-al-codigo-nacional-de-transito",
+          "medio": "Senado de la República",
+          "fecha": "2026-09"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

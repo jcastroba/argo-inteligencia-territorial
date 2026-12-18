@@ -169,6 +169,7 @@ tbody tr.click:focus-visible { outline-offset: -2px; }
 }
 @media (max-width: 600px) {
   .content { padding: 12px; }
+  .panel { overflow-x: auto; }  /* wide tables scroll inside their panel instead of the page */
   .topbar { padding: 10px 12px; flex-wrap: wrap; row-gap: 4px; }
   .brand small { display: none; }
   /* fade on the right edge: the nav scrolls sideways */

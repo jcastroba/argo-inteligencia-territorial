@@ -1,7 +1,7 @@
 {
   "id": "luz-veronica-estrada-holguin",
   "nombre": "Luz Verónica Estrada Holguín",
-  "cedula": "",
+  "cedula": "1038627558",
   "tipo": "persona",
   "rol_actual": "Representante a la Cámara por Antioquia 2026-2030",
   "partido": "Pacto Histórico",
@@ -10,10 +10,10 @@
     "05"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
-    "tiktok": "",
+    "x": "https://x.com/Veronicaho88",
+    "instagram": "https://www.instagram.com/veronicaestradaholguin/",
+    "facebook": "https://www.facebook.com/veronicaestradaholguin",
+    "tiktok": "https://www.tiktok.com/@veronicaestradaholguin",
     "youtube": "",
     "web": ""
   },
@@ -56,13 +56,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "CAMARA",
-      "votos": null,
+      "votos": 0,
+      "votos_antioquia": 0,
       "elegido": true,
+      "partido": "PACTO HISTÓRICO ANTIOQUIA",
       "fuentes": [
         {
-          "url": "https://www.elcolombiano.com/colombia/camara-de-representantes-lista-completa-20262030-BO35085721",
-          "medio": "El Colombiano",
-          "fecha": "2026-03-30"
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -89,5 +91,61 @@
   "alertas": [],
   "controversias": [],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Votos: lista cerrada, no hay votos individuales. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@Veronicaho88",
+        "url": "https://x.com/Veronicaho88",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil en camara.gov.co (https://www.camara.gov.co/representantes/luz-veronica-estrada-holguin)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@veronicaestradaholguin",
+        "url": "https://www.instagram.com/veronicaestradaholguin/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde camara.gov.co; Cambio cita fotos con crédito @veronicaestradaholguín",
+        "seguidores": 23000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/veronicaestradaholguin (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@veronicaestradaholguin",
+        "url": "https://www.facebook.com/veronicaestradaholguin",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde camara.gov.co (sin contador público accesible)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@veronicaestradaholguin",
+        "url": "https://www.tiktok.com/@veronicaestradaholguin",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde camara.gov.co",
+        "seguidores": 18300,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Datos públicos del embed tiktok.com/embed/@veronicaestradaholguin (followerCount), consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 604,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/veronicaestradaholguin/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Cédula no disponible en el lote. Suspendida provisionalmente por la Procuraduría (23-nov-2026) por presuntos títulos falsos; el Pacto Histórico pidió su renuncia. Seguidores en X no medidos (límite de tasa)."
+  }
 }

@@ -1,0 +1,155 @@
+{
+  "id": "juan-david-roldan-alvarez",
+  "nombre": "Juan David Roldan Álvarez",
+  "cedula": "1027963124",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "COALICIÓN ALIANZA VERDE, EN MARCHA, ASI",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Candidato de Alianza Verde (debate Eafit, El Espectador). Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+  },
+  "resumen": "Politólogo con estudios en asuntos internacionales. Fue asesor legislativo en la Cámara y director regional de la Agencia de Tierras con Gerardo Vega. En 2026 fue candidato a la Cámara por Antioquia en la coalición Alianza Verde-En Marcha-ASI, como fórmula de Ariel Ávila, y sacó 6.778 votos, sin curul.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ciencia Política",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Estudios en asuntos internacionales",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Politólogo"
+  },
+  "timeline": [
+    {
+      "desde": "2022-12-27",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Agencia Nacional de Tierras",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2023-06-07",
+      "hasta": "",
+      "cargo": "Experto",
+      "entidad": "Agencia Nacional de Tierras",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026",
+      "hasta": "2026-03",
+      "cargo": "Candidato a la Cámara por Antioquia (no elegido)",
+      "entidad": "Coalición Alianza Verde-En Marcha-ASI",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        }
+      ]
+    },
+    {
+      "desde": "2026-04-28",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Servicio Nacional de Aprendizaje",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Director regional",
+      "entidad": "Agencia Nacional de Tierras",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-roldan-alvarez",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 6778,
+      "votos_antioquia": 6778,
+      "elegido": false,
+      "partido": "COALICIÓN ALIANZA VERDE, EN MARCHA, ASI",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "restitución de tierras",
+      "postura": "agilizarla por vía administrativa",
+      "evidencia": "Propuesta de campaña",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-roldan-alvarez",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

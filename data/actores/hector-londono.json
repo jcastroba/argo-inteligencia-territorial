@@ -1,0 +1,141 @@
+{
+  "id": "hector-londono",
+  "nombre": "Héctor Londoño Restrepo",
+  "alias": [
+    "Héctor Londoño"
+  ],
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exalcalde de Envigado; jefe del grupo liberal de Envigado",
+  "partido": "Partido Liberal",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05266"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Cuatro veces alcalde de Envigado con aval liberal (la última en 2012-2015) y jefe del grupo político que domina ese municipio. De su casa salen el alcalde Raúl Cardona, el exrepresentante Julián Peinado y los congresistas Santiago Montoya y Camilo Gómez. Su peso en 2027 depende de cómo avancen los procesos judiciales contra él y Cardona.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "1998",
+      "hasta": "2015",
+      "cargo": "Alcalde de Envigado (cuatro periodos, el último 2012-2015)",
+      "entidad": "Alcaldía de Envigado",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/captura-de-hector-londono-y-sara-cuervo-exalcaldes-de-envigado-KB12026396",
+          "medio": "El Colombiano",
+          "fecha": "2019-11-26"
+        },
+        {
+          "url": "https://www.lasillavacia.com/silla-nacional/antioquia/el-desenredo-del-escandalo-de-envigado-muestra-el-golpe-a-su-gamonal/",
+          "medio": "La Silla Vacía",
+          "fecha": "2018-11-23"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [
+    {
+      "con": "julian-peinado",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Representante liberal de su grupo",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-montoya-montoya/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "con": "santiago-montoya-montoya",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Su grupo respaldó la alcaldía y la candidatura al Senado de Montoya",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-montoya-montoya/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "con": "camilo-andres-gomez-mosquera",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Respaldó su candidatura a la Cámara",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-camilo-andres-gomez-mosquera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    }
+  ],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Captura por presunta corrupción",
+      "detalle": "Se entregó en noviembre de 2019 por una orden de captura por presuntos actos de corrupción, incluido tráfico de influencias",
+      "estado": "en juicio",
+      "fecha": "2019-11-26",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/captura-de-hector-londono-y-sara-cuervo-exalcaldes-de-envigado-KB12026396",
+          "medio": "El Colombiano",
+          "fecha": "2019-11-26"
+        }
+      ]
+    },
+    {
+      "titulo": "Juicio junto al alcalde Raúl Cardona",
+      "detalle": "La Silla Vacía informa que lo juzgan por corrupción junto al alcalde de Envigado",
+      "estado": "en juicio",
+      "fecha": "2026-08-17",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-camilo-andres-gomez-mosquera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "No se halló cuenta oficial en X/Instagram/Facebook ni mención en medios; candidatos @HectorLondonoR y @hectorlondonor no existen en X. Perfil de baja exposición digital (jefe político del liberalismo de Envigado)."
+  },
+  "origen": "figuras_clave"
+}

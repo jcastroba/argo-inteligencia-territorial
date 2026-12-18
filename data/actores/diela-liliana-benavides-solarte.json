@@ -1,0 +1,220 @@
+{
+  "id": "diela-liliana-benavides-solarte",
+  "nombre": "Diela Liliana Benavides Solarte",
+  "cedula": "59820575",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/lilianabenavidessolarte/",
+    "x": "https://x.com/lilianabsenado",
+    "facebook": "https://www.facebook.com/dielaliliana.benavidessolarte",
+    "tiktok": "https://www.tiktok.com/@liliana.b.senadora",
+    "web": "https://www.lilianabenavides.com"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@lilianabenavidessolarte",
+        "url": "https://www.instagram.com/lilianabenavidessolarte/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4351)",
+        "seguidores": 3387,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/lilianabenavidessolarte/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@lilianabsenado",
+        "url": "https://x.com/lilianabsenado",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4351)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "dielaliliana.benavidessolarte",
+        "url": "https://www.facebook.com/dielaliliana.benavidessolarte",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4351)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@liliana.b.senadora",
+        "url": "https://www.tiktok.com/@liliana.b.senadora",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4351)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "web",
+        "usuario": null,
+        "url": "https://www.lilianabenavides.com",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4351)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Sin insignia visible en Instagram."
+  },
+  "resumen": "Médica nariñense del Partido Conservador. Fue alcaldesa de Guaitarilla (2004-2007), dos veces representante a la Cámara por Nariño (2010-2018) y senadora desde 2022; fue reelegida para 2026-2030 y preside la Comisión Cuarta. Su fuerza está en Nariño; en Antioquia su votación es marginal.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Medicina",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Gerencia de la Salud",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Médica"
+  },
+  "timeline": [
+    {
+      "desde": "2004",
+      "hasta": "2007",
+      "cargo": "Alcaldesa de Guaitarilla (Nariño)",
+      "entidad": "Alcaldía de Guaitarilla",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2014-2018/congresistas/camara/diela-liliana-benavides-solarte",
+          "medio": "Universidad del Rosario, Grupo de Estudios de la Democracia",
+          "fecha": "2018"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4351&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2010-07-20",
+      "hasta": "2018-07-20",
+      "cargo": "Representante a la Cámara por Nariño (dos periodos)",
+      "entidad": "Cámara de Representantes (Partido Conservador)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2014-2018/congresistas/camara/diela-liliana-benavides-solarte",
+          "medio": "Universidad del Rosario, Grupo de Estudios de la Democracia",
+          "fecha": "2018"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4351&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2022-02-09",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Cámara de Representantes",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Senadora de la República",
+      "entidad": "Senado de la República (Partido Conservador)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4351&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senadora de la República 2026-2030 (presidenta Comisión Cuarta)",
+      "entidad": "Senado de la República (Partido Conservador)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4351&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.lasillavacia.com/tag/diela-liliana-benavides-solarte/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Gerente de Hospital ESE en Pasto",
+      "entidad": "Hospital ESE (Pasto)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4351&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 94146,
+      "votos_antioquia": 744,
+      "elegido": true,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

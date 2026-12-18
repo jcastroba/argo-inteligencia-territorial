@@ -1,0 +1,140 @@
+{
+  "id": "javier-eduardo-lopez-diaz",
+  "nombre": "Javier Eduardo López Díaz",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Representante a la Cámara, curul de paz CITREP 3 (Bajo Cauca y Nordeste antioqueño) 2026-2030",
+  "partido": " Asociación De Víctimas Constructoras De Paz",
+  "familia_politica": "",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": []
+  },
+  "resumen": "Abogado de Caucasia (1990), hijo del exconcejal liberal Dagoberto López. Ha asesorado procesos de formalización minera en el Bajo Cauca y el Nordeste antioqueño. Ganó la curul de paz Citrep 3 (Bajo Cauca y Nordeste) para 2026-2030; La Silla Vacía señala que no tenía experiencia previa con víctimas y que en 2023 apoyó a Julián Bedoya a la Gobernación. Es uno de los 11 representantes de curules de paz que respaldaron al gobierno de Abelardo de la Espriella.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Asesor jurídico en formalización minera (Fundación Emincut)",
+      "entidad": "Bajo Cauca y Nordeste antioqueño",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-javier-lopez-diaz/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-09-01"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Representante a la Cámara, curul de paz Citrep 3 (Bajo Cauca y Nordeste antioqueño), Comisión Sexta",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-javier-lopez-diaz/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-09-01"
+        },
+        {
+          "url": "https://www.camara.gov.co/representantes/javier-eduardo-lopez-diaz",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.elespectador.com/colombia-20/paz-y-memoria/resultados-elecciones-2026-estos-son-los-perfiles-de-los-nuevos-congresistas-de-las-curules-de-paz/",
+          "medio": "El Espectador",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": null,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": " Asociación De Víctimas Constructoras De Paz",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ],
+      "nota": "Curul especial: votos no calculados en Argo; fuente: lista oficial del Congreso"
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Gobierno De la Espriella",
+      "postura": "apoyo",
+      "evidencia": "Firmó con otros 10 representantes de curules de paz el respaldo al gobierno entrante, pidiendo política de paz y reparación a víctimas",
+      "fecha": "2026-07",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/politica/curules-paz-respaldan-abelardo-de-la-espriella-MN39077658",
+          "medio": "El Colombiano",
+          "fecha": "2026-07"
+        }
+      ]
+    },
+    {
+      "tema": "Gobernación de Antioquia 2023",
+      "postura": "apoyo a Julián Bedoya",
+      "evidencia": "Apoyó la candidatura de Julián Bedoya Pulgarín",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-javier-lopez-diaz/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-09-01"
+        },
+        {
+          "url": "https://www.elespectador.com/colombia-20/paz-y-memoria/resultados-elecciones-2026-estos-son-los-perfiles-de-los-nuevos-congresistas-de-las-curules-de-paz/",
+          "medio": "El Espectador",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Cuestionamientos por llegar a una curul de víctimas sin trayectoria previa en acompañamiento a víctimas",
+      "estado": "señalamiento de prensa",
+      "fecha": "2026-09-01",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-javier-lopez-diaz/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-09-01"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

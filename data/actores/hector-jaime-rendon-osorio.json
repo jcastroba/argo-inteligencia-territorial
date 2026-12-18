@@ -84,6 +84,21 @@
           "fecha": "2026-11-06"
         }
       ]
+    },
+    {
+      "desde": "2024-05-26",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Superintendencia de Sociedades",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
     }
   ],
   "electoral": [
@@ -91,12 +106,14 @@
       "eleccion": "congreso2026",
       "corporacion": "CAMARA",
       "votos": 4434,
+      "votos_antioquia": 4434,
       "elegido": false,
+      "partido": "CREEMOS",
       "fuentes": [
         {
-          "url": "https://www.registraduria.gov.co/",
-          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
-          "fecha": "2026-03-14"
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -197,5 +214,41 @@
   "alertas": [],
   "controversias": [],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@hectorjaimerendon",
+        "url": "https://www.instagram.com/hectorjaimerendon/",
+        "verificada": "probable",
+        "evidencia": "Nombre completo en el perfil y bio: 'ExCandidato a la Cámara por Antioquia • CREEMOS, Exalcalde de Jardín'",
+        "seguidores": 1123,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/hectorjaimerendon (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@hectorjaimerendon",
+        "url": "https://www.facebook.com/hectorjaimerendon",
+        "verificada": "probable",
+        "evidencia": "Página 'Héctor Jaime Rendón' con el mismo usuario que su Instagram autodescrito",
+        "seguidores": 10775,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (hectorjaimerendon), consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 172,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/hectorjaimerendon/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "No se halló X. Sin fuente externa (partido/medio) que enlace las cuentas; verificación por bio."
+  }
 }

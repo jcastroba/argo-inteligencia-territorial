@@ -1,0 +1,201 @@
+{
+  "id": "duvalier-sanchez-arango",
+  "nombre": "Duvalier Sánchez Arango",
+  "cedula": "1144035425",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "ALIANZA POR COLOMBIA",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/duvaliersanchez/",
+    "x": "https://x.com/DuvalierSanchez",
+    "facebook": "https://www.facebook.com/duvaliersan",
+    "youtube": "https://www.youtube.com/@duvaliersanchez",
+    "tiktok": "https://www.tiktok.com/@duvaliersanchezarango",
+    "web": "https://www.duvaliersanchez.com/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@duvaliersanchez",
+        "url": "https://www.instagram.com/duvaliersanchez/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7986) e insignia de verificación de Instagram",
+        "seguidores": 415000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/duvaliersanchez/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@DuvalierSanchez",
+        "url": "https://x.com/DuvalierSanchez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7986)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "duvaliersan",
+        "url": "https://www.facebook.com/duvaliersan",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7986)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "@duvaliersanchez",
+        "url": "https://www.youtube.com/@duvaliersanchez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7986)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@duvaliersanchezarango",
+        "url": "https://www.tiktok.com/@duvaliersanchezarango",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7986)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "web",
+        "usuario": null,
+        "url": "https://www.duvaliersanchez.com/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7986)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram '415K' (la mayor audiencia del lote)."
+  },
+  "resumen": "Politólogo nacido en Giraldo (Antioquia) en 1990 y con carrera política en el Valle del Cauca, conocido como 'el Elefante Blanco' y fundador de la 'Política de la Felicidad'. Fue asesor de movilidad en bicicleta de Cali (2016), candidato a la Gobernación del Valle (2019) y representante a la Cámara por el Valle (2022-2026). Fue elegido senador 2026-2030 por la coalición Alianza por Colombia (Alianza Verde); según La Silla Vacía es una de las apuestas del gobernador de Boyacá Carlos Amaya.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Estudios Políticos y Resolución de Conflictos",
+        "institucion": "Universidad del Valle",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Innovación, Nuevas Tecnologías y Gestión de Ciudades Inteligentes",
+        "institucion": "Universidad Externado de Colombia",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Políticas Públicas",
+        "institucion": "Universidad Icesi",
+        "anio": ""
+      }
+    ],
+    "profesion": "Politólogo"
+  },
+  "timeline": [
+    {
+      "desde": "2016",
+      "hasta": "",
+      "cargo": "Asesor para la movilidad en bicicleta",
+      "entidad": "Alcaldía de Cali",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7986&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.lasillavacia.com/tag/duvalier-sanchez-arango/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Representante a la Cámara por el Valle del Cauca (Alianza Verde)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7986&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador 2026-2030 (Alianza por Colombia), Comisión Séptima",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7986&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/el-elefante-blanco-logro-obtener-su-curul-como-senador-en-el-periodo-2026-2030-vamos-a-hacer-historia-3538563",
+          "medio": "El Tiempo",
+          "fecha": "2026-03-09"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 72957,
+      "votos_antioquia": 2796,
+      "elegido": true,
+      "partido": "ALIANZA POR COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Desplazados climáticos y fraude digital",
+      "postura": "a favor",
+      "evidencia": "Como representante impulsó proyectos como Artes al Aula, contra el fraude digital y sobre desplazados climáticos",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7986&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

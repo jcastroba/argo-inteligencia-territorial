@@ -1,0 +1,137 @@
+{
+  "id": "john-alejandro-bermeo-rodriguez",
+  "nombre": "John Alejandro Bermeo Rodríguez",
+  "cedula": "1023925068",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "MOVIMIENTO SALVACIÓN NACIONAL",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@alejoberme0",
+        "url": "https://x.com/alejoberme0",
+        "verificada": "probable",
+        "evidencia": "Usuario citado como crédito de foto por Publimetro (dic-2026); una sola fuente",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "No tiene enlace en la ficha del Senado. La Silla Vacía menciona su Instagram y Facebook sin dar usuario; también es conocido como YouTuber (canal no confirmado). Investigado por la Corte Suprema por presunta violencia sexual (dic-2026)."
+  },
+  "resumen": "Abogado tolimense conocido como Alejandro Bermeo, creador de un canal de YouTube político con más de 250 mil seguidores. Fue uno de los impulsores digitales de la candidatura de Abelardo de la Espriella y llegó al Senado 2026-2030 por Salvación Nacional (Comisión Cuarta). Sacó cerca de 6.900 votos en Antioquia. En diciembre de 2026 la Corte Suprema abrió investigación en su contra; él niega los hechos.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": "Abogado y creador de contenido político en YouTube"
+  },
+  "timeline": [
+    {
+      "desde": "2024-07-29",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Cámara de Representantes",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030 (Comisión Cuarta)",
+      "entidad": "Senado de la República (Salvación Nacional)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-john-alejandro-bermeo-rodriguez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 48993,
+      "votos_antioquia": 6930,
+      "elegido": true,
+      "partido": "MOVIMIENTO SALVACIÓN NACIONAL",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "modelo económico",
+      "postura": "libertad económica y austeridad del Estado",
+      "evidencia": "Defiende en sus transmisiones la libertad económica, la austeridad, el federalismo y la fe; se inspira en Milei, Bukele y Trump",
+      "fecha": "2026-08-10",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-john-alejandro-bermeo-rodriguez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "tema": "gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Crítica constante al gobierno Petro en sus transmisiones diarias",
+      "fecha": "2026-08-10",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-john-alejandro-bermeo-rodriguez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Investigación de la Corte Suprema por presunta violencia sexual; el senador lo niega y dice ser víctima de extorsión. Salvación Nacional abrió proceso interno",
+      "estado": "en investigación",
+      "fecha": "2026-12-04",
+      "fuentes": [
+        {
+          "url": "https://www.eluniversal.com.co/colombia/2026/12/04/corte-suprema-investiga-a-senador-de-salvacion-nacional-por-violencia-sexual/",
+          "medio": "El Universal",
+          "fecha": "2026-12-04"
+        },
+        {
+          "url": "https://www.noticiasrcn.com/colombia/salvacion-nacional-abre-proceso-interno-contra-alejandro-bermeo-por-presuntos-delitos-sexuales-1088946",
+          "medio": "Noticias RCN",
+          "fecha": "2026-12"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

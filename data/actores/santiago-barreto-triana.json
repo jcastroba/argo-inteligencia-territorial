@@ -1,0 +1,159 @@
+{
+  "id": "santiago-barreto-triana",
+  "nombre": "Santiago Barreto Triana",
+  "cedula": "1110490280",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/_santiago_BT",
+    "instagram": "https://www.instagram.com/santiagobarretotriana/",
+    "facebook": "https://www.facebook.com/santiagobarretotrianaa",
+    "tiktok": "https://www.tiktok.com/@santiagobarretotriana"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@_santiago_BT",
+        "url": "https://x.com/_santiago_BT",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8169)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@santiagobarretotriana",
+        "url": "https://www.instagram.com/santiagobarretotriana/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8169)",
+        "seguidores": 17000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/santiagobarretotriana (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@santiagobarretotrianaa",
+        "url": "https://www.facebook.com/santiagobarretotrianaa",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8169)",
+        "seguidores": 14554,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (santiagobarretotrianaa), consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@santiagobarretotriana",
+        "url": "https://www.tiktok.com/@santiagobarretotriana",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8169)",
+        "seguidores": 2779,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Datos públicos del embed tiktok.com/embed/@santiagobarretotriana (followerCount), consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 1756,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/santiagobarretotriana/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Seguidores en X no medidos (límite de tasa)."
+  },
+  "resumen": "Administrador de empresas tolimense, sobrino del exgobernador y exsenador Óscar Barreto, cuya estructura política hereda. Fue secretario general de la Gobernación del Tolima (2020-2023) y en su primera aspiración llegó al Senado 2026-2030 por el Partido Conservador (Comisión Primera). Su base es el Tolima; en Antioquia su votación es marginal.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administración de Empresas",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Negocios",
+        "institucion": "Universidad Sergio Arboleda",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administrador de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "2013",
+      "hasta": "2015",
+      "cargo": "Subgerente",
+      "entidad": "Agroplaneta S.A.S. (empresa familiar)",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-barreto-triana/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "2023",
+      "cargo": "Secretario general",
+      "entidad": "Gobernación del Tolima",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-barreto-triana/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030 (Comisión Primera)",
+      "entidad": "Senado de la República (Partido Conservador)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-barreto-triana/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 80355,
+      "votos_antioquia": 961,
+      "elegido": true,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

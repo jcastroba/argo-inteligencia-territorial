@@ -13,10 +13,10 @@
     "05885"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
-    "tiktok": "",
+    "x": "https://x.com/amoramartinez1",
+    "instagram": "https://www.instagram.com/amoramartinez1/",
+    "facebook": "https://www.facebook.com/AnaLigiaMoraM",
+    "tiktok": "https://www.tiktok.com/@amoramartinez1",
     "youtube": "",
     "web": ""
   },
@@ -33,6 +33,35 @@
       "hasta": "2019",
       "cargo": "Diputada",
       "entidad": "Asamblea de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-ana-ligia-mora-martinez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-31"
+        }
+      ]
+    },
+    {
+      "desde": "2022-12-20",
+      "hasta": "",
+      "cargo": "Gerente presidente o director general o nacional de entidad descentralizada o d",
+      "entidad": "Corporacion Autonoma Regional del Centro de Antioquia.",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026",
+      "hasta": "2030",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
       "tipo": "electo",
       "fuentes": [
         {
@@ -74,33 +103,21 @@
           "fecha": "2025-12"
         }
       ]
-    },
-    {
-      "desde": "2026",
-      "hasta": "2030",
-      "cargo": "Representante a la Cámara por Antioquia",
-      "entidad": "Cámara de Representantes",
-      "tipo": "electo",
-      "fuentes": [
-        {
-          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-ana-ligia-mora-martinez/",
-          "medio": "La Silla Vacía",
-          "fecha": "2026-08-31"
-        }
-      ]
     }
   ],
   "electoral": [
     {
       "eleccion": "congreso2026",
       "corporacion": "CAMARA",
-      "votos": 43122,
+      "votos": 43131,
+      "votos_antioquia": 43131,
       "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
       "fuentes": [
         {
           "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
-          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
-          "fecha": "2026-03"
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -143,5 +160,64 @@
   "financiacion": [],
   "alertas": [],
   "controversias": [],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@amoramartinez1",
+        "url": "https://x.com/amoramartinez1",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@amoramartinez1",
+        "url": "https://www.instagram.com/amoramartinez1/",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de camara.gov.co (ana-ligia-mora-martinez); bio de Instagram: 'Representante a la Cámara por Antioquia. Centro Democrático'",
+        "seguidores": 10400,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '10.4K' seguidores (cifra redondeada por la plataforma)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "AnaLigiaMoraM",
+        "url": "https://www.facebook.com/AnaLigiaMoraM",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@amoramartinez1",
+        "url": "https://www.tiktok.com/@amoramartinez1",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de camara.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": null,
+        "frecuencia": "sin dato",
+        "temas": [
+          "ambiente (#LaVozAmbiental)",
+          "gestión legislativa"
+        ],
+        "fuente": "https://www.instagram.com/amoramartinez1/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Cifras de X/Facebook/TikTok no visibles sin sesión. Exdirectora de Corantioquia."
+  }
 }

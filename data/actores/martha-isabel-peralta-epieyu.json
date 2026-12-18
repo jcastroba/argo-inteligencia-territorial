@@ -1,0 +1,178 @@
+{
+  "id": "martha-isabel-peralta-epieyu",
+  "nombre": "Martha Isabel Peralta Epieyú",
+  "cedula": "1010183985",
+  "tipo": "persona",
+  "rol_actual": "Senadora 2026-2030 (circunscripción indígena)",
+  "partido": "Movimiento Alternativo Indígena y Social MAIS",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": []
+  },
+  "resumen": "Abogada wayuu nacida en Riohacha (1988), primera mujer en presidir el partido indígena MAIS (2017) y primera mujer wayuu en el Senado (2022, lista del Pacto Histórico). Presidió la Comisión Séptima en 2023-2024 durante el debate de la reforma a la salud. En 2026 fue reelegida por la circunscripción indígena con unos 61.000 votos. No tiene base en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "Universidad Externado de Colombia",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Derecho Ambiental",
+        "institucion": "Universidad del Rosario",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Gobierno y Políticas Públicas",
+        "institucion": "Universidad Externado de Colombia",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogada"
+  },
+  "timeline": [
+    {
+      "desde": "2014",
+      "hasta": "",
+      "cargo": "Jefa jurídica",
+      "entidad": "Movimiento Alternativo Indígena y Social (MAIS)",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-martha-isabel-peralta-epieyu/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-26"
+        }
+      ]
+    },
+    {
+      "desde": "2017",
+      "hasta": "",
+      "cargo": "Presidenta",
+      "entidad": "Movimiento Alternativo Indígena y Social (MAIS)",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-martha-isabel-peralta-epieyu/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-26"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senadora (Pacto Histórico)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-martha-isabel-peralta-epieyu/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-26"
+        }
+      ]
+    },
+    {
+      "desde": "2023-07-20",
+      "hasta": "2024-07-19",
+      "cargo": "Presidenta de la Comisión Séptima",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-martha-isabel-peralta-epieyu/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-26"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senadora 2026-2030 (circunscripción indígena, MAIS), Comisión Séptima",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-martha-isabel-peralta-epieyu/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-26"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": null,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "Movimiento Alternativo Indígena y Social MAIS",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ],
+      "nota": "Curul especial: votos no calculados en Argo; fuente: lista oficial del Congreso"
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Reformas pensional, laboral y de salud del gobierno Petro",
+      "postura": "a favor",
+      "evidencia": "Fue coordinadora ponente de la reforma pensional y apoyó la reforma laboral",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-martha-isabel-peralta-epieyu/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-26"
+        }
+      ]
+    },
+    {
+      "tema": "Río Ranchería",
+      "postura": "a favor de protegerlo",
+      "evidencia": "Promovió la Ley 2415 que declara el río Ranchería sujeto de derechos",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-martha-isabel-peralta-epieyu/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-26"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Indagación de la Corte Suprema por presunto interés en contratos de la UNGRD para La Guajira, con base en testimonios de Olmedo López; rindió indagatoria",
+      "estado": "en proceso",
+      "fecha": "2025",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-martha-isabel-peralta-epieyu/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-26"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

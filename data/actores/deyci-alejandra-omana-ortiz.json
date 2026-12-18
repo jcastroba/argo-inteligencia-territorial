@@ -1,0 +1,130 @@
+{
+  "id": "deyci-alejandra-omana-ortiz",
+  "nombre": "Deyci Alejandra Omaña Ortiz",
+  "cedula": "1092351430",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "facebook": "https://www.facebook.com/alejandra.omana.2652",
+    "instagram": "https://www.instagram.com/aleomanao/",
+    "x": "https://x.com/aleomanao",
+    "tiktok": "https://www.tiktok.com/@aleomanao"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "facebook",
+        "usuario": "alejandra.omana.2652",
+        "url": "https://www.facebook.com/alejandra.omana.2652",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8007",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@aleomanao",
+        "url": "https://www.instagram.com/aleomanao/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8007",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "x",
+        "usuario": "@aleomanao",
+        "url": "https://x.com/aleomanao",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8007",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@aleomanao",
+        "url": "https://www.tiktok.com/@aleomanao",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8007",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram restringido sin iniciar sesión: sin cifra."
+  },
+  "resumen": "Comunicadora y escritora nacida en Cúcuta en 1992, conocida públicamente como Amaranta Hank; antes fue actriz de cine para adultos. Llegó al Senado en 2026 en el puesto 23 de la lista cerrada del Pacto Histórico. Su propuesta principal es regular el trabajo sexual y la industria de contenido digital.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": "Comunicadora y escritora"
+  },
+  "timeline": [
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senadora de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8007&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.eltiempo.com/politica/congreso/de-la-industria-para-adultos-al-congreso-amaranta-hank-se-consolida-como-senadora-electa-en-colombia-por-el-pacto-historico-3538726",
+          "medio": "El Tiempo",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "trabajo sexual",
+      "postura": "a favor de regularlo",
+      "evidencia": "Propone regular las actividades sexuales pagadas y la industria digital",
+      "fecha": "2026-03",
+      "fuentes": [
+        {
+          "url": "https://www.colombia.com/elecciones/2026/amaranta-hank-es-nueva-senadora-de-la-republica-568892",
+          "medio": "Colombia.com",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

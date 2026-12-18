@@ -1,0 +1,164 @@
+{
+  "id": "ivan-cepeda-castro",
+  "nombre": "Iván Cepeda Castro",
+  "cedula": "79262397",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030 (curul del Estatuto de la Oposición)",
+  "partido": "Coalición Pacto Histórico - Polo Democrático",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": []
+  },
+  "resumen": "Filósofo, defensor de derechos humanos y fundador del Movimiento de Víctimas de Crímenes de Estado. Fue representante por Bogotá (2010-2014) y senador desde 2014. Fue el candidato presidencial del Pacto Histórico en 2026 y perdió la segunda vuelta del 21 de junio frente a Abelardo de la Espriella (48,70 % contra 49,66 %). Aceptó la curul de oposición en el Senado para 2026-2030 y es el principal líder de la oposición. En Antioquia su votación presidencial marca el techo de la izquierda de cara a 2027.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Filosofía",
+        "institucion": "Universidad San Clemente de Ohrid, Sofía (Bulgaria)",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Derechos Humanos",
+        "institucion": "Université de Lyon (Francia)",
+        "anio": ""
+      }
+    ],
+    "profesion": "Filósofo"
+  },
+  "timeline": [
+    {
+      "desde": "2010",
+      "hasta": "2014",
+      "cargo": "Representante a la Cámara por Bogotá",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Cepeda_Castro",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2014",
+      "hasta": "2026",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Cepeda_Castro",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2025-10",
+      "hasta": "2026-06",
+      "cargo": "Candidato presidencial",
+      "entidad": "Pacto Histórico",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Cepeda_Castro",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador de la República (curul del Estatuto de la Oposición)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.noticiascaracol.com/politica/elecciones-colombia/ivan-cepeda-y-aida-quilcue-aceptaron-ante-el-cne-sus-curules-de-oposicion-en-el-congreso-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2026-06"
+        },
+        {
+          "url": "https://www.elcolombiano.com/colombia/ivan-cepeda-credencial-senador-desobediencia-civil-elecciones-2026-AB38937564",
+          "medio": "El Colombiano",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": null,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "Coalición Pacto Histórico - Polo Democrático",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ],
+      "nota": "Curul especial: votos no calculados en Argo; fuente: lista oficial del Congreso"
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "paz negociada",
+      "postura": "a favor",
+      "evidencia": "Fue facilitador en el proceso con las FARC (acuerdo de 2016) y en diálogos con el ELN desde 2015",
+      "fecha": "2016",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Cepeda_Castro",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "tema": "gobierno de Abelardo de la Espriella",
+      "postura": "oposición",
+      "evidencia": "No asistió a la posesión presidencial del 7 de agosto y anunció acciones de desobediencia civil pacífica",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.ntn24.com/noticias-politica/ivan-cepeda-anuncia-que-no-asistira-al-acto-de-posesion-de-abelardo-de-la-espriella-y-asegura-que-el-7-de-agosto-desarrollara-acciones-pacificas-634001",
+          "medio": "NTN24",
+          "fecha": "2026-08"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Caso Uribe: Uribe lo denunció tras un debate de 2014; la Corte Suprema no encontró mérito contra Cepeda y abrió proceso contra Uribe por manipulación de testigos (condena de 2025 revocada en segunda instancia y en casación)",
+      "estado": "Cepeda no tiene proceso abierto; caso contra Uribe en Corte Suprema",
+      "fecha": "2018",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Cepeda_Castro",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

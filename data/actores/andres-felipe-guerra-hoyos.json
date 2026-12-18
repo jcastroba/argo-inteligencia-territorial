@@ -11,10 +11,10 @@
     "05001"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
-    "tiktok": "",
+    "x": "https://x.com/andresguerraho",
+    "instagram": "https://www.instagram.com/andresguerraho/",
+    "facebook": "https://www.facebook.com/andresguerraho/",
+    "tiktok": "https://www.tiktok.com/@andresguerraho",
     "youtube": "",
     "web": ""
   },
@@ -123,13 +123,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "CAMARA",
-      "votos": 115307,
+      "votos": 115327,
+      "votos_antioquia": 115327,
       "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
       "fuentes": [
         {
-          "url": "https://www.registraduria.gov.co/",
-          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
-          "fecha": "2026-03-14"
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -1274,5 +1276,52 @@
   ],
   "controversias": [],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@andresguerraho",
+        "url": "https://www.instagram.com/andresguerraho/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4682) e insignia de verificación de Instagram",
+        "seguidores": 101000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/andresguerraho/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@andresguerraho",
+        "url": "https://x.com/andresguerraho",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4682)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "andresguerraho",
+        "url": "https://www.facebook.com/andresguerraho/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4682)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@andresguerraho",
+        "url": "https://www.tiktok.com/@andresguerraho",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4682)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Enlaces tomados de su ficha de senador 2022-2026; su ficha de representante 2026-2030 en camara.gov.co no lista redes. Instagram muestra '101K' (cifra redondeada). X/TikTok/Facebook no permiten leer seguidores sin sesión."
+  }
 }

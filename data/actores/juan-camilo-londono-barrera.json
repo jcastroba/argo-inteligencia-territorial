@@ -1,0 +1,230 @@
+{
+  "id": "juan-camilo-londono-barrera",
+  "nombre": "Juan Camilo Londoño Barrera",
+  "cedula": "71368204",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "COALICIÓN ALIANZA VERDE, EN MARCHA, ASI",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/camilolondono13",
+    "instagram": "https://www.instagram.com/camilolondono13/",
+    "facebook": "https://www.facebook.com/CamiloLondonoB",
+    "tiktok": "https://www.tiktok.com/@camilolondonocongresista"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@camilolondono13",
+        "url": "https://x.com/camilolondono13",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/juan-camilo-londono-barrera/)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@camilolondono13",
+        "url": "https://www.instagram.com/camilolondono13/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/juan-camilo-londono-barrera/)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "CamiloLondonoB",
+        "url": "https://www.facebook.com/CamiloLondonoB",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/juan-camilo-londono-barrera/)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@camilolondonocongresista",
+        "url": "https://www.tiktok.com/@camilolondonocongresista",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/juan-camilo-londono-barrera/)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Exrepresentante 2022-2026 (Alianza Verde). Sin cifras: X limitado por tasa (429) e Instagram/TikTok no devolvieron metadatos en la consulta."
+  },
+  "resumen": "Administrador de empresas y exbasquetbolista profesional nacido en Medellín en 1983. Fue representante a la Cámara por Antioquia de la Alianza Verde (2022-2026), llegó en llave con León Fredy Muñoz y votó a favor de varias reformas del gobierno Petro. En 2026 encabezó la lista verde en Antioquia en fórmula con Duvalier Sánchez y no fue reelegido (13.931 votos). Trabajó en la alcaldía de Daniel Quintero.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administración de Empresas",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Estudios en alta gerencia",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administrador de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Representante a la Cámara por Antioquia (Alianza Verde), Comisión Séptima",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-camilo-londono-barrera",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        },
+        {
+          "url": "https://www.camara.gov.co/representantes/juan-camilo-londono-barrera/",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03-08",
+      "cargo": "Cabeza de lista a la Cámara por Antioquia (no reelegido)",
+      "entidad": "Coalición Alianza Verde, En Marcha, ASI",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-camilo-londono-barrera",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-03"
+        }
+      ]
+    },
+    {
+      "desde": "2026-08-15",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Cámara de Representantes",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-10-01",
+      "hasta": "",
+      "cargo": "Asesor",
+      "entidad": "Consejo Nacional Electoral",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Funcionario en la administración de Daniel Quintero",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-camilo-londono-barrera",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 13931,
+      "votos_antioquia": 13931,
+      "elegido": false,
+      "partido": "COALICIÓN ALIANZA VERDE, EN MARCHA, ASI",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Reformas del gobierno Petro",
+      "postura": "a favor",
+      "evidencia": "Votó a favor de las reformas, salvo la laboral, que no votó",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-camilo-londono-barrera",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "tema": "Deporte y bienestar animal",
+      "postura": "a favor",
+      "evidencia": "Impulsó una ley del deporte y otra de aseguramiento para animales atropellados",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-camilo-londono-barrera",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Señalado de apoyarse en el Instituto de Deportes de Medellín (Inder) para obtener sus votos de 2022",
+      "estado": "señalamiento de prensa",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-camilo-londono-barrera",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

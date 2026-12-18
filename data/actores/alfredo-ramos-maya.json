@@ -1,0 +1,186 @@
+{
+  "id": "alfredo-ramos-maya",
+  "nombre": "Alfredo Ramos Maya",
+  "alias": [
+    "Alfredo Ramos"
+  ],
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exsenador y exconcejal de Medellín",
+  "partido": "Sin partido (renunció al Centro Democrático en 2024)",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05001"
+  ],
+  "redes": {
+    "x": "https://x.com/AlfredoRamosM",
+    "instagram": "https://www.instagram.com/alfredoramosmaya/",
+    "facebook": "https://www.facebook.com/AlfredoRamosOficial",
+    "tiktok": "",
+    "youtube": "",
+    "web": "",
+    "threads": "https://www.threads.net/@alfredoramosmaya"
+  },
+  "resumen": "Hijo del exgobernador Luis Alfredo Ramos Botero, condenado por parapolítica, y hermano de Esteban Ramos; fue senador del Centro Democrático (2014-2018), segundo en la Alcaldía de Medellín en 2019 y concejal (2020-2023). En febrero de 2024 renunció al Centro Democrático. Ojo: cuando la prensa habla del jefe de la 'Casa Ramos' condenado por parapolítica se refiere a su padre, no a él.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2014-07-20",
+      "hasta": "2018-07-20",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/colombia/medellin/centro-democratico-detalles-detras-de-la-renuncia-del-exsenador-alfredo-ramos-852674",
+          "medio": "El Tiempo",
+          "fecha": "2024-02-07"
+        }
+      ]
+    },
+    {
+      "desde": "2020-01-01",
+      "hasta": "2023-12-31",
+      "cargo": "Concejal de Medellín",
+      "entidad": "Concejo de Medellín",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/colombia/medellin/centro-democratico-detalles-detras-de-la-renuncia-del-exsenador-alfredo-ramos-852674",
+          "medio": "El Tiempo",
+          "fecha": "2024-02-07"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2024-02-07",
+      "cargo": "Militante",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/colombia/medellin/centro-democratico-detalles-detras-de-la-renuncia-del-exsenador-alfredo-ramos-852674",
+          "medio": "El Tiempo",
+          "fecha": "2024-02-07"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [
+    {
+      "con": "esteban-ramos-maya",
+      "tipo_entidad": "persona",
+      "relacion": "familiar",
+      "detalle": "Hermano; ambos hijos de Luis Alfredo Ramos Botero",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/colombia/medellin/centro-democratico-detalles-detras-de-la-renuncia-del-exsenador-alfredo-ramos-852674",
+          "medio": "El Tiempo",
+          "fecha": "2024-02-07"
+        },
+        {
+          "url": "https://www.lafm.com.co/colombia/esteban-ramos-hijo-de-luis-alfredo-ramos-es-el-nuevo-gerente-de-la-fabrica-de-licores-de",
+          "medio": "La FM",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "con": "daniel-quintero-calle",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Le ganó la Alcaldía de Medellín en 2019; Ramos denunció corrupción de miembros del CD en su administración",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/colombia/medellin/centro-democratico-detalles-detras-de-la-renuncia-del-exsenador-alfredo-ramos-852674",
+          "medio": "El Tiempo",
+          "fecha": "2024-02-07"
+        }
+      ]
+    }
+  ],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@AlfredoRamosM",
+        "url": "https://x.com/AlfredoRamosM",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q17462492, https://www.wikidata.org/wiki/Q17462492); nombre 'Alfredo Ramos Maya'; activa desde 2009",
+        "seguidores": 180785,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://api.vxtwitter.com/AlfredoRamosM",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@alfredoramosmaya",
+        "url": "https://www.instagram.com/alfredoramosmaya/",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q17462492, https://www.wikidata.org/wiki/Q17462492)",
+        "seguidores": 17000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/alfredoramosmaya/ (og:description del perfil público)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "AlfredoRamosOficial",
+        "url": "https://www.facebook.com/AlfredoRamosOficial",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q17462492, https://www.wikidata.org/wiki/Q17462492)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "threads",
+        "usuario": "@alfredoramosmaya",
+        "url": "https://www.threads.net/@alfredoramosmaya",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q17462492, https://www.wikidata.org/wiki/Q17462492)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 12056,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://api.vxtwitter.com/AlfredoRamosM",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 1055,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://www.instagram.com/alfredoramosmaya/ (og:description del perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": ""
+  },
+  "origen": "figuras_clave"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "maria-paz-gaviria-munoz",
+  "nombre": "María Paz Gaviria Muñoz",
+  "cedula": "53056694",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "PARTIDO LIBERAL COLOMBIANO",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@MariaPazGaviria",
+        "url": "https://x.com/MariaPazGaviria",
+        "verificada": "probable",
+        "evidencia": "Nombre \"Maria Paz Gaviria\", cuenta desde 2011, sin bio; sin enlace oficial hallado",
+        "seguidores": 4786,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@mariapazgaviria",
+        "url": "https://www.instagram.com/mariapazgaviria/",
+        "verificada": "probable",
+        "evidencia": "Nombre \"Maria Paz Gaviria\"; mismo usuario que en X",
+        "seguidores": 20000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 1726,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 230,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Hija del expresidente César Gaviria, n.º 100 de la lista liberal al Senado 2026, no elegida (Cambio). Instagram: cifra redondeada (20K)."
+  },
+  "resumen": "Gestora cultural, hija del expresidente y jefe liberal César Gaviria. Dirigió la feria artBO de la Cámara de Comercio de Bogotá entre 2012 y 2025. En 2026 aspiró al Senado por el Partido Liberal como voz del sector cultural, con fórmulas en varias regiones (en Antioquia, Eicer Hoyos), y no fue elegida (57.918 votos).",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Licenciatura en Artes Liberales",
+        "institucion": "Columbia University (Nueva York)",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Historia del Arte",
+        "institucion": "Columbia University (Nueva York)",
+        "anio": ""
+      }
+    ],
+    "profesion": "Gestora cultural"
+  },
+  "timeline": [
+    {
+      "desde": "2012",
+      "hasta": "2025",
+      "cargo": "Directora de artBO",
+      "entidad": "Cámara de Comercio de Bogotá",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/maria-paz-gaviria-munoz",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    },
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03-08",
+      "cargo": "Candidata al Senado (no elegida)",
+      "entidad": "Partido Liberal Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/maria-paz-gaviria-munoz",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 57918,
+      "votos_antioquia": 4409,
+      "elegido": false,
+      "partido": "PARTIDO LIBERAL COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Cultura como política pública",
+      "postura": "a favor",
+      "evidencia": "Propone la cultura como motor de empleo, tejido social y cultura ciudadana",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/maria-paz-gaviria-munoz",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

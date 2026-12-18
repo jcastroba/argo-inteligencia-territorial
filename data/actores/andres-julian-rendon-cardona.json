@@ -1,0 +1,379 @@
+{
+  "id": "andres-julian-rendon-cardona",
+  "nombre": "Andrés Julián Rendón Cardona",
+  "alias": [
+    "Andrés Julián Rendón",
+    "Andrés Julián",
+    "Rendón"
+  ],
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Gobernador de Antioquia (2024-2027)",
+  "partido": "Centro Democrático",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/AndresJRendonC",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Economista de Rionegro, exalcalde de ese municipio y gobernador de Antioquia desde 2024 por el Centro Democrático. Es uno de los opositores más visibles al gobierno Petro y aliado del presidente De la Espriella. El Centro Democrático busca en 2027 la continuidad de su gobierno, y varios de sus exfuncionarios aspiran a sucederlo o al Congreso.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Economista",
+        "institucion": "Universidad EAFIT",
+        "anio": "2001"
+      },
+      {
+        "titulo": "Maestría en Economía",
+        "institucion": "Universidad de los Andes",
+        "anio": "2007"
+      },
+      {
+        "titulo": "Maestría en Administración Pública",
+        "institucion": "American University",
+        "anio": "2014"
+      }
+    ],
+    "profesion": "Economista"
+  },
+  "timeline": [
+    {
+      "desde": "2001",
+      "hasta": "2002",
+      "cargo": "Concejal de Rionegro",
+      "entidad": "Concejo de Rionegro",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Andrés_Julián_Rendón",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2008",
+      "hasta": "2011",
+      "cargo": "Secretario de Gobierno",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Andrés_Julián_Rendón",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2016",
+      "hasta": "2019",
+      "cargo": "Alcalde de Rionegro",
+      "entidad": "Alcaldía de Rionegro",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Andrés_Julián_Rendón",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2024-01-01",
+      "hasta": "",
+      "cargo": "Gobernador de Antioquia",
+      "entidad": "Gobernación de Antioquia",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Andrés_Julián_Rendón",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "gobierno Petro",
+      "postura": "en contra",
+      "evidencia": "Dijo que Petro 'pretende perpetuarse en el poder' tras sus críticas a la primera vuelta",
+      "fecha": "2026-06-02",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/andres-julian-rendon-asegura-que-petro-busca-quedarse-en-el-poder-AA37262626",
+          "medio": "El Colombiano",
+          "fecha": "2026-06-02"
+        }
+      ]
+    },
+    {
+      "tema": "agenda con el nuevo Gobierno",
+      "postura": "a favor",
+      "evidencia": "Pidió reactivar órdenes de captura, pagar deudas de EPS intervenidas, reactivar Mi Casa Ya y más autonomía fiscal para las regiones",
+      "fecha": "2026-06-21",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/medellin/2026/06/21/colombia-se-salvo-gobernador-de-antioquia-celebro-la-eleccion-de-abelardo-de-la-espriella-como-presidente-electo/",
+          "medio": "Publimetro",
+          "fecha": "2026-06-21"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [
+    {
+      "con": "alvaro-uribe-velez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Ambos del Centro Democrático; el partido quiere la continuidad de su gobierno en 2027",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/medellin/dilema-creemos-elecciones-de-2027-HC42159608",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "con": "abelardo-de-la-espriella",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Celebró su elección y le ofreció sede alterna en Medellín",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/medellin/2026/06/21/colombia-se-salvo-gobernador-de-antioquia-celebro-la-eleccion-de-abelardo-de-la-espriella-como-presidente-electo/",
+          "medio": "Publimetro",
+          "fecha": "2026-06-21"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "con": "gustavo-petro-urrego",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Lo acusa de querer perpetuarse en el poder",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/andres-julian-rendon-asegura-que-petro-busca-quedarse-en-el-poder-AA37262626",
+          "medio": "El Colombiano",
+          "fecha": "2026-06-02"
+        }
+      ]
+    },
+    {
+      "con": "luis-perez-gutierrez",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Le ganó la Gobernación en 2023",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/luis-perez-cancelo-evento-en-el-que-queria-celebrar-la-victoria-a-la-gobernacion-CB23006545",
+          "medio": "El Colombiano",
+          "fecha": "2023-10"
+        }
+      ]
+    },
+    {
+      "con": "eugenio-prieto-soto",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Sellaron alianza en la campaña de 2023",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/eugenio-prieto-y-andres-julian-rendon-sellan-alianza-para-competir-por-gobernacion-antioquia-AH22256897",
+          "medio": "El Colombiano",
+          "fecha": "2023"
+        }
+      ]
+    },
+    {
+      "con": "jose-gregorio-orjuela-perez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Orjuela dice que trabajan juntos hace unos 30 años",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jose-gregorio-orjuela-perez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "luis-horacio-gallon-arango",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fue su secretario de Infraestructura",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/cambios-en-gobernacion-de-antioquia-se-agita-el-gabinete-andres-julian-rendon-anuncio-4-reemplazos-EB38930712",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "alejandro-arbelaez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fue gerente de Hidroituango durante su gobierno",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://es-us.noticias.yahoo.com/semana-presidenciales-antioquia-arranc%C3%B3-pulso-051901598.html",
+          "medio": "El Colombiano (vía Yahoo Noticias)",
+          "fecha": "2026-06-28"
+        }
+      ]
+    },
+    {
+      "con": "esteban-ramos-maya",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Lo nombró gerente de la Fábrica de Licores de Antioquia",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lafm.com.co/colombia/esteban-ramos-hijo-de-luis-alfredo-ramos-es-el-nuevo-gerente-de-la-fabrica-de-licores-de",
+          "medio": "La FM",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "con": "carlos-andres-rios-puerta",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Fue su operador político y director del Dagran",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/en-vivo/rios-lafaurie-gomez-y-sandoval-los-nuevos-designados-por-de-la-espriella/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Construcción de CAI en Rionegro",
+      "detalle": "La Contraloría investigó un posible detrimento de 1.200 millones de pesos en CAI construidos en su alcaldía; él defendió su gestión y el caso pasó a la Corte Suprema por su fuero de gobernador",
+      "estado": "en curso",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Andrés_Julián_Rendón",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "titulo": "Interceptaciones",
+      "detalle": "El Centro Democrático denunció que la Fiscalía ordenó interceptarlo 71 días desde mayo de 2025; una magistrada las consideró desproporcionadas",
+      "estado": "en discusión",
+      "fecha": "2025-08-21",
+      "fuentes": [
+        {
+          "url": "https://www.elheraldo.co/colombia/2025/08/21/centro-democratico-denuncia-persecucion-judicial-contra-el-gobernador-de-antioquia/",
+          "medio": "El Heraldo",
+          "fecha": "2025-08-21"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@AndresJRendonC",
+        "url": "https://x.com/AndresJRendonC",
+        "verificada": "oficial",
+        "evidencia": "Bio: 'Gobernador de Antioquia 2024 - 2027. Alcalde de Rionegro 2016 - 2019'; activa desde 2010",
+        "seguidores": 76024,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://api.vxtwitter.com/AndresJRendonC",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@andresjrendonc",
+        "url": "https://www.instagram.com/andresjrendonc/",
+        "verificada": "probable",
+        "evidencia": "Nombre de perfil 'Andrés Julián Rendón Cardona', mismo usuario que su X, volumen coherente",
+        "seguidores": 372000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/andresjrendonc/ (og:description del perfil público)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 26176,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://api.vxtwitter.com/AndresJRendonC",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 5066,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://www.instagram.com/andresjrendonc/ (og:description del perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Wikidata (Q123264960) no registra redes. Facebook/TikTok no confirmados en esta pasada."
+  },
+  "origen": "figuras_clave"
+}

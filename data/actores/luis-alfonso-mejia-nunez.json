@@ -1,0 +1,167 @@
+{
+  "id": "luis-alfonso-mejia-nunez",
+  "nombre": "Luis Alfonso Mejía Núñez",
+  "cedula": "13458915",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "ALIANZA POR COLOMBIA",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/MejiaPalante"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@MejiaPalante",
+        "url": "https://x.com/MejiaPalante",
+        "verificada": "oficial",
+        "evidencia": "Nombre 'Luis Alfonso Mejía Núñez' y biografía 'Senador de la República, Presidente Comisión Segunda, Exconcejal y Exdiputado'",
+        "seguidores": 196,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/MejiaPalante (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@mejiapalante",
+        "url": "https://www.instagram.com/mejiapalante/",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Luis Alfonso Mejía Nuñez' y mismo usuario que su X",
+        "seguidores": 4801,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/mejiapalante/ (metadatos públicos del perfil)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 126,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/MejiaPalante (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 116,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/mejiapalante/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. X con bio 'Senador de la República, Presidente Comisión Segunda, Exconcejal y Exdiputado'; Instagram con el mismo usuario. El Partido Demócrata Colombiano lo promovió como senador (https://x.com/PDemocrataCol/status/2031893401461743787)."
+  },
+  "resumen": "Político cucuteño, concejal de Cúcuta (2008-2011) y diputado de Norte de Santander por el Partido de la U (2016-2023). Es aliado del exgobernador y exsenador Édgar Díaz, de quien heredó la aspiración al Senado; fue elegido para 2026-2030 por la coalición Alianza por Colombia y preside la Comisión Segunda. Su base es Norte de Santander, no Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2008",
+      "hasta": "2011",
+      "cargo": "Concejal de Cúcuta (Partido Conservador)",
+      "entidad": "Concejo de Cúcuta",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-luis-alfonso-mejia-nunez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-25"
+        }
+      ]
+    },
+    {
+      "desde": "2011",
+      "hasta": "",
+      "cargo": "Alto Consejero para la Participación Ciudadana",
+      "entidad": "Gobernación de Norte de Santander",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-luis-alfonso-mejia-nunez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-25"
+        }
+      ]
+    },
+    {
+      "desde": "2016",
+      "hasta": "2023",
+      "cargo": "Diputado (dos periodos, Partido de la U)",
+      "entidad": "Asamblea de Norte de Santander",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-luis-alfonso-mejia-nunez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-25"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador 2026-2030 (Alianza por Colombia)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-luis-alfonso-mejia-nunez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-25"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/el-senado/noticias/7688-nos-estan-matando-senador-mejia-pide-ayuda-para-cucuta",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 64201,
+      "votos_antioquia": 335,
+      "elegido": true,
+      "partido": "ALIANZA POR COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Seguridad en Cúcuta",
+      "postura": "pide intervención del Estado",
+      "evidencia": "Pidió ayuda para Cúcuta por la crisis de seguridad ('Nos están matando')",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/el-senado/noticias/7688-nos-estan-matando-senador-mejia-pide-ayuda-para-cucuta",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

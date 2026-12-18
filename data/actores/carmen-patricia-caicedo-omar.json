@@ -1,0 +1,217 @@
+{
+  "id": "carmen-patricia-caicedo-omar",
+  "nombre": "Carmen Patricia Caicedo Omar",
+  "cedula": "40926458",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "facebook": "https://www.facebook.com/patriciacaicedoomar/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "facebook",
+        "usuario": "patriciacaicedoomar",
+        "url": "https://www.facebook.com/patriciacaicedoomar/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8060",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "La ficha del Senado solo lista Facebook; no se hallaron otras redes con evidencia."
+  },
+  "resumen": "Administradora pública nacida en Riohacha y con carrera en Santa Marta (Magdalena), hermana del exgobernador Carlos Caicedo. Fue concejal de Santa Marta y gerente de la campaña de Petro en Magdalena en 2022; luego tuvo un papel destacado en la Agencia Nacional de Tierras. Fue la mujer más votada en la consulta interna del Pacto Histórico y es senadora 2026-2030 en la Comisión Quinta; su base está en el Caribe, no en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administración Pública",
+        "institucion": "Escuela Superior de Administración Pública (ESAP)",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Análisis y Gestión Ambiental",
+        "institucion": "Universidad del Norte",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Urbanismo y Desarrollo Territorial",
+        "institucion": "Universidad del Norte",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administradora pública"
+  },
+  "timeline": [
+    {
+      "desde": "2021-06-24",
+      "hasta": "2021-06-24",
+      "cargo": "Director de departamento administrativo",
+      "entidad": "Departamento Administrativo Distrital de Sostenibilidad Ambiental",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2021-10-26",
+      "hasta": "",
+      "cargo": "Director o gerente general de entidad descentralizada",
+      "entidad": "Empresa de Servicios Publicos del Distrito de Santa Marta .",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022",
+      "hasta": "2022",
+      "cargo": "Gerente de la campaña presidencial de Gustavo Petro en Magdalena",
+      "entidad": "Pacto Histórico",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-carmen-patricia-caicedo-omar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "desde": "2024-04-12",
+      "hasta": "",
+      "cargo": "Director general de agencia",
+      "entidad": "Agencia Nacional de Tierras",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senadora de la República 2026-2030 (Comisión Quinta)",
+      "entidad": "Senado de la República (Pacto Histórico)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-carmen-patricia-caicedo-omar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8060&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.elcolombiano.com/colombia/lista-pacto-historico-senado-clanes-elecciones-ND34628140",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Concejal de Santa Marta",
+      "entidad": "Concejo de Santa Marta",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-carmen-patricia-caicedo-omar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Asesora de la dirección general",
+      "entidad": "Agencia Nacional de Tierras",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-carmen-patricia-caicedo-omar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Su inscripción a la Alcaldía de Santa Marta fue anulada por inhabilidad declarada por el CNE",
+      "estado": "decidido (2023)",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-carmen-patricia-caicedo-omar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "titulo": "Señalamientos de prensa sobre apoyo de contratistas de la Agencia Nacional de Tierras a su campaña en la consulta del Pacto Histórico",
+      "estado": "señalamiento periodístico, sin proceso formal conocido",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-carmen-patricia-caicedo-omar/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

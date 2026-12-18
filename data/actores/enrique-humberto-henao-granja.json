@@ -1,0 +1,106 @@
+{
+  "id": "enrique-humberto-henao-granja",
+  "nombre": "Enrique Humberto Henao Granja",
+  "cedula": "71662141",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@ENRIQUEHENAOG",
+        "url": "https://x.com/ENRIQUEHENAOG",
+        "verificada": "probable",
+        "evidencia": "Nombre \"ENRIQUE HENAO\"; bio \"Ingeniero Industrial y Abogado. Candidato a la asamblea de Antioquia partido Nueva Fuerza Democrática con el # 57\" (campaña anterior); sin enlace a la candidatura 2026",
+        "seguidores": 603,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 354,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "La cuenta coincide en nombre y en ser político antioqueño, pero no hay prueba directa de que sea Enrique Humberto Henao Granja."
+  },
+  "resumen": "Fue candidato a la Asamblea de Antioquia en 2019 por el Partido Conservador (3.290 votos). En 2026 fue candidato a la Cámara por Antioquia del Partido Conservador y sacó 2.802 votos, sin curul.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2019",
+      "hasta": "2019-10",
+      "cargo": "Candidato a la Asamblea de Antioquia (no elegido)",
+      "entidad": "Partido Conservador Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.larepublica.co/elecciones-regionales-2019/resultados-asamblea-departamental/antioquia",
+          "medio": "La República",
+          "fecha": "2019-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2026-03",
+      "cargo": "Candidato a la Cámara por Antioquia (no elegido)",
+      "entidad": "Partido Conservador Colombiano",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 2802,
+      "votos_antioquia": 2802,
+      "elegido": false,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "nota": "Sin información pública adicional a 2026-12-10"
+}

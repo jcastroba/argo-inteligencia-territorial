@@ -1,0 +1,162 @@
+{
+  "id": "luis-bernardo-velez-montoya",
+  "nombre": "Luis Bernardo Velez Montoya",
+  "cedula": "70551422",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "COALICIÓN ALIANZA VERDE, EN MARCHA, ASI",
+  "familia_politica": "",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/luisbernardov"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@luisbernardov",
+        "url": "https://x.com/luisbernardov",
+        "verificada": "oficial",
+        "evidencia": "Citada por Pulzo como su cuenta (publicación del 11-ene-2024 incrustada: https://www.pulzo.com/nacion/exconcejales-medellin-se-quedaron-con-iphone-les-pidieron-devolverlos-PP3373731A); nombre \"Luis Bernardo Vélez\", bio \"Médico social\"",
+        "seguidores": 22479,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@luisbernardov",
+        "url": "https://www.instagram.com/luisbernardov/",
+        "verificada": "probable",
+        "evidencia": "Nombre \"Luis Bernardo Vélez\", mismo usuario que su X",
+        "seguidores": 9853,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 37574,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 1599,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Médico, exconcejal de Medellín (tres periodos), exsecretario de Inclusión Social y excandidato a la Alcaldía 2023. @luisbernardovelez (IG) y @luisbernardovm (X) son otras cuentas sin actividad, no se registran."
+  },
+  "resumen": "Exconcejal de Medellín y exsecretario de Inclusión Social y Familia de la ciudad; presidió el Concejo en 2020. Apoyó a Daniel Quintero en 2019 y luego se volvió su crítico; en 2023 fue candidato a la Alcaldía por firmas (Cuidemos Medellín). En 2026 fue candidato a la Cámara por Antioquia en la coalición Alianza Verde-En Marcha con 4.964 votos y no salió elegido.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretario de Inclusión Social y Familia",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/posesion-del-concejo-de-medellin-2020-2023-IC12238761",
+          "medio": "El Colombiano",
+          "fecha": "2020-01"
+        }
+      ]
+    },
+    {
+      "desde": "2020-01-01",
+      "hasta": "2023-12-31",
+      "cargo": "Concejal de Medellín",
+      "entidad": "Concejo de Medellín",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/posesion-del-concejo-de-medellin-2020-2023-IC12238761",
+          "medio": "El Colombiano",
+          "fecha": "2020-01"
+        }
+      ]
+    },
+    {
+      "desde": "2020-01",
+      "hasta": "2020-12",
+      "cargo": "Presidente del Concejo",
+      "entidad": "Concejo de Medellín",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/posesion-del-concejo-de-medellin-2020-2023-IC12238761",
+          "medio": "El Colombiano",
+          "fecha": "2020-01"
+        }
+      ]
+    },
+    {
+      "desde": "2023-07",
+      "hasta": "2023-10",
+      "cargo": "Candidato a la Alcaldía de Medellín (Cuidemos Medellín)",
+      "entidad": "Grupo significativo de ciudadanos",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/medellin/elecciones-2023-luis-bernardo-velez-inscribio-candidatura-a-la-alcaldia-de-medellin-OB22016091",
+          "medio": "El Colombiano",
+          "fecha": "2023-07"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 4964,
+      "votos_antioquia": 4964,
+      "elegido": false,
+      "partido": "COALICIÓN ALIANZA VERDE, EN MARCHA, ASI",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "gestión de Daniel Quintero",
+      "postura": "crítico",
+      "evidencia": "Dijo 'creí en Quintero y me equivoqué'",
+      "fecha": "2021",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/crei-en-quintero-y-me-equivoque-concejal-luis-bernardo-velez-NJ15945954",
+          "medio": "El Colombiano",
+          "fecha": "2021"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

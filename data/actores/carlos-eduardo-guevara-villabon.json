@@ -1,0 +1,284 @@
+{
+  "id": "carlos-eduardo-guevara-villabon",
+  "nombre": "Carlos Eduardo Guevara Villabon",
+  "cedula": "79949863",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "AHORA COLOMBIA",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/carlos_guevara",
+    "instagram": "https://www.instagram.com/carlosedoguevara/",
+    "facebook": "https://www.facebook.com/carlosguevaramira",
+    "tiktok": "https://www.tiktok.com/@carlosguevarasenador",
+    "youtube": "https://www.youtube.com/user/carloseduardoguevara"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@carlos_guevara",
+        "url": "https://x.com/carlos_guevara",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1859)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@carlosedoguevara",
+        "url": "https://www.instagram.com/carlosedoguevara/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1859)",
+        "seguidores": 38000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/carlosedoguevara (og:description; Instagram redondea a K), consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@carlosguevaramira",
+        "url": "https://www.facebook.com/carlosguevaramira",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1859)",
+        "seguidores": 56971,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos de la página de Facebook (carlosguevaramira), consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@carlosguevarasenador",
+        "url": "https://www.tiktok.com/@carlosguevarasenador",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1859)",
+        "seguidores": 7174,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Datos públicos del embed tiktok.com/embed/@carlosguevarasenador (followerCount), consultado 2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "usuario": null,
+        "url": "https://www.youtube.com/user/carloseduardoguevara",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1859)",
+        "seguidores": 2200,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Página pública del canal (https://www.youtube.com/user/carloseduardoguevara), contador de suscriptores, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 3202,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/carlosedoguevara/",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "publicaciones_total": 414,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.youtube.com/user/carloseduardoguevara",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Seguidores en X no medidos (límite de tasa)."
+  },
+  "resumen": "Ingeniero industrial bogotano (1977) y uno de los líderes del partido MIRA, del que fue director nacional entre 2018 y 2022. Fue concejal de Bogotá, representante a la Cámara (2014-2018) y senador desde 2018; en 2026 fue reelegido en la lista de Ahora Colombia para su tercer periodo. Su base es nacional y bogotana; su peso en Antioquia es bajo.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ingeniería Industrial",
+        "institucion": "Universidad Distrital Francisco José de Caldas",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Servicios Públicos",
+        "institucion": "Universidad Externado de Colombia",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Medio Ambiente",
+        "institucion": "Universidad de La Sabana",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Gerencia y Práctica del Desarrollo",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Ingeniero industrial"
+  },
+  "timeline": [
+    {
+      "desde": "2008",
+      "hasta": "2011",
+      "cargo": "Concejal de Bogotá",
+      "entidad": "Concejo de Bogotá",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/carlos-eduardo-guevara/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2014-07-20",
+      "hasta": "2018-07-19",
+      "cargo": "Representante a la Cámara por Bogotá",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/carlos-eduardo-guevara/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2018",
+      "hasta": "2022",
+      "cargo": "Director nacional",
+      "entidad": "Partido MIRA",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/carlos-eduardo-guevara/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senador (dos periodos)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/carlos-eduardo-guevara/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=1859&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2022-02-26",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Sin Entidad",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-07-26",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Senado de la República",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador 2026-2030 (Ahora Colombia), Comisión Sexta",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/carlos-eduardo-guevara/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=1859&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 80840,
+      "votos_antioquia": 292,
+      "elegido": true,
+      "partido": "AHORA COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Gobierno Petro",
+      "postura": "independiente",
+      "evidencia": "Él y su bancada se declararon independientes frente al gobierno",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/carlos-eduardo-guevara/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "tema": "Inteligencia artificial en colegios",
+      "postura": "a favor",
+      "evidencia": "Una de sus banderas para la legislatura 2026-2030",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/carlos-eduardo-guevara/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

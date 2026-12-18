@@ -13,8 +13,8 @@
   ],
   "redes": {
     "x": "",
-    "instagram": "",
-    "facebook": "",
+    "instagram": "https://www.instagram.com/nelsoncarmonalopera/",
+    "facebook": "https://www.facebook.com/NelsonCarmonaL",
     "tiktok": "",
     "youtube": "",
     "web": ""
@@ -65,13 +65,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "CAMARA",
-      "votos": 18142,
+      "votos": 18146,
+      "votos_antioquia": 18146,
       "elegido": false,
+      "partido": "AHORA COLOMBIA",
       "fuentes": [
         {
-          "url": "https://www.registraduria.gov.co/",
-          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
-          "fecha": "2026-03-14"
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -167,5 +169,60 @@
     }
   ],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "facebook",
+        "usuario": "@NelsonCarmonaL",
+        "url": "https://www.facebook.com/NelsonCarmonaL",
+        "verificada": "oficial",
+        "evidencia": "Página 'Nelson Carmona Lopera' que publicó comunicados como alcalde de La Ceja (https://www.facebook.com/NelsonCarmonaL/videos/529625977756631/)",
+        "seguidores": 34247,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/NelsonCarmonaL (metadatos públicos de la página)"
+      },
+      {
+        "red": "instagram",
+        "usuario": "@nelsoncarmonalopera",
+        "url": "https://www.instagram.com/nelsoncarmonalopera/",
+        "verificada": "oficial",
+        "evidencia": "Nombre 'Nelson Carmona Lopera'; bio 'Ex Alcalde La Ceja Antioquia 2020-2023' según resultados de búsqueda",
+        "seguidores": 26000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/nelsoncarmonalopera/ (metadatos públicos del perfil)"
+      },
+      {
+        "red": "x",
+        "usuario": "@NelsonCarmonaL",
+        "url": "https://x.com/NelsonCarmonaL",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Nelson Carmona Lopera', bio 'Abogado, Esp. Derecho Administrativo, Magister Gobierno y Políticas Públicas. Soñar es el inicio, servir es el propósito' (mismo lema que su Facebook)",
+        "seguidores": 3962,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/NELSONCARMONAL (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 4940,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/nelsoncarmonalopera/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "x",
+        "publicaciones_total": 5611,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/NELSONCARMONAL (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Exalcalde de La Ceja 2020-2023. Su página de Facebook publicó como alcalde (p. ej. reporte de COVID-19 en La Ceja) y su Instagram dice 'Ex Alcalde La Ceja Antioquia 2020-2023' (según resultados de búsqueda). Las tres cuentas comparten el lema 'Soñar es el inicio, servir es el propósito'."
+  }
 }

@@ -1,0 +1,146 @@
+{
+  "id": "julio-alberto-elias-vidal",
+  "nombre": "Julio Alberto Elías Vidal",
+  "cedula": "80095045",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/JulioEliasVidal",
+    "instagram": "https://www.instagram.com/julioeliasvidal/",
+    "facebook": "https://www.facebook.com/JulioEliasVidal"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@JulioEliasVidal",
+        "url": "https://x.com/JulioEliasVidal",
+        "verificada": "oficial",
+        "evidencia": "Bio: \"Senador de la República 2022-2026\"; nombre completo; citada en su página de Facebook",
+        "seguidores": 21333,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@julioeliasvidal",
+        "url": "https://www.instagram.com/julioeliasvidal/",
+        "verificada": "oficial",
+        "evidencia": "Nombre completo \"Julio Alberto Elias Vidal\"; Enlazada desde su página de Facebook @JulioEliasVidal (bio: \"Intagram: @JulioEliasVidal / Twitter: @JulioEliasVidal\")",
+        "seguidores": 14000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@JulioEliasVidal",
+        "url": "https://www.facebook.com/JulioEliasVidal",
+        "verificada": "oficial",
+        "evidencia": "Página \"Julio Alberto Elias Vidal, Sahagún\" que enlaza su X e Instagram",
+        "seguidores": 8780,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description de la página pública de Facebook, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 2505,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 1442,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Senador 2022-2026 (Partido de la U), hermano de Bernardo \"Ñoño\" Elías. No figura entre los senadores 2026-2030 en senado.gov.co. Instagram: cifra redondeada (14K) tal como la publica el perfil."
+  },
+  "resumen": "Político de Córdoba del Partido de la U y hermano del exsenador Bernardo «Ñoño» Elías, condenado por el caso Odebrecht. Fue representante por Córdoba (2018-2022) y senador desde octubre de 2022, cuando reemplazó a Berner Zambrano. En 2026 buscó la reelección y no alcanzó la curul (69.737 votos; 2.883 en Antioquia).",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2018",
+      "hasta": "2022",
+      "cargo": "Representante a la Cámara por Córdoba",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/america/colombia/2022/10/27/hermano-de-nono-elias-se-posesiono-como-senador-de-la-republica/",
+          "medio": "Infobae",
+          "fecha": "2022-10-27"
+        }
+      ]
+    },
+    {
+      "desde": "2022-10-26",
+      "hasta": "2026-07-20",
+      "cargo": "Senador de la República (reemplazo de Berner Zambrano)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.noticiasrcn.com/colombia/hermano-del-nono-elias-se-posesiono-como-congresista-432468",
+          "medio": "Noticias RCN",
+          "fecha": "2022-10-26"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 69737,
+      "votos_antioquia": 2883,
+      "elegido": false,
+      "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "control político",
+      "postura": "a favor de fortalecerlo",
+      "evidencia": "Radicó un acto legislativo para modificar el artículo 135 de la Constitución",
+      "fecha": "2025-07",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/content/article/13-senadores/6678-senador-julio-elias-vidal-radica-proyecto-de-acto-legislativo-para-fortalecer-el-control-politico-en-colombia",
+          "medio": "Senado de la República",
+          "fecha": "2025-07"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

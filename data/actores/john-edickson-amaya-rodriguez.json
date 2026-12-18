@@ -1,0 +1,215 @@
+{
+  "id": "john-edickson-amaya-rodriguez",
+  "nombre": "John Edickson Amaya Rodríguez",
+  "cedula": "1053664038",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "ALIANZA POR COLOMBIA",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/JohnAmayaR",
+    "instagram": "https://www.instagram.com/johnamayar/",
+    "tiktok": "https://www.tiktok.com/@johnamayar",
+    "youtube": "https://www.youtube.com/@johnamayar"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@JohnAmayaR",
+        "url": "https://x.com/JohnAmayaR",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7985); bio: 'Senador de la República - Partido Alianza Verde'",
+        "seguidores": 4227,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@johnamayar",
+        "url": "https://www.instagram.com/johnamayar/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7985)",
+        "seguidores": 16000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@johnamayar",
+        "url": "https://www.tiktok.com/@johnamayar",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7985)",
+        "seguidores": 7450,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "usuario": "@johnamayar",
+        "url": "https://www.youtube.com/@johnamayar",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7985)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 1861,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 751,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Sin cuentas oficiales identificadas en esta pasada."
+  },
+  "resumen": "Ingeniero electrónico boyacense (1986), hermano del gobernador de Boyacá Carlos Amaya. Fue secretario de TIC de Boyacá y subdirector de Innovación Digital del Fondo Colombia en Paz en el gobierno Petro. Fue elegido senador 2026-2030 por Alianza por Colombia (Alianza Verde) con más de 100.000 votos; su agenda es conectividad rural y educación. Su base es Boyacá, no Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ingeniería Electrónica",
+        "institucion": "Universidad Pedagógica y Tecnológica de Colombia (UPTC)",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Bases de Datos",
+        "institucion": "Universidad Pedagógica y Tecnológica de Colombia (UPTC)",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Tecnologías de la Información",
+        "institucion": "Universidad Pedagógica y Tecnológica de Colombia (UPTC)",
+        "anio": ""
+      }
+    ],
+    "profesion": "Ingeniero electrónico"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "2022",
+      "cargo": "Secretario de TIC y Gobierno Abierto",
+      "entidad": "Gobernación de Boyacá",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-john-edickson-amaya-rodriguez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7985&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Subdirector de Innovación Digital",
+      "entidad": "Fondo Colombia en Paz",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-john-edickson-amaya-rodriguez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7985&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador 2026-2030 (Alianza por Colombia)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-john-edickson-amaya-rodriguez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7985&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 104892,
+      "votos_antioquia": 814,
+      "elegido": true,
+      "partido": "ALIANZA POR COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Conectividad rural y educación",
+      "postura": "a favor",
+      "evidencia": "Su agenda en el Senado se centra en educación, conectividad, innovación y bienestar campesino",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7985&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "tema": "Elección de rectores de universidades públicas",
+      "postura": "a favor de la elección directa",
+      "evidencia": "Propuso que la comunidad universitaria elija directamente a los rectores",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-john-edickson-amaya-rodriguez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-14"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

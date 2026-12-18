@@ -1,0 +1,118 @@
+{
+  "id": "rawdy-reales-rois",
+  "nombre": "Rawdy Reales Rois",
+  "cedula": "1082930448",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "AHORA COLOMBIA",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@soyrawdy",
+        "url": "https://www.instagram.com/soyrawdy/",
+        "verificada": "probable",
+        "evidencia": "Insignia de verificación, nombre 'El profe Rawdy' y enlace a drrawdy.com; HypeAuditor la atribuye a él. Ningún sitio del partido la enlaza",
+        "seguidores": 326000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '326K' seguidores (cifra redondeada)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": null,
+        "frecuencia": "sin dato",
+        "temas": [
+          "divulgación médica (medicina interna, nutrición)",
+          "cursos y libro propios"
+        ],
+        "fuente": "https://www.eluniversal.com.co/salud/2025/04/09/el-suero-costeno-es-saludable-dr-rawdy-contesta/",
+        "fecha": "2025-04-09"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Médico internista y creador de contenido. El Heraldo (2025-12-11) le atribuye 'más de dos millones de seguidores' sumando plataformas, y El Universal 'más de un millón' (TikTok, Instagram, Facebook); no se desglosa por red. TikTok no verificable (la página no carga). @drrawdy en Instagram (820 seguidores) no parece suya."
+  },
+  "resumen": "Médico internista y endocrinólogo de Valledupar, conocido en redes como 'Dr. Rawdy', con más de nueve millones de seguidores. Fue la apuesta de opinión del Nuevo Liberalismo en la lista al Senado de Ahora Colombia en 2026 y no fue elegido (56.184 votos). Se declaró independiente frente al gobierno Petro.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Medicina",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Medicina Interna",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Endocrinología Clínica",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Médico endocrinólogo"
+  },
+  "timeline": [
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03-08",
+      "cargo": "Candidato al Senado (no elegido)",
+      "entidad": "Coalición Ahora Colombia (Nuevo Liberalismo)",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/rawdy-reales-rois",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 56184,
+      "votos_antioquia": 5006,
+      "elegido": false,
+      "partido": "AHORA COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Reforma a la salud",
+      "postura": "necesaria, con reparos",
+      "evidencia": "La considera necesaria pero critica que el debate se centre en las EPS; propone mejorar condiciones del talento humano en salud",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/rawdy-reales-rois",
+          "medio": "La Silla Vacía (Elecciones 2026)",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

@@ -1,0 +1,158 @@
+{
+  "id": "sara-jimena-castellanos-rodriguez",
+  "nombre": "Sara Jimena Castellanos Rodríguez",
+  "cedula": "1136883919",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "MOVIMIENTO SALVACIÓN NACIONAL",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/sarag12"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@sarag12",
+        "url": "https://x.com/sarag12",
+        "verificada": "oficial",
+        "evidencia": "Biografía: 'Cristiana, Esposa, Mamá de 4, Senadora de la República de Colombia'; citada en hilos sobre su labor como senadora",
+        "seguidores": 57790,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/sarag12 (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@sarag12",
+        "url": "https://www.instagram.com/sarag12/",
+        "verificada": "probable",
+        "evidencia": "Mismo usuario que su X; nombre 'Sara Castellanos Guerra'",
+        "seguidores": 272000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/sarag12/ (metadatos públicos del perfil)"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@saracastellanosguerra",
+        "url": "https://www.tiktok.com/@saracastellanosguerra",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Sara Castellanos'; el perfil la presenta como senadora de Salvación Nacional (según resultado de búsqueda)",
+        "seguidores": 44000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.tiktok.com/@saracastellanosguerra (perfil público)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 7100,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/sarag12 (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 3061,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/sarag12/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "publicaciones_total": 219,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.tiktok.com/@saracastellanosguerra (perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Usa el nombre 'Sara Castellanos' (en Instagram 'Sara Castellanos Guerra', probablemente apellido de casada; no verificado). Senadora de Salvación Nacional, presidenta de la Comisión Tercera (Senado, jul-2026); exconcejal de Bogotá."
+  },
+  "resumen": "Profesional en Gobierno y Relaciones Públicas, hija del pastor César Castellanos (Misión Carismática Internacional) y de la exsenadora Claudia Rodríguez de Castellanos. Fue concejala de Bogotá por el Partido Liberal y en 2026 llegó al Senado por Salvación Nacional con unos 103.800 votos, apoyada por votantes cristianos. Preside la Comisión Tercera del Senado.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Gobierno y Relaciones Públicas",
+        "institucion": "Regent University (Virginia, EE. UU.)",
+        "anio": ""
+      }
+    ],
+    "profesion": "Profesional en Gobierno y Relaciones Públicas"
+  },
+  "timeline": [
+    {
+      "desde": "2020-01-01",
+      "hasta": "2023-12-31",
+      "cargo": "Concejala de Bogotá",
+      "entidad": "Concejo de Bogotá",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/bogota/quien-es-sara-castellanos-cabeza-de-lista-del-partido-liberal-al-concejo-de-bogota-391754",
+          "medio": "El Tiempo",
+          "fecha": "2019"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senadora de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/elecciones-enrique-gomez-centro-democratico-salvacion-nacional-BK34499484",
+          "medio": "El Colombiano",
+          "fecha": "2026-03"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07",
+      "hasta": "",
+      "cargo": "Presidenta de la Comisión Tercera",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/7490-asi-quedo-la-mesa-directiva-de-la-comision-tercera-del-senado-de-la-republica",
+          "medio": "Senado de la República",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 103792,
+      "votos_antioquia": 3737,
+      "elegido": true,
+      "partido": "MOVIMIENTO SALVACIÓN NACIONAL",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

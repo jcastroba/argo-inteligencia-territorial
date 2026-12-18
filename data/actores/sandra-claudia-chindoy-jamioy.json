@@ -1,0 +1,228 @@
+{
+  "id": "sandra-claudia-chindoy-jamioy",
+  "nombre": "Sandra Claudia Chindoy Jamioy",
+  "cedula": "1122783927",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@sandra_chindoy",
+        "url": "https://www.instagram.com/sandra_chindoy/",
+        "verificada": "probable",
+        "evidencia": "Crédito '@sandra_chindoy' en artículo de Radio Nacional",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Activa en X según medios (ataques racistas reportados por RTVC), pero no se confirmó el usuario de X. Expresentadora de RTVC."
+  },
+  "resumen": "Mujer indígena del pueblo Kamëntsá del valle de Sibundoy (Putumayo), licenciada en ciencias sociales y exgobernadora del cabildo Kamëntsá. Fue la primera presentadora indígena de noticias de RTVC. Fue elegida senadora 2026-2030 en la lista cerrada del Pacto Histórico y prioriza un proyecto para proteger los derechos laborales de madres lactantes. No tiene base en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Licenciatura en Ciencias Sociales",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Posgrado en gestión pública",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Licenciada en ciencias sociales; periodista"
+  },
+  "timeline": [
+    {
+      "desde": "2021-02-14",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Instituto Distrital de la Participacion y Accion Comunal",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2021-12-30",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Secretaria Distrital de Mujer",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-08-08",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Sin Entidad",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2022-11-17",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Universidad Nacional de Colombia",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2023-02-28",
+      "hasta": "",
+      "cargo": "Profesional especializado",
+      "entidad": "Superintendencia del Subsidio Familiar",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://canaltrece.com.co/noticias/como-quedo-conformado-el-senado-de-colombia-para-el-periodo-2026-2030/",
+          "medio": "Canal Trece",
+          "fecha": "2026-03"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Gobernadora del Cabildo Kamëntsá",
+      "entidad": "Cabildo Indígena Kamëntsá (Sibundoy)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.diariodelsur.com.co/?p=406264",
+          "medio": "Diario del Sur",
+          "fecha": "2025"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2025",
+      "cargo": "Presentadora de noticias",
+      "entidad": "RTVC",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.diariodelsur.com.co/?p=406264",
+          "medio": "Diario del Sur",
+          "fecha": "2025"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "madres lactantes",
+      "postura": "a favor de proteger sus derechos laborales",
+      "evidencia": "Anunció un proyecto de ley como prioridad de su periodo",
+      "fecha": "2026-08-28",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/el-senado/noticias/7543-la-voz-de-los-pueblos-indigenas-sera-escucha-en-el-senado-de-la-republica-senadora-sandra-chindoy",
+          "medio": "Senado de la República",
+          "fecha": "2026-08-28"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Solicitud ante el CNE para revocar su inscripción por presunta doble militancia; presentó tutela con Carolina Corcho contra el CNE y fue elegida",
+      "estado": "sin decisión pública conocida",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/IMG/pdf/20260220_auto_18_02_2026_exp_cne_e_dg_2026_005231_1.pdf",
+          "medio": "CNE / Registraduría",
+          "fecha": "2026-02-20"
+        },
+        {
+          "url": "https://radionacional.co/actualidad/judicial/sandra-chindoy-y-carolina-corcho-tutela-contra-el-cne",
+          "medio": "Radio Nacional",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

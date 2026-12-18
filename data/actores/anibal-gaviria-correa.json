@@ -11,7 +11,7 @@
     "05"
   ],
   "redes": {
-    "x": "",
+    "x": "https://x.com/AnibalGaviria",
     "instagram": "",
     "facebook": "",
     "tiktok": "",
@@ -1690,5 +1690,32 @@
       ]
     }
   ],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@AnibalGaviria",
+        "url": "https://x.com/AnibalGaviria",
+        "verificada": "oficial",
+        "evidencia": "Bio: 'Gobernador de Antioquia 2004-2007 / 2020-2023, Alcalde de Medellín 2012-2015'; cuenta citada por medios; activa desde 2009",
+        "seguidores": 322166,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 21515,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram/Facebook no confirmados en esta pasada (@anibalgaviria en IG es otra persona, 140 seguidores)."
+  }
 }

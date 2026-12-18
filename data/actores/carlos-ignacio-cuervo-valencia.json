@@ -1,0 +1,116 @@
+{
+  "id": "carlos-ignacio-cuervo-valencia",
+  "nombre": "Carlos Ignacio Cuervo Valencia",
+  "cedula": "70084417",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "CREEMOS",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@carlosignaciocuervo",
+        "url": "https://www.instagram.com/carlosignaciocuervo/",
+        "verificada": "probable",
+        "evidencia": "Nombre de perfil \"Carlos Ignacio Cuervo Valencia\" coincide exactamente con nombre y apellidos, pero sin enlace oficial ni actividad que lo vincule a la candidatura",
+        "seguidores": 3,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 0,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Perfil de Instagram prácticamente vacío (0 publicaciones); podría ser personal o un homónimo. Candidato/a a la Cámara por Antioquia 2026 según El Colombiano (https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154)."
+  },
+  "resumen": "Carlos Ignacio Cuervo Valencia fue candidato a la Cámara de Representantes por Antioquia en 2026 en la lista de Creemos (renglón 110) y no resultó elegido; según el escrutinio de la Registraduría obtuvo 5.986 votos. No se halló más información pública sobre su trayectoria.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2024-10-03",
+      "hasta": "",
+      "cargo": "Gerente empresa social del estado",
+      "entidad": "Empresa Social del Estado Hospital Carisma",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2024-12-11",
+      "hasta": "2024-12-11",
+      "cargo": "Subsecretario de despacho",
+      "entidad": "Gobernación de Antioquia",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03-08",
+      "cargo": "Candidato a la Cámara por Antioquia (renglón 110)",
+      "entidad": "Creemos",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 5986,
+      "votos_antioquia": 5986,
+      "elegido": false,
+      "partido": "CREEMOS",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "nota": "Sin información pública adicional a 2026-12-10",
+  "actualizado": "2026-12-10"
+}

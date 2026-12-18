@@ -1,0 +1,201 @@
+{
+  "id": "deisy-johana-osorio-marquez",
+  "nombre": "Deisy Johana Osorio Márquez",
+  "cedula": "1123998350",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/JohanaOsorioM_"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@JohanaOsorioM_",
+        "url": "https://x.com/JohanaOsorioM_",
+        "verificada": "oficial",
+        "evidencia": "Nombre 'Johana Osorio Senadora' y biografía 'Senadora de la República por el Pacto Histórico, Maicaera'",
+        "seguidores": 6441,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/JohanaOsorioM_ (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@johanaosoriom_",
+        "url": "https://www.instagram.com/johanaosoriom_/",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Johana Osorio' y mismo usuario que su X",
+        "seguidores": 11000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/johanaosoriom_/ (metadatos públicos del perfil)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 3280,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/JohanaOsorioM_ (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 1062,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/johanaosoriom_/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Usa el nombre 'Johana Osorio'. La bio de X la ubica en Maicao, coherente con La Silla Vacía (dirigente de La Guajira, excandidata al Concejo de Maicao). Descartado: @johanaosoriom en Instagram ('Johana Osorio Morales', homónima)."
+  },
+  "resumen": "Dirigente de La Guajira, líder del sector de mujeres de Colombia Humana y heredera política de la exsenadora Gloria Flórez. En 2023 aspiró sin éxito al Concejo de Maicao y en 2026 llegó al Senado en la lista del Pacto Histórico (Comisión Tercera). No tiene base electoral conocida en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Contaduría Pública (cursó estudios; sin registro de título)",
+        "institucion": "Universidad San Jorge del Cesar",
+        "anio": ""
+      }
+    ],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2024-04-09",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Alcaldía de Maicao",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2024-10-15",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Ministerio de las Culturas las Artes y los Saberes",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2025-01-07",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Agencia del Inspector General de Tributos Rentas y Contribuciones Parafiscales",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2025-04-15",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Senado de la República",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senadora 2026-2030 (Pacto Histórico), Comisión Tercera",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-deisy-johana-osorio-marquez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-09"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Asesora de la comisión para el restablecimiento de relaciones con Venezuela",
+      "entidad": "Senado de la República",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-deisy-johana-osorio-marquez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-09"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Líder del sector de mujeres",
+      "entidad": "Colombia Humana",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-deisy-johana-osorio-marquez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-09"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

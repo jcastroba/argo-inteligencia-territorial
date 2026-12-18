@@ -11,7 +11,7 @@ export default function Medios({ mun, actor, max = 8 }) {
   const temas = Object.entries(res?.temas || {}).sort((a, b) => b[1] - a[1]).slice(0, 5)
   return (
     <div className="panel">
-      <p className="eyebrow">Lo que dicen los medios (30 días)</p>
+      <p className="eyebrow">Lo que dicen los medios ({m.dias || 30} días)</p>
       {temas.length > 0 && <div className="row small" style={{ marginBottom: 8 }}>{temas.map(([t, n]) => <span key={t} className="chip">{t} · {n}</span>)}</div>}
       {res?.tono && <p className="small muted">Tono: {Object.entries(res.tono).map(([t, n]) => `${t} ${n}`).join(' · ')}</p>}
       {items.slice(0, max).map(i => (
@@ -21,7 +21,7 @@ export default function Medios({ mun, actor, max = 8 }) {
         </div>
       ))}
       {!items.length && <p className="small muted">Sin notas recientes.</p>}
-      <p className="src">Google News RSS · generado {m.generado?.slice(0, 10)} · tono y tema por reglas de palabras clave (heurístico).</p>
+      <p className="src">Fuentes: {m.fuentes || 'Google News'}. Actualizado el {m.generado?.slice(0, 10)}. Solo se cuentan notas cuyo título nombra al actor o al municipio; el tono y el tema son una clasificación automática aproximada.</p>
     </div>
   )
 }

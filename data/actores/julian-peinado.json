@@ -1,0 +1,167 @@
+{
+  "id": "julian-peinado",
+  "nombre": "Julián Peinado",
+  "alias": [
+    "Julián Peinado"
+  ],
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exrepresentante a la Cámara por Antioquia",
+  "partido": "Partido Liberal",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/JulianPeinadoR",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Representante liberal por Antioquia entre 2018 y 2026, ficha del grupo de Héctor Londoño en Envigado. La Fiscalía pidió a la Corte Suprema investigarlo en el caso UNGRD, que él niega. En 2026 su grupo pasó la posta a Santiago Montoya (Senado) y Camilo Gómez (Cámara).",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2018-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Representante a la Cámara por Antioquia (reelegido en 2022)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/corrupcion-ungrd-julian-peinado-LI24977729",
+          "medio": "El Colombiano",
+          "fecha": "2024-07-12"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [
+    {
+      "con": "hector-londono",
+      "tipo_entidad": "persona",
+      "relacion": "padrino_politico",
+      "detalle": "Jefe del grupo liberal de Envigado al que pertenece",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-montoya-montoya/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "con": "santiago-montoya-montoya",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Montoya lo apoyó en 2018 y lo relevó como carta del grupo",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-santiago-montoya-montoya/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "con": "camilo-andres-gomez-mosquera",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Gómez lo reemplaza en la Cámara",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-camilo-andres-gomez-mosquera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-17"
+        }
+      ]
+    }
+  ],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Caso UNGRD",
+      "detalle": "La Fiscalía pidió a la Corte Suprema investigarlo con base en declaraciones de Olmedo López y Sneyder Pinilla; él lo llamó un montaje y en indagatoria guardó silencio",
+      "estado": "en investigación",
+      "fecha": "2024-12",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/corrupcion-ungrd-julian-peinado-LI24977729",
+          "medio": "El Colombiano",
+          "fecha": "2024-07-12"
+        },
+        {
+          "url": "https://www.elespectador.com/judicial/caso-ungrd-congresista-julian-peinado-citado-por-la-corte-suprema-guardo-silencio-noticias-hoy/",
+          "medio": "El Espectador",
+          "fecha": "2024-12"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@JulianPeinadoR",
+        "url": "https://x.com/JulianPeinadoR",
+        "verificada": "oficial",
+        "evidencia": "Bio: 'Congresista gracias al apoyo de 83.214 antioqueños. #Liberal'; activa desde 2015",
+        "seguidores": 5983,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://api.vxtwitter.com/JulianPeinadoR",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@julianpeinador",
+        "url": "https://www.instagram.com/julianpeinador/",
+        "verificada": "probable",
+        "evidencia": "Nombre de perfil 'Julián Peinado R', mismo usuario que su X",
+        "seguidores": 15000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/julianpeinador/ (og:description del perfil público)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 5141,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://api.vxtwitter.com/JulianPeinadoR",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 1022,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://www.instagram.com/julianpeinador/ (og:description del perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "@JulianPeinado en X es un homónimo (152 seguidores, perfil de datos). Bio de X aún lo presenta como congresista (periodo terminó en 2026)."
+  },
+  "origen": "figuras_clave"
+}

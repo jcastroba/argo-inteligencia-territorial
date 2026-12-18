@@ -1,0 +1,113 @@
+{
+  "id": "maria-nohemi-arboleda-arango",
+  "nombre": "María Nohemí Arboleda Arango",
+  "cedula": "43022252",
+  "tipo": "persona",
+  "rol_actual": "Ministra de Minas y Energía",
+  "partido": "Sin partido (perfil técnico)",
+  "familia_politica": "",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Ingeniera electricista que hizo su carrera en ISA y XM, filial de ISA con sede en Medellín, de la que fue gerente general desde 2016. Es ministra de Minas y Energía desde agosto de 2026. Pesa en las regionales de Antioquia 2027 por la agenda: Hidroituango, energía y minería ilegal en el Bajo Cauca y el Nordeste. Su lugar de nacimiento no está verificado.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ingeniería Eléctrica",
+        "institucion": "Universidad Nacional de Colombia",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría y especialización en Transmisión y Distribución Eléctrica",
+        "institucion": "Universidad Pontificia Bolivariana",
+        "anio": ""
+      }
+    ],
+    "profesion": "Ingeniera electricista"
+  },
+  "timeline": [
+    {
+      "desde": "2016-03",
+      "hasta": "2026",
+      "cargo": "Gerente general",
+      "entidad": "XM S.A. E.S.P. (grupo ISA)",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/maria-nohemi-arboleda-nueva-ministra-de-minas-gobierno-de-la-espriella/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-07-13"
+        }
+      ]
+    },
+    {
+      "desde": "2026-08-07",
+      "hasta": "",
+      "cargo": "Ministra de Minas y Energía",
+      "entidad": "Ministerio de Minas y Energía",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/maria-nohemi-arboleda-nueva-ministra-de-minas-gobierno-de-la-espriella/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-07-13"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2016-03",
+      "cargo": "Gerente del Centro Nacional de Despacho; directora de Transacciones del Mercado, de Transacciones Comerciales y de Planeación de la Operación",
+      "entidad": "ISA / XM",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/maria-nohemi-arboleda-nueva-ministra-de-minas-gobierno-de-la-espriella/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-07-13"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "relaciones": [
+    {
+      "con": "Abelardo de la Espriella",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "La designó ministra de Minas y Energía",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/maria-nohemi-arboleda-nueva-ministra-de-minas-gobierno-de-la-espriella/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-07-13"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "No se halló cuenta de redes verificable."
+  },
+  "origen": "gobierno_nacional.csv"
+}

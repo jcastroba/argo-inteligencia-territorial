@@ -1,0 +1,352 @@
+{
+  "id": "abelardo-de-la-espriella",
+  "nombre": "Abelardo Gabriel de la Espriella Otero",
+  "alias": [
+    "Abelardo de la Espriella",
+    "Abelardo",
+    "De la Espriella"
+  ],
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Presidente de la República (2026-2030)",
+  "partido": "Defensores de la Patria",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/ABDELAESPRIELLA",
+    "instagram": "https://www.instagram.com/tigredelaespriella/",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "https://www.youtube.com/channel/UCZZLf7AbWRJd9OpISiVFtfw",
+    "web": ""
+  },
+  "resumen": "Abogado y fundador del movimiento Defensores de la Patria, presidente de Colombia desde el 7 de agosto de 2026. Antioquia fue su mayor bastión: en segunda vuelta sacó 2.185.834 votos (64,4 %) en el departamento. Creemos de Federico Gutiérrez lo apoyó desde enero de 2026 y varios antioqueños entraron a su gobierno; para 2027 la duda es si su partido absorbe a Creemos y cómo se reparte la derecha con el Centro Democrático.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Abogado",
+        "institucion": "Universidad Sergio Arboleda",
+        "anio": "2000"
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2024",
+      "hasta": "",
+      "cargo": "Fundador",
+      "entidad": "Defensores de la Patria",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Abelardo_de_la_Espriella",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-08-07",
+      "hasta": "",
+      "cargo": "Presidente de la República",
+      "entidad": "Presidencia de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Abelardo_de_la_Espriella",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.eltiempo.com/colombia/medellin/antioquia-ratifico-su-tendencia-de-voto-hacia-abelardo-de-la-espriella-en-la-segunda-vuelta-presidencial-asi-votaron-los-paisas-3565921",
+          "medio": "El Tiempo",
+          "fecha": "2026-06-21"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "alianzas con partidos tradicionales",
+      "postura": "en contra",
+      "evidencia": "Rechazó públicamente una alianza con Julián Bedoya y Renovación Liberal",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://cambiocolombia.com/asi-fue-la-rencilla-entre-abelardo-de-la-espriella-y-julian-bedoya-por-el-acercamiento-de-renovacion-liberal/",
+          "medio": "Cambio",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [
+    {
+      "con": "federico-gutierrez-zuluaga",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Creemos respaldó su candidatura desde enero de 2026",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/medellin/federico-gutierrez-creemos-apoyara-la-candidatura-presidencial-de-abelardo-de-la-espriella-GJ32911676",
+          "medio": "El Colombiano",
+          "fecha": "2026-01-27"
+        },
+        {
+          "url": "https://www.elcolombiano.com/medellin/dilema-creemos-elecciones-de-2027-HC42159608",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "con": "andres-julian-rendon-cardona",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Rendón celebró su elección y le ofreció el Palacio Rafael Uribe Uribe como sede alterna de la Presidencia",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/medellin/2026/06/21/colombia-se-salvo-gobernador-de-antioquia-celebro-la-eleccion-de-abelardo-de-la-espriella-como-presidente-electo/",
+          "medio": "Publimetro",
+          "fecha": "2026-06-21"
+        },
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "con": "gustavo-petro-urrego",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Petro pidió su renuncia; su Gobierno pidió a X suspender la cuenta de Petro",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/en-vivo/mintic-le-pide-a-x-suspender-la-cuenta-de-gustavo-petro/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "con": "ivan-cepeda-castro",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Su contendor en la segunda vuelta de 2026",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/colombia/medellin/antioquia-ratifico-su-tendencia-de-voto-hacia-abelardo-de-la-espriella-en-la-segunda-vuelta-presidencial-asi-votaron-los-paisas-3565921",
+          "medio": "El Tiempo",
+          "fecha": "2026-06-21"
+        }
+      ]
+    },
+    {
+      "con": "jose-manuel-restrepo-abondano",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Su fórmula vicepresidencial",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Abelardo_de_la_Espriella",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "con": "juliana-gutierrez-zuluaga",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "La nombró ministra del Deporte",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "con": "paola-andrea-holguin-moreno",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "La designó ministra de Cultura",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "con": "carlos-andres-rios-puerta",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Lo designó secretario general de la Presidencia",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/politica-paisas-gabinete-abelardo-de-la-espriella-presidente-patria-milagro-KC39084860",
+          "medio": "El Colombiano",
+          "fecha": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "con": "julian-bedoya",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Rechazó en público una alianza con él y con Renovación Liberal",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://cambiocolombia.com/asi-fue-la-rencilla-entre-abelardo-de-la-espriella-y-julian-bedoya-por-el-acercamiento-de-renovacion-liberal/",
+          "medio": "Cambio",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Clientes polémicos como abogado",
+      "detalle": "Defendió a David Murcia Guzmán (DMG) y fue abogado de Alex Saab entre 2013 y 2019; la Fiscalía lo exoneró en un caso de 2018 ligado al operativo contra Saab",
+      "estado": "sin proceso abierto conocido",
+      "fecha": "2013-2019",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Abelardo_de_la_Espriella",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@ABDELAESPRIELLA",
+        "url": "https://x.com/ABDELAESPRIELLA",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q137204778, https://www.wikidata.org/wiki/Q137204778); bio: 'Presidente de la República de Colombia'",
+        "seguidores": 605811,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://api.vxtwitter.com/ABDELAESPRIELLA",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@tigredelaespriella",
+        "url": "https://www.instagram.com/tigredelaespriella/",
+        "verificada": "oficial",
+        "evidencia": "Presidencia anunció el 3-dic-2026 (@infopresidencia) que adopta @tigredelaespriella como usuario oficial en redes; Portafolio: https://www.portafolio.co/economia/gobierno/de-la-espriella-consolida-su-marca-digital-y-adopta-tigredelaespriella-como-usuario-oficial-en-redes-sociales-507673; nombre de perfil 'ABELARDO DE LA ESPRIELLA'",
+        "seguidores": 4000000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/tigredelaespriella/ (og:description del perfil público)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "DELAESPRIELLAstyle",
+        "url": "https://www.facebook.com/DELAESPRIELLAstyle",
+        "verificada": "probable",
+        "evidencia": "Registrada en Wikidata (Q137204778, https://www.wikidata.org/wiki/Q137204778); registro previo al cambio de usuario del 3-dic-2026, puede haber migrado a tigredelaespriella",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@delaespriella_style",
+        "url": "https://www.tiktok.com/@delaespriella_style",
+        "verificada": "probable",
+        "evidencia": "Registrada en Wikidata (Q137204778, https://www.wikidata.org/wiki/Q137204778); registro previo al cambio de usuario del 3-dic-2026",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "UCZZLf7AbWRJd9OpISiVFtfw",
+        "url": "https://www.youtube.com/channel/UCZZLf7AbWRJd9OpISiVFtfw",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q137204778, https://www.wikidata.org/wiki/Q137204778)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 6747,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://api.vxtwitter.com/ABDELAESPRIELLA",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 1445,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://www.instagram.com/tigredelaespriella/ (og:description del perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [
+      {
+        "red": "x",
+        "fecha": "2026-11-07",
+        "descripcion": "Mensaje de respaldo al director del Dapre Carlos Ríos tras hallazgo de tres personas con antecedentes en su casa ('quien se mete con Carlos Ríos se mete con el Presidente')",
+        "url": "https://minuto60.com/politica/espriella-lanza-advertencia-tras-caso-carlos-rios-dapre/18517"
+      },
+      {
+        "red": "x",
+        "fecha": "2026-12-03",
+        "descripcion": "Comunicado de Presidencia: adopta @tigredelaespriella como usuario oficial unificado",
+        "url": "https://www.lasillavacia.com/en-vivo/tigredelaespriella-el-presidente-unifica-su-marca-en-redes/"
+      }
+    ],
+    "nota": "Presidente de la República desde ago-2026. @delaespriella_style ya no responde en Instagram (migrado a @tigredelaespriella). En X sigue @ABDELAESPRIELLA (X limita usuarios a 15 caracteres). Cifra de IG redondeada por Instagram ('4M')."
+  },
+  "origen": "figuras_clave"
+}

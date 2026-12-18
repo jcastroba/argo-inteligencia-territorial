@@ -30,11 +30,11 @@
     "05885"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
+    "x": "https://x.com/GermanBlancoA",
+    "instagram": "https://www.instagram.com/germanblancoalvarez/",
+    "facebook": "https://www.facebook.com/germanblancoa",
     "tiktok": "",
-    "youtube": "",
+    "youtube": "https://www.youtube.com/channel/UCiKp8rnp5VK044w0ADqs3yA",
     "web": ""
   },
   "resumen": "Abogado de Medellín, nacido en 1965. Es un conservador de carrera: diputado (2001-2007), representante a la Cámara (2010-2022), presidente de la Cámara (2020-2021) y senador (2022-2026), donde presidió la Comisión Primera en 2023-2024 en una derrota para el gobierno. Lidera el grupo 'Consenso'. En 2026 no alcanzó curul: quedó en el puesto 13 de la lista, que obtuvo 10 curules. Gana en 21 municipios, sobre todo del Occidente, el Norte y el Nordeste. Limitaciones: Cuentas Claras: no se consultaron donantes (la plataforma del CNE no permite consulta pública automatizada); financiación pendiente. El listado de proyectos en Congreso Visible no se desglosó.",
@@ -136,6 +136,21 @@
           "fecha": "2023"
         }
       ]
+    },
+    {
+      "desde": "2022-07-18",
+      "hasta": "2022-07-18",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Sin Entidad",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
     }
   ],
   "electoral": [
@@ -155,13 +170,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "SENADO",
-      "votos": 56734,
+      "votos": 56923,
+      "votos_antioquia": 36187,
       "elegido": false,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
       "fuentes": [
         {
           "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
-          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
-          "fecha": "2026-03"
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -251,5 +268,70 @@
       ]
     }
   ],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@GermanBlancoA",
+        "url": "https://x.com/GermanBlancoA",
+        "verificada": "oficial",
+        "evidencia": "Bio: 'Ex-Congresista Conservador, Abogado, Psicólogo...'; usuario coincide con su Facebook 'germanblancoa' enlazado desde camara.gov.co",
+        "seguidores": 9161,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "facebook",
+        "usuario": "germanblancoa",
+        "url": "https://www.facebook.com/germanblancoa",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/german-alcides-blanco-alvarez/)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@germanblancoalvarez",
+        "url": "https://www.instagram.com/germanblancoalvarez/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/german-alcides-blanco-alvarez/)",
+        "seguidores": 13000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "usuario": "channel/UCiKp8rnp5VK044w0ADqs3yA",
+        "url": "https://www.youtube.com/channel/UCiKp8rnp5VK044w0ADqs3yA",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/representantes/german-alcides-blanco-alvarez/)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 18050,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 1465,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Exsenador 2022-2026 no reelegido; bio de X ya dice Ex-Congresista. Cifra IG redondeada (13K)."
+  }
 }

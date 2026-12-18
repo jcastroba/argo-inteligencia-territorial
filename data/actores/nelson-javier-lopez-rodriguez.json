@@ -1,0 +1,259 @@
+{
+  "id": "nelson-javier-lopez-rodriguez",
+  "nombre": "Nelson Javier López Rodríguez",
+  "cedula": "91480445",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/nelsonlopez01",
+    "facebook": "https://www.facebook.com/Nelsonjalopez",
+    "instagram": "https://www.instagram.com/nelsonjalopez/",
+    "tiktok": "https://www.tiktok.com/@nelsonjalopez",
+    "youtube": "https://www.youtube.com/@nelsonjalopez"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@nelsonlopez01",
+        "url": "https://x.com/nelsonlopez01",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7969)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "@Nelsonjalopez",
+        "url": "https://www.facebook.com/Nelsonjalopez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7969)",
+        "seguidores": 7235,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/Nelsonjalopez (metadatos públicos de la página)"
+      },
+      {
+        "red": "instagram",
+        "usuario": "@nelsonjalopez",
+        "url": "https://www.instagram.com/nelsonjalopez/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7969)",
+        "seguidores": 9474,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/nelsonjalopez/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@nelsonjalopez",
+        "url": "https://www.tiktok.com/@nelsonjalopez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7969)",
+        "seguidores": 1388,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.tiktok.com/@nelsonjalopez (perfil público)"
+      },
+      {
+        "red": "youtube",
+        "usuario": "@nelsonjalopez",
+        "url": "https://www.youtube.com/@nelsonjalopez",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7969)",
+        "seguidores": 40,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.youtube.com/@nelsonjalopez (perfil público) — cifra redondeada tal como la muestra la plataforma"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 204,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/nelsonjalopez/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "publicaciones_total": 48,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.tiktok.com/@nelsonjalopez (perfil público)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "publicaciones_total": 5,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.youtube.com/@nelsonjalopez (perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Sin cifra de seguidores en: x (X: el servicio de consulta pública devolvió límite de solicitudes el 2026-12-10; otras: perfil no devolvió metadatos públicos, posible cambio de usuario o cuenta privada)."
+  },
+  "resumen": "Administrador de empresas nacido en Güepsa (Santander). Ha ocupado cargos en Santander: Banco Inmobiliario de Floridablanca, Tránsito y Control Interno de Girón y la Secretaría de Hacienda departamental. Es tío del exgobernador Didier Tavera y ficha de ese grupo político; llegó al Senado 2026-2030 por Cambio Radical (Comisión Sexta). Su base es Santander; en Antioquia su votación es mínima.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administración de Empresas",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Gerencia Pública",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administrador de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "2023-08-29",
+      "hasta": "",
+      "cargo": "Profesional especializado",
+      "entidad": "Unidad de Servicios Penitenciarios y Carcelarios",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2024-02-12",
+      "hasta": "2025-03-08",
+      "cargo": "Director administrativo o financiero o técnico u operativo",
+      "entidad": "Gobernación de Santander",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030 (Comisión Sexta)",
+      "entidad": "Senado de la República (Cambio Radical)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7969&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-nelson-lopez-rodriguez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Director",
+      "entidad": "Banco Inmobiliario de Floridablanca",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7969&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-nelson-lopez-rodriguez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretario de Tránsito de Girón",
+      "entidad": "Alcaldía de Girón",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-nelson-lopez-rodriguez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Funcionario de Control Interno",
+      "entidad": "Alcaldía de Girón",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7969&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Funcionario de la Secretaría de Hacienda",
+      "entidad": "Gobernación de Santander",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7969&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-nelson-lopez-rodriguez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 71056,
+      "votos_antioquia": 329,
+      "elegido": true,
+      "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

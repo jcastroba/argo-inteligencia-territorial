@@ -1,0 +1,1116 @@
+[
+ {
+  "nombre": "Julio Alberto Elias Vidal",
+  "cedula": "80095045",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@JulioEliasVidal",
+    "url": "https://x.com/JulioEliasVidal",
+    "verificada": "oficial",
+    "evidencia": "Bio: \"Senador de la República 2022-2026\"; nombre completo; citada en su página de Facebook",
+    "seguidores": 21333,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@julioeliasvidal",
+    "url": "https://www.instagram.com/julioeliasvidal/",
+    "verificada": "oficial",
+    "evidencia": "Nombre completo \"Julio Alberto Elias Vidal\"; Enlazada desde su página de Facebook @JulioEliasVidal (bio: \"Intagram: @JulioEliasVidal / Twitter: @JulioEliasVidal\")",
+    "seguidores": 14000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@JulioEliasVidal",
+    "url": "https://www.facebook.com/JulioEliasVidal",
+    "verificada": "oficial",
+    "evidencia": "Página \"Julio Alberto Elias Vidal, Sahagún\" que enlaza su X e Instagram",
+    "seguidores": 8780,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description de la página pública de Facebook, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 2505,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 1442,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Senador 2022-2026 (Partido de la U), hermano de Bernardo \"Ñoño\" Elías. No figura entre los senadores 2026-2030 en senado.gov.co. Instagram: cifra redondeada (14K) tal como la publica el perfil."
+ },
+ {
+  "nombre": "Juan Carlos Wills Ospina",
+  "cedula": "5820507",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@juanchowills",
+    "url": "https://x.com/juanchowills",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial de la Cámara (https://www.camara.gov.co/representantes/juan-carlos-wills-ospina); bio actual: \"Magistrado CNE, Ex Representante a la Cámara\"",
+    "seguidores": 6275,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@juanchowills",
+    "url": "https://www.instagram.com/juanchowills/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial de la Cámara (https://www.camara.gov.co/representantes/juan-carlos-wills-ospina)",
+    "seguidores": 12000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@JuanCWills",
+    "url": "https://www.facebook.com/JuanCWills",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial de la Cámara (https://www.camara.gov.co/representantes/juan-carlos-wills-ospina)",
+    "seguidores": 7904,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description de la página pública de Facebook, consultado 2026-12-10"
+   },
+   {
+    "red": "youtube",
+    "usuario": "@juancarloswillsospina7397",
+    "url": "https://www.youtube.com/@juancarloswillsospina7397",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial de la Cámara (https://www.camara.gov.co/representantes/juan-carlos-wills-ospina)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 6820,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 2590,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Representante a la Cámara por Bogotá 2018-2026 (conservador). Su bio de X lo presenta como magistrado del CNE (dato de la propia cuenta, no verificado aparte). Instagram: cifra redondeada (12K)."
+ },
+ {
+  "nombre": "Carlos Hernan Rodriguez Naranjo",
+  "cedula": "94450276",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@CarlosHernanRN",
+    "url": "https://x.com/CarlosHernanRN",
+    "verificada": "probable",
+    "evidencia": "Nombre completo \"Carlos Hernán Rodríguez Naranjo\" en la cuenta; bio \"Abogado. Contá Conmigo\"; sin enlace oficial hallado",
+    "seguidores": 775,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@carloshernanrodriguezn",
+    "url": "https://www.instagram.com/carloshernanrodriguezn/",
+    "verificada": "probable",
+    "evidencia": "Nombre completo \"Carlos Hernán Rodríguez Naranjo\"; sin enlace oficial hallado",
+    "seguidores": 3889,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 302,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 227,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Exconcejal de Cali, dirigente de Cambio Radical en el Valle; según Occidente obtuvo ~62.910 votos al Senado 2026 sin curul (https://occidente.co/politica/graffiti/liderazgo-politico-carlos-hernan-rodriguez-valle/). No confundir con Carlos Hernán Rodríguez Becerra (excontralor)."
+ },
+ {
+  "nombre": "Beatriz Lorena Rios Cuellar",
+  "cedula": "60367488",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@LorenaRiosC",
+    "url": "https://x.com/LorenaRiosC",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4472&view=page); bio \"Ex Senadora de la República\"",
+    "seguidores": 7586,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@lorenarioscuellar",
+    "url": "https://www.instagram.com/lorenarioscuellar/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4472&view=page)",
+    "seguidores": 14000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@lorenariosc",
+    "url": "https://www.facebook.com/lorenariosc",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4472&view=page); bio \"Senadora 2022-2026\"",
+    "seguidores": 22802,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description de la página pública de Facebook, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 4736,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 1059,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Senadora 2022-2026 (Colombia Justa Libres), n.º 2 de la lista Cambio Radical-ALMA 2026; no figura entre los senadores 2026-2030. Instagram: cifra redondeada (14K)."
+ },
+ {
+  "nombre": "Yonatan Botero Alzate",
+  "cedula": "98763796",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "No se halló ninguna cuenta ni mención en medios que permita identificarlo; @yonatanbotero en Instagram (1 seguidor, 0 publicaciones) no tiene evidencia de ser él."
+ },
+ {
+  "nombre": "Fabian De Jesus Higinio Giraldo",
+  "cedula": "70326861",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@fabianhiginio",
+    "url": "https://www.instagram.com/fabianhiginio/",
+    "verificada": "probable",
+    "evidencia": "Nombre de perfil \"Fabian Higinio G.\" coincide con nombre y apellidos; sin enlace oficial hallado",
+    "seguidores": 3794,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 172,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "No se hallaron menciones en medios de su candidatura. @FabianHiginio en X existe pero está vacía (0 tweets), no se registra."
+ },
+ {
+  "nombre": "Jonathan Ferney Pulido Hernandez",
+  "cedula": "1095927582",
+  "actor_id": "jonathan-ferney-pulido-hernandez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@JotaPeHernandez",
+    "url": "https://x.com/JotaPeHernandez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329)",
+    "seguidores": 203063,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@jotapehernandez",
+    "url": "https://www.instagram.com/jotapehernandez/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329)",
+    "seguidores": 830000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/jotapehernandez/ (metadatos públicos del perfil)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@JotaPeHernandez",
+    "url": "https://www.facebook.com/JotaPeHernandez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329)",
+    "seguidores": 2448608,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/JotaPeHernandez (metadatos públicos de la página)"
+   },
+   {
+    "red": "youtube",
+    "usuario": null,
+    "url": "https://www.youtube.com/c/JotaPeHernandez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329)",
+    "seguidores": 1250000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.youtube.com/c/JotaPeHernandez (perfil público)"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@jotapehernandez",
+    "url": "https://www.tiktok.com/@jotapehernandez",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=4329); insignia de verificación en TikTok",
+    "seguidores": 2000000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.tiktok.com/@jotapehernandez (perfil público)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 747,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/jotapehernandez/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "youtube",
+    "publicaciones_total": 630,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.youtube.com/c/JotaPeHernandez (perfil público)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "publicaciones_total": 671,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.tiktok.com/@jotapehernandez (perfil público)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "x",
+    "publicaciones_total": 36674,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Exyoutuber; su mayor audiencia está en Facebook y TikTok. Asuntos Legales (13-mar-2025) lo reportó como el político con más seguidores en TikTok (1,3 M). Cuenta de TikTok con insignia de verificación. Senador reelegido 2026-2030."
+ },
+ {
+  "nombre": "Sara Jaramillo Gallego",
+  "cedula": "43222050",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "No se halló cuenta identificable; los perfiles @sarajaramillog (IG \"Sara Jaramillo Gutiérrez\" y X vacía) son homónimos."
+ },
+ {
+  "nombre": "Juan Diego Muñoz Cossio",
+  "cedula": "98712136",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@juandiegomunozc",
+    "url": "https://www.instagram.com/juandiegomunozc/",
+    "verificada": "probable",
+    "evidencia": "Nombre de perfil \"Juan Diego Muñoz Cossio\" (coincidencia exacta), pero sin publicaciones ni enlace oficial",
+    "seguidores": 10,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 0,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Cuenta de Instagram prácticamente inactiva (0 publicaciones). Sin menciones en medios de su candidatura."
+ },
+ {
+  "nombre": "Carlos Felipe Mejia Mejia",
+  "cedula": "10257313",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@CARLOSFMEJIA",
+    "url": "https://x.com/CARLOSFMEJIA",
+    "verificada": "oficial",
+    "evidencia": "Bio: \"Senador 2014-22 ... Embajador Designado\"; citada por La Silla Vacía (https://www.lasillavacia.com/?p=410775)",
+    "seguidores": 229731,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@carlosfelipemejia",
+    "url": "https://www.instagram.com/carlosfelipemejia/",
+    "verificada": "probable",
+    "evidencia": "Nombre completo \"Carlos Felipe Mejía Mejía\"; volumen coherente; sin enlace oficial hallado",
+    "seguidores": 126000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@carlosfelipemejiamejia",
+    "url": "https://www.facebook.com/carlosfelipemejiamejia",
+    "verificada": "oficial",
+    "evidencia": "Página \"Carlos Felipe Mejía\" con bio \"Senador 2014-2022 ... Embajador Designado\", igual a la de X",
+    "seguidores": 639591,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description de la página pública de Facebook, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 70322,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 20000,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Exsenador uribista (2014-2022), candidato 2026 por Salvación Nacional sin curul; según Noticias Caracol designado embajador en España (https://www.noticiascaracol.com/politica/quien-es-carlos-felipe-mejia-designado-por-abelardo-de-la-espriella-como-embajador-en-espana-rg10). @carlosfmejia en IG es otra persona (Carlos Fernando Mejía). IG: cifras redondeadas (126K, 20K)."
+ },
+ {
+  "nombre": "Federico Jose Restrepo Posada",
+  "cedula": "70546837",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@FedericoRes",
+    "url": "https://x.com/FedericoRes",
+    "verificada": "probable",
+    "evidencia": "Nombre \"Federico Restrepo\", bio \"Ingeniero Civil\" (su profesión); medios han citado tuits de @FedericoRes; sin enlace oficial hallado",
+    "seguidores": 12409,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 4568,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Exgerente de EPM y aliado de Sergio Fajardo; candidato al Senado por Ahora Colombia (https://www.elcolombiano.com/antioquia/federico-restrepo-posada-anuncio-su-campana-al-senado-OH31410295). No se halló Instagram."
+ },
+ {
+  "nombre": "Martha Rocio Alfonso Bernal",
+  "cedula": "46363146",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@marthaalfonsob",
+    "url": "https://x.com/marthaalfonsob",
+    "verificada": "probable",
+    "evidencia": "Nombre \"Martha Rocio Alfonso\"; bio: integrante Comité Ejecutivo de Fecode; sin enlace oficial hallado",
+    "seguidores": 7949,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@marthaalfonsob",
+    "url": "https://www.instagram.com/marthaalfonsob/",
+    "verificada": "probable",
+    "evidencia": "Nombre completo \"Martha Rocio Alfonso Bernal\"; mismo usuario que en X",
+    "seguidores": 8386,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 26942,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 248,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Dirigente de Fecode. No confundir con Martha Lisbeth Alfonso Jurado (representante por Tolima, @MarthaAlfonsoJ)."
+ },
+ {
+  "nombre": "Maria Paz Gaviria Muñoz",
+  "cedula": "53056694",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@MariaPazGaviria",
+    "url": "https://x.com/MariaPazGaviria",
+    "verificada": "probable",
+    "evidencia": "Nombre \"Maria Paz Gaviria\", cuenta desde 2011, sin bio; sin enlace oficial hallado",
+    "seguidores": 4786,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@mariapazgaviria",
+    "url": "https://www.instagram.com/mariapazgaviria/",
+    "verificada": "probable",
+    "evidencia": "Nombre \"Maria Paz Gaviria\"; mismo usuario que en X",
+    "seguidores": 20000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 1726,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 230,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Hija del expresidente César Gaviria, n.º 100 de la lista liberal al Senado 2026, no elegida (Cambio). Instagram: cifra redondeada (20K)."
+ },
+ {
+  "nombre": "Alejandra Sanchez Zuluaga",
+  "cedula": "1032497695",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+ },
+ {
+  "nombre": "Rafael Andres Nanclares Ospina",
+  "cedula": "71753266",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@rafananclares",
+    "url": "https://x.com/rafananclares",
+    "verificada": "oficial",
+    "evidencia": "Bio: \"Excandidato a la Cámara de Representantes por Antioquia, Dignidad y Compromiso; Exsecretario de Infraestructura de Antioquia y Tránsito de Medellín\"",
+    "seguidores": 4569,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@rafananclares",
+    "url": "https://www.instagram.com/rafananclares/",
+    "verificada": "probable",
+    "evidencia": "Nombre \"Rafael Nanclares\", mismo usuario que su X oficial",
+    "seguidores": 4797,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 15905,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 3773,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "N.º 101 de la lista Ahora Colombia a la Cámara por Antioquia (El Colombiano). Ahora Colombia no obtuvo curul en Antioquia."
+ },
+ {
+  "nombre": "Alejandro Arcila Jimenez",
+  "cedula": "1036397113",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Candidato de Ahora Colombia; participó en el debate Eafit-El Espectador-Blu Radio (https://www.elespectador.com/politica/elecciones-colombia-2026/antioquia-decide-candidatos-a-la-camara-hablan-en-medellin-en-debate-de-eafit-el-espectador-y-blu-radio-noticias-hoy/). Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+ },
+ {
+  "nombre": "Hanna Dimelsa Escobar Correa",
+  "cedula": "43192012",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Química farmacéutica y activista de salud; El Colombiano la identificó en X como @missmelindres (https://www.elcolombiano.com/antioquia/hannah-escobar-camara-antioquia-salud-PG29586845) y La Silla Vacía reportó ~41 mil seguidores en X sin fecha (https://elecciones-2026.lasillavacia.com/hannah-escobar-correa). El 2026-12-10 el usuario @Missmelindres en X corresponde a una cuenta PARODIA creada en octubre de 2026 (45 seguidores, según api.vxtwitter.com), por lo que la cuenta original parece eliminada o renombrada tras su renuncia a la Dirección de Medicamentos de MinSalud (agosto 2026). No se registra cuenta vigente."
+ },
+ {
+  "nombre": "Gustavo Adolfo Garcia Pineda",
+  "cedula": "70908917",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@gustavogarciapineda",
+    "url": "https://www.instagram.com/gustavogarciapineda/",
+    "verificada": "probable",
+    "evidencia": "Nombre de perfil \"Gustavo Garcia Pineda\" coincide exactamente con nombre y apellidos, pero sin enlace oficial ni actividad que lo vincule a la candidatura",
+    "seguidores": 96,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 10,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Perfil de Instagram prácticamente vacío (10 publicaciones); podría ser personal o un homónimo. Candidato/a a la Cámara por Antioquia 2026 según El Colombiano (https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154)."
+ },
+ {
+  "nombre": "Juan David Roldan Alvarez",
+  "cedula": "1027963124",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Candidato de Alianza Verde (debate Eafit, El Espectador). Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+ },
+ {
+  "nombre": "Luis Bernardo Velez Montoya",
+  "cedula": "70551422",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@luisbernardov",
+    "url": "https://x.com/luisbernardov",
+    "verificada": "oficial",
+    "evidencia": "Citada por Pulzo como su cuenta (publicación del 11-ene-2024 incrustada: https://www.pulzo.com/nacion/exconcejales-medellin-se-quedaron-con-iphone-les-pidieron-devolverlos-PP3373731A); nombre \"Luis Bernardo Vélez\", bio \"Médico social\"",
+    "seguidores": 22479,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@luisbernardov",
+    "url": "https://www.instagram.com/luisbernardov/",
+    "verificada": "probable",
+    "evidencia": "Nombre \"Luis Bernardo Vélez\", mismo usuario que su X",
+    "seguidores": 9853,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 37574,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 1599,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Médico, exconcejal de Medellín (tres periodos), exsecretario de Inclusión Social y excandidato a la Alcaldía 2023. @luisbernardovelez (IG) y @luisbernardovm (X) son otras cuentas sin actividad, no se registran."
+ },
+ {
+  "nombre": "Lina Marcela Mena Cordoba",
+  "cedula": "54257883",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@linamarcelamena",
+    "url": "https://www.instagram.com/linamarcelamena/",
+    "verificada": "probable",
+    "evidencia": "Nombre de perfil \"lina marcela mena\" coincide exactamente con nombre y apellidos, pero sin enlace oficial ni actividad que lo vincule a la candidatura",
+    "seguidores": 39,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 0,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Perfil de Instagram prácticamente vacío (0 publicaciones); podría ser personal o un homónimo. Candidato/a a la Cámara por Antioquia 2026 según El Colombiano (https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154)."
+ },
+ {
+  "nombre": "Sergio Osvaldo Molina Perez",
+  "cedula": "98557176",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "No identificado. @SergioMolinaP (X, académico) y @sergiomolinaperez (IG, \"Sergio Manuel Molina Pérez\") no tienen evidencia de ser él. Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+ },
+ {
+  "nombre": "Osbaldo Angulo De La Rosa",
+  "cedula": "70522478",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@osbaldoangulo",
+    "url": "https://www.instagram.com/osbaldoangulo/",
+    "verificada": "probable",
+    "evidencia": "Nombre de perfil \"Osbaldo Angulo de la Rosa\" coincide exactamente con nombre y apellidos, pero sin enlace oficial ni actividad que lo vincule a la candidatura",
+    "seguidores": 5,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 0,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Perfil de Instagram prácticamente vacío (0 publicaciones); podría ser personal o un homónimo. Candidato/a a la Cámara por Antioquia 2026 según El Colombiano (https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154)."
+ },
+ {
+  "nombre": "Leonardo Alvarez Marin",
+  "cedula": "1035392135",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+ },
+ {
+  "nombre": "Yan Marcily Zuluaga Suarez",
+  "cedula": "98712046",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "@yanzuluaga en Instagram (\"Yan Zuluaga\", 1.133 seguidores) podría ser él, pero no hay evidencia que lo vincule a la candidatura; no se registra. Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+ },
+ {
+  "nombre": "Mariana Carvajal Lopez",
+  "cedula": "1017219028",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@marianacarvajallopez",
+    "url": "https://www.instagram.com/marianacarvajallopez/",
+    "verificada": "probable",
+    "evidencia": "Nombre de perfil \"mariana carvajal lopez\" coincide exactamente con nombre y apellidos, pero sin enlace oficial ni actividad que lo vincule a la candidatura",
+    "seguidores": 9,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 0,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Perfil de Instagram prácticamente vacío (0 publicaciones); podría ser personal o un homónimo. Candidato/a a la Cámara por Antioquia 2026 según El Colombiano (https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154)."
+ },
+ {
+  "nombre": "Enrique Humberto Henao Granja",
+  "cedula": "71662141",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@ENRIQUEHENAOG",
+    "url": "https://x.com/ENRIQUEHENAOG",
+    "verificada": "probable",
+    "evidencia": "Nombre \"ENRIQUE HENAO\"; bio \"Ingeniero Industrial y Abogado. Candidato a la asamblea de Antioquia partido Nueva Fuerza Democrática con el # 57\" (campaña anterior); sin enlace a la candidatura 2026",
+    "seguidores": 603,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 354,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "La cuenta coincide en nombre y en ser político antioqueño, pero no hay prueba directa de que sea Enrique Humberto Henao Granja."
+ },
+ {
+  "nombre": "Fray Daniel Sepulveda Rivillas",
+  "cedula": "1128449844",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@fraydanielsepulveda",
+    "url": "https://www.instagram.com/fraydanielsepulveda/",
+    "verificada": "probable",
+    "evidencia": "Nombre de perfil \"fray Daniel Sepúlveda Rivillas\" coincide exactamente con nombre y apellidos, pero sin enlace oficial ni actividad que lo vincule a la candidatura",
+    "seguidores": 1,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 0,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Perfil de Instagram prácticamente vacío (0 publicaciones); podría ser personal o un homónimo. Candidato/a a la Cámara por Antioquia 2026 según El Colombiano (https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154)."
+ },
+ {
+  "nombre": "Viviana Muñoz Giraldo",
+  "cedula": "43275274",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Candidata de Creemos (El Colombiano). @VivianaMunozG (X, 2 seguidores) y @vivianamunozg (IG) no tienen evidencia de ser ella. Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+ },
+ {
+  "nombre": "Carlos Ignacio Cuervo Valencia",
+  "cedula": "70084417",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@carlosignaciocuervo",
+    "url": "https://www.instagram.com/carlosignaciocuervo/",
+    "verificada": "probable",
+    "evidencia": "Nombre de perfil \"Carlos Ignacio Cuervo Valencia\" coincide exactamente con nombre y apellidos, pero sin enlace oficial ni actividad que lo vincule a la candidatura",
+    "seguidores": 3,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 0,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Perfil de Instagram prácticamente vacío (0 publicaciones); podría ser personal o un homónimo. Candidato/a a la Cámara por Antioquia 2026 según El Colombiano (https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154)."
+ },
+ {
+  "nombre": "Edwin Angola Mena",
+  "cedula": "11802578",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "@EdwinAngola (X, 25 seguidores) y @edwinangola (IG, vacía) no tienen evidencia de ser él. Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+ },
+ {
+  "nombre": "Rodrigo Patiño Correa",
+  "cedula": "71792778",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+ },
+ {
+  "nombre": "Ivan Alonso Montoya Urrego",
+  "cedula": "98545937",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Exalcalde de Sabaneta (2016-2019), candidato de Creemos (El Colombiano: https://www.elcolombiano.com/antioquia/candidatos-camara-antioquia-2026-centro-democratico-y-creemos-OC34143519). Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+ },
+ {
+  "nombre": "Camila Ospina Zapata",
+  "cedula": "1128283773",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "N.º 106 de la lista Creemos (El Colombiano). Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+ },
+ {
+  "nombre": "Claudia Patricia Hoyos Arismendi",
+  "cedula": "42890319",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "@claudiahoyosa en IG es \"Claudia Hoyos Aristizábal\" (homónima). Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+ },
+ {
+  "nombre": "Laura Gallego Solis",
+  "cedula": "1017253911",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@lauragallegosoliss",
+    "url": "https://www.instagram.com/lauragallegosoliss/",
+    "verificada": "oficial",
+    "evidencia": "Nombre \"Laura Gallego Solís\"; citada por medios como su cuenta (La Silla Vacía: https://www.lasillavacia.com/?p=381413; Minuto60: https://www.minuto60.com/colombia/polemica-laura-gallego-reinado-controversia-politica-que-sacude-colombia/3082)",
+    "seguidores": 114000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 528,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [
+   {
+    "red": "instagram",
+    "fecha": "2025-10",
+    "url": "https://www.eltiempo.com/colombia/medellin/laura-gallego-exsenorita-antioquia-aclara-los-rumores-de-su-posible-participacion-politica-tras-hablar-de-dar-bala-a-funcionarios-publicos-3504593",
+    "resumen": "Video en que pregunta si la \"bala\" debía ser para Petro o para Quintero",
+    "por_que": "Provocó su renuncia al título de Señorita Antioquia y la lanzó a la política",
+    "fuente": "El Tiempo"
+   }
+  ],
+  "nota": "Exseñorita Antioquia 2025; candidata a la Cámara por la coalición CR-LAU-MSN-Oxígeno, no elegida (El Universal: https://www.eluniversal.com.co/farandula/2026/03/09/alcanzo-curul-asi-le-fue-a-laura-gallego-ex-senorita-antioquia-en-las-elecciones/). Medios reportaron ~51 mil seguidores en IG en oct-2025; el 2026-12-10 el perfil muestra 114K (cifra redondeada). No se halló X ni TikTok confirmados."
+ },
+ {
+  "nombre": "Aries West Rowe Mateus",
+  "cedula": "71310233",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@ariesrowe",
+    "url": "https://x.com/ariesrowe",
+    "verificada": "oficial",
+    "evidencia": "Nombre \"Aries Rowe Mateus\"; bio \"Candidato a la Cámara de Antioquia | Salvación Nacional 115\", coincidente con su candidatura",
+    "seguidores": 172,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@ariesrowe",
+    "url": "https://www.instagram.com/ariesrowe/",
+    "verificada": "probable",
+    "evidencia": "Nombre \"Aries Rowe\", mismo usuario que su X",
+    "seguidores": 2485,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 28,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 114,
+    "frecuencia": "publicaciones acumuladas",
+    "temas": [],
+    "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Su bio de X dice \"16 años enfrentando la corrupción\"; no se hallaron menciones en medios."
+ },
+ {
+  "nombre": "Luisa Del Rio Saavedra",
+  "cedula": "24178778",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@LuisadelRio",
+    "url": "https://x.com/LuisadelRio",
+    "verificada": "oficial",
+    "evidencia": "Nombre \"Luisa del Rio\"; bio \"Periodista, politóloga, PROVIDA... Candidata a la Cámara Antioquía #103\", coincidente con su candidatura",
+    "seguidores": 4482,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 4659,
+    "frecuencia": "tweets acumulados en la cuenta",
+    "temas": [],
+    "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "No se halló Instagram confirmado (@luisadelrio en IG es un perfil personal sin evidencia)."
+ },
+ {
+  "nombre": "Eicer Jhonson Hoyos Ocampo",
+  "cedula": "1152196147",
+  "actor_id": null,
+  "cuentas": [],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "@EicerHoyos en X existe pero está vacía (0 tweets, 0 seguidores); no se registra. Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+ }
+]

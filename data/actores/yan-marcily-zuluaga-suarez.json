@@ -1,0 +1,82 @@
+{
+  "id": "yan-marcily-zuluaga-suarez",
+  "nombre": "Yan Marcily Zuluaga Suárez",
+  "cedula": "98712046",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "@yanzuluaga en Instagram (\"Yan Zuluaga\", 1.133 seguidores) podría ser él, pero no hay evidencia que lo vincule a la candidatura; no se registra. Sin cuenta identificable: no se hallaron menciones en medios con sus redes y las búsquedas por nombre solo arrojaron homónimos o perfiles vacíos."
+  },
+  "resumen": "Yan Marcily Zuluaga Suárez fue candidata a la Cámara de Representantes por Antioquia en 2026 en la lista de el Partido Conservador (renglón 102) y no resultó elegida; según el escrutinio de la Registraduría obtuvo 3.603 votos. No se halló más información pública sobre su trayectoria.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03-08",
+      "cargo": "Candidata a la Cámara por Antioquia (renglón 102)",
+      "entidad": "el Partido Conservador",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-03"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-27",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Hospital San Rafael -itagui",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 3603,
+      "votos_antioquia": 3603,
+      "elegido": false,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "nota": "Sin información pública adicional a 2026-12-10",
+  "actualizado": "2026-12-10"
+}

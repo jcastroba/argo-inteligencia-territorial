@@ -1,0 +1,175 @@
+{
+  "id": "jose-nicolas-gomez-medina",
+  "nombre": "José Nicolás Gómez Medina",
+  "cedula": "80765591",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/NicoGomez_col"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@NicoGomez_col",
+        "url": "https://x.com/NicoGomez_col",
+        "verificada": "oficial",
+        "evidencia": "Nombre 'Nico Gómez', bio '... Senador 2026-2030', ubicación Gachancipá-Cundinamarca",
+        "seguidores": 701,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/NicoGomez_col (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@nico14gomez",
+        "url": "https://www.instagram.com/nico14gomez/",
+        "verificada": "probable",
+        "evidencia": "Indexado en buscadores con su nombre completo y trayectoria (Diputado de Cundinamarca, Alcalde de Gachancipá); sin datos públicos al consultarlo",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "@NicoGomezAsamblea",
+        "url": "https://www.facebook.com/NicoGomezAsamblea",
+        "verificada": "probable",
+        "evidencia": "Página indexada con su nombre completo 'José Nicolás Gómez Medina' (Diputado Asamblea de Cundinamarca)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 768,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/NicoGomez_col (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Usa 'Nico Gómez'; X ubicada en Gachancipá (Cundinamarca) con bio 'Senador 2026-2030'. Instagram @nico14gomez aparece indexado como 'José Nicolás Gómez Medina' (Diputado Cundinamarca, Gerente FONDECUN, Alcalde Gachancipá), pero no devolvió datos públicos al consultarlo. Ojo: no confundir con Nicolás Gómez de Salvación Nacional ni con @jnicolasgomez."
+  },
+  "resumen": "Político de Cundinamarca. Fue diputado de la Asamblea de Cundinamarca por Cambio Radical (elegido en 2019 y reelegido en 2023) y renunció para aspirar al Senado. En 2026 fue elegido senador de la coalición Cambio Radical-ALMA con 111.997 votos (1.241 en Antioquia). Es vicepresidente de la Comisión Primera del Senado.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2020",
+      "hasta": "2025",
+      "cargo": "Diputado de Cundinamarca",
+      "entidad": "Asamblea de Cundinamarca",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/tag/nicolas-gomez-medina/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.registraduria.gov.co/IMG/pdf/20230906_auto_cundinamarca.pdf",
+          "medio": "Registraduría",
+          "fecha": "2023-09-06"
+        }
+      ]
+    },
+    {
+      "desde": "2025-02-24",
+      "hasta": "",
+      "cargo": "Diputado",
+      "entidad": "Asamblea Departamental de Cundinamarca",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "electo"
+    },
+    {
+      "desde": "2026-07",
+      "hasta": "2027-07",
+      "cargo": "Vicepresidente de la Comisión Primera del Senado",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/7498-esta-es-la-nueva-mesa-directiva-de-la-comision-primera-del-senado",
+          "medio": "Senado de la República",
+          "fecha": "2026-07"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.valoraanalitik.com/lista-senadores-elegidos-congreso-colombia-2026-2030/",
+          "medio": "Valora Analitik",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 111997,
+      "votos_antioquia": 1241,
+      "elegido": true,
+      "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Solicitud ante el CNE para revocar su inscripción al Senado por presunta doble militancia; fue elegido y no se conoce decisión en contra",
+      "estado": "sin decisión pública conocida",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://www.registraduria.gov.co/IMG/pdf/20260209_auto_avoca_exp_cne_e_dg_2026_002731_1.pdf",
+          "medio": "CNE / Registraduría",
+          "fecha": "2026-02-09"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "jesus-omero-cuasapud-chaspuengal",
+  "nombre": "Jesús Omero Cuasapud Chaspuengal",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030 (circunscripción indígena)",
+  "partido": "AICO",
+  "familia_politica": "",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": []
+  },
+  "resumen": "Taita indígena del pueblo Pasto, nacido en Potosí (Nariño) y criado en el resguardo de Mueses Potosí. Fue elegido senador por la circunscripción especial indígena con el movimiento AICO para 2026-2030 e integra la Comisión Segunda. Su agenda es la defensa de los territorios indígenas. No tiene base electoral en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador de la República (circunscripción especial indígena)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7951&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        },
+        {
+          "url": "https://www.diariodelsur.com.co/?p=599719",
+          "medio": "Diario del Sur",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": null,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "AICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ],
+      "nota": "Curul especial: votos no calculados en Argo; fuente: lista oficial del Congreso"
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "territorios indígenas",
+      "postura": "defensa",
+      "evidencia": "Anunció que llegaría al Senado con una agenda para defender los territorios indígenas",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.diariodelsur.com.co/?p=599719",
+          "medio": "Diario del Sur",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Antes de la elección se cuestionó su inscripción por posible doble militancia",
+      "estado": "sin decisión pública conocida",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://www.hsbnoticias.com/?p=434254",
+          "medio": "HSB Noticias",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

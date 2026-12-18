@@ -1,0 +1,188 @@
+{
+  "id": "carlos-felipe-mejia-mejia",
+  "nombre": "Carlos Felipe Mejía Mejía",
+  "cedula": "10257313",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "MOVIMIENTO SALVACIÓN NACIONAL",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/CARLOSFMEJIA",
+    "facebook": "https://www.facebook.com/carlosfelipemejiamejia"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@CARLOSFMEJIA",
+        "url": "https://x.com/CARLOSFMEJIA",
+        "verificada": "oficial",
+        "evidencia": "Bio: \"Senador 2014-22 ... Embajador Designado\"; citada por La Silla Vacía (https://www.lasillavacia.com/?p=410775)",
+        "seguidores": 229731,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@carlosfelipemejia",
+        "url": "https://www.instagram.com/carlosfelipemejia/",
+        "verificada": "probable",
+        "evidencia": "Nombre completo \"Carlos Felipe Mejía Mejía\"; volumen coherente; sin enlace oficial hallado",
+        "seguidores": 126000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      },
+      {
+        "red": "facebook",
+        "usuario": "@carlosfelipemejiamejia",
+        "url": "https://www.facebook.com/carlosfelipemejiamejia",
+        "verificada": "oficial",
+        "evidencia": "Página \"Carlos Felipe Mejía\" con bio \"Senador 2014-2022 ... Embajador Designado\", igual a la de X",
+        "seguidores": 639591,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description de la página pública de Facebook, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 70322,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público no oficial del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 20000,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Exsenador uribista (2014-2022), candidato 2026 por Salvación Nacional sin curul; según Noticias Caracol designado embajador en España (https://www.noticiascaracol.com/politica/quien-es-carlos-felipe-mejia-designado-por-abelardo-de-la-espriella-como-embajador-en-espana-rg10). @carlosfmejia en IG es otra persona (Carlos Fernando Mejía). IG: cifras redondeadas (126K, 20K)."
+  },
+  "resumen": "Agrónomo de Manizales nacido en 1962. Fue diputado de Caldas (2003-2007) y senador del Centro Democrático (2014-2022), del que fue fundador; en 2026 fue segundo en la lista de Salvación Nacional al Senado y no salió elegido (unos 26.500 votos, cerca de 2.900 en Antioquia). En julio de 2026 el presidente electo Abelardo de la Espriella lo designó embajador en España.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Agrónomo",
+        "institucion": "Escuela Agrícola Panamericana Zamorano (Honduras)",
+        "anio": "1983"
+      },
+      {
+        "titulo": "Maestría en Gobierno y Gestión Pública en América Latina",
+        "institucion": "Universidad Pompeu Fabra (Barcelona)",
+        "anio": "2020"
+      }
+    ],
+    "profesion": "Agrónomo"
+  },
+  "timeline": [
+    {
+      "desde": "2004-01-01",
+      "hasta": "2007-12-31",
+      "cargo": "Diputado de Caldas",
+      "entidad": "Asamblea de Caldas",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.portafolio.co/economia/gobierno/quien-es-carlos-felipe-mejia-embajador-designado-de-colombia-en-espana-498812",
+          "medio": "Portafolio",
+          "fecha": "2026-07-23"
+        }
+      ]
+    },
+    {
+      "desde": "2014-07-20",
+      "hasta": "2022-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.portafolio.co/economia/gobierno/quien-es-carlos-felipe-mejia-embajador-designado-de-colombia-en-espana-498812",
+          "medio": "Portafolio",
+          "fecha": "2026-07-23"
+        }
+      ]
+    },
+    {
+      "desde": "2021",
+      "hasta": "2021",
+      "cargo": "Precandidato presidencial (se retiró para apoyar a Óscar Iván Zuluaga)",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lafm.com.co/politica/carlos-felipe-mejia-fiel-senador-uribista-se-lanza-como-precandidato-presidencial",
+          "medio": "La FM",
+          "fecha": "2021"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-22",
+      "hasta": "",
+      "cargo": "Embajador designado en España",
+      "entidad": "Ministerio de Relaciones Exteriores",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.elpais.com.co/politica/de-la-espriella-designo-a-carlos-felipe-mejia-como-nuevo-embajador-de-colombia-en-espana-2233.html",
+          "medio": "El País Cali",
+          "fecha": "2026-07"
+        },
+        {
+          "url": "https://www.portafolio.co/economia/gobierno/quien-es-carlos-felipe-mejia-embajador-designado-de-colombia-en-espana-498812",
+          "medio": "Portafolio",
+          "fecha": "2026-07-23"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 26562,
+      "votos_antioquia": 2919,
+      "elegido": false,
+      "partido": "MOVIMIENTO SALVACIÓN NACIONAL",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Disputa con militantes del Centro Democrático que incluyó una condena, un arresto y una demanda ante el CNE, según Cambio",
+      "estado": "reportado por prensa",
+      "fecha": "2026-02",
+      "fuentes": [
+        {
+          "url": "https://cambiocolombia.com/elecciones-colombia-2026/articulo/2026/2/condena-arresto-y-demanda-en-el-cne-la-historia-detras-de-la-pelea-de-carlos-felipe-mejia-con-militantes-del-centro-democratico",
+          "medio": "Cambio",
+          "fecha": "2026-02"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

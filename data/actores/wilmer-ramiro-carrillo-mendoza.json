@@ -1,0 +1,161 @@
+{
+  "id": "wilmer-ramiro-carrillo-mendoza",
+  "nombre": "Wilmer Ramiro Carrillo Mendoza",
+  "cedula": "88211843",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/wilmerramirocarrillomendoza/",
+    "x": "https://x.com/WcarrilloM"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@wilmerramirocarrillomendoza",
+        "url": "https://www.instagram.com/wilmerramirocarrillomendoza/",
+        "verificada": "oficial",
+        "evidencia": "Citada en su informe de gestión legislativa 2025-2026 (camara.gov.co); biografía 'Senador de la República'; insignia de verificación",
+        "seguidores": 12700,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram https://www.instagram.com/wilmerramirocarrillomendoza/ (consultado 2026-12-10)"
+      },
+      {
+        "red": "x",
+        "usuario": "@WcarrilloM",
+        "url": "https://x.com/WcarrilloM",
+        "verificada": "oficial",
+        "evidencia": "Citada en su informe de gestión 2025-2026 (camara.gov.co)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "x",
+        "usuario": "@Wcarrillo101",
+        "url": "https://x.com/Wcarrillo101",
+        "verificada": "probable",
+        "evidencia": "Enlazada desde su ficha antigua https://www.camara.gov.co/representantes/wilmer-ramiro-carrillo-mendoza; posible cuenta anterior",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "wcarrillo101",
+        "url": "https://www.facebook.com/wcarrillo101/",
+        "verificada": "probable",
+        "evidencia": "Enlazada desde https://www.camara.gov.co/representantes/wilmer-ramiro-carrillo-mendoza",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Dos cuentas de X en fuentes oficiales distintas: @WcarrilloM (informe 2025-26) y @Wcarrillo101 (ficha de la Cámara). Condenado en primera instancia por la Corte Suprema (oct-2026). IG 12,7K."
+  },
+  "resumen": "Arquitecto de la Universidad Santo Tomás, nacido en Arboledas (Norte de Santander) en 1973. Fue representante por Norte de Santander con La U (2014-2026) y en 2026 pasó al Senado con unos 126.500 votos, casi ninguno en Antioquia. En octubre de 2026 la Corte Suprema lo condenó en primera instancia a unos ocho años y medio de prisión por un contrato vial de 2010.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Arquitecto",
+        "institucion": "Universidad Santo Tomás",
+        "anio": ""
+      }
+    ],
+    "profesion": "Arquitecto"
+  },
+  "timeline": [
+    {
+      "desde": "2010",
+      "hasta": "2010",
+      "cargo": "Secretario de Infraestructura de Norte de Santander",
+      "entidad": "Gobernación de Norte de Santander",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/politica/2026/10/10/wilmer-carrillo-fue-condenado-a-mas-de-ocho-anos-de-prision-por-fallas-en-un-contrato-vial/",
+          "medio": "Vanguardia",
+          "fecha": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "desde": "2014-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Representante a la Cámara por Norte de Santander (tres periodos)",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/en-vivo/wilmer-carrillo-condenado-a-ocho-anos-por-irregularidades-en-contrato-vial/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.las2orillas.co/?p=1000911",
+          "medio": "Las2orillas",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 126482,
+      "votos_antioquia": 439,
+      "elegido": true,
+      "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Condenado en primera instancia por la Corte Suprema a unos ocho años y medio de prisión por contratar sin cumplir requisitos legales (vía Salazar-Arboledas); absuelto de peculado",
+      "estado": "condena en primera instancia; pendiente segunda instancia",
+      "fecha": "2026-10",
+      "fuentes": [
+        {
+          "url": "https://www.asuntoslegales.com.co/actualidad/corte-condeno-al-senador-wilmer-carrillo-a-ocho-anos-y-medio-de-prision-4500175",
+          "medio": "Asuntos Legales",
+          "fecha": "2026-10-09"
+        },
+        {
+          "url": "https://www.bluradio.com/judicial/senador-wilmer-carrillo-es-condenado-a-8-anos-de-carcel-por-irregularidades-en-contrato-vial-rg10",
+          "medio": "Blu Radio",
+          "fecha": "2026-10"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

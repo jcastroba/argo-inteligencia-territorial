@@ -1,0 +1,109 @@
+{
+  "id": "osbaldo-angulo-de-la-rosa",
+  "nombre": "Osbaldo Angulo de la Rosa",
+  "cedula": "70522478",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@osbaldoangulo",
+        "url": "https://www.instagram.com/osbaldoangulo/",
+        "verificada": "probable",
+        "evidencia": "Nombre de perfil \"Osbaldo Angulo de la Rosa\" coincide exactamente con nombre y apellidos, pero sin enlace oficial ni actividad que lo vincule a la candidatura",
+        "seguidores": 5,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 0,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Perfil de Instagram prácticamente vacío (0 publicaciones); podría ser personal o un homónimo. Candidato/a a la Cámara por Antioquia 2026 según El Colombiano (https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154)."
+  },
+  "resumen": "Político de Urabá nacido en Sampués (Sucre). Fue alcalde de San Juan de Urabá: en 2022 la Gobernación lo registró entre los alcaldes representantes ante el OCAD departamental. En 2026 fue candidato a la Cámara por Antioquia del Centro Democrático y sacó 4.844 votos, sin curul.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Alcalde de San Juan de Urabá",
+      "entidad": "Alcaldía de San Juan de Urabá",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "http://www.antioquia.gov.co/index.php/noticias-planeacion/se-eligieron-los-alcaldes-representantes-ante-el-ocad-departamental-y-regional-del-eje-cafetero",
+          "medio": "Gobernación de Antioquia",
+          "fecha": "2022"
+        },
+        {
+          "url": "https://www.funcionpublica.gov.co/dafpIndexerBHV/hvSigep/detallarHV/S1622889-1046-4",
+          "medio": "SIGEP - Función Pública",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2026",
+      "hasta": "2026-03",
+      "cargo": "Candidato a la Cámara por Antioquia (no elegido)",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/lista-candidatos-camara-representantes-antioquia-JF34139154",
+          "medio": "El Colombiano",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 4844,
+      "votos_antioquia": 4844,
+      "elegido": false,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

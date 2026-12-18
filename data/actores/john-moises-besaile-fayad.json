@@ -1,0 +1,170 @@
+{
+  "id": "john-moises-besaile-fayad",
+  "nombre": "John Moisés Besaile Fayad",
+  "cedula": "15048520",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/UtlJohn"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@UtlJohn",
+        "url": "https://x.com/UtlJohn",
+        "verificada": "oficial",
+        "evidencia": "Nombre 'JohnMoisesBesaile' y biografía 'Senador de la Republica de Colombia, Cordobes'",
+        "seguidores": 3996,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/UtlJohn (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 862,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/UtlJohn (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Su cuenta de X usa el usuario @UtlJohn (nombre 'JohnMoisesBesaile'); no se halló Instagram/Facebook personal confirmado."
+  },
+  "resumen": "Administrador de empresas de Sahagún (Córdoba), nacido en 1968, hermano del exsenador Musa Besaile y del exgobernador Edwin Besaile. Fue alcalde de Sahagún y es senador de La U desde 2018; en 2026 fue reelegido con unos 110.700 votos (cerca de 1.600 en Antioquia). En mayo de 2026 la Corte Suprema lo condenó en primera instancia por falsedad ideológica en documento público.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administrador de empresas",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administrador de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "1998",
+      "hasta": "",
+      "cargo": "Alcalde de Sahagún",
+      "entidad": "Alcaldía de Sahagún",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237611",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2026-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237611",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2024-09-24",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Senado de la República",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/tag/john-moises-besaile-fayad/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretario del Interior de Córdoba",
+      "entidad": "Gobernación de Córdoba",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/?p=237611",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 110657,
+      "votos_antioquia": 1618,
+      "elegido": true,
+      "partido": "PARTIDO DE LA UNIÓN POR LA GENTE - PARTIDO DE LA U",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Condenado en primera instancia por la Corte Suprema a 69 meses de prisión domiciliaria por falsedad ideológica en documento público agravada (convenios en Córdoba)",
+      "estado": "condena en primera instancia; puede apelarse",
+      "fecha": "2026-05",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/colombia/2026/05/27/john-besaile-hermano-de-musa-besaile-tambien-fue-condenado-por-corrupcion-esta-fue-la-sentencia-de-la-corte-suprema/",
+          "medio": "Infobae",
+          "fecha": "2026-05-27"
+        },
+        {
+          "url": "https://cortesuprema.gov.co/corte/index.php/2023/08/09/senador-john-moises-besaile-acusado-por-firmar-resolucion-con-supuesta-informacion-falsa-en-contexto-de-corrupcion-en-contratos-de-cordoba/",
+          "medio": "Corte Suprema de Justicia",
+          "fecha": "2023-08-09"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

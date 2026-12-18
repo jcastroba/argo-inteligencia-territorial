@@ -1,0 +1,197 @@
+{
+  "id": "andres-eduardo-forero-molina",
+  "nombre": "Andrés Eduardo Forero Molina",
+  "cedula": "80820932",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/andres.forerom/",
+    "x": "https://x.com/AForeroM",
+    "facebook": "https://www.facebook.com/AForeroM/",
+    "youtube": "https://www.youtube.com/@aforerom"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@andres.forerom",
+        "url": "https://www.instagram.com/andres.forerom/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8164) e insignia de verificación de Instagram",
+        "seguidores": 52200,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público https://www.instagram.com/andres.forerom/ consultado 2026-12-10"
+      },
+      {
+        "red": "x",
+        "usuario": "@AForeroM",
+        "url": "https://x.com/AForeroM",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8164)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "facebook",
+        "usuario": "AForeroM",
+        "url": "https://www.facebook.com/AForeroM/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8164)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "@aforerom",
+        "url": "https://www.youtube.com/@aforerom",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8164)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram '52.2K'."
+  },
+  "resumen": "Economista bogotano del Centro Democrático. Fue concejal de Bogotá (2016-2021) y representante a la Cámara por Bogotá (2022-2026). Encabezó la lista cerrada del partido al Senado en 2026 (Uribe iba en el puesto 25) y fue elegido; preside la Comisión Séptima del Senado para 2026-2027. Es una voz nacional del uribismo, sin base propia en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Economía",
+        "institucion": "Pontificia Universidad Católica de Chile",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Gestión Pública",
+        "institucion": "Universidad de los Andes",
+        "anio": ""
+      }
+    ],
+    "profesion": "Economista"
+  },
+  "timeline": [
+    {
+      "desde": "2016",
+      "hasta": "2021",
+      "cargo": "Concejal de Bogotá",
+      "entidad": "Concejo de Bogotá",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8164&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2026",
+      "cargo": "Representante a la Cámara por Bogotá",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8164&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03",
+      "cargo": "Cabeza de lista al Senado",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/noticias/2025/12/05/con-uribe-en-la-casilla-25-el-centro-democratico-define-su-lista-cerrada-al-senado-para-2026/",
+          "medio": "Publimetro",
+          "fecha": "2025-12-05"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8164&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2026-07",
+      "hasta": "2027-07",
+      "cargo": "Presidente de la Comisión Séptima del Senado",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/7494-comision-septima-dejo-lista-su-nueva-mesa-directiva-para-el-periodo-2026-2027",
+          "medio": "Senado de la República",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma pensional del gobierno Petro",
+      "postura": "en contra / propone modificarla",
+      "evidencia": "Presentó propuestas del CD para modificar la reforma pensional",
+      "fecha": "s.f.",
+      "fuentes": [
+        {
+          "url": "https://www.portafolio.co/economia/gobierno/centro-democratico-busca-modificar-reforma-pensional-de-petro-esto-propone-andres-forero-501228",
+          "medio": "Portafolio",
+          "fecha": "s.f."
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

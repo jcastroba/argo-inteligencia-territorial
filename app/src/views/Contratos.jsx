@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'react'
 import * as d3 from 'd3'
-import { useJSON, go, fmt, pct } from '../lib/data.js'
+import { useJSON, go, fmt, pct, nombreLegible, docVisible } from '../lib/data.js'
 import DonantesContratistas from '../components/DonantesContratistas.jsx'
 import { buscarContratos, detectarAlertas, duracion } from '../lib/secop.js'
 
@@ -66,7 +66,7 @@ export default function Contratos({ params }) {
         </div>
         <div className="panel">
           <p className="eyebrow">Alertas para revisar ({resumen.alertas.length})</p>
-          {resumen.alertas.slice(0, 30).map((a, i) => <div key={i} className="small" style={{ marginBottom: 6 }}><span className="chip alert">{a.severidad}</span> <b>{a.patron.replace('_', ' ')}</b>: {a.descripcion}</div>)}
+          {resumen.alertas.slice(0, 30).map((a, i) => <div key={i} className="small" style={{ marginBottom: 6 }}><span className="chip alert">{a.severidad}</span> <b>{a.patron.replace(/_/g, ' ')}</b>: {String(a.descripcion || '').replace(/\s*\(?\b(doc|documento|c\.?c\.?|cédula)\.?\s*\d[\d.]{5,}\)?/gi, '')}</div>)}
           {!resumen.alertas.length && <p className="small muted">Sin patrones con las reglas actuales.</p>}
           <p className="src">Reglas: 3 o más contratos directos con la misma pareja entidad-contratista en 60 días; adiciones de más del 50% del plazo; contratista o representante que figura como aportante de campaña en un perfil. Son hechos más un umbral, no acusaciones.</p>
         </div>
@@ -75,7 +75,7 @@ export default function Contratos({ params }) {
           <table>
             <thead><tr><th>Firma</th><th>Entidad</th><th>Contratista</th><th>Objeto</th><th>Modalidad</th><th className="n">Valor</th><th className="n">Días</th><th /></tr></thead>
             <tbody>{res.slice(0, 200).map(c => (
-              <tr key={c.id}><td className="small">{c.firma}</td><td className="small">{c.entidad}</td><td className="small"><b>{c.contratista}</b><div className="muted code">{c.doc}</div></td>
+              <tr key={c.id}><td className="small">{c.firma}</td><td className="small">{nombreLegible(c.entidad)}</td><td className="small"><b>{nombreLegible(c.contratista)}</b>{docVisible(c.doc) && <div className="muted code">NIT {docVisible(c.doc)}</div>}</td>
                 <td className="small">{c.objeto.slice(0, 140)}</td><td className="small">{c.modalidad}</td><td className="n">{money(c.valor)}</td><td className="n">{duracion(c) ?? '—'}</td>
                 <td>{c.url && <a href={c.url} target="_blank" rel="noreferrer noopener">SECOP</a>}</td></tr>
             ))}</tbody>
@@ -92,7 +92,7 @@ export default function Contratos({ params }) {
           <table>
             <thead><tr><th>Actor</th><th>Entidad</th><th>Contratista</th><th>Vínculo</th><th className="n">Valor</th><th /></tr></thead>
             <tbody>{vinculados.map((c, i) => (
-              <tr key={i} className="click" tabIndex={0} onClick={() => go('actores', { id: c.actorId })} onKeyDown={e => e.key === 'Enter' && go('actores', { id: c.actorId })}><td>{c.actor}</td><td className="small">{c.entidad}</td><td className="small">{c.contratista}</td><td className="small">{c.vinculo}</td><td className="n">{money(c.valor || 0)}</td>
+              <tr key={i} className="click" tabIndex={0} onClick={() => go('actores', { id: c.actorId })} onKeyDown={e => e.key === 'Enter' && go('actores', { id: c.actorId })}><td>{c.actor}</td><td className="small">{nombreLegible(c.entidad)}</td><td className="small">{nombreLegible(c.contratista)}</td><td className="small">{c.vinculo}</td><td className="n">{money(c.valor || 0)}</td>
                 <td>{c.url && <a href={c.url} target="_blank" rel="noreferrer noopener" onClick={e => e.stopPropagation()}>fuente</a>}</td></tr>
             ))}</tbody>
           </table>

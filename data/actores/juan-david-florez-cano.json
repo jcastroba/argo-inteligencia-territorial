@@ -1,0 +1,51 @@
+{
+  "id": "juan-david-florez-cano",
+  "nombre": "Juan David Florez Cano",
+  "cedula": "1036655762",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "COALICIÓN ALIANZA VERDE, EN MARCHA, ASI",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Solo aparece en la lista de Alianza Verde a la Cámara por Antioquia (El Colombiano); no se hallaron cuentas."
+  },
+  "resumen": "Candidato a la Cámara por Antioquia en 2026 por la coalición Alianza Verde-En Marcha-ASI; obtuvo 13.036 votos y no salió elegido.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 13036,
+      "votos_antioquia": 13036,
+      "elegido": false,
+      "partido": "COALICIÓN ALIANZA VERDE, EN MARCHA, ASI",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py (perfil base; falta investigación)",
+  "nota": "Sin información pública adicional a 2026-12-10"
+}

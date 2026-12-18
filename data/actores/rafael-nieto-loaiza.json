@@ -1,0 +1,210 @@
+{
+  "id": "rafael-nieto-loaiza",
+  "nombre": "Rafael Nieto Loaiza",
+  "cedula": "80410447",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/rafanietoloaiza",
+    "instagram": "https://www.instagram.com/rafanietoloaiza/",
+    "facebook": "https://www.facebook.com/share/1BYGMEFMMk/",
+    "youtube": "https://youtube.com/@rafanietoloaiza",
+    "tiktok": "https://www.tiktok.com/@rafanietoloaiza",
+    "web": "http://www.rafaelnietoloaiza.com"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@rafanietoloaiza",
+        "url": "https://x.com/rafanietoloaiza",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7982",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@rafanietoloaiza",
+        "url": "https://www.instagram.com/rafanietoloaiza/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7982; insignia de verificación en Instagram",
+        "seguidores": 35700,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram https://www.instagram.com/rafanietoloaiza/ (consultado 2026-12-10)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "Rafael Nieto Loaiza",
+        "url": "https://www.facebook.com/share/1BYGMEFMMk/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7982",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "@rafanietoloaiza",
+        "url": "https://youtube.com/@rafanietoloaiza",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7982",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@rafanietoloaiza",
+        "url": "https://www.tiktok.com/@rafanietoloaiza",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7982",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "web",
+        "usuario": "rafaelnietoloaiza.com",
+        "url": "http://www.rafaelnietoloaiza.com",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=7982",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "IG 35,7K (redondeado)."
+  },
+  "resumen": "Abogado bogotano de la Universidad Javeriana, columnista y analista uribista. Fue viceministro del Interior y de Justicia en el primer gobierno de Álvaro Uribe (2003-2004), negociador del uribismo para renegociar el Acuerdo de Paz en 2016 y precandidato presidencial del Centro Democrático en 2018. Llega por primera vez a un cargo de elección como senador 2026-2030 (Comisión Primera); es un perfil de opinión con voto en Bogotá y en zonas donde el CD no tenía candidatos fuertes.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "Pontificia Universidad Javeriana",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2003",
+      "hasta": "2004",
+      "cargo": "Viceministro del Interior y de Justicia",
+      "entidad": "Ministerio del Interior y de Justicia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7982&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-rafael-nieto-loaiza/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-09"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Consultor (Banco Mundial, BID, CFI, ONU)",
+      "entidad": "Organismos multilaterales",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7982&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2017",
+      "hasta": "2017",
+      "cargo": "Precandidato presidencial",
+      "entidad": "Centro Democrático",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/nacion/articulo/rafel-nieto-loaiza-precandidato-presidencial-del-centro-democratico/524854",
+          "medio": "Semana",
+          "fecha": "2017-05"
+        },
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-rafael-nieto-loaiza/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-09"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030 (Comisión Primera)",
+      "entidad": "Senado de la República (Centro Democrático)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=7982&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-rafael-nieto-loaiza/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-09"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Acuerdo de Paz con las FARC",
+      "postura": "a favor de renegociarlo",
+      "evidencia": "Fue emisario del uribismo en el intento de renegociar el Acuerdo con el gobierno Santos tras el plebiscito",
+      "fecha": "2016",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-rafael-nieto-loaiza/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-09"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

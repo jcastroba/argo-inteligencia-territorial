@@ -12,10 +12,10 @@
     "05440"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
+    "x": "https://x.com/LuismLopezA",
+    "instagram": "https://www.instagram.com/luismiguellopeza/",
     "facebook": "",
-    "tiktok": "",
+    "tiktok": "https://www.tiktok.com/@luismiguellopeza",
     "youtube": "",
     "web": ""
   },
@@ -79,13 +79,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "CAMARA",
-      "votos": 46353,
+      "votos": 46388,
+      "votos_antioquia": 46388,
       "elegido": true,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
       "fuentes": [
         {
-          "url": "https://www.registraduria.gov.co/",
-          "medio": "Registraduría - MMV escrutinio Congreso 2026 (corte 14-mar-2026), procesado en data/out/personajes_prototipo.csv",
-          "fecha": "2026-03-14"
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -251,5 +253,60 @@
   "alertas": [],
   "controversias": [],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@LuismLopezA",
+        "url": "https://x.com/LuismLopezA",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/luis-miguel-lopez-aristizabal/); bio: 'Representante a la Cámara por Antioquia 2026-2030'",
+        "seguidores": 12479,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@luismiguellopeza",
+        "url": "https://www.instagram.com/luismiguellopeza/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/luis-miguel-lopez-aristizabal/)",
+        "seguidores": 100000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@luismiguellopeza",
+        "url": "https://www.tiktok.com/@luismiguellopeza",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en camara.gov.co (https://www.camara.gov.co/luis-miguel-lopez-aristizabal/)",
+        "seguidores": 26200,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de TikTok, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 2859,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [],
+        "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 963,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram (100K) es su red principal; X con poca actividad relativa. Cifras IG/TikTok redondeadas."
+  }
 }

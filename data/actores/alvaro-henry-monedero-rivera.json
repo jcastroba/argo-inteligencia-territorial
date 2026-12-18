@@ -1,0 +1,212 @@
+{
+  "id": "alvaro-henry-monedero-rivera",
+  "nombre": "Álvaro Henry Monedero Rivera",
+  "cedula": "94488625",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO LIBERAL COLOMBIANO",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/ahmonedero",
+    "instagram": "https://www.instagram.com/ahmonedero/",
+    "facebook": "https://www.facebook.com/alvaro.h.rivera.5"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@ahmonedero",
+        "url": "https://x.com/ahmonedero",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.camara.gov.co/representantes/alvaro-henry-monedero-rivera",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@ahmonedero",
+        "url": "https://www.instagram.com/ahmonedero/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.camara.gov.co/representantes/alvaro-henry-monedero-rivera",
+        "seguidores": 4816,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram https://www.instagram.com/ahmonedero/ (consultado 2026-12-10)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "alvaro.h.rivera.5",
+        "url": "https://www.facebook.com/alvaro.h.rivera.5",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.camara.gov.co/representantes/alvaro-henry-monedero-rivera",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "IG 4.816."
+  },
+  "resumen": "Político liberal de Cali. Fue concejal de Cali, dos veces representante a la Cámara por el Valle (2018-2026) y desde 2026 es senador del Partido Liberal y vicepresidente de la Comisión Cuarta (presupuesto). Es una ficha liberal en temas económicos y tributarios; fue coordinador ponente de la reforma tributaria de 2022. Su base electoral está en el Valle del Cauca, con votación marginal en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administración de Empresas",
+        "institucion": "Universidad Santiago de Cali",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Administración Pública",
+        "institucion": "Universidad del Valle",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administrador de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "2006",
+      "hasta": "2007",
+      "cargo": "Concejal de Cali",
+      "entidad": "Concejo de Cali (Convergencia Ciudadana)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alvaro-henry-monedero-rivera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2013",
+      "hasta": "",
+      "cargo": "Subsecretario sectorial de Planeación, Secretaría de Educación",
+      "entidad": "Alcaldía de Cali",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alvaro-henry-monedero-rivera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2018-07-20",
+      "hasta": "2022-07-20",
+      "cargo": "Representante a la Cámara por el Valle del Cauca",
+      "entidad": "Cámara de Representantes (Partido Liberal)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alvaro-henry-monedero-rivera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Representante a la Cámara por el Valle del Cauca",
+      "entidad": "Cámara de Representantes (Partido Liberal)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alvaro-henry-monedero-rivera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030 (vicepresidente Comisión Cuarta)",
+      "entidad": "Senado de la República (Partido Liberal)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alvaro-henry-monedero-rivera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        },
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/7489-esta-es-la-nueva-mesa-directiva-de-la-comision-cuarta-del-senado",
+          "medio": "Senado de la República",
+          "fecha": "2026-08"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 90279,
+      "votos_antioquia": 1339,
+      "elegido": true,
+      "partido": "PARTIDO LIBERAL COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma tributaria 2022",
+      "postura": "a favor",
+      "evidencia": "Fue coordinador ponente de la reforma tributaria del gobierno Petro",
+      "fecha": "2022",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alvaro-henry-monedero-rivera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "tema": "reformas laboral, pensional y de salud del gobierno Petro",
+      "postura": "a favor",
+      "evidencia": "Acompañó estas iniciativas en la Cámara",
+      "fecha": "2026-08-13",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alvaro-henry-monedero-rivera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Investigación de la Corte Suprema por presuntas irregularidades en contratos del Invías",
+      "estado": "en investigación",
+      "fecha": "2026-08-13",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-alvaro-henry-monedero-rivera/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-13"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

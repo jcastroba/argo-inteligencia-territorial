@@ -1,0 +1,192 @@
+{
+  "id": "agmeth-jose-escaf-tijerino",
+  "nombre": "Agmeth José Escaf Tijerino",
+  "cedula": "72192592",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/agmethescaf",
+    "instagram": "https://www.instagram.com/agmethescaf/",
+    "facebook": "https://www.facebook.com/aescaf/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@agmethescaf",
+        "url": "https://x.com/agmethescaf",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.camara.gov.co/representantes/agmeth-jose-escaf-tijerino",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@agmethescaf",
+        "url": "https://www.instagram.com/agmethescaf/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.camara.gov.co/representantes/agmeth-jose-escaf-tijerino; insignia de verificación en Instagram",
+        "seguidores": 257000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram https://www.instagram.com/agmethescaf/ (consultado 2026-12-10)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "aescaf",
+        "url": "https://www.facebook.com/aescaf/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.camara.gov.co/representantes/agmeth-jose-escaf-tijerino",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "IG 257K (redondeado); excomediante, ahora senador. Ficha de la Cámara (periodo 2022-2026)."
+  },
+  "resumen": "Actor y presentador de televisión barranquillero (fue presentador de 'Día a Día' en Caracol). Llegó a la política con el Pacto Histórico: fue representante a la Cámara por Atlántico (2022-2026), donde presidió la Comisión Séptima, y hoy es senador 2026-2030 en la Comisión Segunda. Fue uno de los congresistas más cercanos a las reformas del gobierno Petro; su base está en Atlántico, no en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": "Actor y presentador de televisión"
+  },
+  "timeline": [
+    {
+      "desde": "2006",
+      "hasta": "2012",
+      "cargo": "Presentador de 'Día a Día'",
+      "entidad": "Caracol Televisión",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Agmeth_Escaf",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Representante a la Cámara por Atlántico",
+      "entidad": "Cámara de Representantes (Pacto Histórico)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-agmeth-jose-escaf-tijerino/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Agmeth_Escaf",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2023",
+      "cargo": "Presidente de la Comisión Séptima",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-agmeth-jose-escaf-tijerino/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030 (Comisión Segunda)",
+      "entidad": "Senado de la República (Pacto Histórico)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-agmeth-jose-escaf-tijerino/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Agmeth_Escaf",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma a la salud del gobierno Petro",
+      "postura": "a favor",
+      "evidencia": "Presidió en la Comisión Séptima las sesiones de la reforma a la salud impulsada por la ministra Carolina Corcho",
+      "fecha": "2023",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-agmeth-jose-escaf-tijerino/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    },
+    {
+      "tema": "derechos laborales",
+      "postura": "a favor de ampliarlos",
+      "evidencia": "Es su principal bandera; ganó en 2019 un proceso contra Caracol Televisión por despido sin justa causa",
+      "fecha": "2026-08-11",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-agmeth-jose-escaf-tijerino/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Citado a declarar por la Corte Suprema en el caso de financiación de la campaña Petro 2022 (relato de Nicolás Petro sobre el empresario Christian Daes)",
+      "estado": "citado como declarante; sin imputación conocida",
+      "fecha": "2024-01",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-agmeth-jose-escaf-tijerino/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-11"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

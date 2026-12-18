@@ -10,9 +10,9 @@
     "05001"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
-    "facebook": "",
+    "x": "https://x.com/tobonvillada",
+    "instagram": "https://www.instagram.com/tobonvillada/",
+    "facebook": "https://www.facebook.com/Andrestobonvillada",
     "tiktok": "",
     "youtube": "",
     "web": ""
@@ -117,5 +117,51 @@
   "financiacion": [],
   "alertas": [],
   "controversias": [],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@tobonvillada",
+        "url": "https://www.instagram.com/tobonvillada/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.concejodemedellin.gov.co/blog/concejales/andres-felipe-tobon-villada/; insignia de verificación en Instagram",
+        "seguidores": 195000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram https://www.instagram.com/tobonvillada/ (consultado 2026-12-10)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "Andrestobonvillada",
+        "url": "https://www.facebook.com/Andrestobonvillada",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.concejodemedellin.gov.co/blog/concejales/andres-felipe-tobon-villada/",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "x",
+        "usuario": "@tobonvillada",
+        "url": "https://x.com/tobonvillada",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su ficha oficial https://www.concejodemedellin.gov.co/blog/concejales/andres-felipe-tobon-villada/",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [
+      {
+        "red": "x",
+        "fecha": "2026-11-26",
+        "url": null,
+        "resumen": "Cruce en redes con la senadora Isabel Zuleta tras la admisión de una demanda de pérdida de investidura por un contrato docente en EAFIT",
+        "por_que": "polémica",
+        "fuente": "https://www.bluradio.com/regiones/antioquia/polemica-entre-concejal-de-medellin-y-senadora-del-pacto-historico-por-una-demanda-rg10"
+      }
+    ],
+    "nota": "IG ~195K (cifra redondeada por Instagram). Ojo homónimo: @andrestobon en Instagram es otra persona (no es el concejal). Sin cifra en X/Facebook."
+  }
 }

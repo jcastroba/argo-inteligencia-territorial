@@ -1,0 +1,217 @@
+{
+  "id": "manuel-antonio-virguez-piraquive",
+  "nombre": "Manuel Antonio Virguez Piraquive",
+  "cedula": "72162878",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "AHORA COLOMBIA",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/virguez",
+    "instagram": "https://www.instagram.com/manuelvirguezp/",
+    "facebook": "https://facebook.com/virguezmira",
+    "web": "http://www.manuelvirguez.com"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@virguez",
+        "url": "https://x.com/virguez",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@manuelvirguezp",
+        "url": "https://www.instagram.com/manuelvirguezp/",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co; Instagram con insignia de verificación y bio 'Senador de la República por el @partidomira'",
+        "seguidores": 33200,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '33.2K' seguidores (cifra redondeada por la plataforma)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "virguezmira",
+        "url": "https://facebook.com/virguezmira",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "web",
+        "usuario": null,
+        "url": "http://www.manuelvirguez.com",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": ""
+  },
+  "resumen": "Abogado y exsuboficial de la Armada, presidente del partido MIRA. Fue senador entre 2006 y 2014 y volvió al Senado; en 2026 fue reelegido en la coalición Ahora Colombia con 101.103 votos, 23.757 de ellos en Antioquia. Es primer vicepresidente del Senado 2026-2027. Su partido apoyó a Paloma Valencia en la primera vuelta presidencial.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "Universidad Rafael Núñez (Cartagena)",
+        "anio": ""
+      },
+      {
+        "titulo": "Posgrado en Negociación y Manejo de Conflictos",
+        "institucion": "Universidad del Norte",
+        "anio": ""
+      },
+      {
+        "titulo": "Posgrado en Estudios Políticos",
+        "institucion": "Universidad Sergio Arboleda",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "1987",
+      "hasta": "2004",
+      "cargo": "Suboficial buzo",
+      "entidad": "Armada Nacional",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Manuel_Antonio_Virg%C3%BCez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2006-07-20",
+      "hasta": "2014-06-20",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Manuel_Antonio_Virg%C3%BCez",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "electo"
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-20",
+      "cargo": "Senador(a) de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=4369&view=page",
+          "medio": "Senado de la República (hoja de vida)",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2027-07",
+      "cargo": "Primer vicepresidente del Senado",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://senado.gov.co/index.php/el-senado/noticias/7473-nueva-mesa",
+          "medio": "Senado de la República",
+          "fecha": "2026-07"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Presidente del partido",
+      "entidad": "Partido MIRA",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/manuel-virguez-candidato-senado-entrevista-partido-mira-coalicion-KK32831487",
+          "medio": "El Colombiano",
+          "fecha": "2026-01"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 101103,
+      "votos_antioquia": 23757,
+      "elegido": true,
+      "partido": "AHORA COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "elección presidencial 2026",
+      "postura": "apoyo a Paloma Valencia",
+      "evidencia": "MIRA oficializó su adhesión a la campaña de Paloma Valencia para la primera vuelta",
+      "fecha": "2026-05-19",
+      "fuentes": [
+        {
+          "url": "https://www.infobae.com/colombia/2026/05/19/el-partido-mira-oficializo-su-adhesion-a-la-campana-de-paloma-valencia-rumbo-a-la-primera-vuelta-presidencial/",
+          "medio": "Infobae",
+          "fecha": "2026-05-19"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "actualizado": "2026-12-10"
+}

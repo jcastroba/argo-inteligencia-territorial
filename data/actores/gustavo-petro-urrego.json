@@ -1,0 +1,410 @@
+{
+  "id": "gustavo-petro-urrego",
+  "nombre": "Gustavo Francisco Petro Urrego",
+  "alias": [
+    "Gustavo Petro",
+    "Petro"
+  ],
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Expresidente de Colombia (2022-2026); presidente del Pacto Histórico desde octubre de 2026",
+  "partido": "Pacto Histórico",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/petrogustavo",
+    "instagram": "https://www.instagram.com/gustavopetrourrego/",
+    "facebook": "https://www.facebook.com/GustavoPetroUrrego",
+    "tiktok": "https://www.tiktok.com/@gustavopetrooficial",
+    "youtube": "https://www.youtube.com/channel/UCHAnpr1IrQjhDpe7_oj97Ww",
+    "web": "https://gustavopetro.co/",
+    "threads": "https://www.threads.net/@gustavopetrourrego"
+  },
+  "resumen": "Presidente de Colombia entre 2022 y 2026 y, desde el 15 de octubre de 2026, presidente del Pacto Histórico, encargado de liderar al partido en las elecciones regionales de 2027. Antioquia es terreno adverso para la izquierda (17 % según La Silla Vacía) y fue prioridad de su campaña de 2026, pero allí ganó De la Espriella con 64,4 % en segunda vuelta. Sus choques con el gobernador Rendón y el alcalde Gutiérrez marcan el tono de la competencia en el departamento.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Economista",
+        "institucion": "Universidad Externado de Colombia",
+        "anio": "1982"
+      }
+    ],
+    "profesion": "Economista"
+  },
+  "timeline": [
+    {
+      "desde": "1984",
+      "hasta": "1986",
+      "cargo": "Concejal de Zipaquirá",
+      "entidad": "Concejo de Zipaquirá",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Gustavo_Petro",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2006",
+      "hasta": "2010",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Gustavo_Petro",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2012",
+      "hasta": "2015",
+      "cargo": "Alcalde Mayor de Bogotá",
+      "entidad": "Alcaldía de Bogotá",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Gustavo_Petro",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2018",
+      "hasta": "2022",
+      "cargo": "Senador",
+      "entidad": "Senado de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Gustavo_Petro",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2022-08-07",
+      "hasta": "2026-08-07",
+      "cargo": "Presidente de la República",
+      "entidad": "Presidencia de la República",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Gustavo_Petro",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-10-15",
+      "hasta": "",
+      "cargo": "Presidente del partido",
+      "entidad": "Pacto Histórico",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/politica/2026/10/16/petro-queda-al-frente-del-pacto-historico-y-advierte-sobre-un-posible-paro-nacional-contra-el-gobierno/",
+          "medio": "Vanguardia",
+          "fecha": "2026-10-16"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "gobierno De la Espriella",
+      "postura": "en contra",
+      "evidencia": "Pidió en X 'exigir la renuncia de Abelardo ya'; MinTIC pidió a X suspender su cuenta",
+      "fecha": "2026-11-21",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/en-vivo/mintic-le-pide-a-x-suspender-la-cuenta-de-gustavo-petro/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "tema": "Antioquia y paramilitarismo",
+      "postura": "crítica",
+      "evidencia": "Defendió a Iván Cepeda en la polémica por su discurso sobre Antioquia",
+      "fecha": "2026-03-16",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/colombia/2026/03/16/petro-defendio-a-cepeda-en-controversia-por-antioquia-cayo-la-plaga-del-narcoparamilitarismo/",
+          "medio": "Vanguardia",
+          "fecha": "2026-03-16"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [
+    {
+      "con": "abelardo-de-la-espriella",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Pidió su renuncia; el Gobierno pidió suspender su cuenta de X",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/en-vivo/mintic-le-pide-a-x-suspender-la-cuenta-de-gustavo-petro/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "con": "alvaro-uribe-velez",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Cruces públicos recurrentes, como el de agosto de 2025 por el ataque a Miguel Uribe Turbay",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.colombia.com/actualidad/nacionales/petro-le-contesta-a-uribe-por-acusaciones-sobre-el-asesinato-de-miguel-uribe-turbay-531542",
+          "medio": "Colombia.com",
+          "fecha": "2025-08"
+        }
+      ]
+    },
+    {
+      "con": "andres-julian-rendon-cardona",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Rendón dijo que Petro 'pretende perpetuarse en el poder'",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/andres-julian-rendon-asegura-que-petro-busca-quedarse-en-el-poder-AA37262626",
+          "medio": "El Colombiano",
+          "fecha": "2026-06-02"
+        }
+      ]
+    },
+    {
+      "con": "federico-gutierrez-zuluaga",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Gutiérrez lo acusó de venir a Medellín 'a mentir y generar odio'",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.publimetro.co/medellin/2026/06/18/solo-venis-a-medellin-a-mentir-y-generar-odio-federico-gutierrez-se-despacho-por-visita-de-petro/",
+          "medio": "Publimetro",
+          "fecha": "2026-06-18"
+        }
+      ]
+    },
+    {
+      "con": "ivan-cepeda-castro",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Candidato presidencial del Pacto Histórico en 2026; Petro lo defendió en la polémica sobre Antioquia",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.vanguardia.com/colombia/2026/03/16/petro-defendio-a-cepeda-en-controversia-por-antioquia-cayo-la-plaga-del-narcoparamilitarismo/",
+          "medio": "Vanguardia",
+          "fecha": "2026-03-16"
+        }
+      ]
+    },
+    {
+      "con": "daniel-quintero-calle",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Lo nombró superintendente de Salud",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.larepublica.co/economia/el-exalcalde-de-medellin-daniel-quintero-se-convertira-en-superintendente-de-salud-4372201",
+          "medio": "La República",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "con": "diana-carolina-corcho-mejia",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "La nombró ministra de Salud",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/salud/carolina-corcho-razones-de-la-salida-de-la-ministra-de-salud-de-petro-763864",
+          "medio": "El Tiempo",
+          "fecha": ""
+        }
+      ]
+    },
+    {
+      "con": "isabel-cristina-zuleta-lopez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Le encargó la mesa de paz urbana",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
+          "medio": "El Colombiano",
+          "fecha": ""
+        }
+      ]
+    }
+  ],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Destitución como alcalde de Bogotá",
+      "detalle": "La Procuraduría lo destituyó en 2013 por la crisis de basuras; el Consejo de Estado anuló la decisión en 2017 y la Corte IDH falló contra el Estado en 2020",
+      "estado": "cerrado a su favor",
+      "fecha": "2013-2020",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Gustavo_Petro",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "titulo": "Solicitud de suspensión de su cuenta de X",
+      "detalle": "MinTIC pidió a X suspender @petrogustavo por un mensaje que pedía la renuncia del presidente",
+      "estado": "en curso",
+      "fecha": "2026-11-22",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/en-vivo/mintic-le-pide-a-x-suspender-la-cuenta-de-gustavo-petro/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-11-22"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@petrogustavo",
+        "url": "https://x.com/petrogustavo",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022); bio: 'Presidente de la República de Colombia 2022 - 2026'; activa desde 2009",
+        "seguidores": 9135597,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://api.vxtwitter.com/petrogustavo",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@gustavopetrourrego",
+        "url": "https://www.instagram.com/gustavopetrourrego/",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022)",
+        "seguidores": 3000000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/gustavopetrourrego/ (og:description del perfil público)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "GustavoPetroUrrego",
+        "url": "https://www.facebook.com/GustavoPetroUrrego",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@gustavopetrooficial",
+        "url": "https://www.tiktok.com/@gustavopetrooficial",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "youtube",
+        "usuario": "UCHAnpr1IrQjhDpe7_oj97Ww",
+        "url": "https://www.youtube.com/channel/UCHAnpr1IrQjhDpe7_oj97Ww",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "threads",
+        "usuario": "@gustavopetrourrego",
+        "url": "https://www.threads.net/@gustavopetrourrego",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "web",
+        "usuario": "gustavopetro.co",
+        "url": "https://gustavopetro.co/",
+        "verificada": "oficial",
+        "evidencia": "Registrada en Wikidata (Q704022, https://www.wikidata.org/wiki/Q704022)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 168089,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://api.vxtwitter.com/petrogustavo",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 5116,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://www.instagram.com/gustavopetrourrego/ (og:description del perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Expresidente (2022-2026). Seguidores de Instagram redondeados por Instagram ('3M'). Facebook/TikTok/YouTube sin cifra pública obtenida en esta pasada."
+  },
+  "origen": "figuras_clave"
+}

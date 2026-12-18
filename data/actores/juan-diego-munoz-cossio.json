@@ -1,0 +1,86 @@
+{
+  "id": "juan-diego-munoz-cossio",
+  "nombre": "Juan Diego Muñoz Cossio",
+  "cedula": "98712136",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "CREEMOS",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@juandiegomunozc",
+        "url": "https://www.instagram.com/juandiegomunozc/",
+        "verificada": "probable",
+        "evidencia": "Nombre de perfil \"Juan Diego Muñoz Cossio\" (coincidencia exacta), pero sin publicaciones ni enlace oficial",
+        "seguidores": 10,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 0,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Cuenta de Instagram prácticamente inactiva (0 publicaciones). Sin menciones en medios de su candidatura."
+  },
+  "resumen": "Candidato al Senado en 2026 por Creemos, el movimiento del alcalde de Medellín Federico Gutiérrez (n.º 11 de la lista). Creemos no superó el umbral en Senado y él no fue elegido; obtuvo unos 3.000 votos, casi todos en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2026-03-08",
+      "hasta": "2026-03-08",
+      "cargo": "Candidato al Senado, n.º 11 (no elegido)",
+      "entidad": "Creemos",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.minuto30.com/?p=1682923",
+          "medio": "Minuto30",
+          "fecha": "2025-09-30"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 3042,
+      "votos_antioquia": 2678,
+      "elegido": false,
+      "partido": "CREEMOS",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10",
+  "nota": "Sin información pública adicional a 2026-12-10"
+}

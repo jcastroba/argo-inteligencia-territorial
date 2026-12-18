@@ -1,0 +1,179 @@
+{
+  "id": "erasmo-zuleta-bechara",
+  "nombre": "Erasmo Elías Zuleta Bechara",
+  "alias": [
+    "Erasmo Zuleta",
+    "Erasmo Zuleta Bechara"
+  ],
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Gobernador de Córdoba (2024-2027)",
+  "partido": "Partido de la U",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "23"
+  ],
+  "redes": {
+    "x": "https://x.com/ErasmoZB",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Gobernador de Córdoba desde 2024, elegido por la coalición Córdoba Primero con aval liberal y de La U; fue representante a la Cámara (2018-2022). Respalda candidatos al Congreso de su departamento junto a la alianza Bechara-Besaile. Pesa en la competencia del Caribe vecino a Antioquia y en las alianzas regionales de 2027.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administrador de empresas",
+        "institucion": "Universidad del Sinú",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administrador de empresas"
+  },
+  "timeline": [
+    {
+      "desde": "2018-07-20",
+      "hasta": "2022-07-20",
+      "cargo": "Representante a la Cámara por Córdoba",
+      "entidad": "Cámara de Representantes",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Erasmo_Zuleta",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2024-01-01",
+      "hasta": "",
+      "cargo": "Gobernador de Córdoba",
+      "entidad": "Gobernación de Córdoba",
+      "tipo": "electo",
+      "fuentes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Erasmo_Zuleta",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.consejodeestado.gov.co/news/2024/26.2-Sep-2024.php",
+          "medio": "Consejo de Estado",
+          "fecha": "2024-09-26"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [
+    {
+      "con": "juan-david-rangel-yanez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "La Silla Vacía lo describe como 'el candidato del gobernador'",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/juan-david-rangel-yanez",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "con": "martha-isabel-ruiz-solera",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "Hace parte de su coalición Pr1mero Córdoba",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/martha-isabel-ruiz-solera",
+          "medio": "La Silla Vacía",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Demanda por doble militancia",
+      "detalle": "Demandaron su elección por doble militancia; el Consejo de Estado negó la nulidad",
+      "estado": "cerrado a su favor",
+      "fecha": "2024-09-26",
+      "fuentes": [
+        {
+          "url": "https://www.consejodeestado.gov.co/news/2024/26.2-Sep-2024.php",
+          "medio": "Consejo de Estado",
+          "fecha": "2024-09-26"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@ErasmoZB",
+        "url": "https://x.com/ErasmoZB",
+        "verificada": "oficial",
+        "evidencia": "Bio: 'Gobernador 2024-2027'; Infobae acredita fotos a 'Erasmo Zuleta Bechara (@ErasmoZB) | Vía X'",
+        "seguidores": 25692,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://api.vxtwitter.com/ErasmoZB",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@erasmozb",
+        "url": "https://www.instagram.com/erasmozb/",
+        "verificada": "probable",
+        "evidencia": "Nombre de perfil 'Erasmo Zuleta Bechara', mismo usuario que su X",
+        "seguidores": 243000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/erasmozb/ (og:description del perfil público)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 8144,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://api.vxtwitter.com/ErasmoZB",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 1273,
+        "frecuencia": "publicaciones acumuladas en la cuenta",
+        "temas": [],
+        "fuente": "https://www.instagram.com/erasmozb/ (og:description del perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [
+      {
+        "red": "x",
+        "fecha": "2026-02-10",
+        "descripcion": "Respuesta a Petro por culpar a Urrá de las inundaciones: 'no busquen culpables aguas arriba'",
+        "url": "https://www.infobae.com/colombia/2026/02/10/gobernador-de-cordoba-respondio-a-petro-tras-culpar-a-la-hidroelectrica-de-urra-por-inundaciones-en-la-region-no-busquen-culpables-aguas-arriba/"
+      }
+    ],
+    "nota": "Gobernador de Córdoba 2024-2027. El medio de la publicación destacada (Infobae) no se verificó si es trino o declaración; enlazado como reportado."
+  },
+  "origen": "figuras_clave"
+}

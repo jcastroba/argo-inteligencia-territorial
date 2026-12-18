@@ -1,0 +1,164 @@
+{
+  "id": "enrique-gomez-martinez",
+  "nombre": "Enrique Gómez Martínez",
+  "cedula": "79468770",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "MOVIMIENTO SALVACIÓN NACIONAL",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/Enrique_GomezM"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@Enrique_GomezM",
+        "url": "https://x.com/Enrique_GomezM",
+        "verificada": "oficial",
+        "evidencia": "Infobae y otros medios citan @Enrique_GomezM; bio: 'Director Nacional del @MovSalvacionNal, senador de la República'",
+        "seguidores": 282365,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "API pública vxtwitter (api.vxtwitter.com/Enrique_GomezM), campo followers_count, consultada 2026-12-10",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 20094,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/Enrique_GomezM",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Sin perfil con enlace en senado.gov.co. Instagram/Facebook no confirmados (@enrique_gomezm y @enriquegomezm en IG son cuentas mínimas, no atribuibles)."
+  },
+  "resumen": "Abogado bogotano nacido en 1968, sobrino del líder conservador asesinado Álvaro Gómez Hurtado. Relanzó el Movimiento Salvación Nacional en 2021, fue su candidato presidencial en 2022 y encabezó su lista al Senado en 2026, donde sacó unos 141.500 votos (cerca de 16.800 en Antioquia). Su partido es aliado del presidente Abelardo de la Espriella y él preside la Comisión Primera del Senado desde agosto de 2026.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Abogado",
+        "institucion": "Universidad Sergio Arboleda",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Director ejecutivo",
+      "entidad": "Fundación Álvaro Gómez Hurtado",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.rtvcnoticias.com/politica/quien-es-enrique-gomez-el-candidato-de-salvacion-nacional",
+          "medio": "RTVC Noticias",
+          "fecha": "2022"
+        }
+      ]
+    },
+    {
+      "desde": "2021",
+      "hasta": "",
+      "cargo": "Líder y relanzador del partido",
+      "entidad": "Movimiento Salvación Nacional",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elheraldo.co/politica/2021/12/15/salvacion-nacional-busca-recoger-el-sentir-conservador-873243/",
+          "medio": "El Heraldo",
+          "fecha": "2021-12-15"
+        }
+      ]
+    },
+    {
+      "desde": "2022-03",
+      "hasta": "2022-05",
+      "cargo": "Candidato presidencial",
+      "entidad": "Movimiento Salvación Nacional",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elheraldo.co/politica/2022/03/03/enrique-gomez-oficializo-su-candidatura-presidencial-891812/",
+          "medio": "El Heraldo",
+          "fecha": "2022-03-03"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "2030-07-19",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/politica/elecciones-colombia-2026/entrevista-enrique-gomez-martinez-de-salvacion-nacional-habla-de-abelardo-de-la-espriella-reformas-e-ivan-cepeda-noticias-hoy/",
+          "medio": "El Espectador",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-08",
+      "hasta": "",
+      "cargo": "Presidente de la Comisión Primera",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.elpais.com.co/politica/senador-enrique-gomez-explica-los-roles-que-su-hermano-y-su-hijo-cumpliran-en-la-casa-de-narino-0928.html",
+          "medio": "El País Cali",
+          "fecha": "2026-08"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 141519,
+      "votos_antioquia": 16809,
+      "elegido": true,
+      "partido": "MOVIMIENTO SALVACIÓN NACIONAL",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "gobierno De la Espriella",
+      "postura": "a favor",
+      "evidencia": "Defiende la alianza con Abelardo de la Espriella y niega fracturas con el Centro Democrático",
+      "fecha": "2026-07",
+      "fuentes": [
+        {
+          "url": "https://cambiocolombia.com/personajes/articulo/2026/7/enrique-gomez-denuncia-una-orgia-de-corrupcion-y-niega-fracturas-entre-abelardo-de-la-espriella-y-el-centro-democratico",
+          "medio": "Cambio",
+          "fecha": "2026-07"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

@@ -1,0 +1,132 @@
+{
+  "id": "yaini-isabel-contreras-jimenez",
+  "nombre": "Yaini Isabel Contreras Jiménez",
+  "cedula": "23030478",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/yainiisabel"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@yainiisabel",
+        "url": "https://x.com/yainiisabel",
+        "verificada": "oficial",
+        "evidencia": "Biografía: 'Senadora del Pacto Histórico. Exconsejera de Educación Propia de la ONIC. Mujer Indígena del Pueblo Zenú'",
+        "seguidores": 619,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/yainiisabel (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 459,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/yainiisabel (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Solo se confirmó X. Descartado: @yainiisabel en Instagram corresponde a 'Yaini Isabel Lora Ureña' (homónima)."
+  },
+  "resumen": "Autoridad indígena del pueblo zenú de Sucre, administradora en salud. Fue cacica de su resguardo y consejera de educación de la Organización Nacional Indígena de Colombia (ONIC) entre 2022 y 2025. Llegó al Senado 2026-2030 en la lista cerrada del Pacto Histórico (Comisión Quinta), con apoyo de la ONIC; su base es Sucre y no tiene votación personal registrada en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Administración en Salud",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Gerencia",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Administradora en salud"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Cacica del resguardo zenú",
+      "entidad": "Pueblo zenú (Sucre)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-yaini-isabel-contreras-jimenez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-09"
+        }
+      ]
+    },
+    {
+      "desde": "2022",
+      "hasta": "2025",
+      "cargo": "Consejera de Educación",
+      "entidad": "Organización Nacional Indígena de Colombia (ONIC)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-yaini-isabel-contreras-jimenez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-09"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senadora de la República 2026-2030 (Comisión Quinta)",
+      "entidad": "Senado de la República (Pacto Histórico)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-yaini-isabel-contreras-jimenez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-09"
+        },
+        {
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/una-mujer-del-pueblo-indigena-zenu-entre-las-caras-nuevas-por-sucre-en-el-congreso-de-la-republica-3538763",
+          "medio": "El Tiempo",
+          "fecha": "2026-03"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

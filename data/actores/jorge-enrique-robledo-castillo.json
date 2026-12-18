@@ -1,0 +1,197 @@
+{
+  "id": "jorge-enrique-robledo-castillo",
+  "nombre": "Jorge Enrique Robledo Castillo",
+  "cedula": "14204889",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "AHORA COLOMBIA",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/JERobledo"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@JERobledo",
+        "url": "https://x.com/JERobledo",
+        "verificada": "oficial",
+        "evidencia": "Bio: 'Arquitecto, profesor de la Universidad Nacional... Mi partido Dignidad&compromiso'; cuenta ampliamente citada por medios",
+        "seguidores": 1210625,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "API pública vxtwitter (api.vxtwitter.com/JERobledo), campo followers_count, consultada 2026-12-10",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 120583,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/JERobledo",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Instagram/Facebook no confirmados con los usuarios probados. La cuenta de X supera 1,2 millones de seguidores."
+  },
+  "resumen": "Arquitecto de la Universidad de los Andes nacido en Ibagué (1950) y profesor de la Universidad Nacional en Manizales por 26 años. Fue senador durante 20 años (2002-2022), primero con el MOIR, luego con el Polo Democrático y después con Dignidad, partido que fundó; se le conoce por su oposición a los tratados de libre comercio y a los gobiernos de Uribe y Santos. En 2026 aspiró de nuevo al Senado con la coalición Ahora Colombia y no fue elegido (cerca de 28.600 votos, unos 6.100 en Antioquia).",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Arquitectura",
+        "institucion": "Universidad de los Andes",
+        "anio": ""
+      }
+    ],
+    "profesion": "Arquitecto y profesor universitario"
+  },
+  "timeline": [
+    {
+      "desde": "1974",
+      "hasta": "1976",
+      "cargo": "Concejal de Soacha",
+      "entidad": "Concejo de Soacha (UNO)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Jorge_Enrique_Robledo",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "1976",
+      "hasta": "2002",
+      "cargo": "Profesor de tiempo completo",
+      "entidad": "Universidad Nacional de Colombia, sede Manizales",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Jorge_Enrique_Robledo",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2002-07-20",
+      "hasta": "2022-07-20",
+      "cargo": "Senador de la República (MOIR, Polo Democrático y Dignidad)",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Jorge_Enrique_Robledo",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2020",
+      "hasta": "",
+      "cargo": "Cofundador",
+      "entidad": "Dignidad (hoy Dignidad y Compromiso)",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.lafm.com.co/politica/dignidad-el-nuevo-movimiento-politico-de-jorge-robledo",
+          "medio": "La FM",
+          "fecha": "2020"
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Jorge_Enrique_Robledo",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2022-03",
+      "hasta": "2022-03",
+      "cargo": "Precandidato presidencial en la consulta de la Coalición Centro Esperanza (último lugar)",
+      "entidad": "Coalición Centro Esperanza",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Jorge_Enrique_Robledo",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2023-10",
+      "hasta": "2023-10",
+      "cargo": "Candidato a la Alcaldía de Bogotá (sexto lugar)",
+      "entidad": "Dignidad y Compromiso",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Jorge_Enrique_Robledo",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-03-08",
+      "hasta": "2026-03-08",
+      "cargo": "Candidato al Senado (no elegido)",
+      "entidad": "Coalición Ahora Colombia",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/politicos-perdieron-curul-congreso-senado-elecciones-2026-NM34382294",
+          "medio": "El Colombiano",
+          "fecha": "2026-03-09"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 28614,
+      "votos_antioquia": 6163,
+      "elegido": false,
+      "partido": "AHORA COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "tratados de libre comercio",
+      "postura": "en contra",
+      "evidencia": "Lideró en el Senado la oposición a los TLC y a la política económica de los gobiernos Uribe y Santos",
+      "fecha": "2002-2022",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Jorge_Enrique_Robledo",
+          "medio": "Wikipedia",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

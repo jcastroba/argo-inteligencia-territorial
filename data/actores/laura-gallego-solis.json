@@ -1,0 +1,139 @@
+{
+  "id": "laura-gallego-solis",
+  "nombre": "Laura Gallego Solis",
+  "cedula": "1017253911",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "CR-LAU-MSN-OXI",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/lauragallegosoliss/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@lauragallegosoliss",
+        "url": "https://www.instagram.com/lauragallegosoliss/",
+        "verificada": "oficial",
+        "evidencia": "Nombre \"Laura Gallego Solís\"; citada por medios como su cuenta (La Silla Vacía: https://www.lasillavacia.com/?p=381413; Minuto60: https://www.minuto60.com/colombia/polemica-laura-gallego-reinado-controversia-politica-que-sacude-colombia/3082)",
+        "seguidores": 114000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 528,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [
+      {
+        "red": "instagram",
+        "fecha": "2025-10",
+        "url": "https://www.eltiempo.com/colombia/medellin/laura-gallego-exsenorita-antioquia-aclara-los-rumores-de-su-posible-participacion-politica-tras-hablar-de-dar-bala-a-funcionarios-publicos-3504593",
+        "resumen": "Video en que pregunta si la \"bala\" debía ser para Petro o para Quintero",
+        "por_que": "Provocó su renuncia al título de Señorita Antioquia y la lanzó a la política",
+        "fuente": "El Tiempo"
+      }
+    ],
+    "nota": "Exseñorita Antioquia 2025; candidata a la Cámara por la coalición CR-LAU-MSN-Oxígeno, no elegida (El Universal: https://www.eluniversal.com.co/farandula/2026/03/09/alcanzo-curul-asi-le-fue-a-laura-gallego-ex-senorita-antioquia-en-las-elecciones/). Medios reportaron ~51 mil seguidores en IG en oct-2025; el 2026-12-10 el perfil muestra 114K (cifra redondeada). No se halló X ni TikTok confirmados."
+  },
+  "resumen": "Abogada y exseñorita Antioquia. Renunció al Concurso Nacional de Belleza en octubre de 2025 tras la polémica por un video en el que preguntaba a candidatos a quién le «darían bala». Trabajó con Álvaro Uribe y en una firma de Abelardo de la Espriella. En 2026 fue candidata a la Cámara por Antioquia en la coalición de Cambio Radical y sacó 4.042 votos, sin curul.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogada"
+  },
+  "timeline": [
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03",
+      "cargo": "Candidata a la Cámara por Antioquia (no elegida)",
+      "entidad": "Coalición Cambio Radical-La U-Salvación Nacional-Oxígeno",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/laura-gallego-solis",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        },
+        {
+          "url": "https://www.eluniversal.com.co/farandula/2026/03/09/alcanzo-curul-asi-le-fue-a-laura-gallego-ex-senorita-antioquia-en-las-elecciones/",
+          "medio": "El Universal",
+          "fecha": "2026-03-09"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 4042,
+      "votos_antioquia": 4042,
+      "elegido": false,
+      "partido": "CR-LAU-MSN-OXI",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "seguridad",
+      "postura": "«seguridad total» en vez de «paz total»",
+      "evidencia": "Lo planteó como propuesta de campaña",
+      "fecha": "2026",
+      "fuentes": [
+        {
+          "url": "https://elecciones-2026.lasillavacia.com/laura-gallego-solis",
+          "medio": "La Silla Vacía (tarjetón 2026)",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Video en el que preguntó a candidatos a qué político le «darían bala», mencionando a Petro y a Quintero; renunció al título de Señorita Antioquia",
+      "estado": "hecho documentado",
+      "fecha": "2025-10",
+      "fuentes": [
+        {
+          "url": "https://www.noticiascaracol.com/colombia/laura-gallego-senorita-antioquia-renuncia-al-concurso-nacional-de-belleza-tras-polemicos-videos-rg10",
+          "medio": "Noticias Caracol",
+          "fecha": "2025-10"
+        },
+        {
+          "url": "https://cambiocolombia.com/pais/articulo/2025/10/laura-gallego-senorita-antioquia-renuncio-publicaciones-daniel-quintero-gustavo-petro/",
+          "medio": "Cambio",
+          "fecha": "2025-10"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

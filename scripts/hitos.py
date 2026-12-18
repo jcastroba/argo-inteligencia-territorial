@@ -400,7 +400,7 @@ def main():
         for y, t in por_anio.items():
             top = sorted(t.items(), key=lambda x: -x[1])[:4]
             hitos[dane].append({'fecha': ult[(dane, y)], 'eleccion': '', 'tipo': 'tema', 'titulo': f"{y} · Prensa: " + ', '.join(f"{k} ({n})" for k, n in top),
-                                'detalle': f"{sum(t.values())} notas clasificadas sobre el municipio.", 'fuente': 'Monitoreo de medios Argo (Google News RSS, GDELT)'})
+                                'detalle': f"{sum(t.values())} notas clasificadas sobre el municipio.", 'fuente': 'Monitoreo de medios Argo (Google News RSS y RSS de medios)'})
 
     for dane in codigos:
         hs = hitos[dane] + resultados(dane) + giros(dane) + cambios(dane)

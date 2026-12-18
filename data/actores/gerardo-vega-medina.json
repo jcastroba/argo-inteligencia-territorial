@@ -1,0 +1,213 @@
+{
+  "id": "gerardo-vega-medina",
+  "nombre": "Gerardo Vega Medina",
+  "cedula": "",
+  "tipo": "persona",
+  "rol_actual": "Exdirector de la Agencia Nacional de Tierras (2022-2024)",
+  "partido": "Pacto Histórico",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Abogado con maestría de EAFIT, exintegrante del EPL y, desde 1990, asesor en procesos de paz y tierras con énfasis en Urabá. Fue diputado de Antioquia, secretario de Gobierno de Apartadó, consejero presidencial para Urabá y director de la Fundación Forjando Futuros, que representa a campesinos despojados. Dirigió la ANT de Gustavo Petro entre septiembre de 2022 y febrero de 2024. Pesa en las regionales de Antioquia 2027 como posible articulador de la izquierda en Urabá (inferencia).",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Maestría en Comunicación Política",
+        "institucion": "Universidad EAFIT",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretario de Gobierno",
+      "entidad": "Alcaldía de Apartadó",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/2022/09/06/gerardo-vega-director-de-agencia-nacional-de-tierras/",
+          "medio": "Valora Analitik",
+          "fecha": "2022-09-06"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Diputado",
+      "entidad": "Asamblea Departamental de Antioquia",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/2022/09/06/gerardo-vega-director-de-agencia-nacional-de-tierras/",
+          "medio": "Valora Analitik",
+          "fecha": "2022-09-06"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Consejero presidencial para la Región de Urabá",
+      "entidad": "Presidencia de la República",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/2022/09/06/gerardo-vega-director-de-agencia-nacional-de-tierras/",
+          "medio": "Valora Analitik",
+          "fecha": "2022-09-06"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Cónsul ante Bélgica y Luxemburgo",
+      "entidad": "Cancillería",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/2022/09/06/gerardo-vega-director-de-agencia-nacional-de-tierras/",
+          "medio": "Valora Analitik",
+          "fecha": "2022-09-06"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "2022",
+      "cargo": "Director (11 años)",
+      "entidad": "Fundación Forjando Futuros",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/2022/09/06/gerardo-vega-director-de-agencia-nacional-de-tierras/",
+          "medio": "Valora Analitik",
+          "fecha": "2022-09-06"
+        }
+      ]
+    },
+    {
+      "desde": "2022-09-06",
+      "hasta": "2024-02",
+      "cargo": "Director general",
+      "entidad": "Agencia Nacional de Tierras",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/2022/09/06/gerardo-vega-director-de-agencia-nacional-de-tierras/",
+          "medio": "Valora Analitik",
+          "fecha": "2022-09-06"
+        },
+        {
+          "url": "https://www.semana.com/politica/articulo/gerardo-vega-nuevo-director-de-la-agencia-nacional-de-tierras-pertenecio-al-epl/202236/",
+          "medio": "Semana",
+          "fecha": "2022-09"
+        },
+        {
+          "url": "https://www.portafolio.co/economia/gobierno/gerardo-vega-deja-la-direccion-de-la-agencia-nacional-de-tierras-597546",
+          "medio": "Portafolio",
+          "fecha": "2024-02-02"
+        },
+        {
+          "url": "https://www.eltiempo.com/politica/gobierno/los-efectos-de-la-pelea-entre-jhenifer-mojica-min-agricultura-y-gerardo-vega-exdirector-de-la-ant-3353807",
+          "medio": "El Tiempo",
+          "fecha": "2024-06-18"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "reforma agraria",
+      "postura": "a favor",
+      "evidencia": "Defendió la reforma agraria y acusó al Ministerio de Agricultura de 'soltar falsas acusaciones' contra ella (X, 25 de febrero)",
+      "fecha": "2024-02-25",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/gobierno/los-efectos-de-la-pelea-entre-jhenifer-mojica-min-agricultura-y-gerardo-vega-exdirector-de-la-ant-3353807",
+          "medio": "El Tiempo",
+          "fecha": "2024-06-18"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Gustavo Petro",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Su gobierno lo nombró director de la ANT",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.valoraanalitik.com/2022/09/06/gerardo-vega-director-de-agencia-nacional-de-tierras/",
+          "medio": "Valora Analitik",
+          "fecha": "2022-09-06"
+        }
+      ]
+    },
+    {
+      "con": "Jhenifer Mojica",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Choque público con la ministra de Agricultura por las cifras de formalización y la reforma agraria",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/gobierno/los-efectos-de-la-pelea-entre-jhenifer-mojica-min-agricultura-y-gerardo-vega-exdirector-de-la-ant-3353807",
+          "medio": "El Tiempo",
+          "fecha": "2024-06-18"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "La Procuraduría abrió una investigación disciplinaria por la compra de un predio a un precio 70 % superior a su valor",
+      "estado": "investigación",
+      "fecha": "2024-06-18",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/politica/gobierno/los-efectos-de-la-pelea-entre-jhenifer-mojica-min-agricultura-y-gerardo-vega-exdirector-de-la-ant-3353807",
+          "medio": "El Tiempo",
+          "fecha": "2024-06-18"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "@gerardovegam en X aparece con 0 seguidores y 1 publicación; no se usa por falta de evidencia."
+  },
+  "origen": "gobierno_nacional.csv"
+}

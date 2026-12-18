@@ -1,0 +1,178 @@
+{
+  "id": "laura-cristina-ahumada-garcia",
+  "nombre": "Laura Cristina Ahumada García",
+  "cedula": "1032411209",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PACTO HISTÓRICO SENADO",
+  "familia_politica": "izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/lauracahumada",
+    "facebook": "https://www.facebook.com/LauraAhumadaColombia"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@lauracahumada",
+        "url": "https://x.com/lauracahumada",
+        "verificada": "oficial",
+        "evidencia": "Biografía: 'Senadora por el Pacto Histórico. Orgullosamente Barranqueña, hija del Magdalena Medio'",
+        "seguidores": 1504,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/lauracahumada (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "facebook",
+        "usuario": "@LauraAhumadaColombia",
+        "url": "https://www.facebook.com/LauraAhumadaColombia",
+        "verificada": "oficial",
+        "evidencia": "Página 'Laura Ahumada' con bio 'Senadora por el Pacto Histórico, Barranqueña y Santandereana'",
+        "seguidores": 20686,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/LauraAhumadaColombia (metadatos públicos de la página)"
+      },
+      {
+        "red": "instagram",
+        "usuario": "@lauracahumada",
+        "url": "https://www.instagram.com/lauracahumada/",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Laura Cristina Ahumada' y mismo usuario que su X",
+        "seguidores": 25000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/lauracahumada/ (metadatos públicos del perfil)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 2440,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/lauracahumada (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 1045,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/lauracahumada/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. X y Facebook con bio 'Senadora por el Pacto Histórico'; Instagram con el mismo usuario que X. Polémica dic-2026 por su título de socióloga (Javeriana certificó que no se ha graduado)."
+  },
+  "resumen": "Socióloga con experiencia en la empresa petrolera y de infraestructura Multinsa, de su familia, y exgestora social de un municipio. Llegó al Senado 2026-2030 en la lista del Pacto Histórico con apoyo de su esposo, el alcalde de Barrancabermeja Johnnathan Vásquez, y es cercana a Daniel Quintero, lo que la conecta con el quinterismo en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Sociología",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Socióloga"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Cargos directivos",
+      "entidad": "Multinsa",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-laura-cristina-ahumada-garcia/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Gestora social",
+      "entidad": "Alcaldía de Barrancabermeja",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-laura-cristina-ahumada-garcia/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senadora 2026-2030 (Pacto Histórico), Comisión Cuarta",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-laura-cristina-ahumada-garcia/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 0,
+      "votos_antioquia": 0,
+      "elegido": true,
+      "partido": "PACTO HISTÓRICO SENADO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Minería sostenible y emprendimiento",
+      "postura": "a favor",
+      "evidencia": "Son sus prioridades legislativas declaradas",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-laura-cristina-ahumada-garcia/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Su esposo, el alcalde de Barrancabermeja que respaldó su candidatura, enfrenta un proceso penal por presunta compra de votos; el Pacto Histórico frenó al inicio su inscripción",
+      "estado": "en proceso",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-laura-cristina-ahumada-garcia/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-10"
+        }
+      ]
+    }
+  ],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

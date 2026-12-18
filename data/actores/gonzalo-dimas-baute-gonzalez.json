@@ -1,0 +1,188 @@
+{
+  "id": "gonzalo-dimas-baute-gonzalez",
+  "nombre": "Gonzalo Dimas Baute González",
+  "cedula": "72142877",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/gonzalobaute",
+    "instagram": "https://www.instagram.com/gonza_baute/",
+    "facebook": "https://www.facebook.com/gonzabaute",
+    "tiktok": "https://www.tiktok.com/@gonzalobaute_"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@gonzalobaute",
+        "url": "https://x.com/gonzalobaute",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "instagram",
+        "usuario": "@gonza_baute",
+        "url": "https://www.instagram.com/gonza_baute/",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co; Instagram con insignia de verificación y título 'Gonzalo Baute | Senador de la República'",
+        "seguidores": 14700,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Perfil público de Instagram consultado 2026-12-10; muestra '14.7K' seguidores (cifra redondeada por la plataforma)"
+      },
+      {
+        "red": "facebook",
+        "usuario": "gonzabaute",
+        "url": "https://www.facebook.com/gonzabaute",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@gonzalobaute_",
+        "url": "https://www.tiktok.com/@gonzalobaute_",
+        "verificada": "oficial",
+        "evidencia": "Enlace en su perfil oficial de senado.gov.co",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": ""
+  },
+  "resumen": "Ingeniero civil de Barranquilla con más de 18 años en el sector público del Atlántico: secretario de Deportes y de Gestión Social de Barranquilla y diputado del Atlántico (2020-2025), donde presidió la Asamblea en 2021. Es cercano al grupo de los Char y llegó al Senado 2026-2030 por Cambio Radical (Comisión Quinta). Su base es el Atlántico; en Antioquia su votación es marginal.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ingeniería Civil",
+        "institucion": "Universidad Católica de Colombia",
+        "anio": ""
+      },
+      {
+        "titulo": "Alta Gerencia Pública",
+        "institucion": "Universidad Simón Bolívar",
+        "anio": ""
+      }
+    ],
+    "profesion": "Ingeniero civil"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretario de Recreación y Deportes de Barranquilla (dos periodos)",
+      "entidad": "Alcaldía de Barranquilla",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8166&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Secretario de Gestión Social de Barranquilla",
+      "entidad": "Alcaldía de Barranquilla",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8166&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Gerente general",
+      "entidad": "Foro Hídrico",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8166&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2020-01-01",
+      "hasta": "2025-12",
+      "cargo": "Diputado del Atlántico (presidente de la Asamblea en 2021)",
+      "entidad": "Asamblea del Atlántico (Cambio Radical)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8166&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.elheraldo.co/atlantico/2020/11/04/gonzalo-baute-presidente-de-la-asamblea-del-atlantico-para-2021-770952/",
+          "medio": "El Heraldo",
+          "fecha": "2020-11-04"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030 (Comisión Quinta)",
+      "entidad": "Senado de la República (Cambio Radical)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8166&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.lasillavacia.com/tag/gonzalo-baute-gonzalez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 88334,
+      "votos_antioquia": 486,
+      "elegido": true,
+      "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

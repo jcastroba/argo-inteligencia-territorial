@@ -1,0 +1,169 @@
+{
+  "id": "carlos-fernando-motoa-solarte",
+  "nombre": "Carlos Fernando Motoa Solarte",
+  "cedula": "94324051",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Senado 2026",
+  "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+  "familia_politica": "centro-derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "https://x.com/senadormotoa",
+    "facebook": "https://www.facebook.com/SenadorMotoa"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@senadormotoa",
+        "url": "https://x.com/senadormotoa",
+        "verificada": "oficial",
+        "evidencia": "Nombre 'Carlos Fernando Motoa' y biografía '#DeFrente con independencia y coherencia | ExSenador 2010-2026 | ExRepresentante a la Cámara por el Valle del Cauca'; citado por @elespectador",
+        "seguidores": 14992,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://x.com/senadormotoa (perfil público vía api.vxtwitter.com)",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "facebook",
+        "usuario": "@SenadorMotoa",
+        "url": "https://www.facebook.com/SenadorMotoa",
+        "verificada": "oficial",
+        "evidencia": "Página 'Carlos Fernando Motoa Solarte' con la misma bio que su X",
+        "seguidores": 13548,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/SenadorMotoa (metadatos públicos de la página)"
+      },
+      {
+        "red": "instagram",
+        "usuario": "@cmotoa",
+        "url": "https://www.instagram.com/cmotoa/",
+        "verificada": "probable",
+        "evidencia": "Nombre completo 'Carlos Fernando Motoa Solarte'",
+        "seguidores": 12000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/cmotoa/ (metadatos públicos del perfil)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 13022,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/senadormotoa (perfil público vía api.vxtwitter.com)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 683,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/cmotoa/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Bio de X y Facebook: 'ExSenador 2010-2026, ExRepresentante a la Cámara por el Valle del Cauca' (encabezó la lista de Cambio Radical al Senado 2026, según Caracol Radio, y no figura como senador actual)."
+  },
+  "resumen": "Político de Palmira (Valle del Cauca). Fue representante por el Valle (2006-2010) y senador desde 2010 por Cambio Radical. En 2026 encabezó la lista de la coalición Cambio Radical-ALMA al Senado, pero no logró la curul: sacó 36.838 votos (7.523 en Antioquia). Fue la fórmula al Senado de Nataly Vélez en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2006",
+      "hasta": "2010",
+      "cargo": "Representante a la Cámara por el Valle del Cauca",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2018-2022/congresistas/senado/carlos-fernando-motoa-solarte",
+          "medio": "Universidad del Rosario",
+          "fecha": "s.f."
+        }
+      ]
+    },
+    {
+      "desde": "2010",
+      "hasta": "2026",
+      "cargo": "Senador de la República",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/grupo-de-estudios-de-la-democracia/2018-2022/congresistas/senado/carlos-fernando-motoa-solarte",
+          "medio": "Universidad del Rosario",
+          "fecha": "s.f."
+        },
+        {
+          "url": "https://www.elpais.com.co/politica/carlos-fernando-motoa-solarte-encabeza-la-lista-al-senado-por-el-partido-cambio-radical-0535.html",
+          "medio": "El País",
+          "fecha": "2025-12"
+        }
+      ]
+    },
+    {
+      "desde": "2025-12",
+      "hasta": "2026-03",
+      "cargo": "Cabeza de lista al Senado (no elegido)",
+      "entidad": "Cambio Radical - ALMA",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/politica/articulo/carlos-fernando-motoa-sera-la-cabeza-de-lista-al-senado-de-cambio-radical-con-la-coalicion-alma/202548/",
+          "medio": "Semana",
+          "fecha": "2025-12"
+        },
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 36838,
+      "votos_antioquia": 7523,
+      "elegido": false,
+      "partido": "COALICIÓN CAMBIO RADICAL - ALMA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "paz total",
+      "postura": "en contra",
+      "evidencia": "Cuestionó la política de 'paz total' y pidió no estigmatizar a la oposición tras la muerte de Miguel Uribe",
+      "fecha": "2025-08",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/colombia/cali/en-colombia-las-palabras-matan-senador-carlos-fernando-motoa-tras-la-muerte-de-miguel-uribe-en-bogota-pide-no-estigmatizar-a-la-oposicion-3480427",
+          "medio": "El Tiempo",
+          "fecha": "2025-08"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

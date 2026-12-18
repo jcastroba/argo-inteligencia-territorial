@@ -1,0 +1,1529 @@
+[
+ {
+  "nombre": "Alejandro Arbeláez",
+  "cedula": null,
+  "actor_id": "alejandro-arbelaez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@alejoarbelaeza",
+    "url": "https://x.com/alejoarbelaeza",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q124286562, https://www.wikidata.org/wiki/Q124286562); biografía: 'Ex Gerente HIDROITUANGO S.A. Ex Viceministro de Defensa Gob. Uribe'",
+    "seguidores": 774,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/alejoarbelaeza (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@alejoarbelaeza",
+    "url": "https://www.instagram.com/alejoarbelaeza/",
+    "verificada": "oficial",
+    "evidencia": "Registrada en Wikidata (Q124286562, https://www.wikidata.org/wiki/Q124286562); mismo usuario que su X",
+    "seguidores": 21000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/alejoarbelaeza/ (metadatos públicos del perfil)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@AlejandroArbelaezArango",
+    "url": "https://www.facebook.com/AlejandroArbelaezArango",
+    "verificada": "probable",
+    "evidencia": "Registrada en Wikidata (Q124286562, https://www.wikidata.org/wiki/Q124286562)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 581,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/alejoarbelaeza (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 533,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/alejoarbelaeza/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada: cuentas halladas vía Wikidata (Q124286562). La bio de X dice 'Ex Gerente HIDROITUANGO S.A. Ex Viceministro de Defensa Gob. Uribe', lo que la vincula con el exgerente de Hidroituango. Descartados (primera pasada): @Alejoarbelaez en X y @alejandroarbelaez en IG (homónimos)."
+ },
+ {
+  "nombre": "Juan David Rangel Yanez",
+  "cedula": "10784332",
+  "actor_id": "juan-david-rangel-yanez",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@JuanDRangel20",
+    "url": "https://x.com/JuanDRangel20",
+    "verificada": "oficial",
+    "evidencia": "Nombre completo 'Juan David Rangel Yanez' y bio 'Representante a la Cámara 2026 - 2030 ... Concejal de Montería (2022-2025)'",
+    "seguidores": 336,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/JuanDRangel20 (perfil público vía api.vxtwitter.com)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 342,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/JuanDRangel20 (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Solo se confirmó X: 'Representante a la Cámara 2026-2030, Pr1mero Córdoba, Concejal de Montería (2022-2025)'. Descartado: @juandavidel20 (perfil distinto)."
+ },
+ {
+  "nombre": "Claudia Margarita Zuleta Murgas",
+  "cedula": "49716889",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@claudiamzuleta",
+    "url": "https://x.com/claudiamzuleta",
+    "verificada": "oficial",
+    "evidencia": "Biografía: 'Senadora 2026-2030 Diputada 2020-2023/2024-2025 Cesarense Optómetra y abogada'; nombre completo 'Claudia Margarita Zuleta Murgas'",
+    "seguidores": 12263,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/claudiamzuleta (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@claudiamzuleta",
+    "url": "https://www.instagram.com/claudiamzuleta/",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Claudia Margarita Zuleta M.' y mismo usuario que su X; volumen coherente con su votación",
+    "seguidores": 150000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/claudiamzuleta/ (metadatos públicos del perfil)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@claudiamzuletam",
+    "url": "https://www.facebook.com/claudiamzuletam",
+    "verificada": "oficial",
+    "evidencia": "Página 'Claudia Margarita Zuleta M.' con bio 'Senadora 2026-2030 Diputada 2020-2023/2024-2025 Cesarense'",
+    "seguidores": 112475,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/claudiamzuletam (metadatos públicos de la página)"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@claudiamzuleta",
+    "url": "https://www.tiktok.com/@claudiamzuleta",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Claudia Margarita Zuleta', mismo usuario que su X e Instagram",
+    "seguidores": 70200,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.tiktok.com/@claudiamzuleta (perfil público)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 4135,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/claudiamzuleta (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 2539,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/claudiamzuleta/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "publicaciones_total": 336,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.tiktok.com/@claudiamzuleta (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Las tres cuentas comparten la bio 'Senadora 2026-2030, Diputada 2020-2023/2024-2025, Cesarense, Optómetra y abogada'. Su ficha del Senado no enlaza redes."
+ },
+ {
+  "nombre": "Yaini Isabel Contreras Jimenez",
+  "cedula": "23030478",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@yainiisabel",
+    "url": "https://x.com/yainiisabel",
+    "verificada": "oficial",
+    "evidencia": "Biografía: 'Senadora del Pacto Histórico. Exconsejera de Educación Propia de la ONIC. Mujer Indígena del Pueblo Zenú'",
+    "seguidores": 619,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/yainiisabel (perfil público vía api.vxtwitter.com)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 459,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/yainiisabel (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Solo se confirmó X. Descartado: @yainiisabel en Instagram corresponde a 'Yaini Isabel Lora Ureña' (homónima)."
+ },
+ {
+  "nombre": "Luis Eduardo Diaz Mateus",
+  "cedula": "79364641",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "facebook",
+    "usuario": "@LuisEduardoDiazM",
+    "url": "https://www.facebook.com/LuisEduardoDiazM",
+    "verificada": "oficial",
+    "evidencia": "Página 'Luis Eduardo Díaz Mateus' con bio 'Senador de la república electo 2026 | Partido Conservador'",
+    "seguidores": 9289,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/LuisEduardoDiazM (metadatos públicos de la página)"
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Solo se confirmó Facebook. No se halló X propia (@LuisEduardoDiazM no existe en X); @luiseduardodiazm en Instagram ('Luis Diaz', 322 seguidores) no tiene evidencia y no se registró."
+ },
+ {
+  "nombre": "Laura Ester Fortich Sanchez",
+  "cedula": "45546723",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@laurafortichsan",
+    "url": "https://x.com/laurafortichsan",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=410)",
+    "seguidores": 3178,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/laurafortichsan (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@laurafortichsenadora",
+    "url": "https://www.instagram.com/laurafortichsenadora/",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=410)",
+    "seguidores": 14000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/laurafortichsenadora/ (metadatos públicos del perfil)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@laurafortichsan",
+    "url": "https://www.facebook.com/laurafortichsan",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=410)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@laurafortichsenadora",
+    "url": "https://www.tiktok.com/@laurafortichsenadora",
+    "verificada": "oficial",
+    "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=410)",
+    "seguidores": 679,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.tiktok.com/@laurafortichsenadora (perfil público)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 695,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/laurafortichsan (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 696,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/laurafortichsenadora/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "publicaciones_total": 45,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.tiktok.com/@laurafortichsenadora (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Cuentas enlazadas desde su perfil oficial del Senado (id=410). Bio de X: 'Senadora de la República, Partido Liberal'."
+ },
+ {
+  "nombre": "Wilder Zapata Torres",
+  "cedula": "1128440848",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "instagram",
+    "usuario": "@wilder.zapatatorres",
+    "url": "https://www.instagram.com/wilder.zapatatorres/",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Wilder Zapata', usuario con su segundo apellido y enlace a actionblack.co (su empresa, según Blu Radio y Asuntos Legales)",
+    "seguidores": 373000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/wilder.zapatatorres/ (metadatos públicos del perfil)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@wilderzapatat",
+    "url": "https://www.facebook.com/wilderzapatat",
+    "verificada": "probable",
+    "evidencia": "Página 'Wilder Zapata', Medellín, bio 'Emprendedor, apasionado...'; usuario coincide con sus apellidos",
+    "seguidores": 12143,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/wilderzapatat (metadatos públicos de la página)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 3272,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/wilder.zapatatorres/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Fundador de Action Black y exparticipante de El Desafío 2014; candidato de Creemos al Senado 2026 (HSB Noticias, Blu Radio). El Instagram @wilder.zapatatorres enlaza actionblack.co. Descartado: @wilderzapata en Instagram (primera pasada) y @wilder.zapata ('Wilder Orlando Zapata')."
+ },
+ {
+  "nombre": "Germán Darío Hoyos Giraldo",
+  "cedula": "71679356",
+  "actor_id": "german-dario-hoyos-giraldo",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@GermanHoyos",
+    "url": "https://x.com/GermanHoyos",
+    "verificada": "oficial",
+    "evidencia": "Bio '@creemosco | Concejal de Medellín 1998-2006 | Representante a la Cámara 2006-2010 | Senador de la República 2010-20..', coincide con su trayectoria",
+    "seguidores": 2196,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/GermanHoyos (perfil público vía api.vxtwitter.com)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 34,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/GermanHoyos (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Solo se confirmó X, con bio que resume su trayectoria (Concejal de Medellín 1998-2006, Representante 2006-2010, Senador 2010-20..) y etiqueta @creemosco."
+ },
+ {
+  "nombre": "Kamelia Edith Zuluaga Navarro",
+  "cedula": null,
+  "actor_id": "kamelia-edith-zuluaga-navarro",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@Zuluagakame",
+    "url": "https://x.com/Zuluagakame",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Kamelia Zuluaga Navarro' y biografía 'Senadora de la República, Pacto Histórico, Historiadora de la UdeA, Vicepresidenta de comisión de DDHH de Senado'; etiquetada por @antamanece (https://x.com/antamanece/status/2040172488731120040)",
+    "seguidores": 4909,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/Zuluagakame (perfil público vía api.vxtwitter.com)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 1506,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/Zuluagakame (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Solo se confirmó X; La Silla Vacía y Antioquia Amanece la etiquetan como @Zuluagakame. No se halló Instagram/TikTok propio confirmado."
+ },
+ {
+  "nombre": "Nicolás Albeiro Echeverry Alvarán",
+  "cedula": "71675316",
+  "actor_id": "nicolas-albeiro-echeverry-alvaran",
+  "cuentas": [
+   {
+    "red": "facebook",
+    "usuario": "@NicolasAlbeiroEcheverryAlvaran",
+    "url": "https://www.facebook.com/NicolasAlbeiroEcheverryAlvaran",
+    "verificada": "oficial",
+    "evidencia": "Página con su nombre completo y bio 'Senador de la república (2022–2026)'",
+    "seguidores": 4033,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/NicolasAlbeiroEcheverryAlvaran (metadatos públicos de la página)"
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Solo se confirmó Facebook (bio 'Senador de la república (2022–2026)'). Descartados: @albeiroecheverry2023 en Instagram y 'Albeiro Echeverry' en Facebook (homónimo, exconcejal de Cali)."
+ },
+ {
+  "nombre": "John Moises Besaile Fayad",
+  "cedula": "15048520",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@UtlJohn",
+    "url": "https://x.com/UtlJohn",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'JohnMoisesBesaile' y biografía 'Senador de la Republica de Colombia, Cordobes'",
+    "seguidores": 3996,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/UtlJohn (perfil público vía api.vxtwitter.com)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 862,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/UtlJohn (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Su cuenta de X usa el usuario @UtlJohn (nombre 'JohnMoisesBesaile'); no se halló Instagram/Facebook personal confirmado."
+ },
+ {
+  "nombre": "Laura Cristina Ahumada Garcia",
+  "cedula": "1032411209",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@lauracahumada",
+    "url": "https://x.com/lauracahumada",
+    "verificada": "oficial",
+    "evidencia": "Biografía: 'Senadora por el Pacto Histórico. Orgullosamente Barranqueña, hija del Magdalena Medio'",
+    "seguidores": 1504,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/lauracahumada (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@LauraAhumadaColombia",
+    "url": "https://www.facebook.com/LauraAhumadaColombia",
+    "verificada": "oficial",
+    "evidencia": "Página 'Laura Ahumada' con bio 'Senadora por el Pacto Histórico, Barranqueña y Santandereana'",
+    "seguidores": 20686,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/LauraAhumadaColombia (metadatos públicos de la página)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@lauracahumada",
+    "url": "https://www.instagram.com/lauracahumada/",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Laura Cristina Ahumada' y mismo usuario que su X",
+    "seguidores": 25000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/lauracahumada/ (metadatos públicos del perfil)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 2440,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/lauracahumada (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 1045,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/lauracahumada/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. X y Facebook con bio 'Senadora por el Pacto Histórico'; Instagram con el mismo usuario que X. Polémica dic-2026 por su título de socióloga (Javeriana certificó que no se ha graduado)."
+ },
+ {
+  "nombre": "Juan Carlos Garcia Gomez",
+  "cedula": "88232721",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "facebook",
+    "usuario": "@C10SenadoJuanCarlosGarcia",
+    "url": "https://www.facebook.com/C10SenadoJuanCarlosGarcia",
+    "verificada": "oficial",
+    "evidencia": "Página 'Juan Carlos García Gómez' (usuario C10SenadoJuanCarlosGarcia, número de su lista conservadora al Senado); bio 'Conservador'",
+    "seguidores": 10866,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/C10SenadoJuanCarlosGarcia (metadatos públicos de la página)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@juan_carlos_garcia_gomez",
+    "url": "https://www.instagram.com/juan_carlos_garcia_gomez/",
+    "verificada": "probable",
+    "evidencia": "Nombre completo coincide; sin bio verificable",
+    "seguidores": 7956,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/juan_carlos_garcia_gomez/ (metadatos públicos del perfil)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 230,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/juan_carlos_garcia_gomez/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Página de Facebook de campaña 'C10 Senado' (Conservador, tarjetón #10). La cuenta @c10senadojuancarlosgarcia de Instagram aparece indexada pero ya no está disponible; @juan_carlos_garcia_gomez coincide en nombre, sin bio legible. No se confirmó X (@JuanCGarciaG es un homónimo)."
+ },
+ {
+  "nombre": "Luis Alfonso Mejia Nuñez",
+  "cedula": "13458915",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@MejiaPalante",
+    "url": "https://x.com/MejiaPalante",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Luis Alfonso Mejía Núñez' y biografía 'Senador de la República, Presidente Comisión Segunda, Exconcejal y Exdiputado'",
+    "seguidores": 196,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/MejiaPalante (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@mejiapalante",
+    "url": "https://www.instagram.com/mejiapalante/",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Luis Alfonso Mejía Nuñez' y mismo usuario que su X",
+    "seguidores": 4801,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/mejiapalante/ (metadatos públicos del perfil)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 126,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/MejiaPalante (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 116,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/mejiapalante/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. X con bio 'Senador de la República, Presidente Comisión Segunda, Exconcejal y Exdiputado'; Instagram con el mismo usuario. El Partido Demócrata Colombiano lo promovió como senador (https://x.com/PDemocrataCol/status/2031893401461743787)."
+ },
+ {
+  "nombre": "Juan Fernando Caicedo Callejas",
+  "cedula": "1110536544",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@juancaicedocal",
+    "url": "https://x.com/juancaicedocal",
+    "verificada": "oficial",
+    "evidencia": "Biografía: 'Senador por el Centro Democrático 2026-2030'; usuario con sus dos apellidos (Caicedo Callejas)",
+    "seguidores": 2763,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/juancaicedocal (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@juancaicedocal",
+    "url": "https://www.instagram.com/juancaicedocal/",
+    "verificada": "probable",
+    "evidencia": "Mismo usuario y nombre 'Juan Caicedo' que su X",
+    "seguidores": 821,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/juancaicedocal/ (metadatos públicos del perfil)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 20323,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/juancaicedocal (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 76,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/juancaicedocal/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Usa el nombre 'Juan Caicedo'; el usuario @juancaicedocal (Caicedo Callejas) y la bio 'Senador por el Centro Democrático 2026-2030' coinciden con el #13 de la lista cerrada del CD. Guaviare Estéreo lo cita como senador del CD. Descartado: @juancaicedo11 en Instagram (futbolista homónimo)."
+ },
+ {
+  "nombre": "Andrés Felipe Bedoya Rendón",
+  "cedula": "71368344",
+  "actor_id": "andres-felipe-bedoya-rendon",
+  "cuentas": [
+   {
+    "red": "facebook",
+    "usuario": "@andresfbedoyar",
+    "url": "https://www.facebook.com/andresfbedoyar",
+    "verificada": "oficial",
+    "evidencia": "Página 'Andrés Bedoya' con bio 'Diputado de Antioquia 2024-2025 Creemos'",
+    "seguidores": 40028,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/andresfbedoyar (metadatos públicos de la página)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@andresfbedoya",
+    "url": "https://www.instagram.com/andresfbedoya/",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Andrés Bedoya'; según resultados de búsqueda la bio dice 'Diputado de Antioquia @creemosco'",
+    "seguidores": 9856,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/andresfbedoya/ (metadatos públicos del perfil)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 397,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/andresfbedoya/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Facebook e Instagram lo presentan como diputado de Antioquia por Creemos (la página de Facebook también como presidente de la Asamblea). @andresfbedoya en X ('Andrés Felipe Bedoya', sin bio) no se registró por falta de evidencia."
+ },
+ {
+  "nombre": "Esteban Ramos Maya",
+  "cedula": null,
+  "actor_id": "esteban-ramos-maya",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@EstebanRamosM",
+    "url": "https://x.com/EstebanRamosM",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Esteban Ramos', bio 'Economista y administrador de empresas, especialista en finanzas'; sin confirmación de fuente oficial o medio",
+    "seguidores": 4266,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/EstebanRamosM (perfil público vía api.vxtwitter.com)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 3869,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/EstebanRamosM (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Cuenta de X solo probable: ningún medio ni la FLA la citan como suya; se registra por coincidencia de nombre, usuario (Ramos M.) y perfil profesional. Instagram @estebanramosm (12 seguidores) no se atribuye."
+ },
+ {
+  "nombre": "Manuel Villa Mejía",
+  "cedula": null,
+  "actor_id": "manuel-villa-mejia",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@ManuelVillaMe",
+    "url": "https://x.com/ManuelVillaMe",
+    "verificada": "oficial",
+    "evidencia": "Nombre completo 'Manuel Villa Mejía'; publica como secretario de Seguridad de Medellín (p. ej. https://x.com/ManuelVillaMe/status/1975718486820220950)",
+    "seguidores": 8764,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/ManuelVillaMe (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@manuelvillamejia12",
+    "url": "https://www.instagram.com/manuelvillamejia12/",
+    "verificada": "probable",
+    "evidencia": "Indexado en buscadores como 'Manuel Villa Mejía'; sin datos públicos al consultarlo",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 7857,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/ManuelVillaMe (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. X usada como secretario de Seguridad de Medellín (publicaciones sobre PMU, capturas y expulsiones citando a @FicoGutierrez). Semana publicó la aceptación de su renuncia para ser precandidato a la Alcaldía de Medellín (https://x.com/RevistaSemana/status/2115190146697994435). Instagram @manuelvillamejia12 aparece indexado con su nombre pero no devolvió datos públicos."
+ },
+ {
+  "nombre": "Melissa Orrego Eusse",
+  "cedula": "1152695103",
+  "actor_id": "melissa-orrego-eusse",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@MeliEusse7",
+    "url": "https://x.com/MeliEusse7",
+    "verificada": "oficial",
+    "evidencia": "Nombre completo 'Melissa Orrego Eusse' y bio 'Representante la Cámara por Antioquia'",
+    "seguidores": 803,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/MeliEusse7 (perfil público vía api.vxtwitter.com)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 684,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/MeliEusse7 (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Solo se confirmó X (bio 'Representante a la Cámara por Antioquia'). Instagram no hallado."
+ },
+ {
+  "nombre": "Deisy Johana Osorio Marquez",
+  "cedula": "1123998350",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@JohanaOsorioM_",
+    "url": "https://x.com/JohanaOsorioM_",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Johana Osorio Senadora' y biografía 'Senadora de la República por el Pacto Histórico, Maicaera'",
+    "seguidores": 6441,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/JohanaOsorioM_ (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@johanaosoriom_",
+    "url": "https://www.instagram.com/johanaosoriom_/",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Johana Osorio' y mismo usuario que su X",
+    "seguidores": 11000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/johanaosoriom_/ (metadatos públicos del perfil)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 3280,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/JohanaOsorioM_ (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 1062,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/johanaosoriom_/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Usa el nombre 'Johana Osorio'. La bio de X la ubica en Maicao, coherente con La Silla Vacía (dirigente de La Guajira, excandidata al Concejo de Maicao). Descartado: @johanaosoriom en Instagram ('Johana Osorio Morales', homónima)."
+ },
+ {
+  "nombre": "Sara Jimena Castellanos Rodriguez",
+  "cedula": "1136883919",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@sarag12",
+    "url": "https://x.com/sarag12",
+    "verificada": "oficial",
+    "evidencia": "Biografía: 'Cristiana, Esposa, Mamá de 4, Senadora de la República de Colombia'; citada en hilos sobre su labor como senadora",
+    "seguidores": 57790,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/sarag12 (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@sarag12",
+    "url": "https://www.instagram.com/sarag12/",
+    "verificada": "probable",
+    "evidencia": "Mismo usuario que su X; nombre 'Sara Castellanos Guerra'",
+    "seguidores": 272000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/sarag12/ (metadatos públicos del perfil)"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@saracastellanosguerra",
+    "url": "https://www.tiktok.com/@saracastellanosguerra",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Sara Castellanos'; el perfil la presenta como senadora de Salvación Nacional (según resultado de búsqueda)",
+    "seguidores": 44000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.tiktok.com/@saracastellanosguerra (perfil público)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 7100,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/sarag12 (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 3061,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/sarag12/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "publicaciones_total": 219,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.tiktok.com/@saracastellanosguerra (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Usa el nombre 'Sara Castellanos' (en Instagram 'Sara Castellanos Guerra', probablemente apellido de casada; no verificado). Senadora de Salvación Nacional, presidenta de la Comisión Tercera (Senado, jul-2026); exconcejal de Bogotá."
+ },
+ {
+  "nombre": "Carlos Fernando Motoa Solarte",
+  "cedula": "94324051",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@senadormotoa",
+    "url": "https://x.com/senadormotoa",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Carlos Fernando Motoa' y biografía '#DeFrente con independencia y coherencia | ExSenador 2010-2026 | ExRepresentante a la Cámara por el Valle del Cauca'; citado por @elespectador",
+    "seguidores": 14992,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/senadormotoa (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@SenadorMotoa",
+    "url": "https://www.facebook.com/SenadorMotoa",
+    "verificada": "oficial",
+    "evidencia": "Página 'Carlos Fernando Motoa Solarte' con la misma bio que su X",
+    "seguidores": 13548,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/SenadorMotoa (metadatos públicos de la página)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@cmotoa",
+    "url": "https://www.instagram.com/cmotoa/",
+    "verificada": "probable",
+    "evidencia": "Nombre completo 'Carlos Fernando Motoa Solarte'",
+    "seguidores": 12000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/cmotoa/ (metadatos públicos del perfil)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 13022,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/senadormotoa (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 683,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/cmotoa/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Bio de X y Facebook: 'ExSenador 2010-2026, ExRepresentante a la Cámara por el Valle del Cauca' (encabezó la lista de Cambio Radical al Senado 2026, según Caracol Radio, y no figura como senador actual)."
+ },
+ {
+  "nombre": "Alejo Vergel Arevalo",
+  "cedula": "1094578271",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@YoAlejoV",
+    "url": "https://x.com/YoAlejoV",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Alejo Vergel', bio 'Comentarista político'; etiquetado como su cuenta por el candidato Beto Coral (https://x.com/Betocoralg/status/1994927062055096769)",
+    "seguidores": 342605,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/YoAlejoV (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@indignadoscol",
+    "url": "https://www.facebook.com/indignadoscol",
+    "verificada": "probable",
+    "evidencia": "Página 'Alejo Vergel' con la misma bio 'Comentarista político' que su X",
+    "seguidores": 1398593,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/indignadoscol (metadatos públicos de la página)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@alejovergelnoticias",
+    "url": "https://www.instagram.com/alejovergelnoticias/",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Alejo Vergel'; perfil de contenido político",
+    "seguidores": 232000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/alejovergelnoticias/ (metadatos públicos del perfil)"
+   },
+   {
+    "red": "tiktok",
+    "usuario": "@alejovergel",
+    "url": "https://www.tiktok.com/@alejovergel",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Alejo Vergel'; según resultados de búsqueda publica sobre su inscripción al Senado por el Frente Amplio Unitario",
+    "seguidores": 332500,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.tiktok.com/@alejovergel (perfil público)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 5530,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/YoAlejoV (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 2728,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/alejovergelnoticias/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "tiktok",
+    "publicaciones_total": 383,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.tiktok.com/@alejovergel (perfil público)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Comentarista político y youtuber; candidato al Senado por el Frente Amplio Unitario (#5) en 2026. Beto Coral lo etiqueta como @YoAlejoV (https://x.com/Betocoralg/status/1994927062055096769). Su mayor audiencia está en Facebook (página 'indignadoscol')."
+ },
+ {
+  "nombre": "David Toledo Ospina",
+  "cedula": "1036685974",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@DavidToledoOsp",
+    "url": "https://x.com/DavidToledoOsp",
+    "verificada": "oficial",
+    "evidencia": "Bio 'Abogado @eafit, Vicepresidente @medellincuentaconmigo'; publica su candidatura 'CD #116' a la Cámara (https://x.com/DavidToledoOsp/status/2016266553126486228)",
+    "seguidores": 23293,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/DavidToledoOsp (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@davidtoledoosp",
+    "url": "https://www.facebook.com/davidtoledoosp",
+    "verificada": "oficial",
+    "evidencia": "Página 'David Toledo Ospina' con la misma bio que su X",
+    "seguidores": 53725,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/davidtoledoosp (metadatos públicos de la página)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@davidtoledoosp",
+    "url": "https://www.instagram.com/davidtoledoosp/",
+    "verificada": "probable",
+    "evidencia": "Mismo usuario y nombre que su X y Facebook",
+    "seguidores": 69000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/davidtoledoosp/ (metadatos públicos del perfil)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 5765,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/DavidToledoOsp (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 587,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/davidtoledoosp/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [
+   {
+    "red": "x",
+    "fecha": null,
+    "url": null,
+    "resumen": "Video viral en el que encara a la aspirante al Senado Sandra Ramírez (Comunes) en un evento en EAFIT",
+    "por_que": "viral; EAFIT se pronunció",
+    "fuente": "https://x.com/Teleantioquia/status/2027516834283479062"
+   }
+  ],
+  "nota": "Segunda pasada. Candidato #116 del Centro Democrático a la Cámara por Antioquia 2026; abogado de EAFIT, vicepresidente de Medellín Cuenta Conmigo. Teleantioquia cubrió su confrontación viral con Sandra Ramírez en EAFIT."
+ },
+ {
+  "nombre": "Jose Miguel Zuluaga Mora",
+  "cedula": "1152212302",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@JoseMiguelZM",
+    "url": "https://x.com/JoseMiguelZM",
+    "verificada": "oficial",
+    "evidencia": "Nombre completo 'José Miguel Zuluaga Mora'; bio 'Gracias a los 31.189 que creyeron | Economista y Magíster en Gobierno y Políticas Públicas | Cr(ee)mos en que es con la gente'",
+    "seguidores": 1666,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/JoseMiguelZM (perfil público vía api.vxtwitter.com)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 4449,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/JoseMiguelZM (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Bio de X agradece '31.189' votos y alude a Creemos; Voces lo reporta como primo de Federico Gutiérrez y vinculado a la Vicepresidencia (https://x.com/vocesco/status/2110420016256479350)."
+ },
+ {
+  "nombre": "Marcos Javier Madera Camero",
+  "cedula": "9142768",
+  "actor_id": "marcos-javier-madera-camero",
+  "cuentas": [
+   {
+    "red": "facebook",
+    "usuario": "@marcosmaderacamero",
+    "url": "https://www.facebook.com/marcosmaderacamero",
+    "verificada": "probable",
+    "evidencia": "Perfil personal con su nombre completo 'Marcos Javier Madera Camero'; sin bio ni enlace oficial",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Solo un perfil personal de Facebook con su nombre completo (sin cifras públicas); no se confirmó X ni Instagram. La Alcaldía de Nechí (@alcaldianechi) no es cuenta personal."
+ },
+ {
+  "nombre": "Santiago Montoya Montoya",
+  "cedula": "8105862",
+  "actor_id": "santiago-montoya-montoya",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@santimontoyaSab",
+    "url": "https://x.com/santimontoyaSab",
+    "verificada": "oficial",
+    "evidencia": "Bio 'Senador de la República · Comisión Séptima: salud, trabajo y vivienda · Exalcalde de Sabaneta'",
+    "seguidores": 4333,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/santimontoyaSab (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@santimontoyasabaneta",
+    "url": "https://www.facebook.com/santimontoyasabaneta",
+    "verificada": "oficial",
+    "evidencia": "Página 'Santi Montoya' (Sabaneta) con bio 'Senador de la República 2026-'",
+    "seguidores": 29914,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/santimontoyasabaneta (metadatos públicos de la página)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@santimontoyamontoya",
+    "url": "https://www.instagram.com/santimontoyamontoya/",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Santi Montoya' y usuario con sus dos apellidos; según resultados de búsqueda la bio lo presenta como senador 2026-2030",
+    "seguidores": 37000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/santimontoyamontoya/ (metadatos públicos del perfil)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 2079,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/santimontoyaSab (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 2064,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/santimontoyamontoya/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Usa 'Santi Montoya'. X y Facebook: 'Senador de la República 2026-, Comisión Séptima, Exalcalde de Sabaneta'. La Procuraduría le formuló pliego de cargos por su gestión como alcalde 2020-2023 (https://x.com/PGN_COL/status/1998717555838693671). TikTok @santimontoyamontoya (23 seguidores) no se registró por falta de evidencia."
+ },
+ {
+  "nombre": "Jose Nicolas Gomez Medina",
+  "cedula": "80765591",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@NicoGomez_col",
+    "url": "https://x.com/NicoGomez_col",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Nico Gómez', bio '... Senador 2026-2030', ubicación Gachancipá-Cundinamarca",
+    "seguidores": 701,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/NicoGomez_col (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@nico14gomez",
+    "url": "https://www.instagram.com/nico14gomez/",
+    "verificada": "probable",
+    "evidencia": "Indexado en buscadores con su nombre completo y trayectoria (Diputado de Cundinamarca, Alcalde de Gachancipá); sin datos públicos al consultarlo",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   },
+   {
+    "red": "facebook",
+    "usuario": "@NicoGomezAsamblea",
+    "url": "https://www.facebook.com/NicoGomezAsamblea",
+    "verificada": "probable",
+    "evidencia": "Página indexada con su nombre completo 'José Nicolás Gómez Medina' (Diputado Asamblea de Cundinamarca)",
+    "seguidores": null,
+    "fecha_medicion": null,
+    "fuente_cifra": null
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 768,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/NicoGomez_col (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Usa 'Nico Gómez'; X ubicada en Gachancipá (Cundinamarca) con bio 'Senador 2026-2030'. Instagram @nico14gomez aparece indexado como 'José Nicolás Gómez Medina' (Diputado Cundinamarca, Gerente FONDECUN, Alcalde Gachancipá), pero no devolvió datos públicos al consultarlo. Ojo: no confundir con Nicolás Gómez de Salvación Nacional ni con @jnicolasgomez."
+ },
+ {
+  "nombre": "Mauricio Parodi Diaz",
+  "cedula": "71671474",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@maoparodi",
+    "url": "https://x.com/maoparodi",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Mauricio Parodi' y bio 'Mi causa: los deportistas colombianos'; publicaciones como congresista sobre deporte y la FLA",
+    "seguidores": 5796,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/maoparodi (perfil público vía api.vxtwitter.com)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 36708,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/maoparodi (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Solo se confirmó X; Noticias La Unión Antioquia lo presenta como representante. Descartado: @maoparodi en Instagram ('Mauricio Parodi Zarate', homónimo, 25 seguidores) y @mauricioparodi (primera pasada)."
+ },
+ {
+  "nombre": "Juan Camilo Callejas Tamayo",
+  "cedula": "1035421658",
+  "actor_id": "juan-camilo-callejas-tamayo",
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@CallejasJCamilo",
+    "url": "https://x.com/CallejasJCamilo",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Juan Camilo Callejas' y bio 'Ing/Abg, ExDipdo Antioquia, ExPdt Concejo Bello, Profe Universitario'",
+    "seguidores": 1224,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/CallejasJCamilo (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "facebook",
+    "usuario": "@CallejasJuanCamilo",
+    "url": "https://www.facebook.com/CallejasJuanCamilo",
+    "verificada": "probable",
+    "evidencia": "Página 'Juan Camilo Callejas' (página personal); coincide nombre y usuario con su X",
+    "seguidores": 673,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/CallejasJuanCamilo (metadatos públicos de la página)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 1697,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/CallejasJCamilo (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. X con bio 'ExDiputado Antioquia, ExPresidente Concejo Bello'; Facebook personal con su nombre (bajo alcance). Instagram @callejasjuancamilo (6 seguidores) no se atribuye."
+ },
+ {
+  "nombre": "Nelson Fernando Carmona Lopera",
+  "cedula": "1040033642",
+  "actor_id": "nelson-fernando-carmona-lopera",
+  "cuentas": [
+   {
+    "red": "facebook",
+    "usuario": "@NelsonCarmonaL",
+    "url": "https://www.facebook.com/NelsonCarmonaL",
+    "verificada": "oficial",
+    "evidencia": "Página 'Nelson Carmona Lopera' que publicó comunicados como alcalde de La Ceja (https://www.facebook.com/NelsonCarmonaL/videos/529625977756631/)",
+    "seguidores": 34247,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/NelsonCarmonaL (metadatos públicos de la página)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@nelsoncarmonalopera",
+    "url": "https://www.instagram.com/nelsoncarmonalopera/",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Nelson Carmona Lopera'; bio 'Ex Alcalde La Ceja Antioquia 2020-2023' según resultados de búsqueda",
+    "seguidores": 26000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/nelsoncarmonalopera/ (metadatos públicos del perfil)"
+   },
+   {
+    "red": "x",
+    "usuario": "@NelsonCarmonaL",
+    "url": "https://x.com/NelsonCarmonaL",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Nelson Carmona Lopera', bio 'Abogado, Esp. Derecho Administrativo, Magister Gobierno y Políticas Públicas. Soñar es el inicio, servir es el propósito' (mismo lema que su Facebook)",
+    "seguidores": 3962,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/NELSONCARMONAL (perfil público vía api.vxtwitter.com)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "instagram",
+    "publicaciones_total": 4940,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/nelsoncarmonalopera/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "x",
+    "publicaciones_total": 5611,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/NELSONCARMONAL (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Exalcalde de La Ceja 2020-2023. Su página de Facebook publicó como alcalde (p. ej. reporte de COVID-19 en La Ceja) y su Instagram dice 'Ex Alcalde La Ceja Antioquia 2020-2023' (según resultados de búsqueda). Las tres cuentas comparten el lema 'Soñar es el inicio, servir es el propósito'."
+ },
+ {
+  "nombre": "Selmen David Arana Cano",
+  "cedula": "1140843058",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@SELMENAC",
+    "url": "https://x.com/SELMENAC",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Selmen Arana Cano' y bio 'Senador de la República 2026-2030, Ex concejal de Magangué'",
+    "seguidores": 642,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/SELMENAC (perfil público vía api.vxtwitter.com)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 1657,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/SELMENAC (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Solo se confirmó X. Exconcejal de Magangué, del sector de Luis Eduardo Díaz Granados (aliado de la casa Char), según Jean-Pierre Serna (https://x.com/jpserna/status/1951653971967279265)."
+ },
+ {
+  "nombre": "Cristian Camilo Quintero Giraldo",
+  "cedula": "1128428826",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@camideambiente",
+    "url": "https://x.com/camideambiente",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Camilo Quintero Giraldo', bio 'Líder de la Ley contra el Ruido, Defensor de la Naturaleza', ubicada en Medellín",
+    "seguidores": 4969,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/camideambiente (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@camideambiente",
+    "url": "https://www.instagram.com/camideambiente/",
+    "verificada": "probable",
+    "evidencia": "Mismo usuario que su X; nombre 'Camilo Quintero Giraldo'",
+    "seguidores": 12000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/camideambiente/ (metadatos públicos del perfil)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 5977,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/camideambiente (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 516,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/camideambiente/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Usa 'Camilo Quintero Giraldo'. Cuentas probables: la bio 'Líder de la Ley contra el Ruido, Defensor de la Naturaleza' (Medellín) coincide con su perfil de activista ambiental y asesor de Daniel Carvalho (El Colombiano), pero ninguna fuente oficial o medio cita el usuario. Descartados: @cristianq369 (otra persona) y @camiloquinteerom (acordeonista)."
+ },
+ {
+  "nombre": "Yulieth Andrea Sanchez Carreño",
+  "cedula": "43928440",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "x",
+    "usuario": "@Yuliethandreas4",
+    "url": "https://x.com/Yuliethandreas4",
+    "verificada": "oficial",
+    "evidencia": "Nombre completo 'Yulieth Andrea Sanchez Carreño'; bio 'Exrepresentante a la Cámara 2022-2026 ... Ex-Gerente del @inderbello'",
+    "seguidores": 1248,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/Yuliethandreas4 (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@yulieth_sanchez_carreno",
+    "url": "https://www.instagram.com/yulieth_sanchez_carreno/",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Yulieth Andrea Sanchez' y usuario con sus apellidos",
+    "seguidores": 15000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/yulieth_sanchez_carreno/ (metadatos públicos del perfil)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 976,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/Yuliethandreas4 (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 388,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/yulieth_sanchez_carreno/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Bio de X: 'Exrepresentante a la Cámara 2022-2026, Ex-Gerente del @inderbello'; usaba #CD 108 en la campaña de 2022."
+ },
+ {
+  "nombre": "Lina Marcela Garcia Gañan",
+  "cedula": "43208152",
+  "actor_id": null,
+  "cuentas": [
+   {
+    "red": "facebook",
+    "usuario": "@LinaGarciaG",
+    "url": "https://www.facebook.com/LinaGarciaG",
+    "verificada": "oficial",
+    "evidencia": "Página 'Lina García Gañan' con bio 'Candidata a la Cámara de Representantes por Antioquia, Abogada Constitucionalista'",
+    "seguidores": 47331,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.facebook.com/LinaGarciaG (metadatos públicos de la página)"
+   },
+   {
+    "red": "x",
+    "usuario": "@LinaGarciaGanan",
+    "url": "https://x.com/LinaGarciaGanan",
+    "verificada": "oficial",
+    "evidencia": "Nombre 'Lina Garcia-Gañan', bio 'Abogada Constitucionalista, Ex Concejal, Ex Gerente @VIVAantioquia'",
+    "seguidores": 6913,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://x.com/LinaGarciaGanan (perfil público vía api.vxtwitter.com)"
+   },
+   {
+    "red": "instagram",
+    "usuario": "@linagarciaganan",
+    "url": "https://www.instagram.com/linagarciaganan/",
+    "verificada": "probable",
+    "evidencia": "Nombre 'Lina Garcia Gañán' y usuario con sus dos apellidos",
+    "seguidores": 29000,
+    "fecha_medicion": "2026-12-10",
+    "fuente_cifra": "https://www.instagram.com/linagarciaganan/ (metadatos públicos del perfil)"
+   }
+  ],
+  "actividad": [
+   {
+    "red": "x",
+    "publicaciones_total": 11225,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://x.com/LinaGarciaGanan (perfil público vía api.vxtwitter.com)",
+    "fecha": "2026-12-10"
+   },
+   {
+    "red": "instagram",
+    "publicaciones_total": 2586,
+    "frecuencia": null,
+    "temas": [],
+    "fuente": "https://www.instagram.com/linagarciaganan/ (metadatos públicos del perfil)",
+    "fecha": "2026-12-10"
+   }
+  ],
+  "publicaciones_destacadas": [],
+  "nota": "Segunda pasada. Exconcejal de Medellín y exgerente de VIVA; candidata #117 de Cambio Radical a la Cámara por Antioquia (El Colombiano). Facebook: 'Candidata a la Cámara de Representantes por Antioquia'. Descartado: @linagarcia18 en Instagram ('Lina Marcela García Reyes')."
+ }
+]

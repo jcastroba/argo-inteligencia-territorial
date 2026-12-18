@@ -5,7 +5,12 @@ Estado vivo del trabajo. Una sesión nueva retoma desde aquí.
 ## Cómo correr
 ```
 cd app && npm install && npx vite --port 5180      # http://localhost:5180
-python -I scripts/build_actores.py                 # data/actores/*.json → app/public/data/actores.json y red.json
+# Perfiles (en este orden):
+python -I scripts/congreso_actores.py              # Congreso 2026 (escrutinio + lista oficial) → perfiles base; corte MIN_ANT = 2.600 votos
+python -I scripts/sigep.py                         # cargos SIGEP/Ley 2013 y sanciones SIRI por cédula (--dry: simulación)
+python -I scripts/vida_digital.py                  # redes y seguidores: data/out/vida_digital/lote*.json → perfiles
+python -I scripts/tildes.py                        # tildes en nombres que la Registraduría da sin ellas
+python -I scripts/build_actores.py                 # data/actores/*.json → app/public/data/actores.json, red.json, meta.json (sin cédulas)
 python etl/run_all.py                              # ETL electoral completo (~6 min) → data/canon + app/public/data/elecciones
 python -I scripts/medios.py                        # monitoreo de medios (~25 min) → app/public/data/medios.json
 python scripts/ideologia_partidos.py --cobertura   # puntajes ideológicos → app/src/lib/ideologia.json
@@ -43,6 +48,13 @@ node app/src/lib/modelos.test.mjs                  # pruebas de D'Hondt, escenar
 - 04 panorama 2027
 - 05 metodología ideológica (CHES-LA, PREPPS, V-Party; validada con PELA y LAPOP)
 
+## Perfiles y vida digital (2026-12-10)
+- **240 actores**: 124 congresistas 2026-2030 (lista oficial post escrutinio: E-3328 del CNE y listados del Senado y la Cámara), 76 candidatos no electos con 2.600 votos o más en Antioquia, 14 funcionarios nacionales con vínculo con Antioquia (Duque, Petro, De la Espriella) 12 figuras clave (Petro, De la Espriella, Rendón, Uribe, Federico Gutiérrez y otros) y los perfiles regionales anteriores.
+- Todos con resumen; 233 con trayectoria, 158 con formación, 200 con redes (@usuario) y 184 con cifra de seguidores. 26 sin información pública adicional (marcados en `nota`).
+- **Cédulas:** son públicas (PEP), pero solo se usan internamente. Todo el relacionamiento (actores, entidades, cargos, contratos, donantes) se hace por cédula o NIT; noticias y redes, por nombre. La web nunca muestra una cédula como texto (`sin_cedulas` en build_actores.py); sí puede ir dentro de enlaces a SECOP o Cuentas Claras.
+- **Redes:** solo fuentes gratuitas. Las cifras de X vienen de un espejo gratuito (api.vxtwitter.com) y se marcan «no oficial». Instagram y YouTube redondean sus cifras. Análisis de publicaciones a fondo: requiere API de pago o la Meta Content Library (pedirla con afiliación universitaria).
+- Research nuevo: 11 SIGEP, 12 gobierno nacional, 13 GitHub y redes, 14 estrategia 2027, 15 electos Congreso 2026.
+
 ## Cruce donantes 2019 → contratistas (hecho)
 - 845 donantes de campañas 2019 en Antioquia aparecen después como contratistas del Estado.
 - Patrón fuerte: 85 donantes con 302 contratos por $18.321 M, firmados con la entidad que gobernaba el candidato que apoyaron y durante su periodo.
@@ -64,6 +76,7 @@ node app/src/lib/modelos.test.mjs                  # pruebas de D'Hondt, escenar
 - **Bitácora:** vive en el navegador (localStorage). Hay que exportar el JSON como respaldo.
 
 ## Pendiente
+0. Revisar a mano `data/out/sigep_revision.csv` (3 perfiles) y las identidades dudosas de redes marcadas «probable». Las 24 fechas «sin verificar» de `data/out/gobierno_nacional.csv` contra el Diario Oficial.
 1. Cuentas Claras 2022/2023/2026 (anexo 6.2B en PDF) → donantes en todos los perfiles.
 2. RUES (`c82u-588k`) y declaraciones de la Ley 2013 (`83qu-fqy5`) → red familiar y empresarial.
 3. Congreso Visible → proyectos de ley por congresista.

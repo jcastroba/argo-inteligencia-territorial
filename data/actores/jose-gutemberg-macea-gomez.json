@@ -1,0 +1,185 @@
+{
+  "id": "jose-gutemberg-macea-gomez",
+  "nombre": "José Gutemberg Macea Gómez",
+  "cedula": "92529521",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "ALIANZA POR COLOMBIA",
+  "familia_politica": "centro",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "instagram": "https://www.instagram.com/maceasenador/",
+    "tiktok": "https://www.tiktok.com/@maceasenador",
+    "facebook": "https://www.facebook.com/share/1EGhEs2mGX/"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "instagram",
+        "usuario": "@maceasenador",
+        "url": "https://www.instagram.com/maceasenador/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8001)",
+        "seguidores": 6594,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.instagram.com/maceasenador/ (metadatos públicos del perfil) — cifra redondeada tal como la muestra la plataforma"
+      },
+      {
+        "red": "tiktok",
+        "usuario": "@maceasenador",
+        "url": "https://www.tiktok.com/@maceasenador",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8001)",
+        "seguidores": 1990,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.tiktok.com/@maceasenador (perfil público)"
+      },
+      {
+        "red": "facebook",
+        "usuario": null,
+        "url": "https://www.facebook.com/share/1EGhEs2mGX/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada en su perfil oficial del Senado (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8001)",
+        "seguidores": 4295,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/share/1EGhEs2mGX/ (metadatos públicos de la página)"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "instagram",
+        "publicaciones_total": 256,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/maceasenador/ (metadatos públicos del perfil)",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "tiktok",
+        "publicaciones_total": 50,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.tiktok.com/@maceasenador (perfil público)",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "El Senado no enlaza cuenta de X."
+  },
+  "resumen": "Economista de Sucre (1977), exgerente de la empresa de acueducto de Sincelejo (EMPAS) y concejal liberal de Sincelejo (2020-2023). Llegó al Senado 2026-2030 por la coalición Alianza por Colombia como miembro del partido En Marcha, con apoyo del exsenador Mario Fernández; ambos son cercanos al exministro Juan Fernando Cristo. Su base es Sucre, no Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Economía",
+        "institucion": "Universidad del Atlántico",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Gobierno y Políticas Públicas",
+        "institucion": "Pontificia Universidad Javeriana",
+        "anio": ""
+      }
+    ],
+    "profesion": "Economista"
+  },
+  "timeline": [
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Gerente",
+      "entidad": "Empresa de Acueducto y Alcantarillado de Sincelejo (EMPAS)",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jose-gutenberg-macea-gomez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-25"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8001&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2020-01-01",
+      "hasta": "2023-12-31",
+      "cargo": "Concejal de Sincelejo (Partido Liberal)",
+      "entidad": "Concejo de Sincelejo",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jose-gutenberg-macea-gomez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-25"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8001&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador 2026-2030 (Alianza por Colombia - En Marcha), Comisión Sexta",
+      "entidad": "Senado de la República",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jose-gutenberg-macea-gomez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-25"
+        },
+        {
+          "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?id=8001&view=page",
+          "medio": "Senado de la República",
+          "fecha": "2026"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 75041,
+      "votos_antioquia": 710,
+      "elegido": true,
+      "partido": "ALIANZA POR COLOMBIA",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "Conectividad digital y sector agropecuario",
+      "postura": "a favor",
+      "evidencia": "Su agenda incluye conectividad digital, educación y el sector agropecuario con enfoque en derechos de la mujer",
+      "fecha": "2026-08",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-jose-gutenberg-macea-gomez/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-25"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

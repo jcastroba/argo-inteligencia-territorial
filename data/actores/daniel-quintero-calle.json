@@ -1,0 +1,325 @@
+{
+  "id": "daniel-quintero-calle",
+  "nombre": "Daniel Quintero Calle",
+  "cedula": "71386360",
+  "tipo": "persona",
+  "rol_actual": "Exsuperintendente Nacional de Salud (abr.-ago. 2026); exalcalde de Medellín",
+  "partido": "Independientes (aliado del Pacto Histórico)",
+  "familia_politica": "centro-izquierda",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "x": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "web": ""
+  },
+  "resumen": "Ingeniero electrónico de la Universidad de Antioquia, exgerente de iNNpulsa y exviceministro de Economía Digital. Fue alcalde de Medellín (2020-2023) con el movimiento Independientes, buscó la Presidencia en 2026 y fue superintendente de Salud de Gustavo Petro de abril a agosto de 2026. Pesa en las regionales de Antioquia 2027 como posible aspirante o padrino en Medellín, aunque enfrenta un juicio penal por el caso Aguas Vivas y su eventual inhabilidad por el cargo nacional no está revisada.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Ingeniería Electrónica",
+        "institucion": "Universidad de Antioquia",
+        "anio": "2004"
+      },
+      {
+        "titulo": "Especialización en Finanzas",
+        "institucion": "Universidad de los Andes",
+        "anio": ""
+      },
+      {
+        "titulo": "Diplomado en Administración de Finanzas Públicas",
+        "institucion": "Harvard Kennedy School",
+        "anio": ""
+      },
+      {
+        "titulo": "MBA",
+        "institucion": "Questrom School of Business, Universidad de Boston",
+        "anio": ""
+      }
+    ],
+    "profesion": "Ingeniero electrónico"
+  },
+  "timeline": [
+    {
+      "desde": "2005",
+      "hasta": "",
+      "cargo": "Fundador",
+      "entidad": "Intrasoft",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Daniel_Quintero_Calle",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2015-03-10",
+      "hasta": "2016-07-06",
+      "cargo": "Gerente",
+      "entidad": "iNNpulsa Colombia",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Daniel_Quintero_Calle",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2016-07-26",
+      "hasta": "2017-12-04",
+      "cargo": "Viceministro de Economía Digital",
+      "entidad": "MinTIC",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Daniel_Quintero_Calle",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2020-01-01",
+      "hasta": "2023",
+      "cargo": "Alcalde de Medellín (suspendido por la Procuraduría en mayo de 2022 y restituido por el Tribunal Superior de Medellín)",
+      "entidad": "Alcaldía de Medellín",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Daniel_Quintero_Calle",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2023-11-09",
+      "hasta": "2026-05",
+      "cargo": "Precandidato presidencial",
+      "entidad": "Independientes / Frente Amplio",
+      "tipo": "partido",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Daniel_Quintero_Calle",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.larepublica.co/economia/el-exalcalde-de-medellin-daniel-quintero-se-convertira-en-superintendente-de-salud-4372201",
+          "medio": "La República",
+          "fecha": "2026-04"
+        }
+      ]
+    },
+    {
+      "desde": "2026-04-20",
+      "hasta": "",
+      "cargo": "Superintendente",
+      "entidad": "Superintendencia Nacional de Salud",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/3qxn-uc22",
+          "medio": "SIGEP, Personas Expuestas Políticamente (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
+      "desde": "2026-04-24",
+      "hasta": "2026-08",
+      "cargo": "Superintendente Nacional de Salud",
+      "entidad": "Supersalud",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.larepublica.co/economia/el-exalcalde-de-medellin-daniel-quintero-se-convertira-en-superintendente-de-salud-4372201",
+          "medio": "La República",
+          "fecha": "2026-04"
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Daniel_Quintero_Calle",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.infobae.com/colombia/2026/08/06/juan-david-duque-sera-el-superintendente-nacional-de-salud-encargado-mientras-el-gobierno-de-la-esprilla-nombra-a-un-nuevo-titular/",
+          "medio": "Infobae",
+          "fecha": "2026-08-06"
+        }
+      ]
+    }
+  ],
+  "electoral": [],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "intervención de EPS",
+      "postura": "a favor",
+      "evidencia": "Al llegar a Supersalud prometió 'desmantelar el cartel de la salud' con intervención total y control estricto",
+      "fecha": "2026-04",
+      "fuentes": [
+        {
+          "url": "https://www.larepublica.co/economia/el-exalcalde-de-medellin-daniel-quintero-se-convertira-en-superintendente-de-salud-4372201",
+          "medio": "La República",
+          "fecha": "2026-04"
+        }
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "con": "Gustavo Petro",
+      "tipo_entidad": "persona",
+      "relacion": "empleador",
+      "detalle": "Lo nombró superintendente de Salud",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.larepublica.co/economia/el-exalcalde-de-medellin-daniel-quintero-se-convertira-en-superintendente-de-salud-4372201",
+          "medio": "La República",
+          "fecha": "2026-04"
+        }
+      ]
+    },
+    {
+      "con": "luis-perez-gutierrez",
+      "tipo_entidad": "persona",
+      "relacion": "aliado",
+      "detalle": "En 2023 el electorado castigó la cercanía de Pérez con Quintero",
+      "desde": "2023",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/movida-politica-antioquia-renuncia-itagui-encuentro-suroeste-GJ42870215",
+          "medio": "El Colombiano",
+          "fecha": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "con": "daniel-carvalho",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Carvalho lo llama su 'línea roja'",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/colombia/daniel-carvalho-habla-de-las-elecciones-a-presidencia-FH35236470",
+          "medio": "El Colombiano",
+          "fecha": "2026-04-06"
+        }
+      ]
+    },
+    {
+      "con": "sebastian-lopez-valencia",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "López advierte que Quintero buscará recuperar la ciudad",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elespectador.com/colombia/medellin/renuncio-el-concejal-sebastian-lopez-de-medellin-cuales-son-las-motivaciones/",
+          "medio": "El Espectador",
+          "fecha": "2026-05-04"
+        }
+      ]
+    },
+    {
+      "con": "luz-maria-munera-medina",
+      "tipo_entidad": "persona",
+      "relacion": "rival",
+      "detalle": "Múnera criticó su gestión y se opuso a la llegada de sus allegados al Pacto Histórico en Antioquia",
+      "desde": "",
+      "hasta": "",
+      "confianza": "prensa",
+      "fuentes": [
+        {
+          "url": "https://www.elcolombiano.com/antioquia/luz-maria-mujera-podria-ser-consejera-regiones-petro-GG24441124",
+          "medio": "El Colombiano",
+          "fecha": "2024-05-07"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "alertas": [],
+  "controversias": [
+    {
+      "titulo": "Caso Aguas Vivas: la Fiscalía lo acusó (sept. 2025) de peculado por apropiación, prevaricato por acción e interés indebido en la celebración de contratos; fue llamado a juicio y se declaró inocente",
+      "estado": "investigación",
+      "fecha": "2026-04-16",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/justicia/investigacion/sin-experiencia-en-salud-llamado-a-juicio-por-tres-delitos-y-otros-ruidos-del-rencauche-de-quintero-en-la-supersalud-3548328",
+          "medio": "El Tiempo",
+          "fecha": "2026-04-16"
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Daniel_Quintero_Calle",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "titulo": "Demanda de nulidad de Andrés Forero contra su nombramiento en la Supersalud",
+      "estado": "investigación",
+      "fecha": "2026-04",
+      "fuentes": [
+        {
+          "url": "https://www.eltiempo.com/salud/demanda-contra-daniel-quintero-andres-forero-busca-anular-su-llegada-a-la-supersalud-3552859",
+          "medio": "El Tiempo",
+          "fecha": "2026-04"
+        }
+      ]
+    },
+    {
+      "titulo": "Suspensión provisional de la Procuraduría por participación en política (mayo de 2022), revertida por orden del Tribunal Superior de Medellín",
+      "estado": "archivado",
+      "fecha": "2022-05",
+      "fuentes": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Daniel_Quintero_Calle",
+          "medio": "Wikipedia (consulta)",
+          "fecha": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@QuinteroCalle",
+        "url": "https://x.com/QuinteroCalle",
+        "verificada": "probable",
+        "evidencia": "Nombre 'Daniel Quintero'; sin bio; no se halló enlace oficial",
+        "seguidores": 1111854,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": []
+  },
+  "origen": "gobierno_nacional.csv"
+}

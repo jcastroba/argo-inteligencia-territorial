@@ -15,7 +15,7 @@
   "redes": {
     "x": "",
     "instagram": "",
-    "facebook": "",
+    "facebook": "https://www.facebook.com/NicolasAlbeiroEcheverryAlvaran",
     "tiktok": "",
     "youtube": "",
     "web": ""
@@ -114,13 +114,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "CAMARA",
-      "votos": 24275,
+      "votos": 24309,
+      "votos_antioquia": 24309,
       "elegido": false,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
       "fuentes": [
         {
           "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
-          "medio": "Registraduría (MMV Congreso 2026, procesado en data/out/personajes_prototipo.csv)",
-          "fecha": "2026-03"
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -228,5 +230,22 @@
       ]
     }
   ],
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-11-06",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "facebook",
+        "usuario": "@NicolasAlbeiroEcheverryAlvaran",
+        "url": "https://www.facebook.com/NicolasAlbeiroEcheverryAlvaran",
+        "verificada": "oficial",
+        "evidencia": "Página con su nombre completo y bio 'Senador de la república (2022–2026)'",
+        "seguidores": 4033,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/NicolasAlbeiroEcheverryAlvaran (metadatos públicos de la página)"
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Solo se confirmó Facebook (bio 'Senador de la república (2022–2026)'). Descartados: @albeiroecheverry2023 en Instagram y 'Albeiro Echeverry' en Facebook (homónimo, exconcejal de Cali)."
+  }
 }

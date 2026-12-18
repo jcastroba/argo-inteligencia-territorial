@@ -1,7 +1,7 @@
 {
   "id": "maria-clara-posada-caicedo",
   "nombre": "María Clara Posada Caicedo",
-  "cedula": "",
+  "cedula": "32295185",
   "tipo": "persona",
   "rol_actual": "Senadora de la República 2026-2030",
   "partido": "Partido Centro Democrático",
@@ -10,11 +10,11 @@
     "05"
   ],
   "redes": {
-    "x": "",
-    "instagram": "",
+    "x": "https://x.com/MaclaPosada",
+    "instagram": "https://www.instagram.com/mariaclaraposada_/",
     "facebook": "",
     "tiktok": "",
-    "youtube": "",
+    "youtube": "https://www.youtube.com/@maclaposada",
     "web": ""
   },
   "resumen": "Abogada, columnista y estratega política, con maestría en ciencia política y estudios internacionales. Fue el octavo renglón de la lista cerrada del CD y es una de las dos nuevas senadoras antioqueñas del partido. En 2026 ha sido una de las críticas más duras de la JEP y chocó con la defensora del Pueblo por divulgar videos de audiencias reservadas.",
@@ -41,6 +41,21 @@
       ]
     },
     {
+      "desde": "2024-02-02",
+      "hasta": "",
+      "cargo": "Sin cargo registrado",
+      "entidad": "Positiva Compañia de Seguros S.a.",
+      "nota": "Fecha aproximada: publicación de la declaración de la Ley 2013",
+      "fuentes": [
+        {
+          "url": "https://www.datos.gov.co/d/83qu-fqy5",
+          "medio": "Declaraciones Ley 2013 de 2019 (Función Pública)",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "tipo": "designado"
+    },
+    {
       "desde": "2026",
       "hasta": "2030",
       "cargo": "Senadora de la República",
@@ -59,13 +74,15 @@
     {
       "eleccion": "congreso2026",
       "corporacion": "SENADO",
-      "votos": null,
+      "votos": 0,
+      "votos_antioquia": 0,
       "elegido": true,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
       "fuentes": [
         {
-          "url": "https://www.elcolombiano.com/antioquia/senadores-antioquenos-2026-centro-democratico-pacto-historico-GH34553410",
-          "medio": "El Colombiano",
-          "fecha": "2026-03-12"
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
         }
       ]
     }
@@ -284,5 +301,80 @@
     }
   ],
   "nota": "Cuentas Claras: en datos.gov.co solo hay un dataset de ingresos de 2019 (jgra-rz2t); los donantes de 2022/2026 no se pudieron recuperar de forma pública y automatizable, por eso 'financiacion' queda vacío. Votos: lista cerrada, no hay votos individuales. Redes: no se verificaron handles oficiales.",
-  "actualizado": "2026-11-06"
+  "actualizado": "2026-12-10",
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@MaclaPosada",
+        "url": "https://x.com/MaclaPosada",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8168); bio: 'Senadora de la República por el @cedemocratico'",
+        "seguidores": 34348,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@mariaclaraposada_",
+        "url": "https://www.instagram.com/mariaclaraposada_/",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8168)",
+        "seguidores": 99000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "og:description del perfil público de Instagram, consultado 2026-12-10"
+      },
+      {
+        "red": "youtube",
+        "usuario": "@maclaposada",
+        "url": "https://www.youtube.com/@maclaposada",
+        "verificada": "oficial",
+        "evidencia": "Enlazada desde su perfil oficial en senado.gov.co (https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=8168)",
+        "seguidores": null,
+        "fecha_medicion": null,
+        "fuente_cifra": null
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 16929,
+        "frecuencia": "tweets acumulados en la cuenta",
+        "temas": [
+          "JEP",
+          "oposición al gobierno Petro"
+        ],
+        "fuente": "api.vxtwitter.com (espejo público del perfil de X), consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 1191,
+        "frecuencia": "publicaciones acumuladas",
+        "temas": [],
+        "fuente": "og:description del perfil público de Instagram, consultado 2026-12-10",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [
+      {
+        "red": "x",
+        "fecha": null,
+        "url": null,
+        "resumen": "Mensaje en X contra Juan Manuel Santos y el exmagistrado Leonidas Bustos ('Dios los hace y ellos se juntan')",
+        "por_que": "polémica",
+        "fuente": "https://www.semana.com/politica/articulo/senadora-del-centro-democratico-arremetio-contra-juan-manuel-santos-y-leonidas-bustos-dios-los-hace-y-ellos-se-juntan/202611/"
+      },
+      {
+        "red": "x",
+        "fecha": null,
+        "url": null,
+        "resumen": "Denuncia en X de presuntas presiones de funcionarios de la JEP",
+        "por_que": "polémica",
+        "fuente": "https://www.minuto60.com/politica/denuncia-presuntas-presiones-funcionaros-jep/15996"
+      }
+    ],
+    "nota": "Medios reportan uso intensivo de X para denuncias contra la JEP (El País, Blu Radio). Cifra IG redondeada (99K)."
+  }
 }

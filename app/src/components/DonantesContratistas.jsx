@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import * as d3 from 'd3'
-import { useJSON, fmt } from '../lib/data.js'
+import { useJSON, fmt, nombreLegible, oracion, docVisible } from '../lib/data.js'
 
 const money = v => `$ ${(Number(v || 0) / 1e6).toLocaleString('es-CO', { maximumFractionDigits: 0 })} M`
 
@@ -32,10 +32,10 @@ export default function DonantesContratistas() {
             <thead><tr><th>Donante</th><th>Candidato (cargo)</th><th className="n">Aporte</th><th>Entidad</th><th className="n">Contrato</th><th>Firma</th><th /></tr></thead>
             <tbody>{vis.slice(0, 150).map(r => (
               <tr key={r.documento + r.contrato_id}>
-                <td className="small"><b>{r.donante}</b><div className="code muted">{r.documento}</div></td>
-                <td className="small">{r.candidato_apoyado}<div className="muted">{r.cargo} · {r.municipio_campana}</div></td>
+                <td className="small"><b>{nombreLegible(r.donante)}</b>{docVisible(r.documento) && <div className="code muted">NIT {docVisible(r.documento)}</div>}</td>
+                <td className="small">{nombreLegible(r.candidato_apoyado)}<div className="muted">{r.cargo} · {nombreLegible(r.municipio_campana)}</div></td>
                 <td className="n">{money(r.aporte_cop)}</td>
-                <td className="small">{r.entidad_contratante}<div className="muted">{String(r.objeto || '').slice(0, 90)}</div></td>
+                <td className="small">{nombreLegible(r.entidad_contratante)}<div className="muted">{oracion(String(r.objeto || '').slice(0, 90))}</div></td>
                 <td className="n"><b>{money(r.valor)}</b></td>
                 <td className="small" style={{ whiteSpace: 'nowrap' }}>{String(r.fecha_firma || '').slice(0, 10)}</td>
                 <td>{r.url && <a href={r.url} target="_blank" rel="noreferrer noopener">SECOP</a>}{+r.similitud_nombre < 60 && <span className="chip" title="El nombre en SECOP no se parece al del donante: posible error de documento">revisar</span>}</td>

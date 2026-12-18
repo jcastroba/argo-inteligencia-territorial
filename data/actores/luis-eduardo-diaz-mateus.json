@@ -1,0 +1,188 @@
+{
+  "id": "luis-eduardo-diaz-mateus",
+  "nombre": "Luis Eduardo Díaz Mateus",
+  "cedula": "79364641",
+  "tipo": "persona",
+  "rol_actual": "Senador 2026-2030",
+  "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {
+    "facebook": "https://www.facebook.com/LuisEduardoDiazM"
+  },
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "facebook",
+        "usuario": "@LuisEduardoDiazM",
+        "url": "https://www.facebook.com/LuisEduardoDiazM",
+        "verificada": "oficial",
+        "evidencia": "Página 'Luis Eduardo Díaz Mateus' con bio 'Senador de la república electo 2026 | Partido Conservador'",
+        "seguidores": 9289,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "https://www.facebook.com/LuisEduardoDiazM (metadatos públicos de la página)"
+      }
+    ],
+    "actividad": [],
+    "publicaciones_destacadas": [],
+    "nota": "Segunda pasada. Solo se confirmó Facebook. No se halló X propia (@LuisEduardoDiazM no existe en X); @luiseduardodiazm en Instagram ('Luis Diaz', 322 seguidores) no tiene evidencia y no se registró."
+  },
+  "resumen": "Abogado santandereano del Partido Conservador, con carrera en el sector transporte (gerente de Copetrán y directivo de Colfecar). Fue diputado de Santander (2012-2022), representante a la Cámara (2022-2026) y es senador 2026-2030 (Comisión Cuarta). Es hermano del gobernador de Santander Juvenal Díaz Mateus y del exsenador Iván Díaz Mateus; su base es Santander, con votación menor en Antioquia.",
+  "perfil_tecnico": {
+    "formacion": [
+      {
+        "titulo": "Derecho",
+        "institucion": "",
+        "anio": ""
+      },
+      {
+        "titulo": "Especialización en Derecho Procesal Penal",
+        "institucion": "",
+        "anio": ""
+      }
+    ],
+    "profesion": "Abogado"
+  },
+  "timeline": [
+    {
+      "desde": "2002",
+      "hasta": "2004",
+      "cargo": "Gerente",
+      "entidad": "Soserautos S.A.S.",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/luis-eduardo-diaz-mateus",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2006",
+      "hasta": "2008",
+      "cargo": "Gerente",
+      "entidad": "Copetrán Ltda.",
+      "tipo": "privado",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/luis-eduardo-diaz-mateus",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-luis-eduardo-diaz-mateus/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-16"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Concejal de La Paz (Santander)",
+      "entidad": "Concejo de La Paz",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/luis-eduardo-diaz-mateus",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2012-01-01",
+      "hasta": "2022",
+      "cargo": "Diputado de Santander (presidente de la Asamblea en 2019 y 2020)",
+      "entidad": "Asamblea de Santander (Partido Conservador)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/luis-eduardo-diaz-mateus",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026-12-10"
+        },
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-luis-eduardo-diaz-mateus/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-16"
+        }
+      ]
+    },
+    {
+      "desde": "2022-07-20",
+      "hasta": "2026-07-20",
+      "cargo": "Representante a la Cámara por Santander (Comisión Primera)",
+      "entidad": "Cámara de Representantes (Partido Conservador)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.camara.gov.co/representantes/luis-eduardo-diaz-mateus",
+          "medio": "Cámara de Representantes",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "desde": "2026-07-20",
+      "hasta": "",
+      "cargo": "Senador de la República 2026-2030 (Comisión Cuarta)",
+      "entidad": "Senado de la República (Partido Conservador)",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-luis-eduardo-diaz-mateus/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-16"
+        },
+        {
+          "url": "https://www.vanguardia.com/politica/2026/07/23/los-14-congresistas-que-representaran-a-santander-asi-quedo-la-bancada-en-senado-y-camara/",
+          "medio": "Vanguardia",
+          "fecha": "2026-07-23"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "SENADO",
+      "votos": 86039,
+      "votos_antioquia": 2047,
+      "elegido": true,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "gobierno Petro",
+      "postura": "oposición",
+      "evidencia": "Formó parte de la bancada conservadora que hizo oposición al gobierno de Gustavo Petro",
+      "fecha": "2026-08-16",
+      "fuentes": [
+        {
+          "url": "https://www.lasillavacia.com/quien-es-quien/quien-es-luis-eduardo-diaz-mateus/",
+          "medio": "La Silla Vacía",
+          "fecha": "2026-08-16"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}

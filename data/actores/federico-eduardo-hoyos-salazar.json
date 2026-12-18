@@ -1,0 +1,172 @@
+{
+  "id": "federico-eduardo-hoyos-salazar",
+  "nombre": "Federico Eduardo Hoyos Salazar",
+  "cedula": "75107692",
+  "tipo": "persona",
+  "rol_actual": "Candidato no electo al Cámara (Antioquia) 2026",
+  "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+  "familia_politica": "derecha",
+  "territorio_base": [
+    "05"
+  ],
+  "redes": {},
+  "vida_digital": {
+    "cuentas": [
+      {
+        "red": "x",
+        "usuario": "@FedericoHoyos",
+        "url": "https://x.com/FedericoHoyos",
+        "verificada": "probable",
+        "evidencia": "Bio: 'Político... #PoliticaDeLaBuena'; nombre coincide (exrepresentante CD por Antioquia)",
+        "seguidores": 37876,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "API pública vxtwitter (api.vxtwitter.com/FedericoHoyos), campo followers_count, consultada 2026-12-10",
+        "cifra_no_oficial": true
+      },
+      {
+        "red": "instagram",
+        "usuario": "@federicohoyos",
+        "url": "https://www.instagram.com/federicohoyos/",
+        "verificada": "probable",
+        "evidencia": "Mismo nombre y lema 'Política de la buena' que su X",
+        "seguidores": 22000,
+        "fecha_medicion": "2026-12-10",
+        "fuente_cifra": "Metadatos públicos del perfil instagram.com/federicohoyos (og:description; Instagram redondea a K), consultado 2026-12-10"
+      }
+    ],
+    "actividad": [
+      {
+        "red": "x",
+        "publicaciones_total": 22340,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://x.com/FedericoHoyos",
+        "fecha": "2026-12-10"
+      },
+      {
+        "red": "instagram",
+        "publicaciones_total": 537,
+        "frecuencia": null,
+        "temas": [],
+        "fuente": "https://www.instagram.com/federicohoyos/",
+        "fecha": "2026-12-10"
+      }
+    ],
+    "publicaciones_destacadas": [],
+    "nota": "Facebook @federico.hoyos existe pero es perfil personal sin contador; no incluido. Sin fuente institucional que enlace las cuentas (ya no es congresista)."
+  },
+  "resumen": "Político antioqueño del Centro Democrático. Fue representante a la Cámara por Antioquia (2014-2018), embajador en Canadá y consejero presidencial. En 2026 aspiró de nuevo a la Cámara (número 104 de la lista del CD) con 26.281 votos, pero no salió elegido.",
+  "perfil_tecnico": {
+    "formacion": [],
+    "profesion": ""
+  },
+  "timeline": [
+    {
+      "desde": "2014-07-20",
+      "hasta": "2018-07-19",
+      "cargo": "Representante a la Cámara por Antioquia",
+      "entidad": "Cámara de Representantes",
+      "tipo": "elegido",
+      "fuentes": [
+        {
+          "url": "https://urosario.edu.co/node/3690",
+          "medio": "Universidad del Rosario",
+          "fecha": "2018"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Embajador en Canadá",
+      "entidad": "Ministerio de Relaciones Exteriores",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/politica/articulo/federico-hoyos-quiere-volver-al-congreso-el-enemigo-comun-es-ivan-cepeda/202622/",
+          "medio": "Semana",
+          "fecha": "2026-02-10"
+        }
+      ]
+    },
+    {
+      "desde": "",
+      "hasta": "",
+      "cargo": "Consejero presidencial",
+      "entidad": "Presidencia de la República",
+      "tipo": "designado",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/politica/articulo/federico-hoyos-quiere-volver-al-congreso-el-enemigo-comun-es-ivan-cepeda/202622/",
+          "medio": "Semana",
+          "fecha": "2026-02-10"
+        }
+      ]
+    }
+  ],
+  "electoral": [
+    {
+      "eleccion": "congreso2026",
+      "corporacion": "CAMARA",
+      "votos": 26281,
+      "votos_antioquia": 26281,
+      "elegido": false,
+      "partido": "PARTIDO CENTRO DEMOCRÁTICO",
+      "fuentes": [
+        {
+          "url": "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php",
+          "medio": "Registraduría, escrutinio Congreso 2026 (MMV, corte 2026-07-17)",
+          "fecha": "2026-07-17"
+        }
+      ]
+    }
+  ],
+  "legislativo": [],
+  "posturas": [
+    {
+      "tema": "asamblea constituyente",
+      "postura": "en contra",
+      "evidencia": "Defiende la Constitución de 1991 frente a una constituyente",
+      "fecha": "2026-02-10",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/politica/articulo/federico-hoyos-quiere-volver-al-congreso-el-enemigo-comun-es-ivan-cepeda/202622/",
+          "medio": "Semana",
+          "fecha": "2026-02-10"
+        }
+      ]
+    },
+    {
+      "tema": "tamaño del Estado e impuestos",
+      "postura": "reducirlos",
+      "evidencia": "Propone reducir el tamaño del Estado y el impuesto a las empresas",
+      "fecha": "2026-02-10",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/politica/articulo/federico-hoyos-quiere-volver-al-congreso-el-enemigo-comun-es-ivan-cepeda/202622/",
+          "medio": "Semana",
+          "fecha": "2026-02-10"
+        }
+      ]
+    },
+    {
+      "tema": "reforma política",
+      "postura": "a favor de menos partidos",
+      "evidencia": "Promueve una reforma que reduzca el número de partidos",
+      "fecha": "2026-02-10",
+      "fuentes": [
+        {
+          "url": "https://www.semana.com/politica/articulo/federico-hoyos-quiere-volver-al-congreso-el-enemigo-comun-es-ivan-cepeda/202622/",
+          "medio": "Semana",
+          "fecha": "2026-02-10"
+        }
+      ]
+    }
+  ],
+  "contratos": [],
+  "financiacion": [],
+  "relaciones": [],
+  "alertas": [],
+  "controversias": [],
+  "origen": "congreso_actores.py + investigación 2026-12-10"
+}
